@@ -162,6 +162,8 @@ Qué pasa, por qué importa, y qué haría falta para arreglarlo.
 | [D-146](#d-146--toda-escritura-desde-el-navegador-respondía-500-en-producción) | Toda escritura desde el navegador respondía 500 en producción | Crítica | **Resuelta** |
 | [D-147](#d-147--un-origen-que-cors-no-permite-recibe-500-y-no-403) | Un origen que CORS no permite recibe 500 y no 403 | Baja | Abierta |
 | [D-148](#d-148--un-aporte-retirado-sigue-sumando-en-el-conteo-de-la-portada) | Un aporte retirado sigue sumando en el conteo de la portada | Media | Abierta |
+| [D-149](#d-149--compartir-una-crónica-no-muestra-su-título-ni-su-imagen) | Compartir una crónica no muestra su título ni su imagen | Media | Abierta |
+| [D-150](#d-150--la-sombra-de-las-figuras-del-lector-nunca-se-dibuja) | La sombra de las figuras del lector nunca se dibuja | Baja | Abierta |
 
 ---
 
@@ -2418,3 +2420,21 @@ Cuando un sitio ajeno llama a la API, el middleware tira un error común y la re
 **Estado:** abierta.
 
 Antes de confirmar el retiro, la pantalla le dice a la persona que «el aporte sale de todas las cuentas del mapa». El conteo de la portada excluye sólo las señales retenidas, no las retiradas, así que un aporte retirado sigue sumando. En el repositorio es a propósito: el comentario de `retirar` dice que la fila sigue contando en cobertura y que el contenido no. Las dos cosas no pueden ser verdad a la vez. Hoy el contador de producción dice 1 por el aporte de prueba, que está retirado y sin texto. Pendiente: decidir qué cuenta y alinear el otro lado. O el conteo deja afuera `estado = 'retirada'`, o la pantalla deja de prometer que el aporte sale de todas las cuentas.
+
+### D-149 · Compartir una crónica no muestra su título ni su imagen
+
+**Dónde:** `v2/apps/web/index.html` y `v2/apps/web/src/lib/meta-de-cronica.ts`.
+**Encontrada:** 2026-10-22, al agregarle a la bitácora título, descripción, dirección canónica y datos estructurados por crónica.
+**Severidad:** media.
+**Estado:** abierta.
+
+El sitio es una aplicación de una sola página: Vercel entrega el mismo `index.html` para cualquier dirección y el resto lo arma el navegador. Desde el 22/10 cada crónica pone su propio título, descripción, canónica y datos `BlogPosting`, y eso lo ve quien ejecuta JavaScript, como Google. WhatsApp, X, LinkedIn y Facebook no lo ejecutan: leen el `<head>` tal como llega, así que un link a cualquier crónica se comparte con el título y la descripción genéricos del sitio y sin imagen. Pendiente: generar en el build un HTML por crónica con sus etiquetas `og:` y `twitter:` y su portada, o una función que responda esas etiquetas a los rastreadores.
+
+### D-150 · La sombra de las figuras del lector nunca se dibuja
+
+**Dónde:** `v2/apps/web/src/components/papel/MdxPapel.tsx` (`prose-figure:shadow-[6px_6px_0_var(--color-tinta)]`) y `v2/apps/web/src/pages/Bitacora/sections/PortadaCronica.tsx`.
+**Encontrada:** 2026-10-22, al revisar las escenas de «No ames tu trabajo: trabajá tu amor».
+**Severidad:** baja.
+**Estado:** abierta.
+
+Las figuras del lector y la portada de cada crónica declaran una sombra dura color tinta, la marca de «Papel y Tinta». La sombra usa `var(--color-tinta)`, y esa variable no está definida en ningún CSS de la web: el navegador descarta la sombra entera y las figuras salen sin ella. Pasa lo mismo con `prose-figure:bg-papel-sombra`: no existe un color `papel-sombra`, así que el fondo tampoco se aplica. Pendiente: definir las variables o escribir los colores del sistema en esas clases, y mirar todas las páginas que usan `MdxPapel` antes de publicarlo, porque es un cambio visual en todas a la vez.
