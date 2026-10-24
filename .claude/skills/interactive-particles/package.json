@@ -1,0 +1,10 @@
+{
+  "name": "interactive-particles-skill",
+  "private": true,
+  "type": "module",
+  "description": "Renders images or text as three.js particle fields to stills, videos and interactive pages.",
+  "dependencies": {
+    "playwright": "1.59.1",
+    "three": "0.186.1"
+  }
+}

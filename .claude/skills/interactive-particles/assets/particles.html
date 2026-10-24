@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partículas</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0a0a; }
+  canvas { display: block; touch-action: none; }
+</style>
+<!--CONFIG-->
+<script type="importmap">{ "imports": { "three": "./three/three.module.js" } }</script>
+</head>
+<body>
+<script type="module">
+// Image → particle field. Technique from Bruno Imbrizi, "Interactive Particles with Three.js"
+// (Codrops, 2019): one instanced quad per bright pixel, displaced in the vertex shader by
+// noise and by a canvas "touch texture" that records the pointer's fading trail.
+// This rewrite drives every value from a single clock `t`, so a frame can be rendered
+// for any time — which is what lets render.mjs capture stills and videos deterministically.
+import * as THREE from 'three';
+
+const DEFAULTS = {
+  src: 'image',            // image URL (render.mjs serves the --image file here)
+  text: null,              // render this text instead of an image ("\n" = new line)
+  font: '700 220px Georgia, serif',
+  fontUrl: null,           // optional font file, registered as family "ParticleFont"
+  grid: 320,               // particles along the longest side of the source
+  threshold: 34,           // 0–255; pixels darker than this are dropped
+  invert: false,           // keep dark pixels instead (dark subject on a light ground)
+  color: 'grey',           // 'grey' | 'source' | 'silver' | '#hex' | '#from,#to'
+  bg: '#0a0a0a',           // any CSS color, or 'transparent'
+  fit: 0.85,               // share of the frame the source occupies (contain)
+  size: 1.0,               // particle size at rest, in grid cells
+  random: 2.0,             // xy scatter at rest, in grid cells
+  depth: 4.0,              // z wobble at rest
+  touchStrength: 20,       // how far the pointer pushes particles
+  touchRadius: 0.15,       // brush radius, fraction of the touch texture
+  touchLife: 2.0,          // seconds a trail point lives
+  additive: false,         // additive blending (glow where particles pile up)
+  intro: 1.5,              // seconds to assemble from scatter (0 = start assembled)
+  outro: 1.0,              // seconds to blow away at the end (0 = no exit)
+  duration: 6,             // total seconds (capture mode)
+  pointer: 'auto',         // 'auto' | 'none' | [{t, x, y}] keyframes, x/y in 0–1, y down; {t, up:true} lifts
+  sweep: 2.5,              // seconds per left↔right pass of the auto pointer
+  seed: 1,
+  fov: 50,
+  dolly: 0,                // camera push-in over the clip, fraction of distance (e.g. 0.15)
+};
+
+const COLOR_PRESETS = { grey: '#000000,#ffffff', silver: '#5f6672,#f5f7fa' };
+
+const vertexShader = /* glsl */`
+attribute float pindex;
+attribute vec3 offset;
+attribute float angle;
+
+uniform float uTime;
+uniform float uRandom;
+uniform float uDepth;
+uniform float uSize;
+uniform float uSpacing;
+uniform float uTouchStrength;
+uniform float uInvert;
+uniform vec2 uTextureSize;
+uniform sampler2D uTexture;
+uniform sampler2D uTouch;
+
+varying vec2 vPUv;
+varying vec2 vUv;
+
+// 2D simplex noise — Ian McEwan, Ashima Arts (MIT)
+vec3 permute(vec3 x) { return mod(((x * 34.0) + 1.0) * x, 289.0); }
+float snoise(vec2 v) {
+  const vec4 C = vec4(0.211324865405187, 0.366025403784439, -0.577350269189626, 0.024390243902439);
+  vec2 i = floor(v + dot(v, C.yy));
+  vec2 x0 = v - i + dot(i, C.xx);
+  vec2 i1 = (x0.x > x0.y) ? vec2(1.0, 0.0) : vec2(0.0, 1.0);
+  vec4 x12 = x0.xyxy + C.xxzz;
+  x12.xy -= i1;
+  i = mod(i, 289.0);
+  vec3 p = permute(permute(i.y + vec3(0.0, i1.y, 1.0)) + i.x + vec3(0.0, i1.x, 1.0));
+  vec3 m = max(0.5 - vec3(dot(x0, x0), dot(x12.xy, x12.xy), dot(x12.zw, x12.zw)), 0.0);
+  m = m * m; m = m * m;
+  vec3 x = 2.0 * fract(p * C.www) - 1.0;
+  vec3 h = abs(x) - 0.5;
+  vec3 ox = floor(x + 0.5);
+  vec3 a0 = x - ox;
+  m *= 1.79284291400159 - 0.85373472095314 * (a0 * a0 + h * h);
+  vec3 g;
+  g.x = a0.x * x0.x + h.x * x0.y;
+  g.yz = a0.yz * x12.xz + h.yz * x12.yw;
+  return 130.0 * dot(m, g);
+}
+
+float hash(float n) { return fract(sin(n) * 43758.5453123); }
+
+void main() {
+  vUv = uv;
+  vec2 puv = (offset.xy + 0.5) / uTextureSize;
+  vPUv = puv;
+
+  vec3 src = texture2D(uTexture, puv).rgb;
+  float lum = dot(src, vec3(0.21, 0.71, 0.07));
+  lum = mix(lum, 1.0 - lum, uInvert);
+
+  float r = hash(pindex);
+  vec3 p = offset;
+  p.xy += (vec2(r, hash(offset.x + pindex)) - 0.5) * uRandom;
+  float rz = r + snoise(vec2(pindex * 0.1, uTime * 0.1));
+  p.z += rz * r * 2.0 * uDepth;
+  p.xy -= uTextureSize * 0.5;
+
+  float touch = texture2D(uTouch, puv).r * uTouchStrength * rz;
+  p += vec3(cos(angle) * touch, sin(angle) * touch, touch);
+
+  float s = (snoise(vec2(uTime, pindex) * 0.5) + 2.0) * max(lum, 0.2) * uSize * uSpacing;
+
+  vec4 mv = modelViewMatrix * vec4(p, 1.0);
+  mv.xyz += position * s;
+  gl_Position = projectionMatrix * mv;
+}`;
+
+const fragmentShader = /* glsl */`
+uniform sampler2D uTexture;
+uniform float uInvert;
+uniform float uSourceColor;
+uniform vec3 uFrom;
+uniform vec3 uTo;
+
+varying vec2 vPUv;
+varying vec2 vUv;
+
+void main() {
+  vec3 src = texture2D(uTexture, vPUv).rgb;
+  float lum = dot(src, vec3(0.21, 0.71, 0.07));
+  lum = mix(lum, 1.0 - lum, uInvert);
+  vec3 col = mix(mix(uFrom, uTo, lum), src, uSourceColor);
+  float a = smoothstep(0.0, 0.3, 0.5 - distance(vUv, vec2(0.5)));
+  gl_FragColor = vec4(col, a);
+}`;
+
+const clamp01 = (x) => Math.min(Math.max(x, 0), 1);
+const lerp = (a, b, k) => a + (b - a) * k;
+const easeOutQuad = (k) => k * (2 - k);
+const easeInQuad = (k) => k * k;
+const easeOutSine = (k) => Math.sin(k * Math.PI / 2);
+
+const hexToVec3 = (hex) => {
+  const c = new THREE.Color(hex.trim());
+  return new THREE.Vector3(c.r, c.g, c.b);
+};
+
+// ── source → canvas at grid resolution ───────────────────────────────────────
+
+async function loadSource(cfg) {
+  if (cfg.text != null) return drawText(cfg);
+  const img = new Image();
+  img.crossOrigin = 'anonymous';
+  img.src = cfg.src;
+  await img.decode();
+  const k = cfg.grid / Math.max(img.naturalWidth, img.naturalHeight);
+  const canvas = document.createElement('canvas');
+  canvas.width = Math.max(1, Math.round(img.naturalWidth * k));
+  canvas.height = Math.max(1, Math.round(img.naturalHeight * k));
+  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+  ctx.imageSmoothingQuality = 'high';
+  ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+  return canvas;
+}
+
+async function drawText(cfg) {
+  let font = cfg.font;
+  if (cfg.fontUrl) {
+    const face = new FontFace('ParticleFont', `url(${cfg.fontUrl})`);
+    document.fonts.add(await face.load());
+    font = font.replace(/(\d+px)\s+.*/, '$1 ParticleFont');
+  }
+  await document.fonts.load(font, cfg.text);
+  const lines = String(cfg.text).split('\n');
+  const probe = document.createElement('canvas').getContext('2d');
+  probe.font = font;
+  const metrics = lines.map((l) => probe.measureText(l));
+  const lineH = Math.max(...metrics.map((m) => m.fontBoundingBoxAscent + m.fontBoundingBoxDescent));
+  const w = Math.max(...metrics.map((m) => m.width));
+  const pad = lineH * 0.15;
+  const big = document.createElement('canvas');
+  big.width = Math.ceil(w + pad * 2);
+  big.height = Math.ceil(lineH * lines.length + pad * 2);
+  const ctx = big.getContext('2d');
+  ctx.fillStyle = '#000'; ctx.fillRect(0, 0, big.width, big.height);
+  ctx.fillStyle = '#fff'; ctx.font = font; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+  lines.forEach((l, i) => ctx.fillText(l, big.width / 2, pad + i * lineH));
+
+  const k = cfg.grid / Math.max(big.width, big.height);
+  const canvas = document.createElement('canvas');
+  canvas.width = Math.max(1, Math.round(big.width * k));
+  canvas.height = Math.max(1, Math.round(big.height * k));
+  const c2 = canvas.getContext('2d', { willReadFrequently: true });
+  c2.imageSmoothingQuality = 'high';
+  c2.drawImage(big, 0, 0, canvas.width, canvas.height);
+  return canvas;
+}
+
+// ── touch texture: the pointer's fading trail, simulated at a fixed 60 Hz ────
+
+class TouchTrail {
+  constructor(cfg) {
+    this.size = 64;
+    this.radius = cfg.touchRadius;
+    this.maxAge = Math.max(1, Math.round(cfg.touchLife * 60));
+    this.canvas = document.createElement('canvas');
+    this.canvas.width = this.canvas.height = this.size;
+    this.ctx = this.canvas.getContext('2d');
+    this.texture = new THREE.CanvasTexture(this.canvas);
+    this.reset();
+  }
+
+  reset() {
+    this.trail = [];
+    this.tick = 0;
+    this.last = null;
+    this.draw();
+  }
+
+  // Advance the simulation to tick floor(t * 60); `pointerAt(seconds)` returns {x, y} in uv (y up) or null.
+  advanceTo(t, pointerAt) {
+    const target = Math.floor(t * 60);
+    if (target < this.tick) this.reset();
+    while (this.tick < target) {
+      this.tick++;
+      for (const p of this.trail) p.age++;
+      this.trail = this.trail.filter((p) => p.age <= this.maxAge);
+      const pt = pointerAt(this.tick / 60);
+      if (pt) this.add(pt);
+      else this.last = null;
+    }
+    this.draw();
+  }
+
+  add(pt) {
+    let force = 0;
+    if (this.last) {
+      const dx = this.last.x - pt.x, dy = this.last.y - pt.y;
+      force = Math.min((dx * dx + dy * dy) * 10000, 1);
+    }
+    this.last = pt;
+    this.trail.push({ x: pt.x, y: pt.y, age: 0, force });
+  }
+
+  draw() {
+    const { ctx, size } = this;
+    ctx.fillStyle = 'black';
+    ctx.fillRect(0, 0, size, size);
+    const rise = this.maxAge * 0.3;
+    for (const p of this.trail) {
+      const k = p.age < rise ? easeOutSine(p.age / rise) : easeOutSine(1 - (p.age - rise) / (this.maxAge - rise));
+      const r = size * this.radius * k * p.force;
+      if (r <= 0) continue;
+      const x = p.x * size, y = (1 - p.y) * size;
+      const g = ctx.createRadialGradient(x, y, r * 0.25, x, y, r);
+      g.addColorStop(0, 'rgba(255,255,255,0.2)');
+      g.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+    }
+    this.texture.needsUpdate = true;
+  }
+}
+
+// ── the scene ─────────────────────────────────────────────────────────────────
+
+class ParticleField {
+  async setup(userCfg = {}) {
+    const cfg = this.cfg = { ...DEFAULTS, ...userCfg };
+    const transparent = cfg.bg === 'transparent';
+    document.documentElement.style.background = document.body.style.background = transparent ? 'transparent' : cfg.bg;
+
+    if (!this.renderer) {
+      this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+      this.renderer.setPixelRatio(cfg.pixelRatio ?? Math.min(window.devicePixelRatio, 2));
+      document.body.appendChild(this.renderer.domElement);
+      this.scene = new THREE.Scene();
+      this.camera = new THREE.PerspectiveCamera(cfg.fov, 1, 1, 10000);
+    }
+    this.renderer.setClearColor(transparent ? 0x000000 : cfg.bg, transparent ? 0 : 1);
+    this.camera.fov = cfg.fov;
+    if (this.mesh) { this.scene.remove(this.mesh); this.mesh.geometry.dispose(); this.mesh.material.dispose(); }
+
+    const canvas = await loadSource(cfg);
+    const w = this.w = canvas.width, h = this.h = canvas.height;
+    const data = canvas.getContext('2d').getImageData(0, 0, w, h).data;
+
+    // one instance per pixel that clears the threshold; y flipped so row 0 is the bottom (uv space)
+    const offsets = [], indices = [], angles = [];
+    let rnd = cfg.seed * 9301 + 49297;
+    const random = () => ((rnd = (rnd * 9301 + 49297) % 233280) / 233280);
+    for (let row = 0; row < h; row++) {
+      for (let x = 0; x < w; x++) {
+        const i = (row * w + x) * 4;
+        let lum = data[i] * 0.21 + data[i + 1] * 0.71 + data[i + 2] * 0.07;
+        if (cfg.invert) lum = 255 - lum;
+        if (data[i + 3] < 128 || lum <= cfg.threshold) continue;
+        const y = h - 1 - row;
+        offsets.push(x, y, 0);
+        indices.push(y * w + x);
+        angles.push(random() * Math.PI);
+      }
+    }
+    this.count = indices.length;
+
+    const geometry = new THREE.InstancedBufferGeometry();
+    geometry.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-0.5, 0.5, 0, 0.5, 0.5, 0, -0.5, -0.5, 0, 0.5, -0.5, 0]), 3));
+    geometry.setAttribute('uv', new THREE.BufferAttribute(new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]), 2));
+    geometry.setIndex([0, 2, 1, 2, 3, 1]);
+    geometry.setAttribute('pindex', new THREE.InstancedBufferAttribute(new Float32Array(indices), 1));
+    geometry.setAttribute('offset', new THREE.InstancedBufferAttribute(new Float32Array(offsets), 3));
+    geometry.setAttribute('angle', new THREE.InstancedBufferAttribute(new Float32Array(angles), 1));
+    geometry.instanceCount = this.count;
+
+    const texture = new THREE.CanvasTexture(canvas);
+    texture.minFilter = texture.magFilter = THREE.LinearFilter;
+    texture.generateMipmaps = false;
+
+    this.touch = new TouchTrail(cfg);
+
+    const ramp = (COLOR_PRESETS[cfg.color] ?? (cfg.color === 'source' ? '#000,#fff' : cfg.color)).split(',');
+    const [from, to] = ramp.length > 1 ? ramp : ['#000000', ramp[0]];
+
+    // displacements that should read the same on screen whatever the grid density
+    this.k = Math.max(w, h) / 320;
+
+    const material = new THREE.ShaderMaterial({
+      uniforms: {
+        uTime: { value: 0 },
+        uRandom: { value: 0 },
+        uDepth: { value: 0 },
+        uSize: { value: 0 },
+        uSpacing: { value: 1 },
+        uTouchStrength: { value: cfg.touchStrength * this.k },
+        uInvert: { value: cfg.invert ? 1 : 0 },
+        uSourceColor: { value: cfg.color === 'source' ? 1 : 0 },
+        uFrom: { value: hexToVec3(from) },
+        uTo: { value: hexToVec3(to) },
+        uTextureSize: { value: new THREE.Vector2(w, h) },
+        uTexture: { value: texture },
+        uTouch: { value: this.touch.texture },
+      },
+      vertexShader,
+      fragmentShader,
+      depthTest: false,
+      transparent: true,
+      blending: cfg.additive ? THREE.AdditiveBlending : THREE.NormalBlending,
+    });
+    this.mesh = new THREE.Mesh(geometry, material);
+    this.mesh.frustumCulled = false;
+    this.scene.add(this.mesh);
+
+    this.hitArea = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ visible: false }));
+    this.mesh.add(this.hitArea);
+
+    this.pointerTrack = this.buildPointer(cfg);
+    this.resize();
+    return { width: w, height: h, particles: this.count };
+  }
+
+  resize(width = window.innerWidth, height = window.innerHeight) {
+    this.renderer.setSize(width, height);
+    this.camera.aspect = width / height;
+    this.camera.updateProjectionMatrix();
+    const z = 300;
+    const fovH = 2 * Math.tan(THREE.MathUtils.degToRad(this.camera.fov) / 2) * z;
+    const fovW = fovH * this.camera.aspect;
+    const scale = this.cfg.fit * Math.min(fovH / this.h, fovW / this.w);
+    this.mesh.scale.set(scale, scale, 1);
+    this.mesh.material.uniforms.uSpacing.value = scale;
+  }
+
+  // the timeline: assemble → rest → blow away; every uniform is a pure function of t
+  timeline(t, end) {
+    const c = this.cfg, u = this.mesh.material.uniforms;
+    const a = c.intro > 0 ? clamp01(t / c.intro) : 1;
+    const ad = c.intro > 0 ? clamp01(t / (c.intro * 1.5)) : 1;
+    let size = c.size * lerp(0.33, 1, easeOutQuad(a));
+    let random = lerp(6, c.random, easeOutQuad(a));
+    let depth = lerp(40, c.depth, easeOutQuad(ad)) * this.k;
+    if (c.intro > 0 && t <= 0) size = 0;
+    if (c.outro > 0 && t > end - c.outro) {
+      const o = clamp01((t - (end - c.outro)) / c.outro);
+      random = lerp(random, 5, easeOutQuad(o));
+      depth = lerp(depth, -20 * this.k, easeInQuad(o));
+      size = lerp(size, 0, easeOutQuad(clamp01(o / 0.8)));
+    }
+    u.uTime.value = t;
+    u.uSize.value = size;
+    u.uRandom.value = random;
+    u.uDepth.value = depth;
+    this.camera.position.set(0, 0, 300 * (1 - c.dolly * clamp01(t / Math.max(end, 1e-6))));
+  }
+
+  // pointer for capture mode → (seconds) => {x, y} in uv (y up) or null
+  buildPointer(cfg) {
+    if (cfg.pointer === 'none' || cfg.pointer === false) return () => null;
+    if (Array.isArray(cfg.pointer)) {
+      const keys = [...cfg.pointer].sort((p, q) => p.t - q.t);
+      return (s) => {
+        let i = keys.findIndex((k) => k.t > s);
+        if (i === 0 || keys.length === 0) return null;
+        if (i === -1) i = keys.length;
+        const p = keys[i - 1], q = keys[i];
+        if (p.up) return null;
+        if (!q || q.up) return { x: p.x, y: 1 - p.y };
+        const k = (s - p.t) / (q.t - p.t);
+        return { x: lerp(p.x, q.x, k), y: 1 - lerp(p.y, q.y, k) };
+      };
+    }
+    // auto: eased left↔right passes on a slow vertical wave, only while the image is at rest
+    return (s) => {
+      const start = cfg.intro * 0.8, stop = cfg.duration - cfg.outro;
+      if (s < start || s > stop) return null;
+      const k = (s - start) / cfg.sweep;
+      return { x: 0.5 - 0.62 * Math.cos(Math.PI * k), y: 0.5 + 0.3 * Math.sin(k * Math.PI * 0.77 + cfg.seed * 1.7) };
+    };
+  }
+
+  renderAt(t) {
+    this.timeline(t, this.cfg.duration);
+    this.touch.advanceTo(t, this.pointerTrack);
+    this.renderer.render(this.scene, this.camera);
+  }
+
+  // live mode: real clock, real pointer; click blows the image away and rebuilds it
+  live() {
+    const raycaster = new THREE.Raycaster();
+    const ndc = new THREE.Vector2();
+    let pointer = null, t = 0, end = Infinity, last = performance.now();
+    const onMove = (e) => {
+      ndc.set((e.clientX / window.innerWidth) * 2 - 1, -(e.clientY / window.innerHeight) * 2 + 1);
+      raycaster.setFromCamera(ndc, this.camera);
+      const hit = raycaster.intersectObject(this.hitArea)[0];
+      pointer = hit ? { x: hit.uv.x, y: hit.uv.y } : null;
+    };
+    window.addEventListener('pointermove', onMove);
+    window.addEventListener('pointerleave', () => { pointer = null; });
+    window.addEventListener('click', () => { if (end === Infinity) end = t + Math.max(this.cfg.outro, 0.8); });
+    window.addEventListener('resize', () => this.resize());
+    const frame = (now) => {
+      t += Math.min((now - last) / 1000, 0.1);
+      last = now;
+      if (t > end) { t = 0; end = Infinity; this.touch.reset(); }
+      this.timeline(t, end);
+      this.touch.advanceTo(t, () => pointer);
+      this.renderer.render(this.scene, this.camera);
+      requestAnimationFrame(frame);
+    };
+    requestAnimationFrame(frame);
+  }
+}
+
+const field = new ParticleField();
+window.particles = field;
+
+if (!new URLSearchParams(location.search).has('capture')) {
+  await field.setup(window.PARTICLES_CONFIG ?? {});
+  field.live();
+}
+</script>
+</body>
+</html>
