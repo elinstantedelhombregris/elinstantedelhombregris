@@ -86,3 +86,10 @@ __pycache__/
 /v2/content-txt/**/*.mp4
 /v2/content-txt/**/*.mov
 .worktrees/
+
+# Local Brag video compositions and renders
+**/brag-output/
+**/brag-output-*/
+
+# Local voice-cloning reference recordings
+/v2/Juan's Voice/
