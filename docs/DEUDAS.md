@@ -134,7 +134,7 @@ Qué pasa, por qué importa, y qué haría falta para arreglarlo.
 | [D-118](#d-118--páginas-que-siguen-con-el-diseño-viejo-oscuro) | Páginas que siguen con el diseño viejo oscuro | Baja | Abierta |
 | [D-119](#d-119--la-guía-pdf-del-sistema-quedó-desactualizada-y-sus-negritas-no-salen) | La guía PDF del sistema quedó desactualizada y sus negritas no salen | Media | Abierta |
 | [D-120](#d-120--no-está-verificado-que-los-dos-más-lejanos-de-un-grupo-no-mida-entre-centros-de-provincia) | No está verificado que «los dos más lejanos» de un grupo no mida entre centros de provincia | Baja | Abierta |
-| [D-121](#d-121--la-campaña-nacional-todavía-no-existe-en-producción) | La campaña nacional todavía no existe en producción | Alta | Abierta |
+| [D-121](#d-121--la-campaña-nacional-todavía-no-existe-en-producción) | La campaña nacional todavía no existe en producción | Alta | **Resuelta** |
 | [D-122](#d-122--los-scripts-de-migración-y-siembra-leen-v2env-aunque-se-les-pase-otra-base) | Los scripts de migración y siembra leen `v2/.env` aunque se les pase otra base | Media | Abierta |
 | [D-123](#d-123--mi-perfil-sigue-con-la-plantilla-vieja) | Mi perfil sigue con la plantilla vieja | Baja | Abierta |
 | [D-124](#d-124--el-sello-de-los-ejemplos-del-mandato-se-lee-poco-de-noche) | El sello de los ejemplos del Mandato se lee poco de noche | Baja | Abierta |
@@ -2069,7 +2069,7 @@ La ficha de un grupo de la Radiografía muestra «Los dos más lejanos»: la dis
 **Dónde:** `v2/docs/operations/campana-nacional.md`, `v2/packages/db/scripts/campana-nacional/` (script `db:seed-campana-nacional`), `v2/apps/web/src/pages/Imaginar/FraseCampana.tsx`
 **Encontrada:** 2026-10-09, pulido de Argentina ideal (análisis en `v2/docs/analisis/2026-10-09-pulido-argentina-ideal/`)
 **Severidad:** alta
-**Estado:** abierta
+**Estado:** ~~abierta~~ → **resuelta 2026-10-27**
 
 El 9/10/2026 se decidió que todo aporte que no elija otra campaña vaya a una campaña nacional y permanente, «Mi Argentina ideal», que coordina Juan Bravin y cuya primera devolución está prevista para el 15/3/2027. El código ya sabe sembrarla y ya reserva la apertura de campañas a la administración, pero en producción la campaña no existe. Sembrarla es un paso humano que exige, en este orden:
 
@@ -2083,6 +2083,14 @@ Hasta entonces, todo aporte se publica sin campaña. El recibo lo dice como es: 
 **Qué haría falta:** hacer los cuatro pasos, abrir `/campanas/mi-argentina-ideal` y comprobar que muestre la edición 1 y el estado abierta; y decidir qué se hace con los aportes que hayan entrado sin campaña mientras tanto.
 
 **Avance del 2026-10-20:** el paso 1 está hecho de sobra. Producción tiene las migraciones hasta la 0042 (Mirar, campañas propuestas y aportes parecidos), aplicadas después de un respaldo (`respaldo-antes-mirar-2026-10-20`), y el código de Mi Argentina ideal está desplegado. Siguen faltando los pasos 2 a 4: la cuenta de Juan todavía no existe en v2. Mientras no exista la campaña, Ver dice que la primera edición todavía no abrió, Mirar dice que la campaña no está abierta para mirar aportes, e Imaginar deja escribir.
+
+**Cómo se cerró (2026-10-27):** los cuatro pasos, en orden.
+1. Producción tiene las migraciones hasta la 0043.
+2. La cuenta de Juan, `HombreGris01`, se creó el 27/10 con «Continuar con Google» (ADR 0012), así que quedó con el correo verificado.
+3. `ADMIN_USERNAMES=HombreGris01` se cargó en Vercel después de crear la cuenta.
+4. La siembra corrió en seco y después con `--aplicar`: la campaña `mi-argentina-ideal` quedó en la edición 1, abierta, recibe aportes hasta el 28/2/2027 y la primera devolución es el 15/3/2027.
+
+En el dominio, la página de la campaña dice «Abierta a participar», Ver muestra la edición 1 y Mirar muestra el estado vacío en vez de «no está abierta». Sobre los aportes que hubieran entrado sin campaña mientras tanto, no hubo ninguno: el único fue el de la prueba técnica de D-146, que se retiró.
 
 ### D-122 · Los scripts de migración y siembra leen `v2/.env` aunque se les pase otra base
 
