@@ -12,16 +12,6 @@ vi.mock('./rotacion-instantes', () => ({
   siguienteInstante: vi.fn(),
 }));
 
-vi.mock('./useRetrato', () => ({
-  useRetrato: () => ({
-    figure: { current: null },
-    image: { current: null },
-    canvas: { current: null },
-    ready: false,
-    quieto: true,
-  }),
-}));
-
 beforeEach(() => {
   vi.mocked(primerInstanteDeLaCarga).mockClear();
   vi.mocked(siguienteInstante).mockClear();
@@ -58,7 +48,7 @@ describe('BienvenidaInstante', () => {
     expect(close).toHaveBeenCalledTimes(1);
     expect(container.querySelector('.pt-home,.pt-reading,.ei-home,.ei-reading')).toBeNull();
   });
-  it('recorre las 50 citas con su enlace real y el retrato a la izquierda', async () => {
+  it('recorre las 50 citas con su enlace real y el espejo a la izquierda', async () => {
     render(<BienvenidaInstante onClose={vi.fn()} initialId="01" />);
     for (const entry of instantes) {
       expect(screen.getByRole('dialog')).toHaveAttribute('data-layout', entry.layout);
@@ -80,10 +70,12 @@ describe('BienvenidaInstante', () => {
     expect(screen.queryByRole('combobox')).not.toBeInTheDocument();
     expect(screen.queryByText('Ver colección')).not.toBeInTheDocument();
   });
-  it('mantiene la lectura disponible con el retrato estático', () => {
+  it('ya no muestra el retrato: ofrece el espejo y deja la lectura disponible', () => {
     const close = vi.fn();
     render(<BienvenidaInstante onClose={close} initialId="23" />);
-    expect(screen.getByRole('img')).toBeVisible();
+    expect(screen.queryByRole('img')).not.toBeInTheDocument();
+    expect(document.querySelector('canvas')).toBeNull();
+    expect(document.querySelector('.pt-espejo')).toHaveTextContent(/EL ESPEJO/);
     expect(screen.queryByRole('button', { name: /Pausar/ })).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('link', { name: /Leer el texto/ }));
     expect(close).toHaveBeenCalledOnce();

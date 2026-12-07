@@ -61,12 +61,14 @@ test.describe('public home', () => {
     const dialog = page.getByRole('dialog');
     await expect(dialog).toBeVisible();
     await expect(dialog.locator('.pt-edition')).toHaveText(/\d{2} \/ 50/);
-    const portrait = await dialog.locator('.pt-figure').boundingBox();
+    const espejo = await dialog.locator('.pt-espejo').boundingBox();
     const message = await dialog.locator('.pt-message').boundingBox();
-    expect(portrait).not.toBeNull();
+    expect(espejo).not.toBeNull();
     expect(message).not.toBeNull();
-    if (!portrait || !message) throw new Error('La bienvenida no mostró el retrato y la cita.');
-    expect(portrait.x + portrait.width).toBeLessThanOrEqual(message.x + 1);
+    if (!espejo || !message) throw new Error('La bienvenida no mostró el espejo y la cita.');
+    expect(espejo.x + espejo.width).toBeLessThanOrEqual(message.x + 1);
+    await expect(dialog.getByRole('img')).toHaveCount(0);
+    await expect(dialog.getByRole('button', { name: 'Mirate al espejo' })).toBeVisible();
     await expect(dialog.locator('blockquote')).toHaveCSS('font-family', /Anton/);
     await expect(dialog.getByRole('link', { name: /Leer el texto/i })).toHaveAttribute(
       'href',
@@ -95,7 +97,7 @@ test.describe('public home', () => {
     page,
     context,
   }) => {
-    // Seis cargas de la portada y tres pestañas con el retrato animándose: contra el servidor de
+    // Seis cargas de la portada y tres pestañas abiertas a la vez: contra el servidor de
     // desarrollo, la última recarga tarda unos 4 s en mostrar la bienvenida (medido el 11/11/2026),
     // pegada al límite de 5 s que trae `expect`. El ciclo estaba bien; lo que fallaba era el plazo
     // (D-181).

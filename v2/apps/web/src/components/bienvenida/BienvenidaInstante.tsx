@@ -2,10 +2,9 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { useEffect, useId, useRef, useState } from 'react';
 import { Link } from 'wouter';
 
-import portrait from './hombre-gris.webp';
+import { Espejo } from './Espejo';
 import { instantes } from './instantes';
 import { primerInstanteDeLaCarga, siguienteInstante } from './rotacion-instantes';
-import { useRetrato } from './useRetrato';
 import './bienvenida.css';
 
 import type { Instante } from './instantes';
@@ -26,12 +25,10 @@ export function BienvenidaInstante({ onClose, initialId }: Props) {
   const [seleccionando, setSeleccionando] = useState(false);
   const montado = useRef(false);
   const cambiando = useRef(false);
-  const [paused, setPaused] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const label = useId(),
     quoteId = useId();
   const reduced = useReducedMotion();
-  const { figure, image, canvas, ready, quieto } = useRetrato(instante, paused, seleccionLista);
   const highlight = instante.quote.indexOf(instante.highlight);
 
   useEffect(() => {
@@ -115,32 +112,7 @@ export function BienvenidaInstante({ onClose, initialId }: Props) {
           </button>
         </header>
         <div className="pt-content">
-          <div ref={figure} className="pt-figure">
-            <img
-              ref={image}
-              className="pt-poster"
-              src={portrait}
-              hidden={ready}
-              alt="El Hombre Gris, representado como una trama de tinta."
-            />
-            <canvas
-              key={instante.id}
-              ref={canvas}
-              className="pt-particles"
-              hidden={!ready}
-              aria-hidden="true"
-            />
-            <p className="pt-image-hint">
-              {quieto || !ready ? (
-                'El Hombre Gris.'
-              ) : (
-                <>
-                  <span className="pt-desktop-hint">Mové la tinta con el cursor.</span>
-                  <span className="pt-mobile-hint">Tocá la trama.</span>
-                </>
-              )}
-            </p>
-          </div>
+          <Espejo />
           <motion.div
             key={instante.id}
             className="pt-message"
@@ -182,17 +154,6 @@ export function BienvenidaInstante({ onClose, initialId }: Props) {
           <span className="pt-edition">
             {instante.id} / {instantes.length}
           </span>
-          {ready && !quieto ? (
-            <button
-              type="button"
-              onClick={() => {
-                setPaused((value) => !value);
-              }}
-              aria-pressed={paused}
-            >
-              {paused ? 'Reanudar imagen' : 'Pausar imagen'}
-            </button>
-          ) : null}
           <button type="button" onClick={next} disabled={seleccionando} aria-busy={seleccionando}>
             Otro instante <span aria-hidden="true">→</span>
           </button>

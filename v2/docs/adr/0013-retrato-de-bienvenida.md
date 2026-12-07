@@ -1,6 +1,7 @@
 # ADR 0013 — Retrato de partículas en la bienvenida
 
-Estado: aceptada, 02/11/2026. Amplía el alcance de ADR 0011 a la bienvenida
+Estado: reemplazada por [ADR 0014](0014-espejo-de-bienvenida.md) el 07/12/2026 en lo que hace
+al retrato; la rotación de citas sigue vigente. Aceptada el 02/11/2026. Amplía el alcance de ADR 0011 a la bienvenida
 solicitada explícitamente por el autor, aprobada en el prototipo de 33 instantes.
 
 La portada incorpora un documento modal de Papel y Tinta con una cita literal y

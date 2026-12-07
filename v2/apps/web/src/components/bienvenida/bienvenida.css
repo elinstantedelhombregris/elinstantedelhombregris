@@ -118,22 +118,6 @@
   touch-action: pan-y;
   border-right: 1px solid #d8d4c8;
 }
-.pt-app .pt-poster,
-.pt-app .pt-particles {
-  position: absolute;
-  display: block;
-  pointer-events: none;
-}
-.pt-app .pt-particles {
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-.pt-app .pt-poster {
-  object-fit: contain;
-  filter: grayscale(1);
-  mask-image: linear-gradient(#000 70%, transparent 100%);
-}
 .pt-app .pt-image-hint {
   position: absolute;
   left: 24px;
@@ -147,9 +131,6 @@
   letter-spacing: 0.01em;
   color: #4a463d;
   pointer-events: none;
-}
-.pt-app .pt-mobile-hint {
-  display: none;
 }
 .pt-app .pt-message {
   display: flex;
@@ -389,12 +370,6 @@
     bottom: 12px;
     font-size: 10px;
   }
-  .pt-app .pt-desktop-hint {
-    display: none;
-  }
-  .pt-app .pt-mobile-hint {
-    display: inline;
-  }
   .pt-app .pt-message,
   .pt-app[data-layout='contratapa'] .pt-message {
     padding: 24px 20px;
@@ -571,5 +546,136 @@
   .pt-app .pt-figure {
     height: 240px;
     min-height: 240px;
+  }
+}
+
+/* El espejo (ADR 0014): reemplaza al retrato. */
+.pt-app .pt-espejo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: auto;
+}
+.pt-app .pt-espejo[data-espejo='encendido'] {
+  background: #16130e;
+}
+.pt-app .pt-espejo-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1);
+  filter: grayscale(1) contrast(1.08) brightness(1.04);
+}
+.pt-app .pt-espejo-puerta {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 340px;
+  padding: 40px 32px;
+}
+.pt-app .pt-espejo-kicker {
+  margin: 0;
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: #6b665c;
+}
+.pt-app .pt-espejo-pregunta {
+  margin: 0;
+  font-family: Anton, Impact, sans-serif;
+  font-size: clamp(30px, 3.4vw, 42px);
+  line-height: 1.08;
+  color: #16130e;
+  text-wrap: balance;
+}
+.pt-app .pt-espejo-boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 16px 22px;
+  font-family: 'Space Mono', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+  background: #16130e;
+  border: 1px solid #16130e;
+  color: #f2efe7;
+}
+.pt-app .pt-espejo-boton:hover:not(:disabled) {
+  background: #5227cc;
+  border-color: #5227cc;
+}
+.pt-app .pt-espejo-boton:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+.pt-app .pt-espejo-nota {
+  margin: 0;
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #4a463d;
+}
+.pt-app[data-layout='contratapa'] .pt-espejo-kicker,
+.pt-app[data-layout='contratapa'] .pt-espejo-nota {
+  color: #c9c5ba;
+}
+.pt-app[data-layout='contratapa'] .pt-espejo-pregunta {
+  color: #f2efe7;
+}
+.pt-app[data-layout='contratapa'] .pt-espejo-boton {
+  background: #f2efe7;
+  border-color: #f2efe7;
+  color: #16130e;
+}
+.pt-app[data-layout='contratapa'] .pt-espejo-boton:hover:not(:disabled) {
+  background: #5227cc;
+  border-color: #5227cc;
+  color: #f2efe7;
+}
+.pt-app .pt-espejo-barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  pointer-events: auto;
+}
+.pt-app .pt-espejo-barra button {
+  flex-shrink: 0;
+  white-space: nowrap;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.pt-app .pt-espejo-barra button:hover {
+  color: #5227cc;
+}
+@media (max-width: 560px) {
+  .pt-app .pt-espejo {
+    height: auto;
+    min-height: 240px;
+  }
+  .pt-app .pt-espejo[data-espejo='encendido'] {
+    height: 300px;
+  }
+  .pt-app .pt-espejo-puerta {
+    padding: 24px 20px;
+    gap: 14px;
+    max-width: none;
+  }
+  .pt-app .pt-espejo-pregunta {
+    font-size: 28px;
   }
 }
