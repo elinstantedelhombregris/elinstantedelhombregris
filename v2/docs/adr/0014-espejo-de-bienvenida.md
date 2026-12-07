@@ -27,3 +27,18 @@ Reglas de la cámara:
 `vercel.json` no envía `Permissions-Policy`, así que la cámara queda permitida
 para el propio origen. Si algún día se agrega ese encabezado, tiene que incluir
 `camera=(self)` o el espejo deja de funcionar.
+
+## Las frases del espejo
+
+Con el espejo cambia lo que tiene que decir la cita: ya no acompaña un retrato,
+se lee mirándose. Las 50 se eligieron de nuevo con cuatro reglas: le hablan a
+quien se mira (o tratan de verse a uno mismo), se entienden sin el texto de
+alrededor, se leen de una vez, y preguntan o confrontan en lugar de explicar un
+diseño institucional. Del juego anterior quedaron 11; salen las que hablaban
+del país o de sistemas («La belleza en este sentido es rigor hecho visible»).
+Siguen siendo literales, con fuente y enlace verificados por
+`instantes.test.ts`. Se quitan `framing` y `size`, que solo usaba el retrato.
+
+Los ID siguen siendo `01`–`50`, así que la bolsa guardada en
+`basta_bienvenida_ciclo_v1` sigue válida: quien ya venía recorriendo el ciclo
+continúa donde estaba, ahora con las frases nuevas.
