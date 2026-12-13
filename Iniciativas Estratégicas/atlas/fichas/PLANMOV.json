@@ -4,24 +4,34 @@
   "version": "2.0 — Abril 2026",
   "tesis": "La movilidad pasa a ser un derecho y la logística un bien común a costo: cupo kilométrico universal, flete y ferrocarril bajo Bastardas públicas, y una doctrina que obliga a financiar la reconversión de quien la automatización desplaza antes de autorizar vehículos autónomos.",
   "problema": "El 77% de la carga viaja en camión, el ferrocarril opera a menos del 15% de su capacidad, los puertos se concentran en el eje Buenos Aires-Rosario y la Hidrovía está concesionada. El flete captura entre 30 y 50% del valor del producto, el AMBA está colapsado y los algoritmos de ruteo son extranjeros. Llega además una ola de vehículos autónomos sin plan para los transportistas desplazados.",
-  "resumen": "Organiza once dispositivos en tres capas bajo una agencia autárquica, la ANMov. La Capa I garantiza kilómetros (MKC), conexión rural mínima, redes metropolitanas integradas y accesibilidad. La Capa II reconstruye infraestructura: flete a costo (BLF), 25.000 km de ferrocarril con energía y fibra en la misma traza, puertos federales e Hidrovía soberana. La Capa III responde a la automatización: una bastarda que agrega vehículos ociosos (BAMD), un laboratorio de vehículos autónomos (LNMA) con certificación por corredor (PCAV), y un fondo (FRM) alimentado por un canon sobre la automatización que paga pensión y formación al transportista desplazado.",
-  "horizonte": "Cinco fases: preparación 2026-2027, arranque 2028-2030, consolidación 2031-2034, maduración 2035-2040 y régimen pleno 2041-2046. El documento declara entrada operativa en 2030-Q2 y deja el régimen autónomo pleno como investigación.",
-  "financiamiento": "USD 104.000M en veinte años: bonos soberanos de 30-40 años, deuda multilateral (BID, CAF, Banco Mundial), reasignación de subsidios viales, regalías vía FSC, coparticipación provincial y Canon AV. Retorno bruto anual declarado de USD 23.400-32.000M en régimen pleno.",
-  "temas": ["movilidad", "trabajo-produccion", "digital-datos", "soberania-exterior", "transicion-implementacion"],
-
+  "resumen": "Propone tres capas de movilidad. La primera reúne el Mandato Kilométrico Ciudadano (MKC), conexión rural, redes metropolitanas y accesibilidad. La segunda incluye flete a costo (BLF), recuperación ferroviaria con energía y fibra en la misma traza, puertos federales e Hidrovía. La tercera estudia el uso de vehículos ociosos (BAMD), la automatización y la reconversión del transportista desplazado. La ANMov empieza como equipo de ejecución. El laboratorio, la certificación por corredor y el canon sobre la automatización requieren decisiones posteriores.",
+  "horizonte": "El tercer tramo habilita movilidad básica entre los meses 48 y 54, flete ferroviario entre el 60 y el 72 y gobernanza del AMBA entre el 60 y el 84. Los vehículos autónomos quedan en investigación.",
+  "financiamiento": "El escenario pleno estima USD 104.000M de inversión en veinte años y USD 23.400–35.200M de beneficios brutos anuales, sujetos a revisión de solapamientos. La ejecución requiere partidas temporales con fuente identificada. El ferrocarril carece de asignación del FSC.",
+  "temas": [
+    "movilidad",
+    "trabajo-produccion",
+    "digital-datos",
+    "soberania-exterior",
+    "transicion-implementacion"
+  ],
   "conceptos": [
     {
       "nombre": "Agencia Nacional de Movilidad",
-      "alias": ["Agencia Nacional de Movilidad"],
+      "alias": [
+        "Agencia Nacional de Movilidad"
+      ],
       "tipo": "institucion",
-      "que_es": "Ente autárquico que gobierna el plan: administra el MKC, coordina la BLF, supervisa el LNMA, certifica por corredor y gestiona el FRM. Directorio de 11 miembros ampliado a 13.",
+      "que_es": "Equipo de ejecución que coordina la movilidad. Una futura autarquía requeriría ley y estabilidad operativa. Se proyecta un directorio de trece miembros con mandatos de cinco años.",
       "seccion": "4",
       "linea": 787,
       "cita": "LA AGENCIA NACIONAL DE MOVILIDAD (ANMOV)"
     },
     {
       "nombre": "Mandato Kilométrico Ciudadano",
-      "alias": ["Mandato Kilométrico Ciudadano", "MKC"],
+      "alias": [
+        "Mandato Kilométrico Ciudadano",
+        "MKC"
+      ],
       "tipo": "mecanismo",
       "que_es": "Cupo universal de kilómetros anuales sobre la malla pública, transferible dentro del grupo familiar, acumulable seis meses y activable desde la Cédula Civil.",
       "seccion": "3.1",
@@ -30,7 +40,10 @@
     },
     {
       "nombre": "Movilidad Rural Mínima",
-      "alias": ["Movilidad Rural Mínima", "MRM"],
+      "alias": [
+        "Movilidad Rural Mínima",
+        "MRM"
+      ],
       "tipo": "programa",
       "que_es": "Garantía de tres frecuencias semanales entre todo núcleo rural de más de 80 habitantes y su cabecera departamental, por colectivo, ambulancia, tren o bote.",
       "seccion": "3.2",
@@ -39,7 +52,9 @@
     },
     {
       "nombre": "Red Metropolitana Federal",
-      "alias": ["Red Metropolitana Federal"],
+      "alias": [
+        "Red Metropolitana Federal"
+      ],
       "tipo": "programa",
       "que_es": "Extensión del modelo AMBA a Córdoba, Rosario, Mendoza, Tucumán y La Plata, con autoridad de transporte propia por metrópoli e integración tarifaria con el MKC.",
       "seccion": "3.3",
@@ -48,7 +63,9 @@
     },
     {
       "nombre": "Autoridad Metropolitana de Transporte",
-      "alias": ["AMBA-T"],
+      "alias": [
+        "AMBA-T"
+      ],
       "tipo": "institucion",
       "que_es": "Autoridad unificada de CABA, provincia y 40 municipios para el transporte del AMBA; protocolo replicable en las otras metrópolis.",
       "seccion": "3.3.1",
@@ -57,7 +74,9 @@
     },
     {
       "nombre": "Protocolo de Accesibilidad Universal",
-      "alias": ["Protocolo de Accesibilidad Universal"],
+      "alias": [
+        "Protocolo de Accesibilidad Universal"
+      ],
       "tipo": "norma",
       "que_es": "Estándar técnico obligatorio de accesibilidad para flota, estaciones y paradas nuevas, con cronograma de cumplimiento y retrofit de la red existente.",
       "seccion": "3.4",
@@ -66,7 +85,10 @@
     },
     {
       "nombre": "Bastarda Logística Federal",
-      "alias": ["Bastarda Logística Federal", "BLF"],
+      "alias": [
+        "Bastarda Logística Federal",
+        "BLF"
+      ],
       "tipo": "institucion",
       "que_es": "Empresa bastarda que opera flete multimodal a costo en corredores capturados por el oligopolio del camión, con margen solo para amortización y contingencia.",
       "seccion": "3.5",
@@ -75,7 +97,9 @@
     },
     {
       "nombre": "Rieles como Columna Múltiple",
-      "alias": ["Columna Múltiple"],
+      "alias": [
+        "Columna Múltiple"
+      ],
       "tipo": "mecanismo",
       "que_es": "Norma técnica por la cual cada kilómetro de riel reconstruido lleva también tendido eléctrico, fibra óptica y ductos de gas o agua cuando el trazado lo justifica.",
       "seccion": "3.6.2",
@@ -84,7 +108,9 @@
     },
     {
       "nombre": "Red Federal de Puertos",
-      "alias": ["Red Federal de Puertos"],
+      "alias": [
+        "Red Federal de Puertos"
+      ],
       "tipo": "programa",
       "que_es": "Doce puertos federales a activar para desconcentrar el eje Buenos Aires-Rosario, con gobernanza de la AGP ampliada y autárquica.",
       "seccion": "3.7",
@@ -93,7 +119,10 @@
     },
     {
       "nombre": "Hidrovía Paraná-Paraguay Soberana",
-      "alias": ["Hidrovía Paraná-Paraguay Soberana", "Hidrovía Soberana"],
+      "alias": [
+        "Hidrovía Paraná-Paraguay Soberana",
+        "Hidrovía Soberana"
+      ],
       "tipo": "programa",
       "que_es": "Revisión o rescisión de la concesión de Hidrovía S.A., soberanía técnica en dragado y balizamiento, y peaje fluvial con retorno al territorio.",
       "seccion": "3.8",
@@ -102,7 +131,9 @@
     },
     {
       "nombre": "Bastarda Fluvial",
-      "alias": ["Bastarda Fluvial"],
+      "alias": [
+        "Bastarda Fluvial"
+      ],
       "tipo": "institucion",
       "que_es": "Empresa bastarda que compite con la concesión de la Hidrovía o la sucede; opera dragado, balizamiento, peaje y monitoreo de navegación.",
       "seccion": "3.8",
@@ -111,7 +142,10 @@
     },
     {
       "nombre": "Bastarda de Activos Móviles Disponibles",
-      "alias": ["Bastarda de Activos Móviles Disponibles", "BAMD"],
+      "alias": [
+        "Bastarda de Activos Móviles Disponibles",
+        "BAMD"
+      ],
       "tipo": "institucion",
       "que_es": "Empresa bastarda que agrega autos, cómputo, galpones y trabajo ociosos en una malla pública; paga al aportante en Créditos de Kilómetros y cubre seguro y mantenimiento.",
       "seccion": "3.9",
@@ -120,25 +154,34 @@
     },
     {
       "nombre": "Laboratorio Nacional de Movilidad Autónoma",
-      "alias": ["Laboratorio Nacional de Movilidad Autónoma", "LNMA"],
+      "alias": [
+        "Laboratorio Nacional de Movilidad Autónoma",
+        "LNMA"
+      ],
       "tipo": "institucion",
-      "que_es": "Laboratorio sectorial montado sobre LANIA que entrena modelos de movilidad argentina, recibe el data-logging obligatorio y publica su código como abierto por defecto.",
+      "que_es": "Laboratorio de investigación con datos sintéticos. El acceso a LANIA y ArgenCloud para modelos de movilidad requiere autorización del estadio B de PLANDIG.",
       "seccion": "3.10",
       "linea": 695,
       "cita": "Laboratorio Nacional de Movilidad Autónoma (LNMA)"
     },
     {
       "nombre": "Protocolo de Certificación de Autonomía Vehicular",
-      "alias": ["PCAV"],
+      "alias": [
+        "PCAV"
+      ],
       "tipo": "norma",
-      "que_es": "Régimen que certifica el par nivel SAE por corredor específico, con auditoría cada seis meses y revocación automática por incidente grave o fuera de corredor.",
+      "que_es": "El Protocolo de Certificación de Autonomía Vehicular (PCAV) evalúa cada combinación de nivel SAE y corredor en el escenario de habilitación de L4.",
       "seccion": "3.10",
       "linea": 723,
       "cita": "**Protocolo PCAV:** La certificación se emite sobre el par"
     },
     {
       "nombre": "Fondo de Reconversión Móvil",
-      "alias": ["Fondo de Reconversión Móvil", "Fondo de Reconversión de la Movilidad", "FRM"],
+      "alias": [
+        "Fondo de Reconversión Móvil",
+        "Fondo de Reconversión de la Movilidad",
+        "FRM"
+      ],
       "tipo": "fondo",
       "que_es": "Fondo alimentado por el Canon que financia pensión puente, formación, salud y subsidios del transportista desplazado por automatización.",
       "seccion": "3.11",
@@ -147,7 +190,9 @@
     },
     {
       "nombre": "Canon de Automatización Logística",
-      "alias": ["Canon de Automatización Logística"],
+      "alias": [
+        "Canon de Automatización Logística"
+      ],
       "tipo": "mecanismo",
       "que_es": "Gravamen anual por vehículo autónomo igual a horas de trabajo humano desplazadas por costo de reconversión por hora; destino exclusivo al FRM.",
       "seccion": "3.11",
@@ -156,7 +201,9 @@
     },
     {
       "nombre": "Doctrina del Doble Desplazamiento",
-      "alias": ["Doctrina del Doble Desplazamiento"],
+      "alias": [
+        "Doctrina del Doble Desplazamiento"
+      ],
       "tipo": "norma",
       "que_es": "Principio transversal en tres mandamientos: la automatización desplaza renta antes que trabajo, el ahorro va a usuarios y reconvertidos, y los datos de rutas argentinas son commons.",
       "seccion": "3.12",
@@ -165,7 +212,10 @@
     },
     {
       "nombre": "Pensión Puente Móvil",
-      "alias": ["Pensión Puente Móvil", "PPM"],
+      "alias": [
+        "Pensión Puente Móvil",
+        "PPM"
+      ],
       "tipo": "programa",
       "que_es": "Ingreso del 85% del último salario bruto, indexado, durante la reconversión del transportista desplazado, hasta cinco años o hasta la colocación.",
       "seccion": "3.11",
@@ -174,7 +224,12 @@
     },
     {
       "nombre": "Créditos de Kilómetros",
-      "alias": ["Créditos de Kilómetros", "Crédito de Kilómetros", "Créditos Kilómetro", "Crédito Kilómetro"],
+      "alias": [
+        "Créditos de Kilómetros",
+        "Crédito de Kilómetros",
+        "Créditos Kilómetro",
+        "Crédito Kilómetro"
+      ],
       "tipo": "termino",
       "que_es": "Unidad de cuenta que remunera al aportante BAMD, convertible a kilómetros MKC ampliado o a pesos al tipo de cambio que publica el Tablero Nacional.",
       "seccion": "3.1",
@@ -183,7 +238,9 @@
     },
     {
       "nombre": "Comisión Argentina de Accidentes AV",
-      "alias": ["CAAAV"],
+      "alias": [
+        "CAAAV"
+      ],
       "tipo": "institucion",
       "que_es": "Órgano técnico independiente, dependiente funcionalmente de ANMov, que investiga los incidentes de flota autónoma.",
       "seccion": "18.2",
@@ -192,7 +249,9 @@
     },
     {
       "nombre": "Cinco Años Dignos",
-      "alias": ["Cinco Años Dignos"],
+      "alias": [
+        "Cinco Años Dignos"
+      ],
       "tipo": "programa",
       "que_es": "Régimen para desplazados mayores de 50 años: la pensión puente completa hasta la jubilación, con capacitación de media jornada y sin exigencia de reinserción plena.",
       "seccion": "9.7",
@@ -201,7 +260,9 @@
     },
     {
       "nombre": "Pacto Federal AV",
-      "alias": ["Pacto Federal AV"],
+      "alias": [
+        "Pacto Federal AV"
+      ],
       "tipo": "mecanismo",
       "que_es": "Acuerdo que unifica los estándares PCAV entre Nación y provincias, reparte el Canon 50% federal y 50% provincial y crea el Consejo Federal de Movilidad.",
       "seccion": "24.3",
@@ -209,35 +270,42 @@
       "cita": "### 24.3 Pacto Federal AV"
     }
   ],
-
   "usa": [
     {
       "nombre": "Laboratorio Nacional de Inteligencia Artificial",
-      "alias": ["LANIA"],
+      "alias": [
+        "LANIA"
+      ],
       "origen": "PLANDIG",
-      "para_que": "Provee los modelos base y el cómputo compartido sobre los que el LNMA hace fine-tuning de movilidad.",
+      "para_que": "Aportaría modelos base y cómputo al LNMA después de la aprobación del estadio B.",
       "linea": 697,
       "cita": "LANIA (Laboratorio Nacional de Inteligencia Artificial del PLANDIG)"
     },
     {
       "nombre": "ArgenCloud",
-      "alias": ["ArgenCloud"],
+      "alias": [
+        "ArgenCloud"
+      ],
       "origen": "PLANDIG",
-      "para_que": "Aloja el data-logging obligatorio de toda operación autónoma, la plataforma BAMD y el cómputo del LNMA.",
+      "para_que": "En un escenario posterior al estadio B alojaría el registro de operaciones autónomas y el cómputo del LNMA.",
       "linea": 713,
       "cita": "data-logging obligatorio al LNMA vía ArgenCloud"
     },
     {
-      "nombre": "Agencia Nacional de Datos, Información y Gobernanza",
-      "alias": ["ANDIG"],
+      "nombre": "Agencia Nacional de Infraestructura Digital y Soberanía Tecnológica",
+      "alias": [
+        "ANDIG"
+      ],
       "origen": "PLANDIG",
-      "para_que": "Co-gobierna los datos de movilidad con ANMov y administra técnicamente ArgenCloud.",
+      "para_que": "Podría compartir la gestión de datos de movilidad con ANMov una vez constituida.",
       "linea": 849,
-      "cita": "Agencia Nacional de Datos, Información y Gobernanza (ANDIG), creada por PLANDIG"
+      "cita": "Agencia Nacional de Infraestructura Digital y Soberanía Tecnológica (ANDIG) cuando se constituya."
     },
     {
       "nombre": "Arquitecto de Fuerza Laboral IA",
-      "alias": ["Arquitecto de Fuerza Laboral IA"],
+      "alias": [
+        "Arquitecto de Fuerza Laboral IA"
+      ],
       "origen": "PLANDIG",
       "para_que": "Asigna a cada transportista desplazado la ruta de reconversión y modela el ritmo de automatización.",
       "linea": 769,
@@ -245,7 +313,9 @@
     },
     {
       "nombre": "Sistema Inmune",
-      "alias": ["Sistema Inmune"],
+      "alias": [
+        "Sistema Inmune"
+      ],
       "origen": "PLANDIG",
       "para_que": "Marco de ciberseguridad con el que se articula la defensa de la flota autónoma.",
       "linea": 1481,
@@ -253,15 +323,19 @@
     },
     {
       "nombre": "Pagos Soberanos",
-      "alias": ["Pagos Soberanos"],
+      "alias": [
+        "Pagos Soberanos"
+      ],
       "origen": "PLANDIG",
-      "para_que": "Destino de migración de los payment rails de la movilidad regulada.",
+      "para_que": "Opción para la migración de pagos de movilidad tras la habilitación del estadio B.",
       "linea": 1426,
       "cita": "Pagos Soberanos PLANDIG"
     },
     {
       "nombre": "Fideicomiso de Propósito Perpetuo",
-      "alias": ["Fideicomiso de Propósito Perpetuo"],
+      "alias": [
+        "Fideicomiso de Propósito Perpetuo"
+      ],
       "origen": "PLANEB",
       "para_que": "Envoltura jurídica de la BAMD y la BLF: sin accionistas, no vendible ni fusionable.",
       "linea": 691,
@@ -269,23 +343,29 @@
     },
     {
       "nombre": "Protocolo Bastardo",
-      "alias": ["Protocolo Bastardo"],
-      "origen": "PLANEB",
-      "para_que": "Cross-solidaridad entre Bastardas: aportes cruzados al FRM y aval de bonos bastardos.",
+      "alias": [
+        "Protocolo Bastardo"
+      ],
+      "origen": "PLANDIG",
+      "para_que": "Da trazabilidad técnica a las decisiones. Los aportes de las empresas de PLANEB requieren convenio y los bonos necesitan garante propio.",
       "linea": 767,
-      "cita": "bajo Protocolo Bastardo PLANEB"
+      "cita": "El Protocolo Bastardo de PLANDIG permite registrar decisiones y auditar los giros."
     },
     {
       "nombre": "Síndicos de Archivo",
-      "alias": ["Síndicos de Archivo"],
-      "origen": "PLANDIG",
-      "para_que": "Auditan el data-logging, los libros de la BAMD y el repositorio del LNMA.",
+      "alias": [
+        "Síndicos de Archivo"
+      ],
+      "origen": "PLANMEMORIA",
+      "para_que": "La ANM los contrata. Por convenio verifican la integridad documental de los registros, los libros de la BAMD y el repositorio del LNMA.",
       "linea": 783,
-      "cita": "**Síndicos de Archivo** del PLANDIG auditan el data-logging"
+      "cita": "Los **Síndicos de Archivo** contratados por la ANM de PLANMEMORIA auditan la integridad del registro de datos según convenio."
     },
     {
       "nombre": "Mesa Civil de Corredor",
-      "alias": ["Mesa Civil de Corredor"],
+      "alias": [
+        "Mesa Civil"
+      ],
       "origen": "PLANMESA",
       "para_que": "Prioriza núcleos rurales, define frecuencias y decide la reactivación ferroviaria tramo por tramo.",
       "linea": 500,
@@ -293,7 +373,9 @@
     },
     {
       "nombre": "Credencial de Materia Movilidad",
-      "alias": ["Credencial de Materia Movilidad"],
+      "alias": [
+        "Credencial de Materia"
+      ],
       "origen": "PLANMESA",
       "para_que": "Habilita representación ciudadana en el Directorio ANMov y voto en las Mesas Civiles de Corredor.",
       "linea": 534,
@@ -301,37 +383,42 @@
     },
     {
       "nombre": "Fondo Soberano Ciudadano",
-      "alias": ["FSC"],
+      "alias": [
+        "FSC"
+      ],
       "origen": "PLANTER",
-      "para_que": "Recibe retornos del peaje fluvial y aporta regalías extractivas a la infraestructura ferroviaria.",
+      "para_que": "Registra solo los cánones transferidos en virtud de ley y convenio. Las seis líneas vigentes excluyen una asignación ferroviaria.",
       "linea": 644,
-      "cita": "retornos al FSC del PLANTER"
+      "cita": "4. Régimen de peaje fluvial sujeto a ley y convenio territorial. Todo canon girado al FSC se registra una sola vez y respeta las seis líneas de PLANTER."
     },
     {
-      "nombre": "Personalidad Jurídica del río Paraná",
-      "alias": ["Personalidad Jurídica del río Paraná"],
+      "nombre": "Personalidad Jurídica de los Territorios",
+      "alias": [
+        "Personalidad Jurídica de los Territorios"
+      ],
       "origen": "PLANTER",
       "para_que": "Fija los estándares ambientales que condicionan la Ley de Hidrovía Soberana.",
       "linea": 1235,
-      "cita": "Personalidad Jurídica del río Paraná (PLANTER)"
+      "cita": "la propuesta de Personalidad Jurídica de los Territorios de PLANTER aplicada al Paraná"
     },
     {
-      "nombre": "Tallers",
-      "alias": ["Tallers"],
+      "nombre": "Talleres Federales",
+      "alias": [
+        "Talleres"
+      ],
       "origen": "PLANTALLER",
       "para_que": "Dan la formación técnica de la reconversión y la certificación trimestral de los vehículos BAMD.",
       "linea": 756,
-      "cita": "Formación técnica (Tallers PLANTALLER + UTNs)"
+      "cita": "Formación técnica (Talleres PLANTALLER + UTNs)"
     }
   ],
-
   "cifras": [
     {
       "concepto": "Inversión total en veinte años",
-      "valor": "USD 104.000M (Capa I 13.500; Capa II 80.500; Capa III 10.000)",
+      "valor": "USD 104.000M en veinte años. Fases 0–1, 2, 3 y 4 por USD 9.000M, 25.000M, 47.300M y 22.700M respectivamente.",
       "tipo": "presupuesto",
-      "linea": 1168,
-      "cita": "El total 20 años es USD 104.000M"
+      "linea": 1166,
+      "cita": "**Total** | **9.000** | **25.000** | **47.300** | **22.700** | **104.000**"
     },
     {
       "concepto": "Costo operativo anual en régimen pleno",
@@ -341,21 +428,21 @@
       "cita": "**Total operativo anual:** **USD 15.880M**"
     },
     {
-      "concepto": "Retorno bruto anual en régimen pleno",
-      "valor": "USD 23.400-32.000M",
+      "concepto": "Retorno bruto anual ilustrativo en régimen pleno",
+      "valor": "USD 23.400–35.200M antes de depurar solapamientos",
       "tipo": "meta",
       "linea": 1190,
-      "cita": "**Retorno bruto anual:** **USD 23.400-32.000M**"
+      "cita": "Las siete líneas suman **USD 23.400–35.200M** en el escenario pleno."
     },
     {
-      "concepto": "Presupuesto de ANMov",
-      "valor": "0,50% del PBI (USD 3.200M/año), más fondo ferroviario protegido",
+      "concepto": "Aporte nacional de referencia para ANMov",
+      "valor": "0,50% del PBI sujeto a autorización temporal",
       "tipo": "presupuesto",
       "linea": 792,
-      "cita": "0.50% PBI en régimen (USD 3.200M/año)"
+      "cita": "El 0,50% del PBI es la referencia de diseño para las tres capas en régimen."
     },
     {
-      "concepto": "Reparto del 0,50% del PBI entre capas",
+      "concepto": "Distribución indicativa del aporte entre las tres capas",
       "valor": "Capa I 0,20%; Capa II 0,20%; Capa III 0,10%",
       "tipo": "parametro",
       "linea": 799,
@@ -384,7 +471,7 @@
     },
     {
       "concepto": "Costo Anual de Reconversión por hora (CAR)",
-      "valor": "USD 9,50 por hora",
+      "valor": "USD 9,50 por hora en la simulación. Actualización anual por IPC-INDEC.",
       "tipo": "parametro",
       "linea": 1081,
       "cita": "la ANMov fija CAR = USD 9,50 por hora"
@@ -397,11 +484,11 @@
       "cita": "| Pensión Puente Móvil (PPM) para desplazados | 45% |"
     },
     {
-      "concepto": "Piso presupuestario del FRM",
-      "valor": "0,08% del PBI por ley",
+      "concepto": "Referencia indicativa del FRM",
+      "valor": "0,08% del PBI dentro de la Capa III",
       "tipo": "fuente",
       "linea": 1114,
-      "cita": "0,08% del PBI presupuestado por ley como piso irreductible"
+      "cita": "0,08% del PBI como referencia interna de la Capa III sujeta a asignación temporal"
     },
     {
       "concepto": "Monto de la Pensión Puente Móvil",
@@ -425,11 +512,11 @@
       "cita": "**Inversión estimada BAMD:** USD 450M en 10 años"
     },
     {
-      "concepto": "Presupuesto del LNMA",
+      "concepto": "Presupuesto condicional del LNMA",
       "valor": "USD 1.200M en 10 años",
       "tipo": "presupuesto",
       "linea": 725,
-      "cita": "**Presupuesto LNMA:** USD 1.200M en 10 años"
+      "cita": "**Presupuesto LNMA condicionado a la aprobación de la línea L4 y del estadio B de PLANDIG.** USD 1.200M en 10 años."
     },
     {
       "concepto": "Inversión en AMBA Estructural",
@@ -439,13 +526,12 @@
       "cita": "**Inversión total AMBA Estructural:** USD 11.400M en 10 años."
     }
   ],
-
   "acoples": [
     {
       "con": "PLANDIG",
-      "que": "El LNMA se monta sobre LANIA y todo dato de operación autónoma se registra en ArgenCloud bajo gobernanza compartida ANMov-ANDIG.",
+      "que": "Se opera con datos parciales. El acceso del LNMA a LANIA y ArgenCloud requiere aprobación del estadio B.",
       "linea": 1151,
-      "cita": "se monta sobre LANIA como capa vertical con data-logging obligatorio en ArgenCloud"
+      "cita": "**PLANDIG** | CRITICAL | TECHNICAL | Gestión de MKC, BLF y Red Federal de Puertos con datos parciales. El LNMA solo usaría LANIA y ArgenCloud después de la autorización del estadio B"
     },
     {
       "con": "PLANREP",
@@ -461,9 +547,9 @@
     },
     {
       "con": "PLANEN",
-      "que": "Cada kilómetro de riel reconstruido lleva tendido eléctrico de media-alta tensión que PLANEN usa para distribución y electrificación ferroviaria.",
-      "linea": 595,
-      "cita": "**Tendido eléctrico en media-alta tensión** (PLANEN)"
+      "que": "La ANMov y el equipo ejecutor de la ANEN coordinan el tendido eléctrico y la demanda de los trenes. La electrificación depende de la disponibilidad de energía.",
+      "linea": 1555,
+      "cita": "ANEN (Agencia Nacional de Energía y Frontera Tecnológica de PLANEN, inicialmente equipo ejecutor)"
     },
     {
       "con": "PLANMESA",
@@ -473,15 +559,15 @@
     },
     {
       "con": "PLANTER",
-      "que": "El peaje fluvial retorna al FSC y al territorio costero; el FSC aporta regalías a ferrocarril; PLANTER fija el umbral de veto ambiental.",
+      "que": "El peaje fluvial requiere ley y convenio territorial. Los seis destinos del FSC se mantienen y el ferrocarril necesita fuente propia.",
       "linea": 644,
-      "cita": "Régimen de peaje fluvial con retornos al FSC del PLANTER"
+      "cita": "4. Régimen de peaje fluvial sujeto a ley y convenio territorial. Todo canon girado al FSC se registra una sola vez y respeta las seis líneas de PLANTER."
     },
     {
       "con": "PLANTALLER",
       "que": "Los Tallers forman a los reconvertidos con fondos del FRM (20% del fondo) y certifican trimestralmente los vehículos BAMD.",
       "linea": 756,
-      "cita": "Formación técnica (Tallers PLANTALLER + UTNs)"
+      "cita": "Formación técnica (Talleres PLANTALLER + UTNs)"
     },
     {
       "con": "PLANSAL",
@@ -497,9 +583,9 @@
     },
     {
       "con": "PLANMEMORIA",
-      "que": "El Archivo Técnico Ferroviario aloja el saber operativo de ex-ferroviarios que entrena los modelos de mantenimiento predictivo del LNMA.",
-      "linea": 1138,
-      "cita": "aloja el conocimiento operativo histórico de los 25.000 km de red"
+      "que": "Los Síndicos de Archivo contratados por la ANM de PLANMEMORIA verifican la integridad de los registros de datos de movilidad según convenio.",
+      "linea": 783,
+      "cita": "Los **Síndicos de Archivo** contratados por la ANM de PLANMEMORIA auditan la integridad del registro de datos según convenio."
     },
     {
       "con": "PLANVIV",
@@ -515,9 +601,9 @@
     },
     {
       "con": "PLANMON",
-      "que": "Un fondo de contingencia por vehículo autónomo, alimentado por el Canon, se inscribe dentro del marco monetario general.",
+      "que": "El fondo de contingencia para vehículos autónomos queda fuera del presupuesto de PLANMON y del FSC. Su eventual constitución exige una asignación separada del FRM.",
       "linea": 1467,
-      "cita": "inscripto dentro del marco general PLANMON (Plan Monetario Bastardo)"
+      "cita": "Queda fuera del FSC de PLANTER y del presupuesto de PLANMON."
     },
     {
       "con": "PLANAGUA",
@@ -526,46 +612,14 @@
       "cita": "en articulación con **PLANAGUA** y los institutos hidrológicos nacionales"
     }
   ],
-
   "tensiones": [
-    {
-      "con": "interno",
-      "que": "El cuerpo diseña operación autónoma pública, LNMA, PCAV y Canon desde 2028; la sección final los difiere y declara la investigación autónoma indefinida y sin operación pública en ningún tranche.",
-      "linea": 2187,
-      "cita": "Sin operación pública en ningún tranche del horizonte."
-    },
-    {
-      "con": "interno",
-      "que": "La sección 4 crea una ANMov autárquica con presupuesto constitucional; el parche final la reduce a célula de ejecución hasta que el tranche-3 esté estable.",
-      "linea": 2199,
-      "cita": "execution cell hasta tranche-3 estable"
-    },
-    {
-      "con": "interno",
-      "que": "El Directorio de ANMov aparece con 11 miembros ampliados a 13 y mandato de 5 años no renovables, y en la ley fundante con otra composición de 13 y mandatos de 6 años.",
-      "linea": 1215,
-      "cita": "directorio de 13 miembros (6 Ejecutivo, 4 provincias rotativas, 2 sindicatos, 1 usuarios)"
-    },
-    {
-      "con": "interno",
-      "que": "La sigla BAMD se desglosa de formas distintas: Disponibles en el título y el glosario, Distribuidos en la tabla de la ola AV.",
-      "linea": 287,
-      "cita": "la Bastarda de Activos Móviles Distribuidos (BAMD)"
-    },
     {
       "con": "PLANEN",
       "que": "El plan electrifica la red ferroviaria y alimenta el LNMA con energía, pero reconoce que PLANEN no puede comprometer capacidad renovable que aún no existe.",
       "linea": 1555,
       "cita": "PLANEN tiene cronograma propio de generación renovable y no puede comprometer capacidad que aún no existe"
-    },
-    {
-      "con": "interno",
-      "que": "El parche final numera a PLANMOV como el 22.º plan temático de un canon de 22, mientras el encabezado lo ubica entre 27 temáticos.",
-      "linea": 2156,
-      "cita": "el 22° plan temático del ecosistema canónico (22 thematic + PLANRUTA)"
     }
   ],
-
   "sin_resolver": [
     {
       "que": "Cómo responderá el sector del camión al plan.",

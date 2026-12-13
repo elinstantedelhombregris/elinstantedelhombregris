@@ -63,7 +63,7 @@ export const SECCIONES_ESPERADAS: string[] = [
   '## SECCIÓN 21: INFRAESTRUCTURA FINANCIERA — BANCA, PAGOS Y SEGUROS',
   '## SECCIÓN 22: SEGURIDAD EN LA TRANSICIÓN — PROTOCOLO OPERATIVO',
   '## SECCIÓN 23: CONDUCCIÓN BAJO INFLUENCIA — MARCO LEGAL Y PROTOCOLO',
-  '## SECCIÓN 24: PUENTE SANITARIO — LA SALUD NO ESPERA A PLANSALUD',
+  '## SECCIÓN 24: PUENTE SANITARIO — REDUCCIÓN DE DAÑOS CON PLANSAL',
   '## SECCIÓN 25: ECONOMÍA LEGAL — PRECIOS, EMPLEO Y CAPACITACIÓN',
   '## SECCIÓN 26: TERRITORIO Y AMBIENTE — DÓNDE SE CULTIVA, DÓNDE SE VENDE, CÓMO SE CUIDA',
   '## SECCIÓN 27: PROPIEDAD INTELECTUAL Y PROTECCIÓN DEL CONOCIMIENTO',
@@ -98,12 +98,12 @@ export const CIFRAS_CANONICAS: { cifra: string; domicilio: string[]; desc: strin
   {
     cifra: '0,10% del PBI',
     domicilio: ['piso'],
-    desc: 'el piso de PLANSUS. Nunca escribir «no pide piso»: es falso y el canon lo desmiente',
+    desc: 'piso original de PLANSUS, sustituido por la Escalera de PLANPACTO',
   },
   {
     cifra: '2,40%',
     domicilio: ['Escalera'],
-    desc: 'lo que la Escalera de PLANPACTO conserva del gasto primario consolidado',
+    desc: 'equivalencia en PBI con gasto primario consolidado de 32% del producto',
   },
   {
     cifra: '59%',

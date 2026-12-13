@@ -5,8 +5,8 @@
   "tesis": "La unidad del conocimiento público pasa a ser la Pregunta Nacional: una ignorancia declarada, numerada, con dueño de sistema, costo de no saberla y cierre solo tras doce meses de uso por alguien que no la inventó.",
   "problema": "El país discute cuánto invierte en ciencia y nunca para qué. No hay registro público de lo que no sabe, ni dueño de cada ignorancia, ni obligación de contestar a quien preguntó. La ley fija 0,39% del PBI y se ejecuta 0,16%. El saber de quienes están en el terreno no tiene puerta de entrada.",
   "resumen": "Crea un circuito que junta ignorancias (Censo de Ignorancia), las devuelve contestadas por escrito en ciento veinte días y abre las elegidas como Preguntas Nacionales, repartidas en nueve verticales. Se cierran con la Prueba de Barro. Suma infraestructura común (Banco de Materia Viva, Turno de Máquina, Sello Abierto, Modelos de Órgano), Cátedras que se mudan al problema con cupo para saber sin carrera, un Seguro sorteado del diez por ciento, la Serie Centenaria y un régimen de doble uso. Lo administra la ANCON, que arranca como célula de ejecución.",
-  "horizonte": "Fase 0 (2029-2030) registro en papel o plataforma; Fase 1 (2031-2032) ley de la ANCON y primeras cien Preguntas; Fase 2 (2033-2034) Cátedras; Fase 3 (2035-2040) régimen pleno; Fase 4 (2041 en adelante) exportación del método.",
-  "financiamiento": "USD 16.500–26.000M a quince años, con régimen anual de USD 1.500–2.300M. Sale de un nuevo split del Fondo Soberano Ciudadano: 8 puntos tomados del Fondo Intergeneracional, que baja de 15 a 7. No pide porcentaje del PBI.",
+  "horizonte": "Registro 2029–2030 condicionado a presupuesto y fuente. En 2031–2032 las primeras cien Preguntas dependen del primer giro del FSC. Siguen las Cátedras en 2033–2034 y el régimen pleno en 2035–2040.",
+  "financiamiento": "Escenario de USD 16.500–26.000M a quince años. El 8% del flujo del FSC aportaría USD 1.320–2.480M anuales frente a USD 1.500–2.300M de costo en régimen. La fase inicial necesita partida aprobada. Los excedentes reponen la reserva intergeneracional.",
   "temas": [
     "educacion-conocimiento",
     "estado-instituciones",
@@ -214,7 +214,7 @@
         "Fondo de la Pregunta"
       ],
       "tipo": "fondo",
-      "que_es": "Línea de 8 puntos del flujo del Fondo Soberano Ciudadano, tomados del Fondo Intergeneracional; se subordina a reponer esa reserva en el año de derrumbe del Dividendo.",
+      "que_es": "Recibe ocho puntos del flujo del FSC. En un derrumbe del dividendo suspende aperturas y devuelve a la reserva el saldo después de proteger la Serie Centenaria y las Pruebas de Barro en curso.",
       "seccion": "13.2",
       "linea": 798,
       "cita": "| Fondo de la Pregunta | 0 | 8 | +8 |"
@@ -239,7 +239,7 @@
         "FSC"
       ],
       "origen": "PLANTER",
-      "para_que": "Es la fuente única de financiamiento: este PLAN reabre su reparto para crear el Fondo de la Pregunta.",
+      "para_que": "Fuente de régimen para el Fondo de la Pregunta, condicionada a su constitución y a giros efectivos.",
       "linea": 781,
       "cita": "La fuente es el Fondo Soberano Ciudadano de `PLANTER`."
     },
@@ -249,7 +249,7 @@
         "Fondo Intergeneracional"
       ],
       "origen": "PLANTER",
-      "para_que": "Línea de la que salen los 8 puntos; baja de 15 a 7 y queda su reserva anti-colapso en menos de la mitad.",
+      "para_que": "Su aporte ordinario baja de quince a siete puntos. Las reposiciones dependen de los excedentes y de la cláusula de subordinación.",
       "linea": 797,
       "cita": "| Fondo Intergeneracional | 15 | 7 | −8 |"
     },
@@ -444,11 +444,11 @@
       "cita": "la ejecución de ciencia y técnica es de **0,16% del PBI**"
     },
     {
-      "concepto": "Fase 0: registro antes que la plata",
+      "concepto": "Fase 0 sujeta a partida y fuente aprobadas",
       "valor": "2029-2030, USD 150–200M por año",
       "tipo": "plazo",
       "linea": 883,
-      "cita": "**Fase 0 — el registro antes que la plata (2029-2030).**"
+      "cita": "**Fase 0 — el registro antes que la plata (2029-2030).** Célula de ejecución por decreto, sin agencia autárquica. El Censo abre, en plataforma si el estadio A de `PLANDIG` llegó y"
     },
     {
       "concepto": "Régimen pleno",
@@ -480,7 +480,7 @@
     },
     {
       "con": "PLANTER",
-      "que": "Dueño del Fondo Soberano Ciudadano, único origen de la plata; cede 8 puntos de su Fondo Intergeneracional.",
+      "que": "Aporta el 8% del flujo del FSC en régimen. Se protege el dividendo mediante la cláusula de subordinación y se informa cada reposición a la reserva.",
       "linea": 781,
       "cita": "La fuente es el Fondo Soberano Ciudadano de `PLANTER`."
     },
@@ -554,33 +554,15 @@
   "tensiones": [
     {
       "con": "PLANMESA",
-      "que": "El piloto LDEA de 60-180 días exige al autor adentro y la Prueba de Barro de doce meses lo exige afuera; el texto lo resuelve poniéndolas en serie, sin enmendar a PLANMESA.",
-      "linea": 468,
-      "cita": "**Las dos reglas son opuestas en las dos variables.**"
-    },
-    {
-      "con": "PLANMESA",
       "que": "El órgano natural para decidir qué Preguntas se abren es la Mesa Federal de PLANMESA, que en 2029 no puede existir; la ANCON lo suple como interina hasta 2036.",
       "linea": 280,
       "cita": "ya está previsto en el corpus, y no es la ANCON"
-    },
-    {
-      "con": "PLANTER",
-      "que": "Bajar el Fondo Intergeneracional de 15 a 7 deja la reserva anti-colapso del Dividendo en menos de la mitad, justo cuando el Dividendo más importa.",
-      "linea": 813,
-      "cita": "Bajarla de 15 a 7 deja esa reserva anti-colapso en menos de la mitad."
     },
     {
       "con": "PLANDIG",
       "que": "El Turno de Máquina y los Modelos dependen de cómputo que PLANDIG difiere como estadio B condicional; el texto declara no contestables las Preguntas sin máquina.",
       "linea": 522,
       "cita": "Suponerlos disponibles en la Fase 0 de este PLAN sería escribir sobre infraestructura"
-    },
-    {
-      "con": "interno",
-      "que": "La Serie Centenaria empieza a medirse en la Fase 1 (2031-2032), pero la visión 2040 habla de doce años corridos de medición para 2041, cuando la cuenta da cerca de diez.",
-      "linea": 935,
-      "cita": "series de medición con doce años corridos"
     }
   ],
   "sin_resolver": [

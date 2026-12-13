@@ -487,13 +487,13 @@
     },
     {
       "con": "PLANMON",
-      "que": "Aporta la capa previsional; manda el índice de la moneda en que se paga el haber, peso-canasta cuando sea Pulso.",
+      "que": "La movilidad sigue la canasta del adulto mayor mientras se pague en pesos. Solo una decisión posterior de pagar en Pulso habilitaría el cambio de índice.",
       "linea": 765,
-      "cita": "aporta la capa previsional y el índice que reemplaza al de este PLAN"
+      "cita": "**PLANMON** aporta la capa previsional y el índice que reemplaza al de este PLAN solo si en el futuro se autoriza el pago del haber en Pulso (`PLANMON:1543-1576`). **El modo degradado:** mientras"
     },
     {
       "con": "PLANTER",
-      "que": "Dueño del fondo del que colgaría el Tramo Común y de la línea del Fondo Intergeneracional que PLANARCO declina; además libera la Dote a los 18 con su dividendo.",
+      "que": "PLANTER administra el único FSC. El Tramo Común queda sin asignación. La Dote se financia con la partida común, sin recurrir a la reserva intergeneracional.",
       "linea": 767,
       "cita": "aporta el fondo del que cuelga el Tramo Común"
     },
@@ -505,7 +505,7 @@
     },
     {
       "con": "PLANSAL",
-      "que": "Aporta los primeros mil días, la licencia parental con números y los Centros de Vitalidad que la ANAV cita; sin él el Umbral de la Llegada queda vacío.",
+      "que": "El Umbral de la Llegada remite a PLANSAL para la licencia del co-progenitor. El mínimo de treinta días precede a la meta de tres meses.",
       "linea": 771,
       "cita": "aporta los primeros mil días, la licencia parental con números"
     },
@@ -553,30 +553,6 @@
     }
   ],
   "tensiones": [
-    {
-      "con": "PLANCUL",
-      "que": "PLANCUL cita seis veces a PLANJUB, un PLAN sin documento, ordinal ni presupuesto, y define al Granadero con él; PLANARCO se declara sucesor y deja la corrección en PLANCUL.",
-      "linea": 777,
-      "cita": "El primero es **PLANJUB**, que nunca existió"
-    },
-    {
-      "con": "PLANSAL",
-      "que": "PLANSAL escribe dos veces, con números distintos, la licencia del co-progenitor (3 meses contra 30 días); PLANARCO remite a la sección específica y deja la discrepancia a ese PLAN.",
-      "linea": 562,
-      "cita": "`PLANSAL` escribe el número del co-progenitor dos veces y distinto"
-    },
-    {
-      "con": "PLANMON",
-      "que": "PLANMON propone pagar jubilaciones en Pulso indexadas al peso-canasta, mientras PLANARCO exige movilidad automática propia; dos indexaciones para el mismo haber que nadie jerarquizó.",
-      "linea": 140,
-      "cita": "Dos documentos, un mismo haber, dos indexaciones que nadie jerarquizó."
-    },
-    {
-      "con": "PLANTER",
-      "que": "Declara que el Fondo Soberano Bastardo de PLANMON y el Fondo Soberano Ciudadano de PLANTER son un solo fondo, y retira el nombre «Bastardo» usado por PLANMON, PLANEN y PLANEB.",
-      "linea": 449,
-      "cita": "se trata de un solo fondo con dos nombres"
-    },
     {
       "con": "interno",
       "que": "El PLAN admite que su número más frágil es el 8,80 de la rampa de ejecución, calibrado para que la cuenta cerrara contra la banda heredada del gate.",

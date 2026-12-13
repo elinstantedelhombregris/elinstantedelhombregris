@@ -6,7 +6,7 @@
   "problema": "Argentina tiene mostrador migratorio y ninguna política de atracción. Los títulos extranjeros se revalidan por pasaporte de origen, nadie sigue a la cohorte que llega, la diáspora no tiene puerta de regreso y la proporción de nacidos afuera cayó del 29,9% en 1914 al 4,2% en 2022.",
   "resumen": "Propone una Lista de Faltantes escrita por los demás PLANes, un Cuerpo de Scouts que busca contra ella, una Ventana de Pases con dos frenos, tres puertas de entrada, un Contrato de Puerta, un Paquete (tierra con obligación de uso, exención temporal, anticipación de silla), revalidación por desempeño supervisado, un Tablero de permanencia y ciudadanía por aporte verificado. Un Marco de dieciséis renglones se sanciona antes que cualquier incentivo. La Agencia Nacional de Arraigo opera cuatro poderes taxativos.",
   "horizonte": "Fase 0 sin permiso (meses 0 a 12); Fase 1, Lista y Marco (años 1 a 2); Fase 2, Paquete (años 2 a 4); Fase 3, régimen (años 4 a 12); Fase 4, juicio (año 12 en adelante).",
-  "financiamiento": "USD 450-900M a quince años, clase S. La única partida operativa es ANAR y el Cuerpo de Scouts, USD 30-60M por año, supuesto del documento. La tierra sale de PLAN24CN; la exención es renuncia fiscal sin cifra.",
+  "financiamiento": "USD 450-900 millones en quince años para ANAR y el Cuerpo de Scouts. La exención carece de monto y tope aprobados. Los lotes dependen de una fase futura de PLAN24CN y de suelo habilitado con servicios.",
   "temas": [
     "poblacion-migracion",
     "trabajo-produccion",
@@ -122,7 +122,7 @@
         "El Paquete"
       ],
       "tipo": "programa",
-      "que_es": "Tres piezas con condición de conservación: tierra con obligación de uso, exención impositiva temporal y anticipación de la silla en la Mesa; se ata a la fila de la Lista, no al pasaporte.",
+      "que_es": "Tierra con obligación de uso, exención temporal y anticipación de la silla en la Mesa. Se vincula con la fila de la Lista. Los lotes requieren habilitación y servicios.",
       "seccion": "6",
       "linea": 486,
       "cita": "Tres piezas, cada una con su condición de conservación escrita al lado."
@@ -331,14 +331,14 @@
       "cita": "El segundo son las Empresas Bastardas de PLANEB"
     },
     {
-      "nombre": "Tablero de Reconversión",
+      "nombre": "Tablero Nacional de Reconversión",
       "alias": [
-        "Tablero de Reconversión"
+        "Tablero Nacional de Reconversión"
       ],
       "origen": "PLANREP",
       "para_que": "Muestra el egreso de la cohorte que sirve para certificar el veto de subsidiariedad.",
       "linea": 390,
-      "cita": "PLANREP muestra en su Tablero de Reconversión"
+      "cita": "PLANREP muestra en su Tablero Nacional de Reconversión"
     }
   ],
   "cifras": [
@@ -406,8 +406,8 @@
       "cita": "el 43,0% de los ocupados en la Argentina trabajaba en condiciones informales"
     },
     {
-      "concepto": "Fase 2 — entrega del Paquete",
-      "valor": "años 2 a 4",
+      "concepto": "Fase 2 del Paquete",
+      "valor": "Años 2 a 4, con lotes condicionados a una habilitación posterior",
       "tipo": "plazo",
       "linea": 944,
       "cita": "**Fase 2 — el Paquete (años 2 a 4).**"
@@ -423,9 +423,9 @@
   "acoples": [
     {
       "con": "PLAN24CN",
-      "que": "Los lotes del Paquete salen de sus veinticuatro ciudades; el suelo ya comprometido hace del lote una asignación y no una partida nueva.",
+      "que": "Durante los tres primeros tramos se estudian diseños de ciudades nuevas. Las ventanas que dependen de esos lotes siguen cerradas hasta contar con suelo habilitado y servicios.",
       "linea": 490,
-      "cita": "Los lotes salen de PLAN24CN"
+      "cita": "Los lotes salen de PLAN24CN únicamente en una fase futura y autorizada."
     },
     {
       "con": "PLANREP",
@@ -459,9 +459,9 @@
     },
     {
       "con": "PLANVIV",
-      "que": "El PLAN deroga su fila de trabajadores de la construcción con visas atadas a proyectos; PLANVIV informa los márgenes de vivienda del freno.",
-      "linea": 176,
-      "cita": "presupuestaba 5.000-10.000 trabajadores de la construcción de Bolivia, Paraguay y Perú"
+      "que": "Se elimina el reclutamiento regional con visas ligadas a proyectos. PLANVIV informa el margen habitacional y coordina la formación local con PLANEDU y PLANREP.",
+      "linea": 877,
+      "cita": "PLANEDU, PLANREP y PLANVIV tienen que cruzar fechas de egreso, oficios y lugar de obra"
     },
     {
       "con": "PLANAGUA",
@@ -509,9 +509,9 @@
   "tensiones": [
     {
       "con": "PLANVIV",
-      "que": "Derogar la fila de reclutamiento de PLANVIV le baja el costo y le quita brazos en su ventana crítica; el PLAN declara la deuda como propia hasta atar los cronogramas de escuelas de oficios.",
-      "linea": 817,
-      "cita": "Con PLANVIV hay además una deuda: derogar su fila de reclutamiento"
+      "que": "Aun si la industrialización baja la demanda a 70.400 trabajadores equivalentes, faltarían entre 2.400 y 20.400. Queda pendiente coordinar egresos y obras.",
+      "linea": 877,
+      "cita": "la demanda baja a **70.400 trabajadores equivalentes** y la brecha queda en **2.400-20.400**"
     },
     {
       "con": "PLANPACTO",
@@ -521,21 +521,15 @@
     },
     {
       "con": "PLAN24CN",
-      "que": "Las ciudades tardan quince o veinte años y el Paquete necesita lotes antes; el desfase se resuelve con ventanas que no abren donde la ciudad no está.",
+      "que": "El Paquete necesitaría lotes antes de que se habiliten las ciudades. La Ventana que dependa de ellos sigue cerrada.",
       "linea": 811,
-      "cita": "las ciudades tardan quince o veinte años y el Paquete necesita lotes antes"
+      "cita": "Donde el Paquete requiera lotes que todavía no existen, el margen de vivienda es cero y la Ventana queda cerrada."
     },
     {
       "con": "PLANREP",
       "que": "El propio texto admite que con 3,5 millones de empleados públicos en transición la acusación de fichar afuera tendría razón si no hubiera veto.",
       "linea": 388,
       "cita": "se escribe sola, y esa vez tiene razón"
-    },
-    {
-      "con": "interno",
-      "que": "La tabla con y sin Estado dice que solo el Compadrazgo corre sin Estado en los tramos 1 y 2, mientras la SECCIÓN 3 y la propia sección dicen que corren dos, con el Cuerpo de Scouts.",
-      "linea": 871,
-      "cita": "uno solo corre sin Estado"
     }
   ],
   "sin_resolver": [

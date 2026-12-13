@@ -203,13 +203,13 @@ Nadie deja su casa por una exención impositiva. Se deja la casa por un lugar do
 
 **El dato:** cincuenta y seis años de vigencia, de 1902 a 1958, con la orden en manos administrativas y sin juez en el medio. Nadie la escribió pensando en perseguir. La escribieron pensando algo muy parecido a lo que este PLAN quiere decir, que el que viene a vivir acá no puede venir a desconsiderar lo que somos, y la distancia entre esa frase y cincuenta y seis años de deportaciones sin juez es de una sola palabra mal definida. Por eso la SECCIÓN 9 escribe la 4.144 con nombre, fecha y autor antes de escribir un solo límite propio.
 
-### 0.7 Veintiséis PLANes y ninguno miró la puerta
+### 0.7 Los veintiséis planes previos a PLANPUERTA
 
-**La falla:** el proyecto ¡BASTA! escribió veintiséis PLANes temáticos —más PLANRUTA, que es el meta— sobre casi todo lo que un país hace, y no escribió uno sobre quién lo habita. La inmigración no se trató mal: no se trató. El barrido completo del corpus devuelve referencias laterales repartidas en seis documentos, y ninguna es política de admisión, de arraigo ni de asilo.
+**La falla:** antes de PLANPUERTA, el proyecto ¡BASTA! había escrito veintiséis PLANes temáticos —más PLANRUTA, que es el meta— sobre casi todo lo que un país hace, y no escribió uno sobre quién lo habita. La inmigración no se trató mal: no se trató. El barrido completo del corpus devuelve referencias laterales repartidas en seis documentos, y ninguna es política de admisión, de arraigo ni de asilo.
 
 **Por qué persiste:** cada PLAN se escribe desde adentro de su materia, y la inmigración no es materia de nadie: es un insumo de todas. PLANVIV necesita brazos, PLANEDU necesita docentes, PLANSAL necesita médicos, PLAN24CN necesita habitantes, y cada uno resolvió su faltante adentro de su propio capítulo sin que a ninguno le tocara preguntarse de dónde sale la gente. Un hueco que le sirve a todos no le duele a ninguno, y por eso puede quedarse veintiséis documentos sin que nadie lo vea.
 
-**El dato:** el barrido de `COVERAGE_GAPS_ASSIGNMENTS.md` por `migra|inmigra|extranjer|refugiad` da cero resultados: la auditoría de cobertura de marzo-abril de 2026 no le asignó la inmigración a ningún PLAN. La única política migratoria real que el corpus tenía escrita está en `PLANJUS:2366`, y es defensiva: la justicia civil no pide ni verifica el estatus migratorio y no comparte información con la Dirección Nacional de Migraciones. Veintiséis PLANes, y la única línea de política sobre extranjeros que el proyecto había escrito era la promesa de no denunciarlos.
+**El dato:** el barrido de `COVERAGE_GAPS_ASSIGNMENTS.md` por `migra|inmigra|extranjer|refugiad` da cero resultados: la auditoría de cobertura de marzo-abril de 2026 no le asignó la inmigración a ningún PLAN. La única política migratoria real que el corpus tenía escrita está en `PLANJUS:2366`, y es defensiva: la justicia civil no pide ni verifica el estatus migratorio y no comparte información con la Dirección Nacional de Migraciones. En los veintiséis PLANes anteriores, la única línea de política sobre extranjeros que el proyecto había escrito era la promesa de no denunciarlos.
 
 ---
 
@@ -387,7 +387,7 @@ Es un veto de PLANREP y de PLANEDU, y la palabra está en sentido literal: si la
 
 El corpus lo nombra en vez de esquivarlo porque puede pasar: PLANREP está reconvirtiendo alrededor de **3,5 millones de empleados públicos** (`PLANREP:87`, TABLA 1), y un Estado que ficha afuera con esa cantidad de gente en transición no necesita que le inventen la acusación: se escribe sola, y esa vez tiene razón. La respuesta que da la Regla es verificable y no retórica: no «también formamos argentinos», sino *este renglón no está en la Lista porque PLANEDU certificó que llega a tiempo.*
 
-**Contra qué se certifica.** Contra una resta entre dos fechas que el corpus ya publica: aquella en que el puesto hace falta, que la fila trae porque su partida tiene cronograma, y el egreso de la matrícula que ya está cursando — dato de cohorte que PLANEDU sigue por diseño y PLANREP muestra en su Tablero de Reconversión. Sin nadie cursando no hay nada que certificar y la fila entra: el veto protege una cohorte, no la promesa de una.
+**Contra qué se certifica.** Contra una resta entre dos fechas que el corpus ya publica: aquella en que el puesto hace falta, que la fila trae porque su partida tiene cronograma, y el egreso de la matrícula que ya está cursando — dato de cohorte que PLANEDU sigue por diseño y PLANREP muestra en su Tablero Nacional de Reconversión. Sin nadie cursando no hay nada que certificar y la fila entra: el veto protege una cohorte, no la promesa de una.
 
 **Quién la audita, y qué cuesta el error.** Ni ANAR, que es parte interesada, ni el que firmó. La certificación lleva fecha, y ese día se abre solo un Caso de Mesa en la Mesa Civil de la materia (PLANMESA), que compara lo certificado con lo que egresó. Con Credencial en esa materia están los argentinos del oficio, así que revisa el que más pierde. Si estaba mal, al fichado no le pasa nada —conserva lo que firmó, y revisarlo hacia atrás sería el poder de expulsión que este PLAN no funda—; paga el que certificó. La certificación desmentida se inscribe en PLANMEMORIA con su fila y su fecha, y por tres Ventanas ese PLAN no levanta el veto en esa materia sin la Mesa. **El error caro no es formar de más: es fichar de más**, y por eso la negativa no se revisa hacia arriba y el permiso sí.
 
@@ -487,7 +487,7 @@ Tres piezas, cada una con su condición de conservación escrita al lado. Un ben
 
 **Primera pieza: tierra con obligación de uso.** Un lote con título condicionado: se habita o se produce, y si no, se pierde. La consolidación a plena propiedad ocurre en el tramo 4, al cumplirse la obligación. **No comprás la entrada: la pagás con trabajo.**
 
-Los lotes salen de PLAN24CN —USD 26.350-73.000M a quince o veinte años, `PRESUPUESTO_CONSOLIDADO_BASTA.md:33`—, y de ahí que la pieza más potente sea la más barata: el suelo ya está comprometido, así que entregar un lote es asignación y no partida nueva. PLAN24CN funda veinticuatro ciudades y no tiene escrito quién las va a habitar; este PLAN necesita algo que ofrecer que no dependa de ser más rico que el vecino.
+Los lotes salen de PLAN24CN únicamente en una fase futura y autorizada. El escenario de `PLAN24CN:2664` estima USD 26.250-75.500M en quince años de despliegue hipotético. Durante los tres primeros tranches sólo se estudian diseños. Sin suelo habilitado y servicios disponibles, la Ventana que depende de esos lotes queda cerrada.
 
 Repartir tierra contra la obligación de usarla no es original, y la lección más dura es argentina: la Ley 817 de 1876 le dedicó a la colonización una segunda parte entera, y esa parte se derogó en 1903 con la Ley 4.167, de venta y arrendamiento de tierras fiscales. **Veintisiete años entre repartir para poblar y vender.** El molde era el Homestead Act de 1862 (National Archives), y la variante de hoy es el subsidio de mudanza —el Japón, Extremadura, las casas italianas a un euro—, que tampoco entrega residencia con la casa. Lo que lo separa de todos ellos son dos líneas: **perder el lote no toca la residencia, porque lo que se revoca es el Paquete**, y la tierra no premia la mudanza: acompaña al problema pago de D8, y sin ese problema no se entrega. La obligación de uso, auditada por cohorte en el Tablero, impide que el lote sea un activo antes de ser una casa.
 
@@ -775,14 +775,14 @@ Se rompe hacia un solo lado: sin plata, ANAR deja de sostener scouts y de public
 
 ## INTEGRACIÓN CON EL MARCO ¡BASTA!
 
-PLANPUERTA entró sin huésped y sin sacarle un peso a ningún PLAN existente: su integración no es un reparto de presupuesto, es lo que consume de doce documentos y lo que les devuelve a seis. Las dos listas van completas, porque una dependencia que no se escribe se descubre el día que falla.
+PLANPUERTA entró sin huésped y sin sacarle un peso a ningún PLAN existente: su integración no es un reparto de presupuesto, recibe aportes de doce documentos y entrega aportes a siete. Las dos listas van completas, porque una dependencia que no se escribe se descubre el día que falla.
 
 ### Lo que este PLAN recibe
 
 | PLAN | Qué aporta |
 |---|---|
 | **PLANPACTO** | Estabilidad fiscal y crédito recuperado. Y el techo de gasto tributario que le falta y que esta exención le pide |
-| **PLAN24CN** | La tierra: los lotes del Paquete salen de sus veinticuatro ciudades |
+| **PLAN24CN** | Disponibilidad futura de lotes, condicionada a nueva auditoría y autorización de suelo y obras |
 | **PLANREP** | El veto de subsidiariedad, que los 3,5 millones de empleados públicos en reconversión (`PLANREP:87`) vuelven indispensable, y su red «Embajador Digital» de diáspora (`PLANREP:1823`), donde se monta el primer Cuerpo de Scouts |
 | **PLANEDU** | Las escuelas de oficios y el dato de cohorte que certifican ese veto: sin nadie cursando no hay nada que certificar |
 | **PLANSAL** | La atención en la APS, uno de los cuatro registros del cruce de D9 |
@@ -803,18 +803,18 @@ PLANPUERTA entró sin huésped y sin sacarle un peso a ningún PLAN existente: s
 | **PLANGEO** | El Techo de Origen como módulo exportable, y la no denuncia del MERCOSUR, que le deja en pie la Agencia del Litio del Cono Sur (`PLANGEO:427`) |
 | **PLANJUS** | Su compromiso de no compartir estatus migratorio (`PLANJUS:2366`) deja de ser una línea suelta y pasa a renglón del Marco |
 | **PLANMEMORIA** | La cláusula anti-4.144, con su ley, su fecha y su autor escritos para poder citarla |
-
+| **PLANSUS** | El régimen de arraigo y el Techo de Origen para las vías de investigación, pacientes y retorno, sin autorizar ventas |
 ### El acoplamiento estrella: PLAN24CN
 
-Los dos PLANes tienen el mismo problema al revés. La SECCIÓN 6 ya escribió el encaje: el suelo está comprometido en un presupuesto ajeno, así que el lote es asignación y no partida nueva. Del otro lado la deuda es mayor: sin gente, veinticuatro ciudades nuevas son infraestructura vacía.
+Los dos PLANes tienen el mismo problema al revés. Uno necesita población para que sus diseños funcionen. El otro requiere lotes habitables para ofrecer el Paquete. El presupuesto de un diseño no compromete el suelo.
 
-El desfase se escribe acá: las ciudades tardan quince o veinte años y el Paquete necesita lotes antes. No hace falta mecanismo nuevo: el freno toma el menor de los tres márgenes de la jurisdicción que recibe (SECCIÓN 9), y donde la ciudad todavía no está el menor da cero y la ventana no abre ahí. El desfase se paga en ventanas que no abren, y no en gente que llegó a un lugar que no existía.
+El diseño de las ciudades y la demanda de lotes siguen plazos distintos. La simulación de `PLAN24CN:2664` abarca quince años a partir de una eventual habilitación. La Ventana toma el menor de los tres márgenes de la jurisdicción que recibe (SECCIÓN 9). Donde el Paquete requiera lotes que todavía no existen, el margen de vivienda es cero y la Ventana queda cerrada.
 
 ### Lo que este PLAN explícitamente no hace
 
 **Bajar impuestos y bajar el costo de vida es PLANPACTO, y este documento no lo toca.** Lo consume como precondición: si la Escalera de Garantías no está en pie, PLANPUERTA no tiene qué ofrecer y su Ventana no debería abrir. Escribirlo al revés —un PLAN de inmigración que promete arreglar la macro— es el PLAN que se agranda hasta no cumplir nada.
 
-Mismo criterio con la infraestructura: PLANVIV, PLAN24CN y PLANMOV construyen; este PLAN no promete un metro y usa lo construido como freno. Con PLANVIV hay además una deuda: derogar su fila de reclutamiento (SECCIÓN 0) le baja el costo y le saca los brazos —5.000-10.000 trabajadores de la construcción— en su ventana crítica. Se cierra atando con fecha el cronograma de escuelas de oficios de PLANEDU y PLANREP al de obra, y hasta que eso pase la deuda es de este PLAN. La aritmética va con la cuenta, en la SECCIÓN 12.
+Mismo criterio con la infraestructura: PLANVIV y PLANMOV tienen que verificar la capacidad efectiva y PLAN24CN sigue en diseño; este PLAN no promete un metro y usa lo construido como freno. Con PLANVIV hay además una deuda: derogar su fila de reclutamiento (SECCIÓN 0) le baja el costo y le saca los brazos —5.000-10.000 trabajadores de la construcción— en su ventana crítica. Se cierra atando con fecha el cronograma de escuelas de oficios de PLANEDU y PLANREP al de obra, y hasta que eso pase la deuda es de este PLAN. La aritmética va con la cuenta, en la SECCIÓN 12.
 
 **Y falta un lado entero del arraigo, que se declara y no se ocupa.** Acá está escrito lo que le pasa al que llega. Del otro lado está si la sociedad lo recibe bien, y eso no vive en este documento. El Compadrazgo de Llegada hace que la lista exista y que alguien pregunte; la disposición a golpear la puerta no la fabrica ningún régimen migratorio, y sostener lo contrario sería la promesa que la SECCIÓN 0 le reprocha al Estado. El hueco tiene candidatos escritos —**PLANFOCO** o **PLANCUL**— y tiene medida: el Tablero publica dónde no golpeó nadie (SECCIÓN 5). Este PLAN sabe contar el hueco y no sabe llenarlo.
 
@@ -832,7 +832,7 @@ La cabecera declaró el total y remitió acá el desglose. Al abrir la cuenta el
 |---|---|---|
 | **ANAR y el Cuerpo de Scouts** | USD 30-60M por año | la única partida operativa del PLAN: agencia, scouts y Tablero |
 | **Revalidación e infraestructura del Tablero** | puntual y sin monto escrito | convenio con los colegios profesionales y PLANEDU; el soporte lo pone PLANDIG |
-| **Tierra con obligación de uso** | sin partida nueva, pero no gratis | la fila de valorización de suelo de PLAN24CN (`:1942`), que la ciudad deja de cobrar |
+| **Tierra con obligación de uso** | Sin lotes habilitados en el primer ciclo | La eventual adjudicación reduce la valorización cobrable de PLAN24CN (línea 1942). |
 | **Exención impositiva temporal** | renuncia fiscal, sin cifra | el registro de renuncias — PLANPACTO todavía no tiene techo para éstas |
 | **La llegada y el Compadrazgo** | cero | son civiles: una planilla y dos vecinos |
 
@@ -842,7 +842,7 @@ La cabecera declaró el total y remitió acá el desglose. Al abrir la cuenta el
 
 ### Lo que no entra a la cuenta, y por qué en cada caso
 
-**La tierra es asignación, y no es gratis.** Los lotes salen de PLAN24CN —USD 26.350-73.000M a quince o veinte años, `PRESUPUESTO_CONSOLIDADO_BASTA.md:33`—, que se construye con este PLAN o sin él. Entregar un lote contra un Contrato de Puerta no abre partida nueva, pero gratis no es: los adjudicatarios de PLAN24CN pagan —*«los lotes residenciales se venden»*, `PLAN24CN:1986`— y el del Paquete no. Sale de la valorización de suelo, la fila más grande de su tabla de financiamiento nacional, USD 15.000-30.000M (`PLAN24CN:1942`). El precio del Paquete lo paga la ciudad que recibe y no la Nación, **y por eso la obligación de uso es la contraprestación y no un adorno.**
+**Si se habilita la tierra, hay un costo.** PLAN24CN proyecta que «los lotes residenciales se venden» (`PLAN24CN:1986`). Al entregar un lote del Paquete sin cobrarlo, la ciudad renuncia a parte de la valorización de suelo proyectada (`PLAN24CN:1942`). Antes de abrir la Ventana debe publicar la cantidad de lotes, su valor y el efecto sobre el financiamiento local. La obligación de uso es la contraprestación.
 
 **La exención no sale del presupuesto porque nunca entra a él.** Un gasto se vota y sale de la caja; una renuncia es plata que no se recauda, y aparece del otro lado de la cuenta pública. Las dos pesan igual en el resultado fiscal y se controlan distinto: al gasto lo limita la partida; a la renuncia, el techo bajo el que se la contabiliza. Y acá el corpus no tiene dónde ponerla: PLANPACTO no lleva registro de gastos tributarios —la expresión no aparece una sola vez en su documento— y su Escalera son ocho pisos de gasto (`PLANPACTO:385-400`), donde una renuncia no entra. **PLANPACTO todavía no tiene techo de gasto tributario, y ésta es la exención que se lo va a pedir**, porque la puerta de atrás que `:381` le cierra a las afectaciones sigue abierta para las renuncias. Y va sin cifra: este PLAN no declara volumen de fichajes. **Monto pendiente**, como `PLANPACTO:498`, hasta que la Ventana publique su primer cupo.
 
@@ -852,7 +852,7 @@ La cabecera declaró el total y remitió acá el desglose. Al abrir la cuenta el
 
 USD 450-900M a quince años, clase S, **sin piso constitucional** y sin presión sobre el Techo de PLANPACTO. La letra sale del campo `budget_class` de `PLAN_REGISTRY.yml`; el registro no publica los cortes de esa escala, así que es decisión de diseño y no una medición.
 
-Al lado, la escala del corpus: PLANVIV son USD 80.000-120.000M a quince años (`PRESUPUESTO_CONSOLIDADO_BASTA.md:37`), y PLANPUERTA entra dos órdenes de magnitud por debajo.
+La suma de las seis partidas de `PLANVIV:1693` es USD 71.500-112.000M a quince años. La comparación sirve para dimensionar el presupuesto de PLANPUERTA.
 
 Y la escala es el argumento. **Un PLAN de inmigración que necesita decenas de miles de millones para funcionar ya se equivocó de diseño: si hay que pagarle a la gente para que venga, no viene por el país, y se va apenas alguien pague más.** El poder sale de dónde se asigna y de a quién se coordina: la Lista que escriben los otros veintiséis, el suelo que construye PLAN24CN, el sueldo que paga el PLAN que declaró el problema.
 
@@ -868,13 +868,13 @@ Lo barato tiene su contracara, y la SECCIÓN 11 la escribió: un PLAN que cabe a
 | **4 · El Arraigo** | la Mesa, el Taller y el barrio que ya sabe quién se quedó | la consolidación del título, y el cruce del que sale la serie del Tablero |
 | **5 · La Ciudadanía** | lo que acredita: las horas del Libro de Cuidado y la actividad de la Credencial | el acto de naturalización, que no lo hace nadie más |
 
-**Leída de cerca, la tabla dice menos de lo que parece.** De los seis dispositivos que la SECCIÓN 3 pone en los tramos 1 y 2, uno solo corre sin Estado. Cuatro pasan por ANAR, que administra la Lista, sostiene el Cuerpo, publica la Ventana y firma el Contrato; el sexto son las Tres Puertas, que son residencia. Queda el Compadrazgo. Lo verdadero lo escribió la SECCIÓN 3, y es más fuerte: **los dos dispositivos que corren sin Estado están los dos acá arriba, y por eso la Fase 0 puede existir.** Arranca sin ley porque en la Fase 0 corren solo esos dos y ANAR todavía no existe; la columna derecha empieza el día que el Congreso sancione el Marco.
+**Dos dispositivos empiezan sin Estado en la Fase 0.** Los scouts civiles de la diáspora buscan candidatos y el Compadrazgo acompaña la llegada. Las Empresas Bastardas pueden contratar directamente. Una vez sancionado el Marco, ANAR sostiene el Cuerpo de Scouts, administra la Lista, publica el Tablero de Arraigo y firma el Contrato de Puerta. El Compadrazgo sigue en manos de los vecinos. La residencia se tramita por la vía que corresponda.
 
 Leído al revés incomoda más. Las dos piezas del Estado que más pesan en la decisión de venirse —la tierra y la exención— no le abren partida a la Nación; y lo que decide si esa persona sigue acá a los diez años —el trabajo, la cuadra, el que golpea la puerta— no se compra con ninguna partida, por grande que sea.
 
 ### La deuda con PLANVIV
 
-Este PLAN deroga la fila de reclutamiento de `PLANVIV:1566` —5.000-10.000 trabajadores de la construcción de Bolivia, Paraguay y Perú, con visas atadas a proyectos y USD 10-20M de gestión migratoria— y la aritmética de esa tabla cascadea. El TOTAL de `PLANVIV:1567` pasaba de 55.000-78.000 trabajadores y USD 160-250M a **50.000-68.000 trabajadores y USD 150-230M**. La brecha contra el objetivo de 80.000 crece con la derogación: el rango inferior queda **30.000 corto** donde `PLANVIV:1569` escribía 25.000. Y la primera mitigación de PLANVIV no la tapa: con los Hubs de Manufactura bajando la demanda efectiva a unos 65.000 (`PLANVIV:1571`), el extremo bajo sigue **15.000 de brecha**. Formar un oficial de obra lleva de dos a cuatro años, así que PLANVIV se queda sin brazos en su ventana crítica salvo que el cronograma de escuelas de oficios de PLANEDU y de PLANREP se ate con fecha al cronograma de obra. La deuda es de este PLAN, va con la cifra, y se salda el día que esas dos fechas queden atadas y no antes.
+Este PLAN deroga la fila de reclutamiento de `PLANVIV:1566` (5.000-10.000 trabajadores y USD 10-20M de gestión). El total corregido de `PLANVIV:1567` es **50.000-68.000 trabajadores y USD 150-230M**. Frente al pico de 80.000, faltan 12.000-30.000 personas. Si el 40% de la producción requiere un 30% menos de horas, con igual intensidad inicial se ahorra el 12% del trabajo. Según `PLANVIV:1571`, la demanda baja a **70.400 trabajadores equivalentes** y la brecha queda en **2.400-20.400**. PLANEDU, PLANREP y PLANVIV tienen que cruzar fechas de egreso, oficios y lugar de obra antes de dar esa brecha por cubierta.
 
 ---
 ## SECCIÓN 13: RIESGOS Y RESPUESTAS
@@ -921,7 +921,7 @@ Van en orden de capacidad de bloqueo y nombrados por mecanismo: la institución 
 
 **Quinto, el país de origen del fichado.** Pagó la formación y pierde a la persona. El Techo de Origen compensa una parte, y lo que no compensa está escrito: limita dónde se busca y jamás quién entra (SECCIÓN 4), así que alguien de un país de la Lista de Salvaguardia puede venir por su cuenta. Lo que el Techo impide es que lo pague la plata argentina.
 
-**Y quién no pierde, contra lo que se va a decir.** Ningún argentino pierde un puesto: la Regla de Subsidiariedad es un veto verificable contra una cohorte que ya está cursando. A nadie que hoy esté entrando se le agrega un requisito ni se le saca uno, porque la Puerta de Derecho queda donde está. Y hay una pérdida de este mismo proyecto, con su cifra puesta: PLANVIV se queda sin los brazos de la fila derogada, con **15.000 de brecha** declarada en el extremo bajo de `PLANVIV:1571`, y esa deuda es de este PLAN hasta que las dos fechas queden atadas (SECCIÓN 12).
+**Y quién no pierde, contra lo que se va a decir.** Ningún argentino pierde un puesto: la Regla de Subsidiariedad es un veto verificable contra una cohorte que ya está cursando. A nadie que hoy esté entrando se le agrega un requisito ni se le saca uno, porque la Puerta de Derecho queda donde está. Y hay una pérdida de este mismo proyecto, con su cifra puesta: PLANVIV se queda sin los brazos de la fila derogada, con una brecha condicional de **2.400-20.400** según `PLANVIV:1571`, y esa deuda es de este PLAN hasta que las dos fechas queden atadas (SECCIÓN 12).
 
 ---
 
@@ -941,9 +941,9 @@ Invertirlo deja al país un año con captación de extranjeros y sin marco, y la
 
 **Fase 1 — la Lista y el Marco (años 1 a 2).** Los otros veintiséis PLANes escriben sus faltantes, con las cinco columnas y el veto levantado. Se sancionan el Marco —diecisiete renglones— y la ley de ANAR, que es donde la agencia empieza a existir y el documento entra a tranche-2. Sin esa ley la Fase 2 no arranca.
 
-**Fase 2 — el Paquete (años 2 a 4).** La exención, contra el techo de gasto tributario que PLANPACTO no tiene (SECCIÓN 12). Primeros lotes en ciudades de PLAN24CN. Primera Ventana de Pases formal, con los dos frenos activos y la fórmula publicada antes de que abra. Revalidación por Desempeño en piloto, donde haya quien supervise.
+**Fase 2 — el Paquete (años 2 a 4).** La exención, contra el techo de gasto tributario que PLANPACTO no tiene (SECCIÓN 12). Sin oferta de lotes mientras PLAN24CN se mantenga en diseño. Primera Ventana de Pases formal, con los dos frenos activos y la fórmula publicada antes de que abra. Revalidación por Desempeño en piloto, donde haya quien supervise.
 
-**Fase 3 — régimen (años 4 a 12).** Cohortes anuales. El año que el Tablero no sale, la Ventana no abre y la falta se inscribe en PLANMEMORIA (SECCIÓN 7).
+**Fase 3 — régimen (años 4 a 12).** Cohortes anuales. El año que el Tablero no sale, la Ventana no abre y la falta se inscribe en el Archivo de Depósito Ciudadano de PLANMEMORIA (§3.1), según la sección 7 de este plan.
 
 **Fase 4 — el juicio (año 12 en adelante).** El primer Paquete se entrega entre el año dos y el cuatro, así que la primera cohorte cumple diez años de permanencia entre el doce y el catorce, y no antes: el examen lo fecha la fase y no un número redondo. **Ahí el PLAN se aprueba o se reprueba.** El umbral está en la SECCIÓN 19, con su cohorte de control.
 
@@ -1049,7 +1049,7 @@ Lo mejor que tiene para ofrecer, sin embargo, ya existía y no lo inventó él. 
 
 Delfina Colmenares es argentina desde una madrugada de marzo de 2024, y lo era antes de que este documento existiera. El renglón del Marco que dice que la condicionalidad no se hereda no le regala nada: está escrito contra el país que viene, y no a favor de ella.
 
-Y de la serie que juzga a este PLAN va a estar afuera siempre. La permanencia se cuenta por cohortes de entrada, y Delfina no entró: nació. La cohorte que la incluya no existe, y no se va a escribir. En el Tablero sí va a figurar, y en dos filas por diseño: el día que tome una fila de la Lista, la brecha de casta la cuenta como argentina; si estudia afuera y vuelve, el tiempo de revalidación la cuenta también. Ninguna de las dos la mide a ella. Miden al país con ella adentro.
+Delfina quedará siempre fuera de la serie que evalúa este plan. La permanencia se cuenta por cohortes de entrada, y Delfina no entró: nació. La cohorte que la incluya no existe, y no se va a escribir. En el Tablero sí va a figurar, y en dos filas por diseño: el día que tome una fila de la Lista, la brecha de casta la cuenta como argentina; si estudia afuera y vuelve, el tiempo de revalidación la cuenta también. Ninguna de las dos la mide a ella. Miden al país con ella adentro.
 
 Y los dos números que importan —el que decide si esto sirvió y el que decide si Delfina se queda— se mueven con las mismas cosas: la escuela a la que va, el quirófano al que el padre no entra, el alquiler, el sueldo, y si alguien golpea la puerta. En marzo de 2042 Delfina cumple dieciocho y va a poder irse a donde quiera, como se fue la gente que la falla 0.4 no supo contar con tres métodos distintos.
 

@@ -29,9 +29,10 @@
   {
     "planes": ["PLAN24CN", "PLANSUS"],
     "estado": "documentada",
-    "resumen": "Sustancias identifica la vivienda social de las ciudades nuevas como posible destino del hormigón de cáñamo.",
+    "resumen": "Sustancias propone evaluar el hormigón de cáñamo para vivienda social si se habilitan las ciudades nuevas. El diseño exige abastecimiento local para al menos el 80% del peso de los materiales.",
     "fuentes": [
-      {"doc": "PLANSUS", "linea": 897, "cita": "las 24 nuevas ciudades pueden usar hempcrete en vivienda social"}
+      {"doc": "PLANSUS", "linea": 897, "cita": "las 24 nuevas ciudades pueden usar hempcrete en vivienda social"},
+      {"doc": "PLAN24CN", "linea": 2187, "cita": "el 80% o más del peso de los materiales de construcción debe provenir de un radio de 200 kilómetros del sitio de la ciudad, o al menos de la misma provincia"}
     ]
   },
   {
@@ -39,7 +40,8 @@
     "estado": "documentada",
     "resumen": "Las ciudades nuevas quedan en investigación y cualquier avance a construcción requiere resultados visibles de Vivienda en ciudades existentes.",
     "fuentes": [
-      {"doc": "PLAN24CN", "linea": 2649, "cita": "resultados visibles de PLANVIV en ciudad existente"}
+      {"doc": "PLAN24CN", "linea": 2649, "cita": "resultados visibles de PLANVIV en ciudad existente"},
+      {"doc": "PLANVIV", "linea": 517, "cita": "Las nuevas se estudian en los laboratorios de diseño, sin compromisos de obra o suelo."}
     ]
   },
   {
@@ -72,7 +74,7 @@
   {
     "planes": ["PLANDIG", "PLANISV"],
     "estado": "documentada",
-    "resumen": "Suelo Vivo aporta mediciones de campo para calibración satelital. Soberanía Digital aporta datos de sensores al monitoreo de suelos.",
+    "resumen": "El protocolo histórico describe una integración posterior. Suelo Vivo aporta mediciones de campo para calibración satelital. Soberanía Digital aporta datos de sensores al monitoreo de suelos.",
     "fuentes": [
       {"doc": "PROTOCOLOS_OPERATIVOS_BASTA.md", "linea": 128, "cita": "PLANISV -> PLANDIG"},
       {"doc": "PROTOCOLOS_OPERATIVOS_BASTA.md", "linea": 150, "cita": "PLANDIG -> PLANISV"}
@@ -81,7 +83,7 @@
   {
     "planes": ["PLANDIG", "PLANREP"],
     "estado": "documentada",
-    "resumen": "Reconversión aporta datos de empleo, competencias y formación al Navegante Ciudadano, con consentimiento para los datos nominales.",
+    "resumen": "El protocolo histórico describe una integración posterior. Reconversión aporta datos de empleo, competencias y formación al Navegante Ciudadano, con consentimiento para los datos nominales.",
     "fuentes": [
       {"doc": "PROTOCOLOS_OPERATIVOS_BASTA.md", "linea": 183, "cita": "PLANREP -> PLANDIG"},
       {"doc": "PROTOCOLOS_OPERATIVOS_BASTA.md", "linea": 184, "cita": "nominativo con consentimiento para el Navegante personal"}
@@ -90,7 +92,7 @@
   {
     "planes": ["PLANEB", "PLANISV"],
     "estado": "documentada",
-    "resumen": "La Red Bastarda aporta trazabilidad de la cadena de custodia. Suelo Vivo verifica el cumplimiento de estándares de producción.",
+    "resumen": "El protocolo histórico describe una integración posterior. La Red Bastarda aporta trazabilidad de la cadena de custodia. Suelo Vivo verifica el cumplimiento de estándares de producción.",
     "fuentes": [
       {"doc": "PROTOCOLOS_OPERATIVOS_BASTA.md", "linea": 161, "cita": "PLANEB -> PLANISV"},
       {"doc": "PROTOCOLOS_OPERATIVOS_BASTA.md", "linea": 165, "cita": "certifica que la produccion cumple estandares de suelo regenerativo"}
@@ -117,11 +119,11 @@
   {
     "planes": ["PLANEN", "PLANVIV"],
     "estado": "documentada",
-    "resumen": "Vivienda cuenta con infraestructura eléctrica para urbanizar barrios. Los dos planes proyectan 500.000 viviendas con aislamiento térmico y usan estimaciones diferentes de ahorro energético.",
+    "resumen": "Las mismas 500.000 viviendas se intervienen en quince años. PLANVIV registra una sola vez el costo del paquete. La estimación conjunta de 200–300 MW equivalentes queda sujeta a medición.",
     "fuentes": [
       {"doc": "PLANVIV", "linea": 431, "cita": "La Urbanización de Villas necesita la infraestructura de PLANAGUA, PLANEN y PLANDIG."},
-      {"doc": "PLANVIV", "linea": 1192, "cita": "equivalente a una planta de generación de 200-300 MW"},
-      {"doc": "PLANEN", "linea": 1197, "cita": "equivalente a una central térmica de 500 MW"}
+      {"doc": "PLANVIV", "linea": 1192, "cita": "200-300 MW equivalentes"},
+      {"doc": "PLANEN", "linea": 1197, "cita": "200-300 MW equivalentes"}
     ]
   },
   {
@@ -136,9 +138,10 @@
   {
     "planes": ["PLANGEO", "PLANMOV"],
     "estado": "documentada",
-    "resumen": "Movilidad asigna a la política exterior la coordinación logística, la representación técnica y el alineamiento del financiamiento multilateral.",
+    "resumen": "Movilidad propone coordinar con PLANGEO la representación técnica y logística en embajadas y el destino de los créditos multilaterales.",
     "fuentes": [
-      {"doc": "PLANMOV", "linea": 1545, "cita": "La política exterior argentina se integra con PLANMOV a través de PLANGEO."}
+      {"doc": "PLANMOV", "linea": 1545, "cita": "La política exterior argentina se integra con PLANMOV a través de PLANGEO."},
+      {"doc": "PLANMOV", "linea": 1545, "cita": "El financiamiento multilateral de BID, CAF, Banco Mundial y bancos regionales se alinea explícitamente con objetivos PLANMOV"}
     ]
   },
   {
@@ -173,7 +176,8 @@
     "estado": "documentada",
     "resumen": "Logística de medicamentos esenciales, acceso a atención primaria y traslados sanitarios.",
     "fuentes": [
-      {"doc": "PLANSAL", "linea": 2296, "cita": "logística de medicamentos esenciales + acceso vehicular a APS"}
+      {"doc": "PLANSAL", "linea": 2296, "cita": "logística de medicamentos esenciales + acceso vehicular a APS"},
+      {"doc": "PLANMOV", "linea": 487, "cita": "**Ambulancia Territorial** articulada con **PLANSAL**"}
     ]
   },
   {
@@ -246,7 +250,518 @@
     "estado": "documentada",
     "resumen": "Vivienda contempla el hormigón de cáñamo como aislante local si se habilita el cultivo industrial.",
     "fuentes": [
-      {"doc": "PLANVIV", "linea": 1981, "cita": "Si PLANISV y PLANSUS habilitan el cultivo de cáñamo industrial"}
+      {"doc": "PLANVIV", "linea": 1981, "cita": "Si PLANISV y PLANSUS habilitan el cultivo de cáñamo industrial"},
+      {"doc": "PLANSUS", "linea": 554, "cita": "Hempcrete, textiles, bioplásticos, papel, biocombustibles"}
+    ]
+  },
+  {
+    "planes": [
+      "PLANCUL",
+      "PLANMOV"
+    ],
+    "estado": "documentada",
+    "resumen": "La red cultural propone usar estaciones como lugares de encuentro. La intervención se acuerda con cada localidad y depende de la infraestructura de movilidad.",
+    "fuentes": [
+      {
+        "doc": "PLANCUL",
+        "linea": 417,
+        "cita": "Estaciones como nodos culturales."
+      },
+      {
+        "doc": "PLANMOV",
+        "linea": 1563,
+        "cita": "estaciones ferroviarias reactivadas por PLANMOV"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANARCO",
+      "PLANCUL"
+    ],
+    "estado": "documentada",
+    "resumen": "Los Granaderos participan en las redes culturales. El Piso Vital y la Rampa de Salida pertenecen al esquema de PLANARCO.",
+    "fuentes": [
+      {
+        "doc": "PLANCUL",
+        "linea": 416,
+        "cita": "El Piso Vital Universal y la Rampa de Salida"
+      },
+      {
+        "doc": "PLANCUL",
+        "linea": 688,
+        "cita": "el sucesor es **`PLANARCO_Argentina_ES.md`**"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANEB",
+      "PLANPREGUNTA"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANPREGUNTA asume la coordinación científica que antes se compartía. PLANEB conserva su función industrial. Es una delimitación de funciones y no un requisito de arranque.",
+    "fuentes": [
+      {
+        "doc": "PLANPREGUNTA",
+        "linea": 867,
+        "cita": "El hueco de ciencia y tecnología era de los tres y se retira entero."
+      },
+      {
+        "doc": "PLANPREGUNTA",
+        "linea": 94,
+        "cita": "La reconstrucción industrial sigue repartida entre PLANEB, PLANDIG, PLANISV, PLANMOV y PLANTER"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANPACTO",
+      "PLANREP"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANREP queda fuera de los pisos individuales. Los ahorros sostenidos se registran en el libro mayor antes de distribuirse. El acuerdo fiscal puede empezar sin anticiparlos.",
+    "fuentes": [
+      {
+        "doc": "PLANPACTO",
+        "linea": 335,
+        "cita": "no reclamaban piso: **PLANREP**"
+      },
+      {
+        "doc": "PLANREP",
+        "linea": 1008,
+        "cita": "Cada transferencia se registra una sola vez en F06."
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANAGUA",
+      "PLANEB"
+    ],
+    "estado": "documentada",
+    "resumen": "Agua adapta el modelo de empresas al costo a las Bastardas Hídricas. Propone financiar la solidaridad de cuenca dentro del aporte común de PLANEB, sujeto a aprobación y desglose.",
+    "fuentes": [
+      {
+        "doc": "PLANAGUA",
+        "linea": 1179,
+        "cita": "Las **Bastardas Hídricas** son la aplicación del modelo PLANEB al sector del agua."
+      },
+      {
+        "doc": "PLANAGUA",
+        "linea": 4149,
+        "cita": "Fondo de Solidaridad Hídrica propuesto dentro del 3–5% de solidaridad de PLANEB. Se requieren aprobación y desglose de la parte común y la de cuenca."
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLAN24CN",
+      "PLANARCO"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANARCO es la contraparte para evaluar el riesgo previsional de una posible inversión del FGS en ciudades nuevas. La propuesta sigue en estudio, sin fondos reservados.",
+    "fuentes": [
+      {
+        "doc": "PLAN24CN",
+        "linea": 2676,
+        "cita": "El escenario original de FGS (15-20% del financiamiento del programa) queda sujeto al examen previsional de PLANARCO."
+      },
+      {
+        "doc": "PLAN24CN",
+        "linea": 1958,
+        "cita": "requiere evaluación previsional y autorización específica. No hay fondos reservados."
+      },
+      {
+        "doc": "PLANARCO",
+        "linea": 437,
+        "cita": "PLANARCO **no lo reclama**"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANARCO",
+      "PLANEB"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANARCO retoma los servicios funerarios al costo de la Bastarda del Adiós. Propone que la familia disponga de las preferencias escritas de la persona al elegir el servicio.",
+    "fuentes": [
+      {
+        "doc": "PLANEB",
+        "linea": 983,
+        "cita": "La Bastarda del Adiós (Servicios Funerarios)"
+      },
+      {
+        "doc": "PLANEB",
+        "linea": 988,
+        "cita": "Micro-contribuciones mensuales que cubren los gastos funerarios cuando llegue el momento. Al costo real, publicado."
+      },
+      {
+        "doc": "PLANARCO",
+        "linea": 711,
+        "cita": "que la Última Palabra de 7.4 llegue a esa mesa escrita"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANARCO",
+      "PLANMEMORIA"
+    ],
+    "estado": "documentada",
+    "resumen": "El calendario de PLANARCO vincula el cuarto viaje con el Testimonio de los 60. La compensación de PLANMEMORIA corresponde a la presentación voluntaria del testimonio y se distingue del viaje.",
+    "fuentes": [
+      {
+        "doc": "PLANARCO",
+        "linea": 302,
+        "cita": "El aviso | 60 años | El Pasaje, cuarto viaje | `PLANMEMORIA:310`"
+      },
+      {
+        "doc": "PLANARCO",
+        "linea": 601,
+        "cita": "el pago que trae es de otro PLAN y de otro acto (`PLANMEMORIA:319`)"
+      },
+      {
+        "doc": "PLANMEMORIA",
+        "linea": 319,
+        "cita": "El Testimonio de los 60 es voluntario. Su presentación acredita una contribución memorial y habilita una compensación simbólica"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANEB",
+      "PLANREP"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANEB adapta la Regla de Tres Rechazos de PLANREP al Consejo Técnico. Si rechaza tres veces seguidas la misma recomendación del Panel Ciudadano, la recomendación se vuelve vinculante.",
+    "fuentes": [
+      {
+        "doc": "PLANEB",
+        "linea": 407,
+        "cita": "Tomada de PLANREP (Sección 15.5, Paneles Ciudadanos de Futuro Económico), la Regla de Tres Rechazos"
+      },
+      {
+        "doc": "PLANEB",
+        "linea": 409,
+        "cita": "Si el Consejo rechaza la misma recomendación tres veces consecutivas, la recomendación se convierte en vinculante por defecto."
+      },
+      {
+        "doc": "PLANREP",
+        "linea": 2311,
+        "cita": "la misma recomendación de un Panel Ciudadano tres veces consecutivas"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANEDU",
+      "PLANISV"
+    ],
+    "estado": "documentada",
+    "resumen": "Educación vincula el cuidado de la tierra con Suelo Vivo. Propone usar informes de suelo e investigaciones de PLANISV como material de lectura en los talleres de huerta.",
+    "fuentes": [
+      {
+        "doc": "PLANEDU",
+        "linea": 376,
+        "cita": "ecología práctica, relación con la tierra (integración con PLANISV)"
+      },
+      {
+        "doc": "PLANEDU",
+        "linea": 564,
+        "cita": "En huerta se leen tablas de siembra, informes de suelo, investigaciones de PLANISV."
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANEN",
+      "PLANGEO"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANGEO plantea negociar el suministro de gas a Europa a cambio de acceso tecnológico. PLANEN estudia cómo aprovechar esa transferencia para producir y exportar hidrógeno verde.",
+    "fuentes": [
+      {
+        "doc": "PLANGEO",
+        "linea": 1459,
+        "cita": "GNL como moneda de negociación con Europa"
+      },
+      {
+        "doc": "PLANEN",
+        "linea": 1691,
+        "cita": "acceso preferencial a tecnología de hidrógeno verde europeo a cambio de gas de transición argentino."
+      },
+      {
+        "doc": "PLANEN",
+        "linea": 1691,
+        "cita": "la usa para producir y exportar hidrógeno verde propio."
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLAN24CN",
+      "PLANGEO"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANGEO prevé comparar estándares urbanos en 2029 a partir de los diseños de PLAN24CN. El intercambio técnico se limita a proyectos en estudio, sin autorización de obras.",
+    "fuentes": [
+      {
+        "doc": "PLANGEO",
+        "linea": 1437,
+        "cita": "2029 | Revisión del diseño de PLAN24CN | Comparación de estándares urbanos | Sin autorización de obras"
+      },
+      {
+        "doc": "PLAN24CN",
+        "linea": 2664,
+        "cita": "Los laboratorios sólo producen diseños, estimaciones comparables y criterios de decisión."
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANGEO",
+      "PLANREP"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANGEO prevé revisar resultados de reconversión entre 2031 y 2033 y explorar convenios de formación e investigación. Los acuerdos no cuentan con excedentes anticipados de PLANREP.",
+    "fuentes": [
+      {
+        "doc": "PLANGEO",
+        "linea": 1439,
+        "cita": "2031–2033 | Revisión de resultados de PLANREP | Formación e investigación por convenio | No se anticipan excedentes"
+      },
+      {
+        "doc": "PLANREP",
+        "linea": 16,
+        "cita": "El ahorro F06 entra al libro mayor solo con superávit sostenido y verificado"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANGEO",
+      "PLANSAL"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANGEO propone cooperación con India para facilitar el acceso a medicamentos genéricos. PLANSAL contempla compartir su modelo de prevención con otros países a través de PLANGEO.",
+    "fuentes": [
+      {
+        "doc": "PLANGEO",
+        "linea": 1400,
+        "cita": "**PLANSAL** | Acceso a genéricos + resistencia a lobbies farmacéuticos | Protocolo de Innovación Abierta + alianza con India"
+      },
+      {
+        "doc": "PLANSAL",
+        "linea": 2158,
+        "cita": "PLANGEO posiciona el modelo preventivo argentino como alternativa"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANISV",
+      "PLANREP"
+    ],
+    "estado": "documentada",
+    "resumen": "Suelo Vivo propone definir junto a PLANREP los perfiles de 200 técnicos de campo. El piloto recurre a extensionistas del INTA y universidades por convenio hasta contar con egresados certificados.",
+    "fuentes": [
+      {
+        "doc": "PLANISV",
+        "linea": 2248,
+        "cita": "Definir con PLANREP los perfiles de los 200 técnicos de campo proyectados."
+      },
+      {
+        "doc": "PLANISV",
+        "linea": 2248,
+        "cita": "El piloto usa extensionistas de INTA y universidades según convenio. Los egresados se incorporan cuando haya cohortes certificadas."
+      },
+      {
+        "doc": "PLANREP",
+        "linea": 336,
+        "cita": "Pipeline laboral directo para PLANISV"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANEDU",
+      "PLANJUS"
+    ],
+    "estado": "documentada",
+    "resumen": "Justicia propone que Educación facilite la terminalidad educativa para aspirantes a JUS-2 y JUS-3. A su vez prevé entregar a las escuelas materiales de formación cívica sobre el sistema judicial.",
+    "fuentes": [
+      {
+        "doc": "PLANJUS",
+        "linea": 702,
+        "cita": "PLANEDU provee programas de completación educativa para quienes quieran acceder a JUS-2 y JUS-3."
+      },
+      {
+        "doc": "PLANJUS",
+        "linea": 1423,
+        "cita": "Docentes, estudiantes (vía PLANEDU) | \"Así funciona tu justicia\" — materiales para la Semana PLANJUS y formación cívica continua"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLAN24CN",
+      "PLANMON"
+    ],
+    "estado": "documentada",
+    "resumen": "El laboratorio de PLANMON compara el Pulso con la Unidad Ciudad de PLAN24CN, indexada al costo de la infraestructura urbana. El estudio no compromete inversiones del Fondo Soberano Ciudadano.",
+    "fuentes": [
+      {
+        "doc": "PLANMON",
+        "linea": 2175,
+        "cita": "Comparación de la Unidad Ciudad con el Pulso en laboratorio, sin inversión comprometida del FSC"
+      },
+      {
+        "doc": "PLAN24CN",
+        "linea": 1917,
+        "cita": "**Unidad Ciudad (UC)**, indexada al costo de construir un metro cuadrado de infraestructura urbana estandarizada"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANMON",
+      "PLANREP"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANMON considera las exportaciones de servicios de los egresados de PLANREP una posible fuente de divisas. Reconversión propone medir trimestralmente cuántos egresados perciben esos ingresos.",
+    "fuentes": [
+      {
+        "doc": "PLANMON",
+        "linea": 330,
+        "cita": "La expansión exportadora de PLANISV, PLANEN y PLANREP puede aportar divisas."
+      },
+      {
+        "doc": "PLANMON",
+        "linea": 2176,
+        "cita": "**PLANREP** (Reconversión Empleo) | Exportaciones de servicios = flujo de divisas genuino."
+      },
+      {
+        "doc": "PLANREP",
+        "linea": 2147,
+        "cita": "Egresados con ingresos en USD (exportación de servicios) | Trimestral"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANARCO",
+      "PLANPREGUNTA"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANARCO descarta financiar la Dote con la reserva intergeneracional. PLANPREGUNTA reconoce esa decisión y PLANARCO registra que, tras la reasignación a investigación, la reserva conserva el 7% del flujo anual.",
+    "fuentes": [
+      {
+        "doc": "PLANPREGUNTA",
+        "linea": 787,
+        "cita": "PLANARCO consideró financiar su Dote con el Fondo Intergeneracional y **renunció expresamente**"
+      },
+      {
+        "doc": "PLANARCO",
+        "linea": 526,
+        "cita": "hoy es el 7% y USD 1.155–2.170M (`PLANTER:683`), por la reapertura de `PLANPREGUNTA §13.2`."
+      },
+      {
+        "doc": "PLANARCO",
+        "linea": 526,
+        "cita": "la regla de estabilización del dividendo no autoriza retiros para la Dote."
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLAN24CN",
+      "PLANREP"
+    ],
+    "estado": "documentada",
+    "resumen": "PLAN24CN estudia el interés de los egresados de PLANREP en radicarse voluntariamente en una ciudad nueva. La oferta de empleo y vivienda requeriría un proyecto autorizado, vacantes y presupuesto.",
+    "fuentes": [
+      {
+        "doc": "PLAN24CN",
+        "linea": 2147,
+        "cita": "Los laboratorios de PLAN24CN estudian cuántos egresados de ambas vías aceptarían radicarse en una ciudad nueva"
+      },
+      {
+        "doc": "PLAN24CN",
+        "linea": 2147,
+        "cita": "La oferta requiere un proyecto autorizado, puestos disponibles y presupuesto. La participación es voluntaria."
+      },
+      {
+        "doc": "PLANREP",
+        "linea": 337,
+        "cita": "Demanda de PLANVIV en ciudades existentes. PLAN24CN sigue en diseño"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANREP",
+      "PLANSAL"
+    ],
+    "estado": "documentada",
+    "resumen": "Salud propone vincular los talleres de los Centros de Vitalidad con las ocho ramas de trabajo de PLANREP. Los centros podrían incorporar a egresados en cocina comunitaria, huertas y acompañamiento.",
+    "fuentes": [
+      {
+        "doc": "PLANSAL",
+        "linea": 902,
+        "cita": "Articulación directa con PLANREP y sus ocho ramas de trabajo vivo"
+      },
+      {
+        "doc": "PLANSAL",
+        "linea": 2102,
+        "cita": "los Centros de Vitalidad son fuente de empleo digno para trabajadores reconvertidos — cocineros comunitarios, facilitadores de movimiento, acompañantes emocionales, gestores de huerta"
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANEDU",
+      "PLANSUS"
+    ],
+    "estado": "documentada",
+    "resumen": "PLANSUS propone abordar el autocuidado, la salud y la información científica sobre sustancias con equipos de PLANEDU. Es una propuesta educativa sujeta a la programación curricular posterior.",
+    "fuentes": [
+      {
+        "doc": "PLANSUS",
+        "linea": 1036,
+        "cita": "Programa educativo integrado en **PLANEDU** — dentro de las capacidades CUIDAR (autocuidado, salud) y CONOCER (pensamiento científico)"
+      },
+      {
+        "doc": "PLANSUS",
+        "linea": 1042,
+        "cita": "equipos PLANEDU + médicos + neurocientíficos + adolescentes"
+      },
+      {
+        "doc": "PLANEDU",
+        "linea": 16,
+        "cita": "Reforma curricular nacional → diferida."
+      }
+    ]
+  },
+  {
+    "planes": [
+      "PLANREP",
+      "PLANSUS"
+    ],
+    "estado": "documentada",
+    "resumen": "El escenario regulado de PLANSUS propone especializaciones en los Centros de la Vida de PLANREP. La capacitación sectorial se estudia para una fase futura, sin anticipar vacantes ni ventas.",
+    "fuentes": [
+      {
+        "doc": "PLANSUS",
+        "linea": 1986,
+        "cita": "Centros de la Vida de PLANREP, como especialización transversal dentro de las ramas existentes (La Mesa, La Reparación, La Imaginación)"
+      },
+      {
+        "doc": "PLANSUS",
+        "linea": 16,
+        "cita": "PLANSUS no avanza a piloto operativo mientras PLANSEG no haya estabilizado fuerzas."
+      }
     ]
   }
 ]

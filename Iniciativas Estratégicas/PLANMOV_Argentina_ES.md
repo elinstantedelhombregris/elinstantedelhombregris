@@ -9,7 +9,7 @@
 >
 > **Alcance entregable:** 4 líneas internas (L1 movilidad básica, L2 flete ferroviario, L3 AMBA-T, L4 AV research-only) dentro del mismo PLAN.
 >
-> **Presupuesto canónico:** (tranche-3) (línea PLANMOV del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** (tranche-3).
+> **Presupuesto canónico.** El tercer tramo requiere partidas y fuentes aprobadas en el Libro Mayor para L1–L3. La línea L4 permanece en investigación. Los valores de la sección 11 corresponden al escenario de régimen pleno.
 >
 > **Instrumento legal:** (tranche-3, sin LMV en tranche-1).
 >
@@ -41,7 +41,7 @@
 >
 > **Reglas de tranche aplicadas:** "4 líneas internas (L1 movilidad básica, L2 flete ferroviario, L3 AMBA-T, L4 AV research-only INDEFINIDA); régimen AV pleno eliminado de tranche-1/2/3; LNMA/PCAV/Canon Automatización diferidos; Procurement OS antes de capital pesado; cap presupuestario 25% libro mayor anual de tranche-3"
 >
-> **Presupuesto canónico:** (tranche-3, cap 25% libro mayor) — fuentes: F03 bonos largos, multilateral. **Future returns prohibidos como fuente activa de tranche-1.**
+> **Presupuesto del tercer tramo.** Los bonos de infraestructura y el crédito multilateral dependen de cupos aprobados. F03 está comprometido como respaldo de otros planes y carece de asignación a PLANMOV. No se anticipan regalías ni ingresos del canon.
 >
 > **Instrumento legal:** (tranche-3). Reformas constitucionales **diferidas a horizonte 2040** por defecto.
 
@@ -49,7 +49,7 @@
 
 # PLANMOV — Plan Nacional de Movilidad, Logística y Conectividad Territorial
 
-## Vigésimo Tercer Mandato del Proyecto ¡BASTA!
+## Vigésimo segundo plan temático del Proyecto ¡BASTA!
 
 ### Versión 2.0 — Abril 2026
 
@@ -86,7 +86,7 @@ DOCUMENTO ESTRATÉGICO — PARA REVISIÓN AUTORIZADA
 
 ## NOTA DE LA VERSIÓN 2.0
 
-La versión 1.0 (Abril 2026) organizó la movilidad argentina en siete dispositivos que respondían a siete fallas estructurales: flete capturado, ferrocarril desguazado, puertos concentrados, hidrovía extranjerizada, AMBA colapsado, rural abandonado, rieles reducidos a una sola función. La v2.0 no reemplaza nada — preserva el marco narrativo, las voces de Héctor Arredondo y Florencia Zárate, los siete dispositivos originales y las siete fallas diagnosticadas — pero los refunda dentro de una arquitectura más amplia que reconoce lo que la v1.0 no podía ver: la ola de la inteligencia artificial y los vehículos autónomos ya está entrando al país, y, sin doctrina propia, Argentina la va a recibir como sujeto pasivo, con transportistas expulsados del trabajo y autos ociosos capturados por plataformas extranjeras. La v2.0 reorganiza los siete dispositivos en tres capas con once dispositivos totales más una doctrina transversal: **Capa I Derecho a Moverse, Capa II Infraestructura Común, Capa III Soberanía Cognitiva y Activos Disponibles**. Agrega la **Capa III completa**: Bastarda de Activos Móviles Disponibles (BAMD), Laboratorio Nacional de Movilidad Autónoma (LNMA), Fondo de Reconversión Móvil con Canon de Automatización Logística (FRM), y la Doctrina del Doble Desplazamiento, que obliga al Estado a hacerse cargo del transportista desplazado antes de dejar circular un camión autónomo. Incorpora secciones enteras nuevas: Marco Legal, Estrategia de Stakeholders, Reconversión del Transportista, Estrategia de Comunicación, Migración de Datos y Soberanía Operativa, Infraestructura Financiera, Seguridad Operativa y Ciberseguridad AV, Diplomacia Logística, Nexos Multi-Recurso, Métricas Humanas y Civilizatorias, Visión 2046 extendida, Anexos A-G. Suma dos voces al Preámbulo: **Diego Maidana**, camionero de Pergamino que ve venir la ola AV; **Julia Iannelli**, bibliotecaria de Villa Devoto con un auto ocioso veintidós horas por día. El horizonte se extiende de Visión 2040 a **Visión 2046**, y la inversión sube de USD 99.500M a **USD 104.000M** en veinte años.
+La versión 1.0 (Abril 2026) organizó la movilidad argentina en siete dispositivos que respondían a siete fallas estructurales: flete capturado, ferrocarril desguazado, puertos concentrados, hidrovía extranjerizada, AMBA colapsado, rural abandonado, rieles reducidos a una sola función. La v2.0 no reemplaza nada — preserva el marco narrativo, las voces de Héctor Arredondo y Florencia Zárate, los siete dispositivos originales y las siete fallas diagnosticadas — pero los refunda dentro de una arquitectura más amplia que reconoce lo que la v1.0 no podía ver: la ola de la inteligencia artificial y los vehículos autónomos ya está entrando al país, y, sin doctrina propia, Argentina la va a recibir como sujeto pasivo, con transportistas expulsados del trabajo y autos ociosos capturados por plataformas extranjeras. La v2.0 reorganiza los siete dispositivos en tres capas con once dispositivos totales más una doctrina transversal: **Capa I Derecho a Moverse, Capa II Infraestructura Común, Capa III Soberanía Cognitiva y Activos Disponibles**. Agrega la **Capa III completa**: Bastarda de Activos Móviles Disponibles (BAMD), Laboratorio Nacional de Movilidad Autónoma (LNMA), Fondo de Reconversión Móvil con Canon de Automatización Logística (FRM), y la Doctrina del Doble Desplazamiento, que obliga al Estado a hacerse cargo del transportista desplazado antes de dejar circular un camión autónomo. Incorpora secciones enteras nuevas: Marco Legal, Estrategia de Stakeholders, Reconversión del Transportista, Estrategia de Comunicación, Migración de Datos y Soberanía Operativa, Infraestructura Financiera, Seguridad Operativa y Ciberseguridad AV, Diplomacia Logística, Nexos Multi-Recurso, Métricas Humanas y Civilizatorias, Visión 2046 extendida, Anexos A-G. Suma dos voces al Preámbulo: **Diego Maidana**, camionero de Pergamino que ve venir la ola AV; **Julia Iannelli**, bibliotecaria de Villa Devoto con un auto que usa seis horas por semana. El horizonte se extiende de Visión 2040 a **Visión 2046**, y la inversión sube de USD 99.500M a **USD 104.000M** en veinte años.
 
 ---
 
@@ -116,11 +116,11 @@ El 15 de marzo de 2026, sentado en la cocina con un mate y el diario abierto, Di
 
 Ahí, en la cocina, con el mate tibio y el diario desplegado sobre el hule, Diego se dijo en voz baja: *"El ferroviario del 94 fue mi viejo. El camionero del 32 voy a ser yo, si nadie arma algo."* No lo dijo con pánico. Lo dijo con la frialdad del que hace un cálculo que le conviene tener claro. Diego no es víctima ni es resignado: es un laburante de oficio que ve venir una ola técnica y entiende que contra la ola no se lucha — se planifica. Quiere saber dónde se para. Quiere saber si el Estado que dejó tirado a su viejo tiene algún plan distinto esta vez, o si el destino de cada generación de laburantes argentinos es que la tecnología la atropelle sin previo aviso y sin red. Su pregunta al plan es la pregunta de todo un oficio en riesgo: *¿qué país me está preparando para esta transición, o me está dejando tirado como al ferroviario del 94? ¿Existe un plan donde mi oficio se reconvierte — en operador de corredor autónomo, en técnico de flota AV, en coordinador de Bastarda Logística, en lo que sea — en vez de extinguirse mientras el Estado mira para otro lado?*
 
-### IV. Julia — la vecina con el auto parado veintidós horas por día
+### IV. Julia — la vecina con el auto parado casi todo el día
 
-Trescientos kilómetros al este de Pergamino, en Villa Devoto, CABA, Julia Iannelli tiene cincuenta y dos años y es bibliotecaria municipal en una biblioteca barrial del barrio. Trabaja ahí desde los treinta y cuatro, después de una década como docente suplente de primaria. Vive sola en un departamento heredado de una tía, cobra sueldo de bibliotecaria con antigüedad, y tiene un Ford Fiesta 2018 que compró con el dinero de sus últimos años de suplencias, cuando pensaba que el auto iba a ser libertad. Doce años después el auto está ahí, en la cochera alquilada de la esquina, y Julia lo mira con una mezcla de cariño y de bronca contenida que no supo nombrar hasta el domingo 8 de marzo de 2026.
+Trescientos kilómetros al este de Pergamino, en Villa Devoto, CABA, Julia Iannelli tiene cincuenta y dos años y es bibliotecaria municipal en una biblioteca barrial. Trabaja ahí desde los treinta y cuatro, después de una década como docente suplente de primaria. Vive sola en un departamento heredado de una tía, cobra sueldo de bibliotecaria con antigüedad, y tiene un Ford Fiesta 2018 que compró con sus ahorros, cuando pensaba que el auto iba a ser libertad. Ocho años después el auto está ahí, en la cochera alquilada de la esquina, y Julia lo mira con una mezcla de cariño y de bronca contenida que no supo nombrar hasta el domingo 8 de marzo de 2026.
 
-Ese domingo Julia agarró un anotador del trabajo y un lápiz, se sentó en la mesa de la cocina, y decidió hacer la cuenta que venía evitando hacer hacía años. Patrón de uso del auto: lunes y viernes cuando falla el tren Sarmiento — y falla casi siempre —, dos horas por día para ir y volver del trabajo; sábados a la mañana al super grande, otras dos horas. Total: seis horas semanales, trescientas doce horas al año. El resto del tiempo — veintidós horas por día, trescientos cincuenta y nueve días al año — el auto está parado en la cochera sin moverse un centímetro. Después hizo la cuenta de los costos fijos anuales en pesos de 2026: patente ochocientos mil, seguro un millón cien, cochera un millón cuatrocientos, amortización calculada lineal quinientos mil, service más repuestos estimados quinientos mil. Total fijo: cuatro millones trescientos mil pesos al año, sin contar nafta. Dividió cuatro millones trescientos mil por trescientas doce horas de uso real y le dio trece mil setecientos ochenta y dos pesos por hora de uso efectivo. Más caro que un taxi profesional, que cobra alrededor de nueve mil quinientos la hora efectiva en CABA. Se quedó mirando el auto por la ventana veinte minutos sin decir nada. Después dijo, casi para sí misma: *"Está comiendo patente y no se mueve."*
+Ese domingo Julia agarró un anotador del trabajo y un lápiz, se sentó en la mesa de la cocina, y decidió hacer la cuenta que venía evitando hacer hacía años. Patrón de uso del auto: lunes y viernes cuando falla el tren Sarmiento — y falla casi siempre —, dos horas por día para ir y volver del trabajo; sábados a la mañana al super grande, otras dos horas. Total: seis horas semanales, trescientas doce horas al año. El resto del tiempo —más de veintitrés horas por día en promedio— el auto está parado en la cochera sin moverse un centímetro. Después hizo la cuenta de los costos fijos anuales en pesos de 2026: patente ochocientos mil, seguro un millón cien, cochera un millón cuatrocientos, amortización calculada lineal quinientos mil, service más repuestos estimados quinientos mil. Total fijo: cuatro millones trescientos mil pesos al año, sin contar nafta. Dividió cuatro millones trescientos mil por trescientas doce horas de uso real y le dio trece mil setecientos ochenta y dos pesos por hora de uso efectivo. Más caro que un taxi profesional, que cobra alrededor de nueve mil quinientos la hora efectiva en CABA. Se quedó mirando el auto por la ventana veinte minutos sin decir nada. Después dijo, casi para sí misma: *"Está comiendo patente y no se mueve."*
 
 Julia no es una militante ni una víctima. Es una persona con oficio, con paciencia de bibliotecaria, y con la costumbre profesional de hacer cuentas prolijas antes de opinar. Lo que le molesta no es tener el auto — lo que le molesta es el absurdo económico sistémico de que un activo caro, financiado con años de trabajo, esté inmovilizado el noventa y uno por ciento del tiempo, pagando impuestos, seguros y cochera por estar quieto, mientras la ciudad alquila flotas extranjeras por app a precios que suben todos los meses. Su pregunta al plan es la pregunta de cientos de miles de argentinos que tienen un activo rodante ocioso y ninguna forma de ponerlo a trabajar para lo común: *¿por qué este auto no puede trabajar para la malla pública cuando yo no lo uso, con seguro, con protocolo, con créditos de kilómetros, en vez de quedarse parado comiendo patente? ¿Existe un lugar donde mis kilómetros disponibles valgan algo — para mí, para mi barrio, para un Estado que los necesite — en lugar de perderse?*
 
@@ -146,7 +146,7 @@ Todo lo que PLANMOV propone es la *primera mejor alternativa* basada en la mejor
 
 ## TESIS CENTRAL
 
-La Argentina contemporánea es, en términos de movilidad y logística, un país estructuralmente más chico de lo que aparece en el mapa: tiene 2,8 millones de kilómetros cuadrados y cuatro mil setecientos kilómetros de costa — dimensiones que le permitirían una matriz de transporte comparable a la de Canadá, Australia, Brasil o Rusia — pero opera con el setenta y siete por ciento de su carga terrestre moviéndose por camión sobre rutas con décadas de subinversión, con apenas quince por ciento de participación ferroviaria en una red de sesenta mil kilómetros históricos hoy reducida a menos del veinte por ciento operativo, con concentración portuaria en el eje Buenos Aires-Rosario que deja al resto del país con infraestructura marginal, con la Hidrovía Paraná-Paraguay concesionada veinticinco años a un consorcio privado con casi cero retorno soberano, con el AMBA transportando ocho millones de personas por día sobre material rodante con veinte a cuarenta años de antigüedad, y con regiones enteras del NOA, NEA y Patagonia desconectadas del mercado real por un costo logístico que captura entre el treinta y el cincuenta por ciento del valor de cualquier producto que intente moverse — un país geográficamente gigante y logísticamente rifado, donde la distancia se convirtió en tarifa y la tarifa en oligopolio. No es accidente sino resultado de una liquidación precisa entre 1990 y 1995: la privatización ferroviaria que pasó de 60.000 km operativos a menos de 10.000, la consolidación del oligopolio del camión sobre rutas financiadas con peaje privado de alto margen, la concesión progresiva de puertos al sector privado con captura de renta portuaria, la entrega de la Hidrovía a un actor paraguayo-luxemburgués con revisión pendiente desde 2022, el desfinanciamiento sistemático del Estado técnico ferroviario — ADIF, SOFSE, Trenes Argentinos, ENT — y la invisibilización política del transporte como dimensión estratégica, porque no es tema de campaña, no mueve votos, y queda fuera de la agenda de cualquier gobierno sin plan deliberado de reconstrucción; treinta años después el saldo es un flete equivalente al treinta por ciento del precio del alimento, al veinticinco por ciento de la ropa, al cuarenta por ciento de los productos de economía regional — un impuesto logístico invisible que recauda el oligopolio y no entra al sistema público. Y sobre este país ya rifado se viene la segunda ola: en menos de una década llegan los vehículos autónomos nivel 4 a rutas principales — escenario moderado argentino hacia 2032 — seguidos de AV nivel 5 comercial hacia 2040, trenes autónomos en corredores dedicados hacia 2029, automatización portuaria parcial hacia 2030; una ola que en Estados Unidos y China ya está desplegada y que llega a la Argentina con cinco a ocho años de atraso, es decir, exactamente con el lag necesario para que el país la padezca como segundo desguace en lugar de capturarla con soberanía pública — salvo que el vigésimo segundo mandato del Proyecto ¡BASTA! intervenga antes. La intervención se apoya en una lectura económica que hasta ahora el debate argentino no tenía: el *activo ocioso* como categoría — trece millones de autos particulares argentinos parados veintidós horas por día, galpones ferroviarios cerrados, estaciones clausuradas, flotas estatales subutilizadas del Correo Argentino y YPF y ENARSA y Ejército y municipales, capacidad computacional dispersa sin agregación, y medio millón largo de choferes, taxistas, colectiveros y portuarios que la automatización desplazará si nadie organiza su reconversión — todo eso es valor económico que hoy se evapora y que una malla pública bien diseñada puede convertir en columna de movilidad ciudadana en lugar de dejarlo entrar a cuentas de resultados de operadores extranjeros. La respuesta ¡BASTA! se estructura entonces en tres capas y once dispositivos bajo una doctrina transversal: la Capa I de Derecho a Moverse reúne el **Mandato Kilométrico Ciudadano (MKC)** — cupo base universal estimado en 2.400 km/año por adulto y 1.200 km/año por menor, transferible entre miembros de grupo familiar, acumulable por seis meses, activable desde la Cédula Civil — más el **Mandato de Red Metropolitana (MRM)** de servicio mínimo garantizado en grandes aglomerados, la **Red Metropolitana Federal** que extiende el modelo AMBA a Córdoba, Rosario, Mendoza, Tucumán y Mar del Plata, y el principio de **Accesibilidad Universal** que obliga a todo el stock público a adaptarse a movilidad reducida; la Capa II de Infraestructura Común reúne la **Bastarda Logística Federal (BLF)** que opera flete at-cost en corredores capturados por el oligopolio con techo del diez a doce por ciento del valor de producto, la **Reactivación Ferroviaria** con los 25.000 km de carga y 8.000 km de pasajeros regionales sobre criterio técnico LDEA por corredor, los **Rieles como Columna Múltiple** donde cada kilómetro reconstruido carga simultáneamente tendido eléctrico de media-alta tensión (articulación PLANEN), fibra óptica (articulación PLANDIG) y ductos de gas o agua cuando el corredor lo justifica, la **Red Federal de Puertos** con desconcentración del eje Buenos Aires-Rosario y activación de Ushuaia, Madryn, Bahía Blanca, Mar del Plata, Quequén, Barranqueras y Formosa bajo canon único público, y la **Hidrovía Soberana** con renegociación o rescisión de la concesión y Bastarda Fluvial con gobernanza ciudadana; la Capa III de Soberanía Cognitiva y Activos Disponibles — la capa nueva del v2.0 — reúne la **Bastarda de Activos Móviles Disponibles (BAMD)** que agrega flotas privadas ociosas y cómputo disperso y galpones clausurados en una empresa bastarda que remunera aportantes en Créditos de Kilómetros intercambiables y cubre seguro colectivo bastardo y certificación técnica, el **Laboratorio Nacional de Movilidad Autónoma (LNMA)** que desarrolla algoritmos, sensores y flotas AV con propiedad pública, y el **Fondo de Reconversión de la Movilidad (FRM)** financiado por un Canon sobre operadores privados automatizados que redistribuye hacia los 500.000 choferes, taxistas, colectiveros y portuarios desplazados. Encima de los once dispositivos opera la **Doctrina del Doble Desplazamiento**, principio transversal que establece que toda automatización desplaza *renta capturada* antes que *trabajo humano*: ninguna flota AV se autoriza en la Argentina sin plan de reconversión demostrable del trabajo que desplaza, el ahorro por automatización se reparte entre usuarios vía tarifas bajas y reconvertidos vía FRM y no entre accionistas, y los datos generados por algoritmos en rutas argentinas son commons argentino con resguardo en la infraestructura soberana de PLANDIG — cuatro tipologías de activo ocioso (flota privada, cómputo, infraestructura subutilizada, trabajo desplazado) convergen en la BAMD operando a-costo como norma de uso público. La síntesis filosófica que sostiene el conjunto tiene cuatro capas ordenadas y sin ambigüedad: aceleracionismo soberano en la malla pública — las Bastardas y el Laboratorio Nacional avanzan lo más rápido que la técnica permita —, moratoria para operadores privados sin plan de reconversión demostrable — o pagan Canon al FRM o no operan —, corredores duales como dispositivo de piloto y escalamiento — AV primero sobre infraestructura dedicada ferroviaria o portuaria o rutas de prueba acotadas, recién después uso mixto con tránsito humano —, y doble desplazamiento como principio económico transversal que atraviesa los once dispositivos. Todo esto se articula bajo la **Agencia Nacional de Movilidad (ANMov)**, ente autárquico con presupuesto constitucional protegido y gobernanza mixta de técnicos, Coordinadores de Bastarda Logística, Síndicos de Archivo, representantes provinciales y usuarios con Credencial de Materia Movilidad, articulado con PLANDIG, PLANEN, PLANTER, PLANEB, PLANTALLER, PLANREP, PLANMESA, PLANMEMORIA, PLANCUIDADO, PLANCUL, PLANSEG y PLANVIV. La inversión total se recalibra de USD 99.500M de v1.0 a USD 104.000M de v2.0 distribuidos en veinte años — Fase 0-1 (años 1-3) USD 9.000M en material rodante urgente, tres corredores ferroviarios piloto, renegociación Hidrovía y arranque BAMD; Fase 2 (años 4-7) USD 25.000M en expansión ferroviaria, reforma portuaria, AMBA estructural y escalado BAMD; Fase 3 (años 8-15) USD 47.000M en maduración ferroviaria a 25.000 km, columna múltiple completa, piloto AV soberano; Fase 4 (años 16-20+) USD 23.000M en consolidación, expansión a rutas nuevas y régimen pleno AV público — concentrados en infraestructura amortizable en cincuenta a ochenta años y con retorno bruto anual de USD 23.400M a USD 32.000M en régimen pleno hacia 2041-2046, ROI break-even entre el año diez y el doce, 415.000 puestos de trabajo formal (60.000 ferroviarios, 30.000 portuarios, 45.000 en LNMA, 80.000 en BAMD, 200.000 reconvertidos vía FRM), MKC efectivo para 45 millones de argentinos y flete bajando del treinta al diez u once por ciento del valor de producto en régimen pleno. PLANMOV no resuelve todo el transporte argentino en cuatro años — no existe plan honesto que prometa eso — pero resuelve la columna estructural en veinte años con dignidad, con métricas, con evidencia, con reconocimiento del saber técnico acumulado (Héctor), con acceso a mercado para la producción regional (Florencia), con movilidad cotidiana digna para cada argentino que hoy no puede pagar un pasaje al pueblo de al lado (Diego), y con la malla autónoma gobernada como commons público antes que como renta extranjera (Julia): la pregunta no es si se puede — Canadá, Australia, España, Brasil, México lo hicieron con estructuras comparables — la pregunta es si Argentina se atreve a pensarlo como infraestructura de soberanía antes de que la segunda ola la encuentre otra vez sin volante, y PLANMOV es ese atrevimiento en forma de plan.
+La Argentina contemporánea es, en términos de movilidad y logística, un país estructuralmente más chico de lo que aparece en el mapa: tiene 2,8 millones de kilómetros cuadrados y cuatro mil setecientos kilómetros de costa — dimensiones que le permitirían una matriz de transporte comparable a la de Canadá, Australia, Brasil o Rusia — pero opera con el setenta y siete por ciento de su carga terrestre moviéndose por camión sobre rutas con décadas de subinversión, con apenas quince por ciento de participación ferroviaria en una red de sesenta mil kilómetros históricos hoy reducida a menos del veinte por ciento operativo, con concentración portuaria en el eje Buenos Aires-Rosario que deja al resto del país con infraestructura marginal, con la Hidrovía Paraná-Paraguay concesionada veinticinco años a un consorcio privado con casi cero retorno soberano, con el AMBA transportando ocho millones de personas por día sobre material rodante con veinte a cuarenta años de antigüedad, y con regiones enteras del NOA, NEA y Patagonia desconectadas del mercado real por un costo logístico que captura entre el treinta y el cincuenta por ciento del valor de cualquier producto que intente moverse — un país geográficamente gigante y logísticamente rifado, donde la distancia se convirtió en tarifa y la tarifa en oligopolio. No es accidente sino resultado de una liquidación precisa entre 1990 y 1995: la privatización ferroviaria que pasó de 60.000 km operativos a menos de 10.000, la consolidación del oligopolio del camión sobre rutas financiadas con peaje privado de alto margen, la concesión progresiva de puertos al sector privado con captura de renta portuaria, la entrega de la Hidrovía a un actor paraguayo-luxemburgués con revisión pendiente desde 2022, el desfinanciamiento sistemático del Estado técnico ferroviario — ADIF, SOFSE, Trenes Argentinos, ENT — y la invisibilización política del transporte como dimensión estratégica, porque no es tema de campaña, no mueve votos, y queda fuera de la agenda de cualquier gobierno sin plan deliberado de reconstrucción; treinta años después el saldo es un flete equivalente al treinta por ciento del precio del alimento, al veinticinco por ciento de la ropa, al cuarenta por ciento de los productos de economía regional — un impuesto logístico invisible que recauda el oligopolio y no entra al sistema público. Y sobre este país ya rifado se viene la segunda ola: en menos de una década llegan los vehículos autónomos nivel 4 a rutas principales — escenario moderado argentino hacia 2032 — seguidos de AV nivel 5 comercial hacia 2040, trenes autónomos en corredores dedicados hacia 2029, automatización portuaria parcial hacia 2030; una ola que en Estados Unidos y China ya está desplegada y que llega a la Argentina con cinco a ocho años de atraso, es decir, exactamente con el lag necesario para que el país la padezca como segundo desguace en lugar de capturarla con soberanía pública — salvo que el vigésimo segundo plan temático del Proyecto ¡BASTA! intervenga antes. La intervención se apoya en una lectura económica que hasta ahora el debate argentino no tenía: el *activo ocioso* como categoría — trece millones de autos particulares argentinos parados veintidós horas por día, galpones ferroviarios cerrados, estaciones clausuradas, flotas estatales subutilizadas del Correo Argentino y YPF y ENARSA y Ejército y municipales, capacidad computacional dispersa sin agregación, y medio millón largo de choferes, taxistas, colectiveros y portuarios que la automatización desplazará si nadie organiza su reconversión — todo eso es valor económico que hoy se evapora y que una malla pública bien diseñada puede convertir en columna de movilidad ciudadana en lugar de dejarlo entrar a cuentas de resultados de operadores extranjeros. La respuesta ¡BASTA! se estructura entonces en tres capas y once dispositivos bajo una doctrina transversal: la Capa I de Derecho a Moverse reúne el **Mandato Kilométrico Ciudadano (MKC)** — cupo base universal estimado en 2.400 km/año por adulto y 1.200 km/año por menor, transferible entre miembros de grupo familiar, acumulable por seis meses, activable desde la Cédula Civil — más la **Movilidad Rural Mínima (MRM)** de servicio garantizado en los núcleos rurales, la **Red Metropolitana Federal** que extiende el modelo AMBA a Córdoba, Rosario, Mendoza, Tucumán y Mar del Plata, y el principio de **Accesibilidad Universal** que obliga a todo el stock público a adaptarse a movilidad reducida; la Capa II de Infraestructura Común reúne la **Bastarda Logística Federal (BLF)** que opera flete at-cost en corredores capturados por el oligopolio con techo del diez a doce por ciento del valor de producto, la **Reactivación Ferroviaria** con los 25.000 km de carga y 8.000 km de pasajeros regionales sobre criterio técnico LDEA por corredor, los **Rieles como Columna Múltiple** donde cada kilómetro reconstruido carga simultáneamente tendido eléctrico de media-alta tensión (articulación PLANEN), fibra óptica (articulación PLANDIG) y ductos de gas o agua cuando el corredor lo justifica, la **Red Federal de Puertos** con desconcentración del eje Buenos Aires-Rosario y activación de Ushuaia, Madryn, Bahía Blanca, Mar del Plata, Quequén, Barranqueras y Formosa bajo canon único público, y la **Hidrovía Soberana** con renegociación o rescisión de la concesión y Bastarda Fluvial con gobernanza ciudadana; la Capa III de Soberanía Cognitiva y Activos Disponibles — la capa nueva del v2.0 — reúne la **Bastarda de Activos Móviles Disponibles (BAMD)** que agrega flotas privadas ociosas y cómputo disperso y galpones clausurados en una empresa bastarda que remunera aportantes en Créditos de Kilómetros intercambiables y cubre seguro colectivo bastardo y certificación técnica, el **Laboratorio Nacional de Movilidad Autónoma (LNMA)** que desarrolla algoritmos, sensores y flotas AV con propiedad pública, y el **Fondo de Reconversión de la Movilidad (FRM)** financiado por un Canon sobre operadores privados automatizados que redistribuye hacia los 500.000 choferes, taxistas, colectiveros y portuarios desplazados. Encima de los once dispositivos opera la **Doctrina del Doble Desplazamiento**, principio transversal que establece que toda automatización desplaza *renta capturada* antes que *trabajo humano*: ninguna flota AV se autoriza en la Argentina sin plan de reconversión demostrable del trabajo que desplaza, el ahorro por automatización se reparte entre usuarios vía tarifas bajas y reconvertidos vía FRM y no entre accionistas, y los datos generados por algoritmos en rutas argentinas son commons argentino con resguardo en la infraestructura soberana de PLANDIG — cuatro tipologías de activo ocioso (flota privada, cómputo, infraestructura subutilizada, trabajo desplazado) convergen en la BAMD operando a-costo como norma de uso público. La síntesis filosófica que sostiene el conjunto tiene cuatro capas ordenadas y sin ambigüedad: aceleracionismo soberano en la malla pública — las Bastardas y el Laboratorio Nacional avanzan lo más rápido que la técnica permita —, moratoria para operadores privados sin plan de reconversión demostrable — o pagan Canon al FRM o no operan —, corredores duales como dispositivo de piloto y escalamiento — AV primero sobre infraestructura dedicada ferroviaria o portuaria o rutas de prueba acotadas, recién después uso mixto con tránsito humano —, y doble desplazamiento como principio económico transversal que atraviesa los once dispositivos. Todo esto se articula bajo la **Agencia Nacional de Movilidad (ANMov)**, equipo de ejecución durante el tercer tramo, con eventual autarquía por ley y gobernanza mixta de técnicos, Coordinadores de Bastarda Logística, Síndicos de Archivo, representantes provinciales y usuarios con Credencial de Materia Movilidad, articulado con PLANDIG, PLANEN, PLANTER, PLANEB, PLANTALLER, PLANREP, PLANMESA, PLANMEMORIA, PLANCUIDADO, PLANCUL, PLANSEG y PLANVIV. La inversión total se recalibra de USD 99.500M de v1.0 a USD 104.000M de v2.0 en el escenario de veinte años de la tabla 11.1 — Fase 0-1 (2026–2030) USD 9.000M en material rodante urgente, tres corredores ferroviarios piloto, renegociación Hidrovía y arranque BAMD; Fase 2 (2031–2034) USD 25.000M en expansión ferroviaria, reforma portuaria, AMBA estructural y escalado BAMD; Fase 3 (2035–2040) USD 47.300M en maduración ferroviaria a 25.000 km, columna múltiple completa, simulación de piloto AV soberano; Fase 4 (2041–2046) USD 22.700M en consolidación, expansión a rutas nuevas y eventual régimen pleno AV sujeto a autorización separada de L4 — concentrados en infraestructura amortizable en cincuenta a ochenta años y con retorno bruto anual de USD 23.400M a USD 35.200M en el escenario completo de la Sección 11.3, sujeto a verificación y sin fecha de equilibrio garantizada, 415.000 puestos de trabajo formal (60.000 ferroviarios, 30.000 portuarios, 45.000 en LNMA, 80.000 en BAMD, 200.000 reconvertidos vía FRM), MKC efectivo para 45 millones de argentinos y flete bajando del treinta al diez u once por ciento del valor de producto en régimen pleno. PLANMOV no resuelve todo el transporte argentino en cuatro años — no existe plan honesto que prometa eso — pero resuelve la columna estructural en veinte años con dignidad, con métricas, con evidencia, con reconocimiento del saber técnico acumulado (Héctor), con acceso a mercado para la producción regional (Florencia), con movilidad cotidiana digna para cada argentino que hoy no puede pagar un pasaje al pueblo de al lado (Diego), y con la malla autónoma gobernada como commons público antes que como renta extranjera (Julia): la pregunta no es si se puede — Canadá, Australia, España, Brasil, México lo hicieron con estructuras comparables — la pregunta es si Argentina se atreve a pensarlo como infraestructura de soberanía antes de que la segunda ola la encuentre otra vez sin volante, y PLANMOV es ese atrevimiento en forma de plan.
 
 *"La distancia no es destino. Es infraestructura. Y la infraestructura se elige — se construye o se entrega. La automatización tampoco es destino. Es decisión política sobre quién gana y quién pierde cuando la ola llega. Argentina llevaba cincuenta años entregando la infraestructura logística. Es hora de construirla — esta vez con volante, y con el dueño del volante decidido."*
 
@@ -172,7 +172,7 @@ La Argentina contemporánea es, en términos de movilidad y logística, un país
 
 **Por qué persiste:** la reactivación requiere inversión grande de largo plazo — difícil de sostener en ciclos políticos de 4 años. Cada gobierno anuncia recuperación parcial que luego el siguiente abandona.
 
-**Cómo PLANMOV lo resuelve:** plan de reactivación de 20 años con blindaje institucional. Presupuesto constitucional protegido. Priorización técnica por corredor con ciclo LDEA. Rieles como columna múltiple para amortizar inversión.
+**Cómo PLANMOV lo resuelve:** plan de reactivación de 20 años con blindaje institucional. Financiamiento temporal y renovable sujeto a la Escalera de PLANPACTO. Priorización técnica por corredor con ciclo LDEA. Rieles como columna múltiple para amortizar inversión.
 
 **Riesgo residual:** política cortoplacista por cambio de gobierno. Mitigación: path dependency cívica por inversión amortizable en 40-80 años, compromiso internacional (BID, CAF, BM) con plazos largos.
 
@@ -234,7 +234,7 @@ El valor extraído se estima entre USD 600M y USD 1.400M/año solamente en movil
 
 **Por qué persiste:** ningún actor argentino tiene incentivo ni escala para entrenar un algoritmo de ruteo propio con reconocimiento territorial real. El costo marginal de usar Google Maps es cero para el operador individual; el costo de soberanía se paga en datos cedidos que no aparecen en ningún balance. El Estado no ha encargado ni financiado el stack soberano. La soberanía algorítmica no aparece como ítem de política pública explícita en ningún gobierno desde la aparición del smartphone.
 
-**Cómo PLANMOV lo resuelve:** Laboratorio Nacional de Movilidad Autónoma (LNMA) montado sobre LANIA de PLANDIG para desarrollar algoritmos propios de ruteo, matching y dispatching; Protocolo PCAV que obliga data-logging en ArgenCloud para toda flota que opere sobre infraestructura argentina; Doctrina del Doble Desplazamiento en su tercer mandamiento — los datos generados por algoritmos en rutas argentinas son commons argentino.
+**Cómo PLANMOV lo resuelve:** Laboratorio Nacional de Movilidad Autónoma (LNMA) proyectado sobre LANIA de PLANDIG una vez aprobado el estadio B para desarrollar algoritmos propios de ruteo, matching y dispatching; Protocolo PCAV que obliga data-logging en ArgenCloud para toda flota que opere sobre infraestructura argentina; Doctrina del Doble Desplazamiento en su tercer mandamiento — los datos generados por algoritmos en rutas argentinas son commons argentino.
 
 **Riesgo residual:** resistencia de operadores extranjeros a migrar datos y cómputo a infraestructura soberana. Mitigación: plazo de transición 2028-2035 con penalidad progresiva — cuotas de tráfico, después auditoría fiscal, después revocación de licencia de operación.
 
@@ -244,7 +244,7 @@ El valor extraído se estima entre USD 600M y USD 1.400M/año solamente en movil
 
 Tiene, además, una capacidad computacional doméstica dispersa estimada en alrededor de 2,4 millones de GPUs domésticas viables para cómputo distribuido que nadie agrega en malla pública — el mismo patrón del auto ocioso aplicado al silicio. El patrimonio ocioso nacional en dimensión movilidad supera los USD 50.000M cuyo valor hoy se evapora por ausencia de plataforma agregadora con seguro colectivo, protocolo técnico, certificación, y modelo económico justo para el aportante.
 
-Julia del Preámbulo — bibliotecaria jubilada en Mar del Plata, con un Ford Fiesta 2018 parado 22 horas por día en la puerta de su casa — es la cara cotidiana de esta falla. No es pereza ni falta de voluntad: no existe la institución que le permita aportar ese auto al commons con seguridad jurídica, respaldo técnico y remuneración decente. El activo está. El dispositivo no.
+Julia del Preámbulo — bibliotecaria municipal de Villa Devoto, con un Ford Fiesta 2018 que sale de la cochera seis horas por semana — es la cara cotidiana de esta falla. No es pereza ni falta de voluntad: no existe la institución que le permita aportar ese auto al commons con seguridad jurídica, respaldo técnico y remuneración decente. El activo está. El dispositivo no.
 
 **Por qué persiste:** no hay mecanismo institucional ni empresa bastarda capaz de agregar micro-activos dispersos bajo gobernanza commons. El mercado privado de carsharing argentino (Zipcar, Europcar, Fiat FastLine) no resolvió el problema porque opera con lógica de empresa con incentivo a escala, no de commons con incentivo a distribución territorial. Los operadores extranjeros de ride-share — Uber, Cabify, DiDi — extraen renta sobre el auto del aportante y no devuelven commons. Falta marco jurídico para el Contrato Bastardo que reconozca al aportante como titular de Créditos de Kilómetros.
 
@@ -284,18 +284,18 @@ El régimen logístico argentino entra en la década del 2030 sin plan para la m
 | Penetración AV en flota larga distancia (año 10) | 15% | 25% | 40% |
 | Penetración AV (año 15) | 40% | 60% | 75% |
 
-Argentina viene 5 a 8 años atrás de EE.UU. y China en madurez regulatoria, técnica y de infraestructura AV. Ese atraso, leído al revés, es ventana de soberanía. Hay tiempo —no mucho, pero hay— para armar el Laboratorio Nacional de Movilidad Autónoma (LNMA), el Protocolo de Certificación AV (PCAV), la Bastarda de Activos Móviles Distribuidos (BAMD), y el Fondo de Reconversión de Movilidad (FRM) antes de que la ola llegue con toda su fuerza. Los países que reciban la disrupción sin estos dispositivos verán sus mercados capturados por plataformas extranjeras con flotas AV importadas, algoritmos foráneos, y extracción de renta sobre cada trayecto. Los que armen el régimen soberano antes podrán capturar la disrupción como palanca de desarrollo, reconversión laboral justa, y matriz logística reequilibrada.
+Argentina viene 5 a 8 años atrás de EE.UU. y China en madurez regulatoria, técnica y de infraestructura AV. Ese atraso, leído al revés, es ventana de soberanía. Hay tiempo —no mucho, pero hay— para armar el Laboratorio Nacional de Movilidad Autónoma (LNMA), el Protocolo de Certificación de Autonomía Vehicular (PCAV), la Bastarda de Activos Móviles Disponibles (BAMD), y el Fondo de Reconversión Móvil (FRM) antes de que la ola llegue con toda su fuerza. Los países que reciban la disrupción sin estos dispositivos verán sus mercados capturados por plataformas extranjeras con flotas AV importadas, algoritmos foráneos, y extracción de renta sobre cada trayecto. Los que armen el régimen soberano antes podrán capturar la disrupción como palanca de desarrollo, reconversión laboral justa, y matriz logística reequilibrada.
 
 **TABLA 1.2-B: Efectos esperados por dispositivo del régimen actual**
 
-| Dispositivo afectado | Efecto si Argentina no planifica | Efecto si Argentina captura la disrupción | Ventana temporal |
+| Dispositivo afectado | Efecto si Argentina no planifica | Efecto si Argentina captura la disrupción | Ventana de presión externa, sin compromiso de despliegue |
 |---|---|---|---|
 | Camión de larga distancia | Oligopolio reconfigurado con flotas AV extranjeras; 120.000 choferes desplazados sin plan | BLF multimodal + AV supervisado en corredores dedicados + FRM activo | 2029-2035 |
 | Taxi/remís urbano | Uber/Cabify/DiDi robotaxi captura 60% del mercado con algoritmos extranjeros | BAMD agrega activos ociosos + LNMA despliega matching soberano | 2030-2036 |
 | Colectivo urbano | Fleet AV de operadores concesionarios con recorte de personal | Red Metropolitana Federal integrada con MKC + AV supervisado progresivo | 2032-2040 |
 | Ferrocarril de carga | Operadores privados importan trenes autónomos chinos o europeos | Reactivación + trenes autónomos en corredores dedicados, control público | 2029-2035 |
 | Puerto | Grúas automatizadas privadas con reducción de mano de obra | Red Federal de Puertos con automatización gradual y reconversión sin despidos | 2028-2034 |
-| Dispatching logístico | Samsara/Fleet Complete consolidan dominio; datos a EE.UU. | LNMA + ArgenCloud + data-logging obligatorio | 2028-2032 |
+| Dispatching logístico | Samsara/Fleet Complete consolidan dominio; datos a EE.UU. | Investigación con datos sintéticos. El registro operativo en ArgenCloud requiere estadio B de PLANDIG y autorización independiente de L4 | 2028-2032 |
 
 La ventana de 6 a 8 años es la única oportunidad de capturar la disrupción con soberanía. Perdida la ventana, el régimen se consolida privatizado y extranjero: flotas AV importadas, plataformas de matching que remiten renta a Silicon Valley o Shenzhen, datos logísticos argentinos procesados en la nube de otros, y un saldo social de 500.000 trabajadores desplazados sin plan de reconversión. La automatización no es neutra: o la planifica el pueblo a través del Estado, o la planifica el capital a través del mercado. PLANMOV elige la primera vía y pone los dispositivos para ejecutarla.
 
@@ -331,7 +331,7 @@ El activo ocioso no es falla individual, es falla sistémica. Cada uno de los 13
 | Capacidad computacional doméstica agregable | ~2,4M GPUs viables | 5.800 | <1% para cómputo útil |
 | **Total stock ocioso movilizable** | | **~49.500-52.500** | |
 
-La BAMD convierte este stock en flujo de malla pública. No expropia: agrega. No obliga: coordina con incentivos, seguros mutualistas, y compensación trazable. El auto de Julia —la enfermera del Preámbulo que trabaja doble turno en dos hospitales y paga cuotas por un Corsa 2015 que usa 90 minutos por día y deja parado 22 horas— es la cara cotidiana de este problema. Julia es también la primera beneficiaria del dispositivo que la BAMD construye: un sistema donde su auto, cuando ella no lo usa, puede sumar ingreso mensual compartiendo turno con vecinos del barrio, bajo seguro mutualista del Estado, con matching operado por el LNMA, con garantía de devolución y de mantenimiento. El activo ocioso argentino sumado supera los cincuenta mil millones de dólares parados. Es el mayor stock latente de desarrollo que el país tiene. La pregunta no es si existe: existe. La pregunta es quién lo va a agregar y en beneficio de quién. PLANMOV responde: el pueblo, vía BAMD, bajo gobernanza pública.
+La BAMD convierte este stock en flujo de malla pública. No expropia: agrega. No obliga: coordina con incentivos, seguros mutualistas, y compensación trazable. El auto de Julia —la bibliotecaria de Villa Devoto que usa su Ford Fiesta 2018 seis horas por semana— es la cara cotidiana de este problema. Julia es también la primera beneficiaria del dispositivo que la BAMD construye: un sistema donde su auto, cuando ella no lo usa, puede sumar ingreso mensual compartiendo turno con vecinos del barrio, bajo seguro mutualista del Estado, con matching operado por el LNMA, con garantía de devolución y de mantenimiento. El activo ocioso argentino sumado supera los cincuenta mil millones de dólares parados. Es el mayor stock latente de desarrollo que el país tiene. La pregunta no es si existe: existe. La pregunta es quién lo va a agregar y en beneficio de quién. PLANMOV responde: el pueblo, vía BAMD, bajo gobernanza pública.
 
 ### 1.5 Lo Que Sí Funcionó
 
@@ -437,7 +437,7 @@ Ningún país tiene simultáneamente:
 5. Hidrovía soberana como Bastarda Fluvial.
 6. AMBA con autoridad metropolitana plena.
 7. Integración con plataforma cívica digital.
-8. Laboratorio Nacional de Movilidad Autónoma (LNMA) montado sobre LANIA (PLANDIG).
+8. Laboratorio Nacional de Movilidad Autónoma (LNMA) condicionado a LANIA (estadio B de PLANDIG).
 9. Doctrina del Doble Desplazamiento operativizada por Canon de Automatización Logística.
 
 Cada pieza con precedente. La combinación es invención argentina.
@@ -475,7 +475,7 @@ La Capa I contiene lo que ¡BASTA! le promete a cada argentino como piso de movi
 
 **Financiamiento:** presupuesto nacional (subsidio transversal al transporte público) + aportes cruzados de Bastardas (PLANEB).
 
-**Integración con BAMD.** El MKC es consumible en vehículos de la Bastarda Automotriz de Movilidad Distribuida (Capa III) al mismo tarifario kilométrico que rige en el transporte público formal: un kilómetro en auto BAMD vale lo mismo que un kilómetro en colectivo urbano o en tren suburbano, y se descuenta del mismo cupo. Simétricamente, el ciudadano que pone su auto al servicio de la red BAMD recibe **Créditos de Kilómetros (CK)** convertibles a MKC ampliado (MKC+): quien aporta vehículo gana derecho a moverse gratis más allá del cupo base. Derecho a moverse y activo ocioso quedan atados por una misma unidad de cuenta.
+**Integración con BAMD.** El MKC es consumible en vehículos de la Bastarda de Activos Móviles Disponibles (Capa III) al mismo tarifario kilométrico que rige en el transporte público formal: un kilómetro en auto BAMD vale lo mismo que un kilómetro en colectivo urbano o en tren suburbano, y se descuenta del mismo cupo. Simétricamente, el ciudadano que pone su auto al servicio de la red BAMD recibe **Créditos de Kilómetros (CK)** convertibles a MKC ampliado (MKC+): quien aporta vehículo gana derecho a moverse gratis más allá del cupo base. Derecho a moverse y activo ocioso quedan atados por una misma unidad de cuenta.
 
 ### 3.2 Movilidad Rural Mínima (MRM)
 
@@ -497,7 +497,7 @@ La Capa I contiene lo que ¡BASTA! le promete a cada argentino como piso de movi
 - Costo por viaje al usuario (debe ser cero dentro del cupo MKC).
 - Satisfacción usuaria medida por encuesta trimestral del PLANMESA.
 
-**Articulación institucional:** Mesa Civil de Corredor (**PLANMESA**) para priorización de núcleos y definición de frecuencias; **PLANSAL** para la articulación sanitaria de la Ambulancia Territorial; **PLANEDU** para coordinación de trayectos escolares y acceso a secundaria rural; **PLANTER** para integración con el Fondo de Soberanía Comunal en corredores con regalías asociadas.
+**Articulación institucional:** Mesa Civil de Corredor (**PLANMESA**) para priorización de núcleos y definición de frecuencias; **PLANSAL** para la articulación sanitaria de la Ambulancia Territorial; **PLANEDU** para coordinación de trayectos escolares y acceso a secundaria rural; **PLANTER** para consulta y gestión territorial de los corredores, sin afectación de regalías a obras ferroviarias.
 
 ### 3.3 Red Metropolitana Federal (ex-AMBA Estructural, ampliada)
 
@@ -535,7 +535,7 @@ La red incorpora a **Gran Córdoba (1,6M habitantes)**, **Gran Rosario (1,4M)**,
 
 **Presupuesto.** **USD 1.400M en 15 años**, imputado a ANMov como partida específica y auditable separadamente.
 
-**Tablero.** Indicador de accesibilidad real por modo (tren, subte, colectivo, BAMD, hidrovía, vuelo doméstico regulado) y por ciudad, reportado al Tablero Nacional de Movilidad con actualización semestral. El Protocolo de Falla (Sección 15) se activa cuando un modo o una ciudad se desvía más de 20% del cronograma comprometido.
+**Tablero.** Indicador de accesibilidad real por modo (tren, subte, colectivo, BAMD, hidrovía, vuelo doméstico regulado) y por ciudad, reportado al Tablero Nacional de Movilidad con actualización semestral. El Protocolo de Falla (Sección 23) se activa cuando un modo o una ciudad se desvía más de 20% del cronograma comprometido.
 
 ### 3.B CAPA II — INFRAESTRUCTURA COMÚN
 
@@ -608,7 +608,7 @@ La fusión de los dos dispositivos exige gobernanza unificada: un **consorcio ú
 
 La ola AV/IA no llega sólo al asfalto: llega también al riel, y el riel es el terreno donde Argentina puede jugar primero y mejor, porque el corredor ferroviario es cerrado, dedicado, sin peatones ni ciclistas, con señalización controlada de punta a punta. La v2.0 agrega una capa autónoma a la reactivación ferroviaria, articulada con la Capa III del plan.
 
-**Trenes autónomos en corredores dedicados** se despliegan en la **Fase 2 (años 2031-2034)** sobre tramos ya reactivados y multicapa, con señalización ETCS Nivel 3 o equivalente soberano. **Piloto fundacional: tren autónomo Retiro-Tigre** sobre el ramal Mitre suburbano —corredor corto, de alto tráfico, completamente urbano, ideal para medir en condiciones reales—. La capa se integra al **Laboratorio Nacional de Movilidad Autónoma (LNMA)** de la Capa III para data-logging soberano, al **Protocolo de Certificación AV (PCAV)** con módulo ferroviario específico, y mantiene **operador humano en cabina hasta 2040** por decisión regulatoria: el tren puede conducir solo, pero el país no saca al humano del puente de mando en esta década. Certificación cruzada con operador europeo referente (SNCF, DB Systel o RFI) para validación técnica independiente.
+**Trenes autónomos en corredores dedicados.** La simulación de la línea L4 estudia el despliegue hipotético de la **Fase 2 (años 2031-2034)** sobre tramos ya reactivados y multicapa, con señalización ETCS Nivel 3 o equivalente soberano. **Piloto fundacional: tren autónomo Retiro-Tigre** sobre el ramal Mitre suburbano —corredor corto, de alto tráfico, completamente urbano, ideal para medir en condiciones reales—. La capa se integra al **Laboratorio Nacional de Movilidad Autónoma (LNMA)** de la Capa III para data-logging soberano, al **Protocolo de Certificación de Autonomía Vehicular (PCAV)** con módulo ferroviario específico, y mantiene **operador humano en cabina hasta 2040** por decisión regulatoria: el tren puede conducir solo, pero el país no saca al humano del puente de mando en esta década. Certificación cruzada con operador europeo referente (SNCF, DB Systel o RFI) para validación técnica independiente.
 
 ### 3.7 Red Federal de Puertos
 
@@ -641,7 +641,7 @@ La automatización portuaria no es una amenaza a evitar: es un horizonte que lle
 1. Revisión legal de concesión Hidrovía S.A. con plazos y cláusulas actuales.
 2. Creación de Bastarda Fluvial (BF) que pueda operar como competencia o sucesora.
 3. Recuperación de capacidad técnica soberana en dragado y balizamiento con Astilleros Argentinos.
-4. Régimen de peaje fluvial con retornos al FSC del PLANTER y al territorio costero.
+4. Régimen de peaje fluvial sujeto a ley y convenio territorial. Todo canon girado al FSC se registra una sola vez y respeta las seis líneas de PLANTER.
 5. Articulación con Brasil, Paraguay, Uruguay, Bolivia para coordinación.
 
 **Inversión estimada:** USD 2.200-3.400M en 10 años.
@@ -656,7 +656,7 @@ El río también es dato. La navegación fluvial soberana exige instrumentación
 
 Esta es la capa enteramente nueva de la v2.0, la que no existía en la versión anterior del PLANMOV y que responde a dos problemas convergentes que las Capas I y II no alcanzaban a cubrir. El primero es la disrupción algorítmica: vehículos autónomos, dispatching por IA, gemelos digitales de rutas, flotas que aprenden. Si Argentina no ordena esa disrupción con mandamientos explícitos de soberanía cognitiva, la sufre como extracción — los datos de cada ruta argentina entrenan modelos ajenos, el ahorro por automatización se fuga a accionistas offshore, y los choferes desplazados terminan en la economía informal sin red. El segundo problema es la existencia, en el territorio, de un stock enorme de activos ociosos: millones de autos particulares parados 23 horas por día, galpones ferroviarios cerrados, GPUs domésticas subutilizadas, flotas estatales operando al 40% de capacidad. La Doctrina de Activos Disponibles dice que mientras haya un solo argentino sin poder moverse, ningún activo de movilidad puede quedar ocioso si existe manera bastarda de ponerlo a rodar.
 
-La Capa III tiene cuatro elementos: tres dispositivos técnicos — **Bastarda de Activos Móviles Disponibles (BAMD)**, **Laboratorio Nacional de Movilidad Autónoma (LNMA)**, **Fondo de Reconversión Móvil (FRM) más Canon de Automatización Logística** — y una doctrina constitucional transversal, la **Doctrina del Doble Desplazamiento**, que atraviesa todas las decisiones sobre IA y autonomía vehicular. Esta capa existe porque Diego (Voz III del Preámbulo), camionero desplazado por el AV de larga distancia, y Julia (Voz IV), dueña de un Ford Fiesta 2018 que pasa parado en un estacionamiento del conurbano, lo pidieron. La Capa III les responde: Diego con reconversión financiada y trayecto productivo; Julia con renta mensual por aportar el auto a la malla pública bastarda.
+La Capa III tiene cuatro elementos: tres dispositivos técnicos — **Bastarda de Activos Móviles Disponibles (BAMD)**, **Laboratorio Nacional de Movilidad Autónoma (LNMA)**, **Fondo de Reconversión Móvil (FRM) más Canon de Automatización Logística** — y una doctrina constitucional transversal, la **Doctrina del Doble Desplazamiento**, que atraviesa todas las decisiones sobre IA y autonomía vehicular. Esta capa existe porque Diego (Voz III del Preámbulo), camionero desplazado por el AV de larga distancia, y Julia (Voz IV), dueña de un Ford Fiesta 2018 que pasa parado en una cochera alquilada de Villa Devoto, lo pidieron. La Capa III les responde: Diego con reconversión financiada y trayecto productivo; Julia con renta mensual por aportar el auto a la malla pública bastarda.
 
 ### 3.9 Bastarda de Activos Móviles Disponibles (BAMD)
 
@@ -671,7 +671,7 @@ La Capa III tiene cuatro elementos: tres dispositivos técnicos — **Bastarda d
 | Infraestructura subutilizada | Galpones ferroviarios, estaciones cerradas, puertos semi-operativos, flotas estatales (Correo Argentino, YPF, ENARSA, Ejército) | Estado, provincias, municipios |
 | Trabajo desplazado por AV/IA | Choferes, dispatchers, operarios redirigidos vía FRM | Transportistas reconvertidos |
 
-**Modelo económico del aportante:** El aportante firma **Contrato Bastardo renovable cada 12 meses** y recibe **Créditos de Kilómetros (CK)** por uso efectivo del activo aportado, intercambiables con MKC+ o convertibles a pesos al tipo de cambio publicado por el Tablero Nacional de Movilidad. La BAMD se hace cargo del **seguro colectivo bastardo** (pool mutualista), del **mantenimiento subvencionado** con talleres acreditados, de la **certificación técnica trimestral** y del **dispatching** vía plataforma soberana. El aportante conserva la propiedad del activo y puede retirarlo con preaviso de 30 días sin penalidad. Caso Julia: su Ford Fiesta 2018 aportado con uso promedio de la flota devuelve aproximadamente **USD 1.900 netos por año en CK**, más cobertura integral de mantenimiento, más seguro, más una red de respaldo si el auto se rompe o lo chocan.
+**Modelo económico del aportante:** El aportante firma **Contrato Bastardo renovable cada 12 meses** y recibe **Créditos de Kilómetros (CK)** por uso efectivo del activo aportado, intercambiables con MKC+ o convertibles a pesos al tipo de cambio publicado por el Tablero Nacional de Movilidad. La BAMD se hace cargo del **seguro colectivo bastardo** (pool mutualista), del **mantenimiento subvencionado** con talleres acreditados, de la **certificación técnica trimestral** y del **dispatching** vía plataforma soberana. El aportante conserva la propiedad del activo y puede retirarlo con preaviso de 30 días sin penalidad. El ejemplo de Julia en la Sección 7 separa los créditos que recibe por el uso de su Ford Fiesta 2018 del ahorro en seguro y mantenimiento.
 
 **Garantías al usuario BAMD:** La contraparte del sistema — el ciudadano que usa la BAMD para moverse — recibe **tarifa igual o menor al 60% de la tarifa taxi/Uber/remís equivalente** por trayecto; **seguro integral incluido** vía pool mutualista bastardo; **rastreo y botón de emergencia 24/7** integrado con el sistema PLANSEG; y **vehículo certificado trimestralmente** en condiciones técnicas y de higiene publicadas en la ficha visible del viaje.
 
@@ -694,7 +694,7 @@ La Capa III tiene cuatro elementos: tres dispositivos técnicos — **Bastarda d
 
 ### 3.10 Laboratorio Nacional de Movilidad Autónoma (LNMA)
 
-**Concepto:** El LNMA es la **capa vertical aplicada de soberanía cognitiva sobre movilidad**, montada sobre la infraestructura base de LANIA (Laboratorio Nacional de Inteligencia Artificial del PLANDIG). No duplica modelos fundacionales — eso lo resuelve LANIA para todo el ecosistema ¡BASTA! — sino que entrena **modelos verticales específicos de movilidad argentina**: percepción en rutas de ripio, animales en banquina, neblina del litoral, viento patagónico, señalización precaria, tránsito mixto con sulky y moto en el mismo corredor. El LNMA es la condición técnica para que la movilidad autónoma en Argentina sea operada con doctrina propia y no concesionada como servicio cerrado de un proveedor extranjero.
+**Escenario de investigación.** El despliegue que sigue requiere habilitación independiente de LANIA y ArgenCloud en el estadio B de PLANDIG. Antes solo se investiga con datos sintéticos y recursos universitarios autorizados. El LNMA es la **capa vertical aplicada de soberanía cognitiva sobre movilidad**, montada sobre la infraestructura base de LANIA (Laboratorio Nacional de Inteligencia Artificial del PLANDIG). No duplica modelos fundacionales — eso lo resuelve LANIA para todo el ecosistema ¡BASTA! — sino que entrena **modelos verticales específicos de movilidad argentina**: percepción en rutas de ripio, animales en banquina, neblina del litoral, viento patagónico, señalización precaria, tránsito mixto con sulky y moto en el mismo corredor. El LNMA es la condición técnica para que la movilidad autónoma en Argentina sea operada con doctrina propia y no concesionada como servicio cerrado de un proveedor extranjero.
 
 **Stack soberano:**
 
@@ -710,7 +710,7 @@ La Capa III tiene cuatro elementos: tres dispositivos técnicos — **Bastarda d
 **Principios no-negociables:**
 
 1. **Código abierto como default.** Todo modelo, dataset y algoritmo entrenado con fondos públicos o con datos argentinos es open source publicado en el repositorio nacional. La única excepción es por seguridad de infraestructura crítica, y requiere aprobación expresa del Directorio de ANMov más dictamen del Síndico de Archivo.
-2. **Datos argentinos se quedan en Argentina.** Toda operación AV sobre territorio nacional tiene **data-logging obligatorio al LNMA vía ArgenCloud**. No hay excepción contractual posible: un fabricante extranjero que no acepte data-logging, no opera.
+2. **Datos argentinos se quedan en Argentina.** Si se habilitan L4 y el estadio B de PLANDIG, toda operación AV sobre territorio nacional tendrá **data-logging obligatorio al LNMA vía ArgenCloud**. No hay excepción contractual posible: un fabricante extranjero que no acepte data-logging, no opera.
 3. **Datos de movilidad como commons público auditable.** Los datasets generados por flotas bastardas, privadas y estatales se publican con acceso prioritario para investigadores argentinos, universidades públicas y Bastardas, con ventanas de embargo mínimas definidas por protocolo público.
 4. **Human-in-the-loop durante la transición.** Hasta 2040 toda operación AV Nivel 3 o superior requiere **Operador AV certificado PLANREP** a bordo o en control remoto supervisado, salvo autorización especial por corredor específico emitida por ANMov con audiencia pública previa.
 
@@ -722,7 +722,7 @@ La Capa III tiene cuatro elementos: tres dispositivos técnicos — **Bastarda d
 
 **Protocolo PCAV:** La certificación se emite sobre el par **nivel SAE × corredor específico**. No se certifica "AV en general", se certifica "AV Nivel 4 en ruta 9, tramo Pergamino-Rosario". Un camión Nivel 4 certificado en ruta 9 **no está certificado para ruta 40**, y operar fuera del corredor certificado es infracción con revocación automática. Auditoría obligatoria cada 6 meses sobre la flota certificada, revocable en cualquier momento por incidente grave o desvío estadístico sobre la línea de base del corredor.
 
-**Presupuesto LNMA:** USD 1.200M en 10 años. El cómputo compartido con LANIA permite reducir el costo de infraestructura de cómputo en aproximadamente un 60% respecto a un laboratorio autónomo equivalente.
+**Presupuesto LNMA condicionado a la aprobación de la línea L4 y del estadio B de PLANDIG.** USD 1.200M en 10 años. El cómputo compartido con LANIA permite reducir el costo de infraestructura de cómputo en aproximadamente un 60% respecto a un laboratorio autónomo equivalente.
 
 ### 3.11 Fondo de Reconversión Móvil (FRM) + Canon de Automatización Logística
 
@@ -737,7 +737,7 @@ Canon_Anual(AV_k) = HEDA(AV_k) × CAR
 Donde:
 
 - **HEDA(AV_k)** = Horas de Trabajo Humano Equivalente Desplazadas Anualmente por el vehículo autónomo k, calculadas sobre horas operadas y factor de nivel SAE.
-- **CAR** = Costo Anual de Reconversión por hora de trabajo desplazada, fijado por ANMov con indexación anual según canasta laboral del sector transporte.
+- **CAR** = Costo Anual de Reconversión por hora de trabajo desplazada, fijado por ANMov con actualización anual por IPC-INDEC sobre la base de costos del sector transporte.
 
 **Factor HEDA por nivel SAE:**
 
@@ -753,7 +753,7 @@ Donde:
 | Rubro | % del Fondo |
 |---|---|
 | Pensión Puente Móvil (PPM) — ingreso durante reconversión | 45 |
-| Formación técnica (Tallers PLANTALLER + UTNs) | 20 |
+| Formación técnica (Talleres PLANTALLER + UTNs) | 20 |
 | Salud y aportes durante transición | 15 |
 | Subsidio reconversión en Bastardas (BAMD, BLF, PLANEB) | 12 |
 | Kit emprendedor post-transportista | 5 |
@@ -763,8 +763,8 @@ Donde:
 
 - 20% de ingresos excedentes anuales de la BAMD.
 - 10% de los Créditos de Kilómetros emitidos y no cobrados en ventana de caducidad.
-- Asignación presupuestaria nacional de 0,08% del PBI como piso.
-- Contribuciones cruzadas de otras Bastardas bajo Protocolo Bastardo PLANEB (reciprocidad entre Fondos sectoriales de reconversión).
+- Referencia de 0,08% del PBI dentro de la Capa III en el escenario pleno, sujeta a presupuesto aprobado.
+- Aportes de otras Bastardas únicamente por convenio conforme al régimen de PLANEB. El Protocolo Bastardo de PLANDIG permite registrar decisiones y auditar los giros. El acuerdo debe identificar monto y origen antes de computar cada aporte.
 
 **Articulación con PLANREP:** El transportista desplazado no queda librado al mercado. Ingresa al sistema PLANREP con **ruta específica "Reconversión Móvil"**, supervisada conjuntamente por ANMov y el Arquitecto de Fuerza Laboral IA del PLANDIG. La ruta incluye diagnóstico inicial, elección entre tres trayectos formativos (técnico AV, operador supervisor, emprendedor bastardo), asignación de tutor, seguimiento trimestral y garantía de primer empleo o contrato bastardo a la salida del trayecto.
 
@@ -778,9 +778,9 @@ Donde:
 
 **2. El ahorro por automatización se reparte entre usuarios y reconvertidos, no entre accionistas.** Si una Bastarda pone AV, el **100% del ahorro** generado se reparte entre tarifas más bajas para los usuarios y aporte al FRM para los reconvertidos. Si un operador privado pone AV, paga **Canon proporcional al trabajo desplazado** más **Revenue Sharing con usuarios** vía tarifa regulada por corredor. Si el privado intenta eludir el Canon reclasificando su flota como Nivel 2 cuando opera Nivel 4, **pierde la certificación PCAV** y no puede operar.
 
-**3. Los datos generados por algoritmos en rutas argentinas son commons argentino.** Lo que un auto, un camión, un tren o un barco aprende circulando sobre rutas argentinas queda en servidores argentinos y alimenta modelos argentinos. No existe operación AV sobre territorio nacional sin **data-logging obligatorio al LNMA vía ArgenCloud**, y el aprendizaje algorítmico extraído sobre ese territorio es **recurso nacional no transable** — no se exporta, no se concesiona, no se vende como dataset a terceros sin autorización expresa del Directorio de ANMov.
+**3. Los datos generados por algoritmos en rutas argentinas son commons argentino.** Lo que un auto, un camión, un tren o un barco aprende circulando sobre rutas argentinas queda en servidores argentinos y alimenta modelos argentinos. Solo tras la aprobación de L4 y del estadio B de PLANDIG se podría exigir a cada operación AV el **data-logging obligatorio al LNMA vía ArgenCloud**, y el aprendizaje algorítmico extraído sobre ese territorio es **recurso nacional no transable** — no se exporta, no se concesiona, no se vende como dataset a terceros sin autorización expresa del Directorio de ANMov.
 
-**Implementación operativa:** ANMov ejecuta los tres mandamientos sobre cada decisión de autorización. **Síndicos de Archivo** del PLANDIG auditan el data-logging; **Coordinadores de Materia Movilidad** auditan la articulación con PLANREP y el cumplimiento del Canon. La Doctrina es excepcionable **solo por ley del Congreso con mayoría de dos tercios de cada cámara**, con audiencia pública previa y dictamen del Sistema de Contrapesos Ciudadanos. La articulación horizontal es permanente: **PLANDIG** provee la infraestructura de datos y el gemelo digital; **PLANREP** ejecuta la reconversión; **PLANEB** provee la arquitectura bastarda y replica el mecanismo del Canon hacia otros sectores donde la automatización desplace trabajo humano de manera análoga.
+**Escenario posterior a la habilitación de L4.** ANMov aplica los tres mandamientos a cada autorización. Los **Síndicos de Archivo** contratados por la ANM de PLANMEMORIA auditan la integridad del registro de datos según convenio. Los **Coordinadores de Materia Movilidad** auditan la articulación con PLANREP y el cumplimiento del Canon. La Doctrina es excepcionable **solo por ley del Congreso con mayoría de dos tercios de cada cámara**, con audiencia pública previa y dictamen del Sistema de Contrapesos Ciudadanos. La articulación horizontal es permanente: **PLANDIG** habilita la infraestructura de datos y el gemelo digital solo en el estadio B; **PLANREP** ejecuta la reconversión; **PLANEB** provee la arquitectura bastarda y replica el mecanismo del Canon hacia otros sectores donde la automatización desplace trabajo humano de manera análoga.
 
 ---
 
@@ -788,26 +788,26 @@ Donde:
 
 ### 4.1 Diseño Institucional
 
-- **Forma jurídica:** Ente autárquico.
-- **Presupuesto:** 0.50% PBI en régimen (USD 3.200M/año) para operación + fondo de inversión ferroviaria extra protegido.
+- **Forma jurídica.** Equipo de ejecución del tercer tramo. La autarquía se evalúa por ley después de acreditar la estabilidad de las líneas operativas.
+- **Presupuesto.** El 0,50% del PBI es la referencia de diseño para las tres capas en régimen. PLANPACTO sustituyó el piso sectorial por asignaciones temporales de hasta ocho años, renovables por ley. Rige el límite agregado de las líneas operativas.
 - **Estructura:** Directorio + Dirección Ejecutiva + Secretarías Modales (Ferroviaria, Vial, Portuaria, Fluvial, AMBA) + Red de Coordinadores Territoriales.
 
 #### 4.1.1 Presupuesto por Capa
 
-El 0,50% del PBI operativo de la ANMov se asigna en forma vinculada a las tres capas de la arquitectura, de modo que ninguna capa pueda ser desfinanciada por presión coyuntural sin pasar por el Congreso.
+Esta es la distribución indicativa del 0,50% del PBI entre las tres capas. La ejecución se limita al monto autorizado en el Libro Mayor. El porcentaje se refiere al aporte nacional de referencia y la Sección 11.2 muestra el costo operativo total del escenario pleno.
 
 - **0,20% PBI para la Capa I — Derecho a Moverse.** Financia el MKC, la MRM, la Red Metropolitana Federal y el Protocolo de Accesibilidad Universal. Es la capa que garantiza que Florencia pueda salir de Humahuaca y que Diego pueda llegar al taller sin que el boleto se le coma el jornal.
 - **0,20% PBI para la Capa II — Infraestructura Común.** Financia la BLF, la Reactivación Ferroviaria, la Red Federal de Puertos y la Hidrovía Paraná-Paraguay Soberana. Es la capa que Héctor mantiene viva con cada noche de guardia.
 - **0,10% PBI para la Capa III — Soberanía Cognitiva y Activos.** Financia la BAMD, el LNMA y el FRM más la recaudación del Canon de Automatización Logística. Es la capa que evita que la ola AV nos tome sin modelo propio ni fondo de reconversión.
 
-Total: 0,50% PBI operativo más el fondo ferroviario constitucionalmente protegido. La transferibilidad entre capas se habilita solo por ley del Congreso con mayoría especial; así se evita que una crisis cambiaria desarme la Capa III o que un gobierno vacíe la Capa I para financiar infraestructura prestigiosa.
+**Total de referencia.** La suma de las capas es 0,50% del PBI. Toda inversión ferroviaria adicional debe identificar fuente y autorización dentro del límite agregado. El Fondo Soberano Ciudadano de PLANTER ya tiene distribuido el 100% de su flujo.
 
 ### 4.2 Directorio
 
-11 miembros:
+11 miembros en el diseño inicial, ampliado a 13 por la versión 2.0 que se detalla abajo.
 - 3 técnicos por concurso (ferroviario, portuario, metropolitano).
 - 2 Coordinadores de Bastarda Logística Consolidados.
-- 2 Síndicos de Archivo (Memoria técnica).
+- 2 Síndicos de Archivo de PLANMEMORIA para la memoria técnica, según convenio con la ANM.
 - 2 representantes provinciales rotativos.
 - 1 representante de usuarios con Credencial de Materia Movilidad.
 - 1 externo con voz sin voto.
@@ -842,15 +842,15 @@ Justificación: el modelo v1.0 configuraba una agencia de movilidad tradicional,
 - Auditoría externa anual.
 - Directorio plural.
 - Transparencia radical.
-- Presupuesto constitucional.
+- Ejecución publicada por capa y control de las asignaciones temporales según PLANPACTO.
 
 ### 4.5 Relación ANMov ↔ ANDIG (PLANDIG)
 
-La Capa III exige un protocolo de co-gobernanza de datos de movilidad con la Agencia Nacional de Datos, Información y Gobernanza (ANDIG), creada por PLANDIG. El principio es simple: los datos crudos de movilidad son bien común soberano, y la soberanía se administra en dos manos.
+La Capa III prevé un protocolo de gobernanza de datos de movilidad con la Agencia Nacional de Infraestructura Digital y Soberanía Tecnológica (ANDIG) cuando se constituya. El acceso a LANIA y ArgenCloud requiere aprobación del estadio B de PLANDIG, posible a partir del tercer tramo si se cumplen las seis condiciones de activación. La operación autónoma requiere además autorización propia de L4. Mientras tanto las líneas L1 a L3 operan con datos parciales y registros locales auditables. El principio es simple: los datos crudos de movilidad son bien común soberano, y la soberanía se administra en dos manos.
 
-- **Data-logging vía ArgenCloud.** Toda telemetría de BLF, trenes de carga, flota BAMD y sistemas de peaje fluvial se deposita en ArgenCloud bajo administración técnica de ANDIG. ANMov accede en forma curada, con logs de acceso públicos, y no puede extraer datos personales sin orden judicial.
-- **Modelos LANIA compartidos.** Los modelos fundacionales entrenados por LANIA (el laboratorio de IA soberana de PLANDIG) se ponen a disposición del LNMA bajo contrato de uso prioritario, con derechos recíprocos de fine-tuning: el modelo argentino de percepción ferroviaria vuelve al stock común.
-- **Auditoría conjunta.** Los Tres Mandamientos de la Doctrina del Doble Desplazamiento, en su dimensión de datos (no extracción, no exportación, no mercantilización sin consentimiento agregado), se auditan en forma conjunta ANMov-ANDIG con informe anual al Congreso.
+- **Data-logging vía ArgenCloud.** Solo si se habilita el estadio B, la telemetría de BLF, trenes de carga, flota BAMD y sistemas de peaje fluvial se deposita en ArgenCloud bajo administración técnica de ANDIG. ANMov accede en forma curada, con logs de acceso públicos, y no puede extraer datos personales sin orden judicial.
+- **Modelos LANIA compartidos.** Si se activa LANIA, los modelos fundacionales entrenados por LANIA (el laboratorio de IA soberana de PLANDIG) se ponen a disposición del LNMA bajo contrato de uso prioritario, con derechos recíprocos de fine-tuning: el modelo argentino de percepción ferroviaria vuelve al stock común.
+- **Auditoría conjunta.** Los Tres Mandamientos de la Doctrina del Doble Desplazamiento, en su dimensión de datos (no extracción, no exportación, no mercantilización sin consentimiento agregado), quedan sujetos a auditoría conjunta de ANMov y ANDIG cuando se habilite el estadio B, con informe anual al Congreso. Los Síndicos de Archivo de PLANMEMORIA verifican la integridad documental de esa auditoría.
 
 ---
 
@@ -902,7 +902,7 @@ La BLF no se automatiza de golpe ni se entrega al camión sin cabina. Se automat
 
 ### 5.5 Data-logging BLF al LNMA
 
-Toda unidad BLF incorpora telemetría que reporta en tiempo real al LNMA vía ArgenCloud. Los datos registrados comprenden velocidad, ubicación, carga transportada, consumo de combustible, eventos de fatiga del conductor, fallos mecánicos y condiciones de ruta. Estos datos alimentan el modelo argentino de percepción logística y ferroviaria, permiten calibrar umbrales de intervención AV sobre geografías propias (el ripio cuyano, la neblina pampeana, el ganado en banquina) y se publican en forma agregada como bien común. La curaduría la realiza ANMov en coordinación con ANDIG bajo el protocolo de la Sección 4.5. Código abierto, datos abiertos, modelo soberano.
+En el escenario condicionado a la autorización operativa de L4 y del estadio B de PLANDIG, la BLF incorporaría telemetría para reportar al LNMA vía ArgenCloud. Hasta entonces se aplican los registros locales de §4.5 y la investigación usa datos sintéticos. Los datos registrados comprenden velocidad, ubicación, carga transportada, consumo de combustible, eventos de fatiga del conductor, fallos mecánicos y condiciones de ruta. Estos datos alimentan el modelo argentino de percepción logística y ferroviaria, permiten calibrar umbrales de intervención AV sobre geografías propias (el ripio cuyano, la neblina pampeana, el ganado en banquina) y se publican en forma agregada como bien común. La curaduría la realiza ANMov en coordinación con ANDIG bajo el protocolo de la Sección 4.5. Código abierto, datos abiertos, modelo soberano.
 
 ### 5.6 Operadores BLF con Credencial PLANREP
 
@@ -949,7 +949,7 @@ En 2030 el corredor Humahuaca-Buenos Aires opera con flota mixta: 70% camioneros
 
 ### 6.4 Trenes Autónomos en Corredores Dedicados
 
-La automatización ferroviaria argentina no se proyecta como copia del Rio Tinto australiano ni como sueño tecnócrata, sino como un proceso acotado, con corredores piloto, modelo soberano y operador humano en cabina hasta 2040. La doctrina es: en Argentina no hay trenes de carga completamente automatizados en territorio nacional hasta la Fase 4, y aun allí la ocupación humana es obligatoria bajo PCAV.
+Las fases, corredores y fechas siguientes son supuestos de investigación. Ningún tramo autoriza ensayos con pasajeros o carga. La automatización ferroviaria argentina no se proyecta como copia del Rio Tinto australiano ni como sueño tecnócrata, sino como un proceso acotado, con corredores piloto, modelo soberano y operador humano en cabina hasta 2040. La doctrina es: en Argentina no hay trenes de carga completamente automatizados en territorio nacional hasta la Fase 4, y aun allí la ocupación humana es obligatoria bajo PCAV.
 
 - **Corredor piloto 1 — Retiro-Tigre (Línea Mitre eléctrica).** Fase 2 (2031-2034). 30 km de línea existente electrificada, con señalización moderna y cruces controlados. Se arranca con conducción humana más co-piloto AV durante 18 meses; una vez validado el modelo sobre condiciones argentinas, se asciende a AV Nivel 4 con supervisor humano obligatorio en cabina hasta 2040. Es línea de pasajeros: ningún nivel superior se habilita hasta que PCAV certifique índices de seguridad equivalentes a los tres operadores humanos mejor puntuados del mismo corredor.
 - **Corredor piloto 2 — Rosario-San Lorenzo cargas.** Fase 3 (2035-2040). Corredor dedicado sin tráfico de pasajeros, con control de accesos, que habilita operación AV Nivel 4 con operador remoto y coordinador local. Se eligió por tratarse del tramo de mayor densidad de cargas agroindustriales, con perfil físico acotado y segregable del tráfico vehicular.
@@ -980,7 +980,7 @@ La doctrina de Rieles como Columna Múltiple (Sección 3.6.2) se traduce en una 
 
 El dato contraintuitivo es que la multicapa completa cuesta menos que la suma de las capas individuales. La razón es que el costo dominante de todas las configuraciones es la excavación, el terraplenado, la servidumbre de paso y la gestión ambiental; una vez hecho ese trabajo, sumar fibra o ducto sobre la misma traza tiene costo marginal acotado. El ingreso incremental por km de multicapa supera al del riel solo en la proporción exacta que necesita la reactivación para financiarse sin depender exclusivamente del flete ferroviario.
 
-Ejemplo corredor Belgrano Cargas 1.500 km multicapa: USD 3.780M de inversión total contra USD 2.800M del riel solo, lo que arroja un sobrecosto de USD 980M. Ese sobrecosto genera USD 110M/año de ingresos incrementales (peaje energético, arriendo de fibra, peaje de ductos), amortizable en nueve años. El valor financiero y estratégico de la multicapa es indiscutible, pero requiere un consorcio de ejecución entre ANMov, ANEN (energía), ARSAT (fibra) y las Bastardas sectoriales de cada materia. Sin ese consorcio la obra se hace como riel solo y se pierde la ventana.
+Ejemplo corredor Belgrano Cargas 1.500 km multicapa: USD 3.780M de inversión total contra USD 2.800M del riel solo, lo que arroja un sobrecosto de USD 980M. Ese sobrecosto genera USD 110M/año de ingresos incrementales (peaje energético, arriendo de fibra, peaje de ductos), amortizable en nueve años. El valor financiero y estratégico de la multicapa es indiscutible, pero requiere un consorcio de ejecución entre ANMov, ANEN (equipo ejecutor de PLANEN, §9.2), ARSAT (fibra) y las Bastardas sectoriales de cada materia. Sin ese consorcio la obra se hace como riel solo y se pierde la ventana.
 
 ---
 
@@ -992,19 +992,19 @@ La Sección 3.9 introdujo la Bastarda de Activos Móviles Disponibles (BAMD) com
 
 ### 7.1 Tipología de Activos
 
-La BAMD recoge cuatro familias de activos. Primero, las flotas privadas ociosas: 4,2 millones de autos particulares en AMBA que permanecen parados 23 horas al día en promedio, 1,8 millones de utilitarios de PyMEs del Gran Buenos Aires, Córdoba y Rosario que operan con un aprovechamiento temporal estimado del 8% (el 92% del tiempo están sin uso). Segundo, el cómputo distribuido: GPUs domésticas de gamers y mineros reconvertidos, nodos edge instalados en 2.400 escuelas técnicas bajo convenio con PLANEDU, servidores cooperativos de cámaras empresariales, clusters comunitarios de bibliotecas populares. Tercero, la infraestructura física subutilizada: galpones ferroviarios recuperables identificados en Gálvez, Laguna Paiva, Villa María, Sunchales y otros 38 puntos del mapa del Belgrano Cargas y el San Martín; depósitos portuarios ociosos; playones de municipios rurales. Cuarto, el trabajo desplazado vía FRM: mecánicos, choferes y despachantes cuya capacidad operativa se reinyecta como mano de obra certificada en los corredores BAMD y BLF. Las cuatro familias confluyen en un registro único: el Catastro de Activos Móviles, administrado por la ANMov con participación del Protocolo Bastardo del PLANEB.
+La BAMD recoge cuatro familias de activos. Primero, las flotas privadas ociosas: 4,2 millones de autos particulares en AMBA que permanecen parados 23 horas al día en promedio, 1,8 millones de utilitarios de PyMEs del Gran Buenos Aires, Córdoba y Rosario que operan con un aprovechamiento temporal estimado del 8% (el 92% del tiempo están sin uso). Segundo, el cómputo distribuido: GPUs domésticas de gamers y mineros reconvertidos, nodos edge instalados en 2.400 escuelas técnicas bajo convenio con PLANEDU, servidores cooperativos de cámaras empresariales, clusters comunitarios de bibliotecas populares. Tercero, la infraestructura física subutilizada: galpones ferroviarios recuperables identificados en Gálvez, Laguna Paiva, Villa María, Sunchales y otros 38 puntos del mapa del Belgrano Cargas y el San Martín; depósitos portuarios ociosos; playones de municipios rurales. Cuarto, el trabajo desplazado vía FRM: mecánicos, choferes y despachantes cuya capacidad operativa se reinyecta como mano de obra certificada en los corredores BAMD y BLF. Las cuatro familias confluyen en un registro único: el Catastro de Activos Móviles, administrado por la ANMov con participación de la Red Bastarda de PLANEB.
 
 ### 7.2 Arquitectura Técnica de la Plataforma
 
-La plataforma BAMD corre sobre backend soberano alojado en ArgenCloud (infraestructura del PLANDIG), con código liberado bajo licencia MIT y auditoría continua de Síndicos de Archivo. Dos aplicaciones móviles: la del aportante (Julia registra su Ford Fiesta, declara ventanas de disponibilidad, monitorea los Créditos Kilómetro ganados, solicita mantenimiento, gestiona el seguro colectivo) y la del usuario (reserva vehículo o nodo de cómputo, paga con MKC, pesos o CK, califica la experiencia). El dispatching usa los modelos entrenados por el LNMA (Sección 8) para asignar activos según demanda, distancia, condición y preferencias. La API pública permite que la BLF consuma capacidad de carga liviana, que el MKC descuente viajes pagos con Créditos Kilómetro, y que el Mapa de ¡BASTA! visualice la densidad territorial de activos activos en tiempo real.
+El modelo de la BAMD prevé alojar la plataforma en ArgenCloud si se aprueba el estadio B de PLANDIG, con código liberado bajo licencia MIT y auditoría por convenio con los Síndicos de Archivo de PLANMEMORIA. Dos aplicaciones móviles: la del aportante (Julia registra su Ford Fiesta, declara ventanas de disponibilidad, monitorea los Créditos Kilómetro ganados, solicita mantenimiento, gestiona el seguro colectivo) y la del usuario (reserva vehículo o nodo de cómputo, paga con MKC, pesos o CK, califica la experiencia). El dispatching usa los modelos entrenados por el LNMA (Sección 8) para asignar activos según demanda, distancia, condición y preferencias. La API pública permite que la BLF consuma capacidad de carga liviana, que el MKC descuente viajes pagos con Créditos Kilómetro, y que el Mapa de ¡BASTA! visualice la densidad territorial de activos activos en tiempo real.
 
 ### 7.3 Modelo Económico del Aportante
 
-El aportante recibe un Crédito Kilómetro (CK) por cada kilómetro que su activo es usado por un tercero en la red BAMD. Un CK equivale a un kilómetro del MKC+ o a su valor en pesos al tipo de cambio oficial del Tablero Nacional. Caso Julia, bibliotecaria de Liniers con un Ford Fiesta 2018 que hoy le cuesta USD 4.300 anuales estar parada (patente, seguro tradicional, garaje, depreciación acelerada por no uso). Julia declara 8 horas diarias de disponibilidad, 5 días por semana. La BAMD efectivamente usa su auto el 15% de esas ventanas — unos 30 km promedio por día útil. En 365 días calendario Julia acumula 10.950 CK, equivalentes a USD 380 anuales líquidos. Ese ingreso no tributa como renta (el CK es reconocido por la AFIP Bastarda como compensación por cesión de activo comunal, no como ingreso). La BAMD además cubre el mantenimiento subvencionado del vehículo (aceite, filtros, frenos, cubiertas proporcionales) por un ahorro estimado de USD 800 anuales, y la incorpora al seguro colectivo bastardo por un ahorro adicional de USD 1.100 anuales sobre lo que hoy paga Julia en seguro comercial. Resultado neto: Julia deja de perder USD 4.300 al año y pasa a ganar USD 1.900 netos más 10.950 CK fungibles. El auto, que era un pasivo parado, pasa a ser un activo productivo sin que Julia cambie su rutina.
+El aportante recibe un Crédito Kilómetro (CK) por cada kilómetro que un tercero recorre con su vehículo en la red BAMD. Un CK equivale a un kilómetro del MKC+ o a su valor en pesos según el Tablero Nacional de Movilidad. Julia Iannelli, la bibliotecaria municipal de Villa Devoto, ofrece su Ford Fiesta 2018 ocho horas diarias, cinco días por semana. Si la red lo usa el 15% de esas ventanas y recorre en promedio 30 kilómetros por día hábil durante 52 semanas, Julia recibe **7.800 CK al año** (30 × 5 × 52). Al cierre de cada mes puede ver cuánto valen en pesos. Para saber cuánto le sigue costando el auto, a los 4.300.000 pesos anuales que anotó en la cocina les descuenta el valor de los créditos liquidados y lo que efectivamente ahorró en seguro y mantenimiento, todo a precios del mismo año.
 
 ### 7.4 Protocolo de Seguridad, Privacidad y Seguro Colectivo Bastardo
 
-El "bastardeo" del seguro consiste en reemplazar el modelo comercial por un pool mutualista público-social con primas al costo, administrado bajo el Protocolo Bastardo PLANEB. Todos los vehículos de la BAMD pasan por certificación técnica trimestral gratuita en Tallers PLANTALLER (verificación mecánica, frenos, luces, neumáticos, emisiones). Los datos del aportante — ubicación del auto, horas de uso, patrón de trayectos — se almacenan anonimizados y agregados: el repositorio LNMA recibe estadísticas, no identidades. El rastreo anti-robo está integrado con PLANSEG y funciona por defecto, pero el aportante puede consultar solo su propio dispositivo. El seguro colectivo bastardo cubre al 100% daños al vehículo en uso BAMD, daños a terceros y lesiones a usuarios, con franquicia cero para el aportante de buena fe. El pool es autoalimentado: las primas de todos los aportantes y los ingresos residuales de la BAMD financian los siniestros, con excedente derivable al FRM.
+El "bastardeo" del seguro consiste en reemplazar el modelo comercial por un pool mutualista público-social con primas al costo, administrado según el régimen mutualista de PLANEB. Todos los vehículos de la BAMD pasan por certificación técnica trimestral gratuita en Tallers PLANTALLER (verificación mecánica, frenos, luces, neumáticos, emisiones). Los datos del aportante — ubicación del auto, horas de uso, patrón de trayectos — se almacenan anonimizados y agregados: el repositorio LNMA recibe estadísticas, no identidades. El rastreo anti-robo está integrado con PLANSEG y funciona por defecto, pero el aportante puede consultar solo su propio dispositivo. El seguro colectivo bastardo cubre al 100% daños al vehículo en uso BAMD, daños a terceros y lesiones a usuarios, con franquicia cero para el aportante de buena fe. El pool es autoalimentado: las primas de todos los aportantes y los ingresos residuales de la BAMD financian los siniestros, con excedente derivable al FRM.
 
 ### 7.5 Pilotos por Región
 
@@ -1016,7 +1016,7 @@ La BAMD expone una API pública que define protocolos de intercambio de datos co
 
 ### 7.7 Gobernanza
 
-La BAMD se constituye bajo Fideicomiso de Propósito Perpetuo del PLANEB, con una DAO complementaria que incorpora un panel ciudadano rotativo: 120 miembros sorteados entre aportantes activos y usuarios registrados, con mandato de 6 meses y rotación escalonada. El Directorio mixto lo componen 4 técnicos ANMov (designados por concurso), 2 aportantes electos, 2 usuarios electos, 1 representante del FRM y 1 representante del Protocolo Bastardo PLANEB. Las decisiones de tarifa de CK, ampliación de pilotos, cambios al seguro y admisión de nuevas tipologías de activos requieren mayoría simple del Directorio más ratificación del panel ciudadano. Los Síndicos de Archivo auditan los libros trimestralmente y cualquier ciudadano puede solicitar rendición extraordinaria mediante 500 firmas certificadas por Credencial de Materia Movilidad.
+La BAMD se constituye bajo Fideicomiso de Propósito Perpetuo del PLANEB, con una DAO complementaria que incorpora un panel ciudadano rotativo: 120 miembros sorteados entre aportantes activos y usuarios registrados, con mandato de 6 meses y rotación escalonada. El Directorio mixto lo componen 4 técnicos ANMov (designados por concurso), 2 aportantes electos, 2 usuarios electos, 1 representante del FRM y 1 representante de la Red Bastarda de PLANEB. Las decisiones de tarifa de CK, ampliación de pilotos, cambios al seguro y admisión de nuevas tipologías de activos requieren mayoría simple del Directorio más ratificación del panel ciudadano. Los Síndicos de Archivo de PLANMEMORIA comprueban la integridad documental de los libros cada trimestre y cualquier ciudadano puede solicitar rendición extraordinaria mediante 500 firmas certificadas por Credencial de Materia Movilidad.
 
 ---
 
@@ -1028,7 +1028,7 @@ La Sección 3.10 introdujo el Laboratorio Nacional de Movilidad Autónoma (LNMA)
 
 ### 8.1 Misión y Relación con LANIA (PLANDIG)
 
-El LNMA es un laboratorio sectorial: su misión es soberanía algorítmica en movilidad. LANIA — el Laboratorio Nacional de Inteligencia Artificial del PLANDIG — es su contraparte general: entrena modelos fundacionales en español rioplatense, provee infraestructura de cómputo compartida en ArgenCloud y audita el conjunto de la política algorítmica del Estado. La división de responsabilidades es explícita. LANIA entrena los modelos base y los libera con licencia abierta; el LNMA hace fine-tuning con corpus específico de movilidad argentina: señalización rural, comportamiento del ganado en ruta, nieblas del litoral, ripio patagónico, colectivos mixtos con pasajeros parados, pasos a nivel sin barrera, cortes de ruta por manifestación. LANIA provee cómputo a granel; el LNMA aporta los datos específicos, la telemetría de los pilotos, las simulaciones del gemelo digital. LANIA dicta la auditoría algorítmica general del Estado; el LNMA certifica sectorialmente cada modelo que toca un vehículo físico en territorio nacional. La bisagra institucional es el Consejo Conjunto LANIA-LNMA, que se reúne trimestralmente y decide prioridades compartidas de investigación.
+El LNMA se proyecta como laboratorio sectorial para el escenario condicionado a L4 y al estadio B de PLANDIG: su misión es soberanía algorítmica en movilidad. LANIA — el Laboratorio Nacional de Inteligencia Artificial del PLANDIG — es su contraparte general: entrena modelos fundacionales en español rioplatense, provee infraestructura de cómputo compartida en ArgenCloud y audita el conjunto de la política algorítmica del Estado. La división de responsabilidades es explícita. LANIA entrena los modelos base y los libera con licencia abierta; el LNMA hace fine-tuning con corpus específico de movilidad argentina: señalización rural, comportamiento del ganado en ruta, nieblas del litoral, ripio patagónico, colectivos mixtos con pasajeros parados, pasos a nivel sin barrera, cortes de ruta por manifestación. LANIA provee cómputo a granel; el LNMA aporta los datos específicos, la telemetría de los pilotos, las simulaciones del gemelo digital. LANIA dicta la auditoría algorítmica general del Estado; el LNMA certifica sectorialmente cada modelo que toca un vehículo físico en territorio nacional. La bisagra institucional es el Consejo Conjunto LANIA-LNMA, que se reúne trimestralmente y decide prioridades compartidas de investigación.
 
 ### 8.2 Stack Técnico Soberano
 
@@ -1048,7 +1048,7 @@ El repositorio LNMA está organizado en tres capas de acceso. La capa pública-a
 
 ### 8.6 Certificación PCAV en Detalle
 
-El Protocolo de Certificación Argentina de Vehículos Autónomos (PCAV) estructura el acceso al mercado. Paso 1: solicitud formal del fabricante u operador con documentación técnica y declaración jurada de responsabilidad. Paso 2: evaluación técnica en gemelo digital (100.000 corridas de simulación sobre el corredor solicitado). Paso 3: prueba física en corredor piloto con supervisor LNMA a bordo durante 20.000 km sin intervención crítica. Paso 4: certificación específica por corredor y nivel SAE; un camión certificado Nivel 4 para Pergamino-Rosario no está autorizado para Mendoza-San Juan hasta que apruebe ese corredor por separado. Paso 5: auditoría semestral obligatoria con revisión de telemetría completa, análisis de incidentes y pruebas de regresión. Paso 6: revocación automática por incidente grave, desvío estadístico de seguridad (más de 2 sigma respecto al bench del corredor) o hallazgo de código no declarado. La matriz nivel × corredor se publica en el Tablero Nacional de Movilidad en tiempo real.
+El Protocolo de Certificación de Autonomía Vehicular (PCAV) estructura el acceso al mercado. Paso 1: solicitud formal del fabricante u operador con documentación técnica y declaración jurada de responsabilidad. Paso 2: evaluación técnica en gemelo digital (100.000 corridas de simulación sobre el corredor solicitado). Paso 3: prueba física en corredor piloto con supervisor LNMA a bordo durante 20.000 km sin intervención crítica. Paso 4: certificación específica por corredor y nivel SAE; un camión certificado Nivel 4 para Pergamino-Rosario no está autorizado para Mendoza-San Juan hasta que apruebe ese corredor por separado. Paso 5: auditoría semestral obligatoria con revisión de telemetría completa, análisis de incidentes y pruebas de regresión. Paso 6: revocación automática por incidente grave, desvío estadístico de seguridad (más de 2 sigma respecto al bench del corredor) o hallazgo de código no declarado. La matriz nivel × corredor se publica en el Tablero Nacional de Movilidad en tiempo real.
 
 ### 8.7 Formación y Talento
 
@@ -1056,7 +1056,7 @@ El LNMA se nutre del sistema educativo vía articulación con PLANEDU. Carreras 
 
 ### 8.8 Gobernanza y Anti-Captura
 
-El Directorio del LNMA opera bajo la órbita de la ANMov con cinco miembros: dos técnicos de carrera, uno designado por LANIA, uno por sorteo entre aportantes de datos BAMD y uno electo por asamblea de personal científico. Los Síndicos de Archivo rotan cada tres años con tope de dos mandatos no consecutivos. La transparencia radical es obligatoria: todos los contratos con proveedores, todos los convenios internacionales, todas las licencias extraordinarias cerradas se publican en el repositorio público del LNMA en plazo máximo de 15 días hábiles. La rotación de dirección técnica es obligatoria cada 4 años con veda post-mandato de 5 años para trabajar en operadores privados de AV. Las puertas giratorias con operadores privados están prohibidas por régimen equivalente al de la ANDIG, con sanciones penales por incumplimiento.
+El Directorio del LNMA opera bajo la órbita de la ANMov con cinco miembros: dos técnicos de carrera, uno designado por LANIA al activarse el estadio B, uno por sorteo entre aportantes de datos BAMD y uno electo por asamblea de personal científico. El convenio con la ANM de PLANMEMORIA prevé rotar cada tres años la tarea de custodia del archivo del LNMA, con tope de dos períodos no consecutivos. La transparencia radical es obligatoria: todos los contratos con proveedores, todos los convenios internacionales, todas las licencias extraordinarias cerradas se publican en el repositorio público del LNMA en plazo máximo de 15 días hábiles. La rotación de dirección técnica es obligatoria cada 4 años con veda post-mandato de 5 años para trabajar en operadores privados de AV. Las puertas giratorias con operadores privados están prohibidas por régimen equivalente al de la ANDIG, con sanciones penales por incumplimiento.
 
 ---
 
@@ -1078,7 +1078,7 @@ La fórmula operativa es:
 Canon_Anual(AV_k) = HEDA(AV_k) × CAR
 ```
 
-Donde HEDA es Horas Efectivas Desplazadas Anuales del vehículo autónomo k, calculado como Horas Operativas Anuales Efectivas × Factor SAE. El Factor SAE ajusta por grado real de reemplazo humano: Nivel 2 (asistencia) = 0,10; Nivel 3 (supervisado crítico) = 0,35; Nivel 4 (autónomo por corredor) = 0,75; Nivel 5 (completamente autónomo) = 1,00. CAR es Costo Anual de Reconversión por hora — unidad tarifaria anual definida por la ANMov, indexada a IPC, que suma cuatro componentes: base salarial del corredor afectado + costo de Pensión Puente Móvil prorrateado + costo de formación en PLANREP + aporte de salud al sistema público. Para 2028, año proyectado de inicio del Canon, la ANMov fija CAR = USD 9,50 por hora sobre base de un salario bruto camionero de USD 1.400 mensuales más cargas, PPM, formación y salud.
+Donde HEDA es Horas Efectivas Desplazadas Anuales del vehículo autónomo k, calculado como Horas Operativas Anuales Efectivas × Factor SAE. El Factor SAE ajusta por grado real de reemplazo humano: Nivel 2 (asistencia) = 0,10; Nivel 3 (supervisado crítico) = 0,35; Nivel 4 (autónomo por corredor) = 0,75; Nivel 5 (completamente autónomo) = 1,00. CAR es Costo Anual de Reconversión por hora — unidad tarifaria anual definida por la ANMov, indexada a IPC, que suma cuatro componentes: base salarial del corredor afectado + costo de Pensión Puente Móvil prorrateado + costo de formación en PLANREP + aporte de salud al sistema público. En el ejercicio original para 2028, a precios de 2026, la ANMov fija CAR = USD 9,50 por hora sobre base de un salario bruto camionero de USD 1.400 mensuales más cargas, PPM, formación y salud. La simulación no habilita el cobro ni anticipa la activación de L4.
 
 ### 9.3 Casos de Cálculo del Canon
 
@@ -1111,7 +1111,7 @@ La distribución es inamovible salvo reforma por mayoría especial del Congreso 
 
 ### 9.5 Otras Fuentes del Fondo
 
-El Canon es la columna principal, pero el FRM se alimenta de cuatro flujos complementarios: 20% del excedente operativo anual de la BAMD, 10% de los Créditos Kilómetro no cobrados en plazo (caducidad a 18 meses), 0,08% del PBI presupuestado por ley como piso irreductible, y aportes directos del Protocolo Bastardo PLANEB cuando una Bastarda registra superávit excepcional. Esas fuentes permiten al FRM operar los primeros años cuando el Canon todavía no alcanza régimen pleno.
+En el escenario de L4, además del Canon, el FRM evalúa cuatro flujos complementarios condicionados a su aprobación y cobro: 20% del excedente operativo anual de la BAMD, 10% de los Créditos Kilómetro no cobrados en plazo (caducidad a 18 meses), 0,08% del PBI como referencia interna de la Capa III sujeta a asignación temporal, y aportes extraordinarios por convenio de la Red Bastarda de PLANEB. El Protocolo Bastardo de PLANDIG da trazabilidad a los registros. Ninguno de estos aportes se considera disponible por anticipado.
 
 ### 9.6 Articulación con PLANREP — Ruta "Reconversión Móvil"
 
@@ -1126,7 +1126,7 @@ La PPM es el instrumento concreto que traduce la Doctrina en vida cotidiana. Mon
 Diego Maidana, la Voz III del Preámbulo, tiene 47 años en 2026, 28 de ellos al volante, conduce el camión que carga soja de Pergamino a Rosario tres veces por semana. La proyección de su trayectoria entre 2026 y 2046 materializa lo que el Canon y la PPM le compran. Años 2028-2032, Diego entre 49 y 53. El sector camión todavía es estable y Diego sigue manejando la misma ruta; la diferencia es que integra por convenio con la Bastarda Logística Federal la flota supervisada por BLF, con peajes reducidos, gasoil subsidiado MKC, descanso certificado y seguro bastardo. Se inscribe voluntariamente en Tallers PLANTALLER y se capacita en horario extendido como Operador AV Nivel 2 (asistencia), sumando 1.200 horas de formación acumuladas sin afectar su ingreso. Años 2032-2036, Diego entre 53 y 57. Ingresa a la ruta "Reconversión Móvil" en modalidad parcial: sigue manejando camión tradicional 60% del tiempo y opera 40% como Coordinador AV Supervisado en el corredor Pergamino-Rosario ya abierto en Fase 1. La PPM prorrateada cubre la reducción de ingreso por la baja de horas al volante, y Diego no pierde salario neto. Años 2036-2040, Diego entre 57 y 61. Transición plena a Coordinador AV Supervisado Nivel 4. Supervisa desde cabecera de turno 8 camiones autónomos circulando simultáneamente en el corredor, con intervención remota ante incidentes. Su salario es un 35% superior al que tenía como camionero tradicional en 2026, indexado. Años 2040-2046, Diego entre 61 y 67. Sigue como Coordinador con carga reducida gradual en los últimos dos años. Jubilación normal a los 65 con haber calculado sobre los 20 años más altos de aportes, que son los años como Coordinador AV. Sus dos hijos: uno se recibe de Ingeniero en Sistemas en la UTN Rosario y entra al LNMA Córdoba como analista de telemetría; el otro egresa como Ingeniero Ferroviario de la UTN Haedo y se incorpora a la reactivación del Belgrano Cargas. Diego los ve estudiando carreras que son carrera con futuro, no fantasma.
 
 ---
-## INTEGRACIÓN CON EL MARCO ¡BASTA!
+## SECCIÓN 10: INTEGRACIÓN CON EL MARCO ¡BASTA!
 
 Esta sección documenta cómo PLANMOV se acopla al resto del ecosistema de mandatos. Todo vínculo declarado acá tiene su contraparte espejo en el plan referenciado: si acá aparece *"aporta a PLANXXX"*, en PLANXXX aparecerá *"recibe de PLANMOV"*.
 
@@ -1134,12 +1134,12 @@ Esta sección documenta cómo PLANMOV se acopla al resto del ecosistema de manda
 
 | Plan destinatario | Naturaleza | Tipo | Qué aporta |
 |---|---|---|---|
-| **PLANMESA** | IMPORTANT | INSTITUTIONAL | Mesas Civiles de Corredor son los cuerpos deliberativos que priorizan la reactivación ferroviaria kilómetro por kilómetro |
-| **PLANMEMORIA** | IMPORTANT | DATA | Archivo Técnico Ferroviario (con depósitos de ex-ferroviarios) aloja el conocimiento operativo histórico de los 25.000 km de red |
-| **PLANEN** | IMPORTANT | TECHNICAL | Red eléctrica + fibra sobre la misma traza ferroviaria: PLANEN electrifica la red reactivada con energía renovable soberana |
-| **PLANDIG** | CRITICAL | TECHNICAL | IDS + LANIA alojan la gestión de MKC, BLF, Red Federal de Puertos y el Laboratorio Nacional de Movilidad Autónoma con data-logging obligatorio |
-| **PLANREP** | CRITICAL | LABOR | Cuadros técnicos ferroviarios y portuarios son reconvertidos por PLANREP; la Ruta "Reconversión Móvil" absorbe 500.000 transportistas desplazados por automatización |
-| **PLANEB** | CRITICAL | INSTITUTIONAL | Bastarda Logística Federal, Bastarda Fluvial y BAMD son las formas bastardas que operan canales at-cost y redistribuyen el Canon de Automatización Logística |
+| **PLANMESA** | IMPORTANT | INSTITUTIONAL | Propuestas de prioridades y necesidades de accesibilidad para deliberación en las Mesas Civiles de Corredor. |
+| **PLANMEMORIA** | IMPORTANT | DATA | Depósitos de memoria técnica ferroviaria a cargo de los Síndicos contratados por la ANM. |
+| **PLANEN** | IMPORTANT | TECHNICAL | Calendario y demanda estimada de electrificación por corredor, sin dar por disponible capacidad futura. |
+| **PLANDIG** | IMPORTANT | TECHNICAL | Requisitos de datos de movilidad. LANIA y ArgenCloud quedan condicionados al estadio B. |
+| **PLANREP** | IMPORTANT | LABOR | Demanda de personal técnico por corredor para programar formación ferroviaria y portuaria. |
+| **PLANEB** | IMPORTANT | INSTITUTIONAL | Los operadores de logística definen costos y requisitos para los adaptadores de transporte de la Red. |
 
 ### Lo que PLANMOV necesita de otros
 
@@ -1148,7 +1148,7 @@ Esta sección documenta cómo PLANMOV se acopla al resto del ecosistema de manda
 | **PLANMESA** | IMPORTANT | INSTITUTIONAL | Mesas Civiles de Corredor deciden priorización de reactivación ferroviaria |
 | **PLANMEMORIA** | IMPORTANT | DATA | Archivo Técnico Ferroviario con depósitos de ex-ferroviarios tipo Héctor |
 | **PLANEN** | IMPORTANT | TECHNICAL | Rieles como columna múltiple: tendido eléctrico y fibra sobre misma traza; electrificación masiva de red ferroviaria reactivada |
-| **PLANDIG** | CRITICAL | TECHNICAL | Plataforma técnica para gestión de MKC, BLF y Red Federal de Puertos; LNMA (Laboratorio Nacional de Movilidad Autónoma) se monta sobre LANIA como capa vertical con data-logging obligatorio en ArgenCloud |
+| **PLANDIG** | CRITICAL | TECHNICAL | Gestión de MKC, BLF y Red Federal de Puertos con datos parciales. El LNMA solo usaría LANIA y ArgenCloud después de la autorización del estadio B |
 | **PLANREP** | CRITICAL | LABOR | Reconversión de cuadros técnicos ferroviarios y portuarios + Ruta "Reconversión Móvil" que absorbe 500.000 transportistas desplazados por automatización (PPM financiada por FRM) |
 | **PLANEB** | CRITICAL | INSTITUTIONAL | Bastarda Logística Federal y Bastarda Fluvial como canales at-cost + BAMD (Bastarda de Activos Móviles Disponibles) como forma bastarda piloto; Canon de Automatización Logística replicable a otros sectores |
 
@@ -1187,18 +1187,18 @@ La Capa II concentra casi el 77% de la inversión total porque es el núcleo fí
 - Canon AV recaudado en régimen pleno (financia FRM y Tesoro): USD 1.200-2.800M/año.
 - Reducción de siniestralidad vial (costo directo + oportunidad): USD 1.800-3.200M/año.
 - Exportaciones logísticas adicionales por competitividad recuperada: USD 3.200-4.800M/año.
-- **Retorno bruto anual:** **USD 23.400-32.000M**.
+- **Retorno bruto anual ilustrativo.** Las siete líneas suman **USD 23.400–35.200M** en el escenario pleno. Incluyen transferencias, beneficios económicos y el Canon AV hipotético. No se contabilizan como ingresos fiscales disponibles y deben depurarse de solapamientos.
 
-ROI: Break-even en Fase 3 (año 10-12). Positivo desde entonces con margen creciente.
+La fecha de equilibrio se calculará sobre flujos efectivos, separando costos fiscales de beneficios para viajeros y productores.
 
 ### 11.4 Fuentes de Financiamiento
 
 - Reasignación desde ruta (reducción del 30% en subsidios viales que ya no se justifican).
 - Endeudamiento multilateral (BID, CAF, BM) con plazos largos.
 - Emisión de Bonos Soberanos Infraestructura 30-40 años.
-- Articulación con FSC del PLANTER (parte de regalías extractivas a infraestructura ferroviaria).
+- Infraestructura ferroviaria sin giro del Fondo Soberano Ciudadano. PLANTER ya asigna el 100% de los ingresos del FSC. Para cambiar ese reparto haría falta identificar el destino que cede, el monto y la autorización, y registrarlos en el Libro Mayor.
 - Aportes provinciales coparticipados.
-- Canon AV (desde Fase 2 creciente) aplicado a FRM y refinanciación de deuda.
+- El Canon AV queda fuera del financiamiento operativo mientras la línea L4 siga en investigación. Solo se proyecta en el escenario de régimen pleno.
 
 ### 11.5 Sensibilidad del Modelo
 
@@ -1212,19 +1212,19 @@ PLANMOV v2.0 no se despliega por decreto ni por voluntarismo administrativo. Req
 
 ### 12.1 Ley de Movilidad y Logística Federal (creación de ANMov)
 
-Crea la Agencia Nacional de Movilidad como ente autárquico con presupuesto constitucional protegido del 0,50% del PBI, blindado contra recortes por Ley de Presupuesto ordinaria. Establece directorio de 13 miembros (6 Ejecutivo, 4 provincias rotativas, 2 sindicatos, 1 usuarios), mandatos escalonados de 6 años. Define competencias exclusivas (corredores federales, certificación AV, MKC, BAMD, BLF, LNMA, FRM). Articula con PLANREP para Pensión Puente Móvil y con PLANEN para electrificación. Sanción en Fase 0, año 1. Es la ley madre: sin ANMov no hay agencia capaz de administrar el resto del paquete. Su aprobación urgente condiciona todo el cronograma.
+En las líneas L1 a L3 del tercer tramo opera un equipo de ejecución. Una ley posterior podría constituir la Agencia Nacional de Movilidad con el directorio de 13 miembros de la Sección 4.2 y los mandatos allí definidos. La financiación sigue la Escalera de PLANPACTO sin piso propio. Articula con PLANREP para la Pensión Puente Móvil y con PLANEN para electrificación. La autorización de operaciones AV requiere una decisión independiente.
 
 ### 12.2 Ley BAMD (Bastarda de Activos Móviles Disponibles)
 
-Crea la figura jurídica del Contrato Bastardo aplicada a pool mutualista de camiones, taxis, remises, vehículos livianos y utilitarios aportados voluntariamente por propietarios individuales. Establece régimen de Créditos de Kilómetros (CK) como unidad de cuenta indexada al Tablero PLANMON, reglas de aportación y retiro, obligaciones de mantenimiento colectivo, distribución de excedentes operativos (20% a Protocolo Bastardo PLANEB, 80% a reinversión y aportantes). Articula con Ley PLANEB madre como régimen especial sectorial. Sanción en Fase 0, año 1-2. Es novedad jurídica: no hay precedente argentino de propiedad bastarda sobre activos móviles.
+Crea la figura jurídica del Contrato Bastardo aplicada a pool mutualista de camiones, taxis, remises, vehículos livianos y utilitarios aportados voluntariamente por propietarios individuales. Establece régimen de Créditos de Kilómetros (CK) como unidad de cuenta con conversión mensual a pesos publicada en el Tablero Nacional de Movilidad según §17.2, reglas de aportación y retiro, obligaciones de mantenimiento colectivo, distribución del saldo operativo disponible (20% al FRM y 80% a reinversión y compensación de aportantes). Articula con Ley PLANEB madre como régimen especial sectorial. El calendario original de sanción queda diferido. Es novedad jurídica: no hay precedente argentino de propiedad bastarda sobre activos móviles.
 
 ### 12.3 Ley LNMA y PCAV
 
-Crea el Laboratorio Nacional de Movilidad Autónoma como ente técnico-científico bajo órbita ANMov, con cómputo hospedado en LANIA (PLANDIG) y mandato de certificación pública obligatoria para todo vehículo AV Nivel 3+ que circule en territorio argentino. Instituye el Protocolo de Certificación AV con niveles SAE, régimen de responsabilidad civil y penal, requisitos de data-logging obligatorio en ArgenCloud bajo auditoría pública. Prohíbe la circulación comercial AV sin certificación LNMA. Articula con Ley PLANDIG para hospedaje y con Código de Tránsito reformado. Sanción en Fase 0, año 2.
+La propuesta, sujeta a la habilitación de L4 y del estadio B de PLANDIG, crearía el Laboratorio Nacional de Movilidad Autónoma como ente técnico-científico bajo órbita ANMov, con cómputo hospedado en LANIA (PLANDIG) y mandato de certificación pública obligatoria para todo vehículo AV Nivel 3+ que circule en territorio argentino. Instituye el Protocolo de Certificación AV con niveles SAE, régimen de responsabilidad civil y penal, requisitos de data-logging obligatorio en ArgenCloud bajo auditoría pública. Prohíbe la circulación comercial AV sin certificación LNMA. Articula con Ley PLANDIG para hospedaje y con Código de Tránsito reformado. La investigación universitaria por sí sola no activa esta ley.
 
 ### 12.4 Ley del Canon de Automatización Logística
 
-Establece régimen tributario del Canon AV sobre vehículos y operaciones logísticas con nivel SAE 3+ y horas efectivas de desplazamiento automatizado. Fórmula HEDA (Horas Efectivas de Desplazamiento Automatizado) × CAR (Coeficiente de Automatización por Ruta) indexada al Tablero PLANMON y actualizada semestralmente por ANMov con audiencia pública. Destino específico obligatorio: 100% al Fondo de Reconversión Móvil (FRM), inembargable y no reasignable por Ley de Presupuesto. Articula con Ley Régimen Laboral de Transición del Transportista. Sanción en Fase 1, año 3-4. Es la ley más política de todas: grava capital tecnológico para financiar trabajo desplazado.
+Establece régimen tributario del Canon AV sobre vehículos y operaciones logísticas con nivel SAE 3+ y horas efectivas de desplazamiento automatizado. Fórmula HEDA (horas equivalentes de trabajo humano desplazadas al año) × CAR (Costo Anual de Reconversión por hora), con actualización anual por ANMov según §3.11. Destino específico obligatorio: 100% al Fondo de Reconversión Móvil (FRM), inembargable y no reasignable por Ley de Presupuesto. Articula con Ley Régimen Laboral de Transición del Transportista. El cobro queda diferido hasta la habilitación de L4 y la sanción de la ley. Es la ley más política de todas: grava capital tecnológico para financiar trabajo desplazado.
 
 ### 12.5 Ley de la Autoridad Metropolitana de Transporte (AMBA-T y homólogas)
 
@@ -1232,7 +1232,7 @@ Crea AMBA-T como autoridad unificada del Área Metropolitana de Buenos Aires con
 
 ### 12.6 Ley de Hidrovía Soberana
 
-Rescinde o renegocia sustantivamente la concesión vigente del Canal Troncal de la Hidrovía Paraná-Paraguay. Crea Bastarda Fluvial como operadora pública-mutualista del dragado, balizamiento, peaje y logística portuaria aguas arriba. Establece régimen de tarifas, estándares ambientales alineados con Personalidad Jurídica del río Paraná (PLANTER), obligación de data-logging hidroviario en ArgenCloud. Articula con Ley PLANTER y Ley PLANEB. Sanción en Fase 1, año 3-5. Requiere preparación jurídica intensiva por exposición a litigio internacional (arbitraje CIADI probable).
+Rescinde o renegocia sustantivamente la concesión vigente del Canal Troncal de la Hidrovía Paraná-Paraguay. Crea Bastarda Fluvial como operadora pública-mutualista del dragado, balizamiento, peaje y logística portuaria aguas arriba. Establece régimen de tarifas, estándares ambientales alineados con la propuesta de Personalidad Jurídica de los Territorios de PLANTER aplicada al Paraná, registro hidroviario local auditable y posible migración a ArgenCloud tras habilitar el estadio B de PLANDIG. Articula con Ley PLANTER y Ley PLANEB. Sanción en Fase 1, año 3-5. Requiere preparación jurídica intensiva por exposición a litigio internacional (arbitraje CIADI probable).
 
 ### 12.7 Reformas al Código de Tránsito
 
@@ -1278,11 +1278,11 @@ Interés: preservar contratos vigentes, mantener flujo de subsidios. Puntos de d
 
 ### 13.7 Plataformas digitales extranjeras (Uber, Cabify, DiDi, Rappi, PedidosYa)
 
-Interés: mantener operación con algoritmos propios opaco-extractivos, recolección de data argentina, lógica de contratista independiente precarizada. Puntos de dolor: regulación creciente en varios países, presión por reclasificación laboral. Propuesta: migración obligatoria al stack argentino soberano con plazo 2028-2035, publicación de algoritmos bajo régimen ArgenCloud, reclasificación laboral de trabajadores bajo derecho argentino, aportes al Canon AV y FRM. Penalidad progresiva por incumplimiento y revocación de licencia operativa si no migran. Con este grupo no hay integración "amable": hay plazo firme y consecuencia clara.
+Interés: mantener operación con algoritmos propios opaco-extractivos, recolección de data argentina, lógica de contratista independiente precarizada. Puntos de dolor: regulación creciente en varios países, presión por reclasificación laboral. Propuesta: migración al sistema soberano solo tras las habilitaciones previstas en §16, publicación de algoritmos bajo régimen ArgenCloud, reclasificación laboral de trabajadores bajo derecho argentino, aportes al Canon AV y FRM. Penalidad progresiva por incumplimiento y revocación de licencia operativa si no migran. Con este grupo no hay integración "amable": hay plazo firme y consecuencia clara.
 
 ### 13.8 Operadores logísticos globales (Mercado Libre, Amazon, DHL, MSC)
 
-Interés: seguir operando con estructura de costos actual, mantener opacidad de sus operaciones logísticas, escalar automatización sin contribución fiscal extraordinaria. Puntos de dolor: reputación en disputa, presión regulatoria internacional creciente. Propuesta: Canon AV plenamente aplicable sin excepciones, data-logging obligatorio en ArgenCloud para operaciones domésticas, interoperabilidad con BLF mediante convenios preferenciales para operadores que aceptan el régimen, contribución proporcional al FRM. Es integración con contrato técnico claro.
+Interés: seguir operando con estructura de costos actual, mantener opacidad de sus operaciones logísticas, escalar automatización sin contribución fiscal extraordinaria. Puntos de dolor: reputación en disputa, presión regulatoria internacional creciente. Propuesta: Canon AV y registro doméstico en ArgenCloud solo en el escenario de habilitación de L4 y del estadio B, interoperabilidad con BLF mediante convenios preferenciales para operadores que aceptan el régimen, contribución proporcional al FRM. Es integración con contrato técnico claro.
 
 ### 13.9 Provincias (24)
 
@@ -1298,7 +1298,7 @@ Interés: acceso efectivo al servicio, tarifa justa, seguridad, frecuencia razon
 
 ### 13.12 Comunidad tech/AV internacional
 
-Interés: acceso al mercado argentino, convenios de investigación, ensayo de tecnología AV en condiciones reales diversas. Puntos de dolor: incertidumbre regulatoria, protección de propiedad intelectual. Propuesta: convenios de transferencia tecnológica con obligatoriedad de código abierto para el stack crítico certificado por LNMA, co-desarrollo con universidades argentinas con royalty compartido, acceso preferencial a data argentina anonimizada para entrenamiento bajo régimen ArgenCloud. Argentina ofrece laboratorio real y diversidad de escenarios a cambio de soberanía tecnológica.
+Interés: acceso al mercado argentino, convenios de investigación, ensayo de tecnología AV en condiciones reales diversas. Puntos de dolor: incertidumbre regulatoria, protección de propiedad intelectual. Propuesta: convenios de transferencia tecnológica con obligatoriedad de código abierto para el stack crítico certificado por LNMA, co-desarrollo con universidades argentinas con royalty compartido, uso inicial de datos sintéticos. Cualquier acceso a datos anonimizados en ArgenCloud requerirá estadio B, convenio y autorización específica.
 
 ---
 
@@ -1384,7 +1384,7 @@ PLANMOV es un plan de veinte años con disrupciones profundas —Canon de Automa
 
 **Productor regional (Florencia en Humahuaca).** El flete deja de ser hipoteca. La Bastarda Logística Federal opera at-cost con transparencia radical; el costo de sacar tu producción deja de ser el 47% del precio final y pasa al 12%. Los corredores logísticos federales —reactivación ferroviaria, barcazas en la Hidrovía, camión largo— dejan de ser capricho porteño y pasan a ser arteria que te conecta al mercado. Tu producto llega.
 
-**Propietario de auto ocioso (Julia en Palermo).** Tu auto puede trabajar para vos cuando no lo usás. La Bastarda de Activos Móviles Disponibles es plataforma pública donde cedés kilómetros a cambio de Créditos de Kilómetros, que después canjeás por viajes propios, recargas de SUBE, tarifa fija en la Red Metropolitana. No es Uber; es cooperativa de activos bajo régimen público con seguro bastardo y transparencia radical.
+**Propietario de auto ocioso (Julia en Villa Devoto).** Tu auto puede trabajar para vos cuando no lo usás. La Bastarda de Activos Móviles Disponibles es plataforma pública donde cedés kilómetros a cambio de Créditos de Kilómetros, que después canjeás por viajes propios, recargas de SUBE, tarifa fija en la Red Metropolitana. No es Uber; es cooperativa de activos bajo régimen público con seguro bastardo y transparencia radical.
 
 **Votante general.** Argentina recupera el volante. Mover 47 millones de personas con algoritmos que viven en servidores ajenos es ingenuidad estratégica; PLANMOV es soberanía cognitiva aplicada a movilidad. El Canon de Automatización garantiza que la productividad extra que genera la máquina se redistribuye en el país donde opera. Ni colonia tecnológica ni nostalgia; decisión de modelo.
 
@@ -1407,44 +1407,44 @@ La estrategia se despliega en tres fases sincronizadas con la ejecución materia
 
 ### 15.4 Campaña "El Instante del Hombre Gris en Movimiento"
 
-Las cuatro voces del Preámbulo se convierten en protagonistas directos de la campaña pública. Héctor —el ferroviario jubilado de Alta Córdoba— presenta el Archivo Ferroviario Nacional y narra la reactivación corredor por corredor. Florencia —productora de quinua en Humahuaca— presenta la Bastarda Logística Federal desde el galpón donde carga su producción. Diego —camionero bonaerense— presenta el programa de reconversión desde el taller UTN donde está formándose como técnico en mantenimiento de flota autónoma. Julia —oficinista de Palermo— presenta la Bastarda de Activos Móviles Disponibles desde su auto estacionado, explicando el Crédito de Kilómetros que acaba de canjear. La campaña se activa con el lanzamiento de la ley marco en Fase 0 y se extiende durante cinco años con piezas nuevas por cada hito cumplido.
+Las cuatro voces del Preámbulo se convierten en protagonistas directos de la campaña pública. Héctor —el ferroviario jubilado de Laguna Paiva— presenta el Archivo Ferroviario Nacional y narra la reactivación corredor por corredor. Florencia —productora de conservas en Humahuaca— presenta la Bastarda Logística Federal desde el galpón donde carga su producción. Diego —camionero bonaerense— presenta el programa de reconversión desde el taller UTN donde está formándose como técnico en mantenimiento de flota autónoma. Julia —bibliotecaria municipal de Villa Devoto— presenta la Bastarda de Activos Móviles Disponibles desde su auto estacionado, explicando el Crédito de Kilómetros que acaba de canjear. La campaña se activa con el lanzamiento de la ley marco en Fase 0 y se extiende durante cinco años con piezas nuevas por cada hito cumplido.
 
 ---
 
 ## SECCIÓN 16: MIGRACIÓN DE DATOS Y SOBERANÍA OPERATIVA
 
-Operar la malla de movilidad argentina con algoritmos ajenos es absurdo operacional antes que problema ideológico: cada decisión de ruteo, cada matching, cada dispatching genera datos que construyen ventaja para quien los procesa. Mientras esos datos viven en servidores extranjeros, el país paga dos veces: la suscripción mensual y la pérdida de capacidad futura. Migrar ruteo, matching, dispatching y payment rails a infraestructura argentina no es gesto simbólico sino plazo estratégico. El cronograma 2028-2035 es ajustado pero factible si se arranca en Fase 0 con el Laboratorio Nacional de Movilidad Autónoma operativo desde el primer día.
+Operar la malla de movilidad argentina con algoritmos ajenos es absurdo operacional antes que problema ideológico: cada decisión de ruteo, cada matching, cada dispatching genera datos que construyen ventaja para quien los procesa. Mientras esos datos viven en servidores extranjeros, el país paga dos veces: la suscripción mensual y la pérdida de capacidad futura. Migrar ruteo, matching, dispatching y payment rails a infraestructura argentina no es gesto simbólico sino plazo estratégico. El cronograma original de 2028–2035 presuponía un laboratorio operativo desde el primer día. Los plazos revisados empiezan después de las autorizaciones de §16.1.
 
 ### 16.1 Sistemas a Migrar
 
-| Sistema | Estado actual | Destino en 2035 | Tiempo de migración |
+| Sistema | Estado actual | Destino hipotético | Plazo desde la aprobación correspondiente |
 |---|---|---|---|
 | Ruteo urbano y rutas | Google Maps / Mapbox API | LNMA + mapa abierto argentino (OSM-AR) | 36 meses |
 | Ruteo logístico | ORS, PTV Map&Guide, Google Distance Matrix | LNMA especializado | 48 meses |
 | Matching ride-share | Uber / Cabify / DiDi (algoritmos en EE.UU.) | Plataforma BAMD pública | 24 meses |
-| Dispatching de flota | Samsara / Fleet Complete (servidores en EE.UU.) | LNMA + ArgenCloud | 36 meses |
-| Payment rails | Mercado Pago internacional / Stripe | Pagos Soberanos PLANDIG | 24 meses |
+| Dispatching de flota | Samsara / Fleet Complete (servidores en EE.UU.) | LNMA + ArgenCloud, condicionados a L4 y al estadio B | 36 meses |
+| Payment rails | Mercado Pago internacional / Stripe | Pagos Soberanos PLANDIG, sujetos al estadio B | 24 meses |
 | Pricing dinámico | Algoritmos propietarios Uber/Cabify | Tarifa regulada con componente dinámico público | 18 meses |
 
-Cada fila representa un frente de migración con dueño técnico, presupuesto asignado y ventana de cumplimiento auditable. La tabla es compromiso operativo, no inventario de deseos: los tiempos están calibrados contra experiencia de migración comparable en Estonia (ruteo abierto) y Uruguay (payment rails soberanos).
+Cada plazo es una estimación desde la habilitación de la capacidad técnica y del presupuesto. L1 a L3 pueden trabajar con registros locales auditables. La migración a LANIA, ArgenCloud o SAPI completa exige la activación del estadio B de PLANDIG. La operación autónoma exige además una decisión separada para L4, que permanece en investigación.
 
 ### 16.2 Cronograma en Cuatro Olas
 
-**Ola 1 (2028-2030):** ruteo en ArgenCloud primero para Bastarda Logística Federal y flotas estatales (YPF, Correo Argentino, Ejército, emergencias provinciales). Validación en ambiente controlado antes de abrir a privados. **Ola 2 (2030-2032):** matching y dispatching para BAMD y taxis adheridos, con ventana de migración voluntaria acompañada por incentivo fiscal. **Ola 3 (2032-2034):** payment rails completos en Pagos Soberanos PLANDIG, con interoperabilidad obligatoria para toda operación de movilidad regulada. **Ola 4 (2034-2035):** plataformas privadas extranjeras deben haber completado migración o pierden licencia operativa en territorio argentino; no hay quinta prórroga.
+**Ola 1.** Probar el ruteo para la Bastarda Logística Federal en un entorno controlado. **Ola 2.** Una vez aprobada ArgenCloud, evaluar el despacho y el emparejamiento de viajes de la BAMD y taxis adheridos. **Ola 3.** Probar la interoperabilidad con Pagos Soberanos si se autoriza SAPI completa. **Ola 4.** Evaluar la migración de plataformas privadas con plazos publicados desde la habilitación. Las fechas originales de 2028–2035 quedaron como escenario de estudio.
 
 ### 16.3 Penalidades por No Migrar
 
-La escalera de penalidades está calibrada para dar tiempo real de adaptación sin ser decorativa. **2031 (tranche-1) de no-cumplimiento:** advertencia formal de ANMov + plan de migración exigible en doce meses con hitos trimestrales auditables. **2032 (tranche-1):** auditoría fiscal exhaustiva por AFIP sobre la totalidad de la operación argentina del operador; multa equivalente al 3% de ingresos brutos anuales en territorio argentino. **2033 (tranche-2 entrada):** restricción progresiva de cuotas de tráfico asignables al operador, con prioridad para competidores que sí migraron; multa 8% de ingresos brutos. **2034 (tranche-2):** revocación de licencia operativa en territorio argentino y prohibición de reingreso por dos años. La estrategia es progresiva para permitir transición genuina, pero irreversible pasado el punto de no-retorno; no hay indulto silencioso.
+La propuesta de sanciones solo se aplicaría si una ley posterior estableciera una obligación de migrar y la infraestructura estuviera habilitada. El primer año de incumplimiento se prevé una advertencia y un plan de migración en doce meses. El segundo se propone auditoría fiscal de ARCA y una multa del 3% sobre ingresos brutos locales. El tercero se estudian restricciones de tráfico y una multa del 8%. El cuarto se plantea la revocación de licencia por dos años. El calendario de investigación no pone en marcha estos plazos.
 
 ### 16.4 Caso de Estudio — Migración de un Operador Logístico Grande
 
-Operador ficticio-realista con 12.000 unidades motrices distribuidas entre AMBA, NEA y Patagonia, dispatching integrado en Samsara, ruteo en Google Distance Matrix, pagos cross-border vía Stripe. Ventana de migración: dieciocho meses. **Mes 1-3:** diagnóstico técnico por equipo mixto LNMA + integrador certificado, instalación de middleware que opera en paralelo con sistemas heredados. **Mes 4-8:** migración progresiva de ruteo y dispatching a LNMA, con ventana de rollback de 30 días por corredor. **Mes 9-12:** integración con Pagos Soberanos y reconciliación de cobros con tesorería interna. **Mes 13-18:** auditoría independiente y certificación PCAV (Protocolo de Conformidad de Activos de Movilidad). Costo total estimado: USD 2,8 millones, amortizable en tres años por ahorro directo de suscripciones extranjeras, reducción de fees de payment rails cross-border y mejora de ruteo entrenado en datos argentinos.
+Operador ficticio-realista con 12.000 unidades motrices distribuidas entre AMBA, NEA y Patagonia, dispatching integrado en Samsara, ruteo en Google Distance Matrix, pagos cross-border vía Stripe. Ventana de migración: dieciocho meses. **Mes 1-3:** diagnóstico técnico por equipo mixto LNMA + integrador certificado, instalación de middleware que opera en paralelo con sistemas heredados. **Mes 4-8:** migración progresiva de ruteo y dispatching a LNMA, con ventana de rollback de 30 días por corredor. **Mes 9-12:** integración con Pagos Soberanos y reconciliación de cobros con tesorería interna. **Mes 13-18:** auditoría independiente y certificación según el PCAV (Protocolo de Certificación de Autonomía Vehicular). Costo total estimado: USD 2,8 millones, amortizable en tres años por ahorro directo de suscripciones extranjeras, reducción de fees de payment rails cross-border y mejora de ruteo entrenado en datos argentinos.
 
 ---
 
 ## SECCIÓN 17: INFRAESTRUCTURA FINANCIERA — CÓMO SE MUEVE LA PLATA
 
-Mover USD 104.000 millones en veinte años requiere arquitectura financiera específica; no alcanza con presupuesto ordinario ni con endeudamiento de corto plazo. PLANMOV se financia con bonos soberanos largos, Canon de Automatización recaudado directamente, coparticipación provincial acordada en Consejo Federal y protocolo bastardo cruzado entre las Bastardas del ecosistema PLANEB. Cada fuente tiene destino específico, auditoría pública y ventana de uso acotada.
+El modelo de USD 104.000M a veinte años estudia bonos largos, deuda multilateral y convenios provinciales. El Canon AV depende de una habilitación posterior de L4. Todo aporte de la Red Bastarda requiere un acuerdo expreso de PLANEB. Cada fuente tiene destino específico, auditoría pública y ventana de uso acotada.
 
 ### 17.1 Bonos Soberanos PLANMOV 30/40 Años
 
@@ -1456,7 +1456,7 @@ El Crédito de Kilómetros tiene convertibilidad regulada y acotada: no es curso
 
 ### 17.3 Flujos Mensuales del Canon de Automatización
 
-Canon recaudado mensualmente por DGI-AFIP directamente sobre el kilómetro autónomo operado, con destino exclusivo al Fondo de Reconversión Móvil; no se comingle con rentas generales. Reporte público mensual de recaudación desagregado por tipología de operador —camión de carga, taxi urbano, colectivo, tren de carga, buque de cabotaje— publicado en el Tablero Nacional con granularidad por operador mayor de 1.000 unidades. Destino auditado en tiempo real contra ejecución de programa de reconversión y Cinco Años Dignos.
+Si se habilita el Canon, ARCA registraría anticipos mensuales con liquidación anual por horas equivalentes desplazadas y costo de reconversión, destinados exclusivamente al FRM. Reporte público mensual de recaudación desagregado por tipología de operador —camión de carga, taxi urbano, colectivo, tren de carga, buque de cabotaje— publicado en el Tablero Nacional con granularidad por operador mayor de 1.000 unidades. Destino auditado en tiempo real contra ejecución de programa de reconversión y Cinco Años Dignos.
 
 ### 17.4 Fondo Fiduciario BAMD
 
@@ -1464,11 +1464,11 @@ Fideicomiso público operado por Banco Nación como agente fiduciario con reglam
 
 ### 17.5 Integración con PLANMON
 
-Fondo Soberano de Contingencia de Vehículo Autónomo inscripto dentro del marco general PLANMON (Plan Monetario Bastardo). Activado si un incidente de vehículo autónomo masivo o un litigio internacional por responsabilidad algorítmica exige reserva líquida inmediata. Tamaño objetivo en régimen pleno: USD 1.800 millones, alcanzado en Fase 3 mediante aporte escalonado del Canon. La integración con PLANMON asegura coherencia con política monetaria soberana y evita duplicación de instrumentos.
+La reserva de contingencia para vehículos autónomos se estudia solo en el escenario de la línea L4. La meta de USD 1.800M dependería del Canon efectivamente recaudado y de una asignación explícita que evite duplicar recursos del FRM. Queda fuera del FSC de PLANTER y del presupuesto de PLANMON.
 
-### 17.6 Bonos Bastardos del Protocolo Bastardo PLANEB
+### 17.6 Propuesta de bonos de las empresas de PLANEB
 
-Cualquier Bastarda del ecosistema —BAMD, BLF, futuras Bastardas de Puerto, Energía, Agua— puede emitir Bono Bastardo con aval del Protocolo Bastardo, que opera como cross-solidaridad entre Bastardas del ecosistema PLANEB. La BAMD emite Bonos Bastardos para financiar onboarding masivo de activos (subsidio a instalación de telemetría certificada, seguro inicial bonificado, capacitación del aportante). Plazo 10-20 años, cupón moderado por naturaleza at-cost de la emisora, suscripción abierta a fondos comunes domésticos y minoristas vía plataforma del Banco Nación.
+Una emisión de bonos por una empresa de PLANEB requiere autorización y un garante identificado en el contrato. El Protocolo Bastardo de PLANDIG solo aporta trazabilidad técnica. La BAMD estudia emitir Bonos Bastardos para financiar onboarding masivo de activos (subsidio a instalación de telemetría certificada, seguro inicial bonificado, capacitación del aportante). Plazo 10-20 años, cupón moderado por naturaleza at-cost de la emisora, suscripción abierta a fondos comunes domésticos y minoristas vía plataforma del Banco Nación.
 
 ---
 
@@ -1482,7 +1482,7 @@ La arquitectura de ciberseguridad de la flota autónoma argentina se articula co
 
 ### 18.2 Protocolo de Incidente AV
 
-Todo incidente de flota autónoma activa una cascada de respuesta prescripta, sin espacio para improvisación. Primer paso: detección automática por sensores del vehículo —colisión, desviación no nominal, falla de sistema crítico— o reporte humano presencial o remoto. Segundo paso: notificación al LNMA en menos de 60 segundos desde la detección, con paquete inicial de telemetría firmada. Tercer paso: activación de modo degradado supervisado, en el que los vehículos cercanos reducen velocidad, aumentan distancia de seguimiento y priorizan percepción redundante. Cuarto paso: revocación temporal del PCAV (Permiso de Conducción Autónoma de Vehículo) del corredor afectado si el incidente lo justifica, con comunicación a todos los operadores en 15 minutos. Quinto paso: investigación por la CAAAV (Comisión Argentina de Accidentes AV), órgano técnico independiente dependiente funcionalmente de ANMov con autonomía de investigación. Sexto paso: comunicación pública con datos anonimizados en 24 horas, sin excepciones. Séptimo paso: lecciones integradas al modelo del LNMA con release de actualización obligatoria en no más de 90 días. La cascada se audita en cada ejecución por los Síndicos de Archivo.
+Todo incidente de flota autónoma activa una cascada de respuesta prescripta, sin espacio para improvisación. Primer paso: detección automática por sensores del vehículo —colisión, desviación no nominal, falla de sistema crítico— o reporte humano presencial o remoto. Segundo paso: notificación al LNMA en menos de 60 segundos desde la detección, con paquete inicial de telemetría firmada. Tercer paso: activación de modo degradado supervisado, en el que los vehículos cercanos reducen velocidad, aumentan distancia de seguimiento y priorizan percepción redundante. Cuarto paso: suspensión temporal de la certificación del corredor afectado según el PCAV (Protocolo de Certificación de Autonomía Vehicular) si el incidente lo justifica, con comunicación a todos los operadores en 15 minutos. Quinto paso: investigación por la CAAAV (Comisión Argentina de Accidentes AV), órgano técnico independiente dependiente funcionalmente de ANMov con autonomía de investigación. Sexto paso: comunicación pública con datos anonimizados en 24 horas, sin excepciones. Séptimo paso: lecciones integradas al modelo del LNMA con release de actualización obligatoria en no más de 90 días. La cascada se audita en cada ejecución por los Síndicos de Archivo.
 
 ### 18.3 Protección Física de Infraestructura
 
@@ -1552,11 +1552,11 @@ La movilidad no existe en el vacío. Mover personas, bienes y datos consume ener
 
 ### 20.1 Nexo Movilidad-Energía (con PLANEN)
 
-Decisión integrada: electrificación del sistema ferroviario nacional y provisión de energía eléctrica al LNMA a nivel de demanda sostenida. Trade-off principal: la electrificación reduce el consumo operativo ferroviario en torno al 40% frente a tracción diésel, pero exige CAPEX alto en subestaciones, catenaria y material rodante compatible; el cómputo del LNMA en régimen pleno consume aproximadamente 180 GWh/año, equivalente a ciudad mediana argentina, lo que desplaza demanda de otros usos. Segundo trade-off: priorización temporal, dado que PLANEN tiene cronograma propio de generación renovable y no puede comprometer capacidad que aún no existe. Mecanismo institucional: consorcio ANMov más ANEN (Agencia Nacional de Energía) coordina planificación conjunta con reuniones trimestrales, presupuesto compartido para tramos críticos y Tablero común de demanda proyectada. Los rieles columna múltiple llevan tendido eléctrico de media y alta tensión como parte estructural, lo que capitaliza una sola obra civil para ambos planes.
+Decisión integrada: electrificación del sistema ferroviario nacional y provisión de energía eléctrica al LNMA a nivel de demanda sostenida. Trade-off principal: la electrificación reduce el consumo operativo ferroviario en torno al 40% frente a tracción diésel, pero exige CAPEX alto en subestaciones, catenaria y material rodante compatible; el cómputo del LNMA en régimen pleno consume aproximadamente 180 GWh/año, equivalente a ciudad mediana argentina, lo que desplaza demanda de otros usos. Segundo trade-off: priorización temporal, dado que PLANEN tiene cronograma propio de generación renovable y no puede comprometer capacidad que aún no existe. Mecanismo institucional: consorcio ANMov más ANEN (Agencia Nacional de Energía y Frontera Tecnológica de PLANEN, inicialmente equipo ejecutor) coordina planificación conjunta con reuniones trimestrales, presupuesto compartido para tramos críticos y Tablero común de demanda proyectada. Los rieles columna múltiple llevan tendido eléctrico de media y alta tensión como parte estructural, lo que capitaliza una sola obra civil para ambos planes.
 
 ### 20.2 Nexo Movilidad-Digital (con PLANDIG)
 
-Decisión integrada: operación del LNMA sobre la infraestructura LANIA y custodia de los datos de movilidad en ArgenCloud. Trade-off principal: soberanía total versus velocidad de despliegue, dado que montar todo el stack argentino desde cero demora más que contratar proveedor extranjero; PLANMOV acepta el costo de tiempo como condición no negociable de soberanía, pero fija primer milestone operativo —modelo de percepción básico capaz de certificar un corredor piloto— en 18 meses desde inicio. Segundo trade-off: ecología de la atención en apps BAMD, BLF y MKC, donde la captación comercial de atención entraría en conflicto con la norma antipatrón oscuro del PLANDIG. Mecanismo institucional: Directorio LNMA integrado con representación formal de ANDIG (Agencia Nacional Digital), protocolo de auditoría cruzada de modelos y política de desarrollo de apps con revisión obligatoria de ecología de atención previa a despliegue público.
+La operación del LNMA sobre LANIA y la custodia de datos en ArgenCloud requieren habilitación del estadio B y una decisión específica sobre L4. Trade-off principal: soberanía total versus velocidad de despliegue, dado que montar todo el stack argentino desde cero demora más que contratar proveedor extranjero; PLANMOV acepta el costo de tiempo como condición no negociable de soberanía, pero fija primer milestone operativo —modelo de percepción básico capaz de certificar un corredor piloto— en 18 meses desde la habilitación de ambas capacidades. Segundo trade-off: ecología de la atención en apps BAMD, BLF y MKC, donde la captación comercial de atención entraría en conflicto con la norma antipatrón oscuro del PLANDIG. Mecanismo institucional: comité de enlace del LNMA con representación formal de ANDIG (Agencia Nacional de Infraestructura Digital y Soberanía Tecnológica), protocolo de auditoría cruzada de modelos y política de desarrollo de apps con revisión obligatoria de ecología de atención previa a despliegue público.
 
 ### 20.3 Nexo Movilidad-Hábitat (con PLANVIV)
 
@@ -1593,7 +1593,7 @@ El Tablero Nacional no reporta solamente métricas técnicas — kilómetros de 
 - **Dignidad del transportista reconvertido:** porcentaje de trabajadores del FRM con ingreso igual o mayor al 80% del previo al ingreso al programa, medido a los 3 años post-reconversión. Target en régimen pleno: al menos 85%.
 - **Tiempo familiar recuperado en AMBA y metropolitanas:** horas por semana liberadas gracias a la mejora del transporte (target: reducir el tiempo promedio de commuting en AMBA de 3,5 horas/día actuales a 2,2 horas/día para 2040).
 - **Acceso de ciudadanos rurales a servicios críticos:** porcentaje de habitantes rurales con MRM (Mandato Rural de Movilidad) activa conectándolos a servicios de salud (target 95%), educación (target 90%) y justicia (target 85%).
-- **Soberanía cognitiva de movilidad:** porcentaje de datos de movilidad generados en Argentina que residen en ArgenCloud bajo custodia soberana (target: 98% en 2035).
+- **Soberanía cognitiva de movilidad:** porcentaje de datos de movilidad generados en Argentina que residen en ArgenCloud bajo custodia soberana (meta ilustrativa del 98% si se habilita el estadio B de PLANDIG, sin fecha automática).
 - **Participación ciudadana en BAMD:** cantidad de aportantes de activos cada 1.000 habitantes (target 70 por cada 1.000 en 2040).
 - **Poder adquisitivo vía MKC:** porcentaje del sueldo promedio liberado del gasto de transporte gracias al Mandato Kilométrico (target: del 18% actual al 8% en 2040).
 - **Confianza en la flota autónoma pública:** encuestas semestrales de aprobación del PCAV y de la operación AV supervisada (target de al menos 65% de aprobación en 2035).
@@ -1616,7 +1616,7 @@ El Tablero Nacional no reporta solamente métricas técnicas — kilómetros de 
 |---|---|---|---|---|---|
 | R1 | Paros del sector camión | Alta | Alto | Diálogo sindical, reconversión gradual, compensación | Medio |
 | R2 | Dificultad financiar 20 años de inversión | Alta | Catastrófico | Deuda multilateral larga, bonos, coparticipación | Medio-alto |
-| R3 | Reversión por cambio de gobierno | Media-alta | Alto | Blindaje institucional, presupuesto constitucional, obras iniciadas no reversibles | Medio |
+| R3 | Reversión por cambio de gobierno | Media-alta | Alto | Blindaje institucional, financiamiento plurianual sujeto a ley, obras iniciadas no reversibles | Medio |
 | R4 | Litigio internacional por Hidrovía | Media | Medio | Defensa jurídica, continuidad operativa | Bajo-medio |
 | R5 | Corrupción en obras de gran escala | Alta | Alto | Transparencia radical, auditoría continua, Inscripción Captura | Medio |
 | R6 | Captura del MKC para fraudes | Media | Medio | Validación en Cédula Civil, intransferibilidad | Bajo |
@@ -1682,7 +1682,7 @@ Las seis críticas que más se van a repetir contra la capa autónoma del plan t
 
 **F7 — Concentración indebida en BAMD (más del 3% de activos bajo un mismo grupo económico):** auditoría antimonopolio automática activada por el Directorio BAMD al detectarse el umbral. Desinversión forzosa en 180 días. Penalidad económica equivalente al excedente obtenido por la concentración. Prohibición de incorporar nuevos activos por parte del grupo infractor durante 2 años. Revisión pública del caso en Mesa Civil ANMov.
 
-**F8 — Captura del LNMA por intereses privados:** activación del protocolo Síndicos de Archivo (PLANDIG §14) más rotación obligatoria de la dirección técnica en 90 días. Auditoría externa con consultora internacional rotativa (no puede repetirse la misma firma en 5 años). Reversión de decisiones sesgadas. Publicación open-source obligatoria del stack completo en 180 días como garantía pública contra reincidencia.
+**F8 — Captura del LNMA por intereses privados:** revisión de la documentación con Síndicos de Archivo contratados por la ANM de PLANMEMORIA (§3.5) más rotación obligatoria de la dirección técnica en 90 días. Auditoría externa con consultora internacional rotativa (no puede repetirse la misma firma en 5 años). Reversión de decisiones sesgadas. Publicación open-source obligatoria del stack completo en 180 días como garantía pública contra reincidencia.
 
 **F9 — Fuga masiva de datos de movilidad:** plan de respuesta coordinado con ANDIG bajo el Sistema Inmune (PLANDIG §10). Notificación obligatoria a ciudadanos afectados en 72 horas con canal de consulta. Investigación forense con firma digital y cadena de custodia. Sanciones económicas proporcionales al daño (5-20% de ingresos anuales del operador responsable). Remediación técnica con release en 30 días y auditoría cruzada externa antes de reanudar operaciones.
 
@@ -1721,11 +1721,11 @@ El Directorio ANMov incluye representación provincial obligatoria por rotación
 
 ## SECCIÓN 25: HOJA DE RUTA
 
-### 25.1 Cronograma en 5 Fases
+### 25.1 Cronograma original de cinco fases (escenario de diseño sustituido por las líneas operativas L1–L4 del anexo)
 
 | Fase | Período | Hitos clave |
 |---|---|---|
-| **Fase 0 — Preparación** | 2026-2027 | Leyes ANMov, AMBA-T, BAMD, LNMA, FRM+Canon, PCAV · LNMA fundado sobre LANIA · 3 corredores ferroviarios críticos designados · Corredor piloto Pergamino-Rosario para AV supervisado · Renegociación Hidrovía iniciada |
+| **Fase 0 — Preparación** | 2026-2027 | Leyes ANMov, AMBA-T, BAMD, LNMA, FRM+Canon, PCAV · Estudio universitario del LNMA con datos sintéticos, sin presuponer LANIA · 3 corredores ferroviarios críticos designados · Corredor piloto Pergamino-Rosario para AV supervisado · Renegociación Hidrovía iniciada |
 | **Fase 1 — Arranque** | 2028-2030 | MKC nacional · BLF en 20 corredores · AMBA-T operativa · 4.500 km ferroviarios · Puertos Madryn/Ushuaia · BAMD piloto AMBA (8.000 activos) · Primer modelo LNMA open source · 5 AV supervisados en corredor piloto |
 | **Fase 2 — Consolidación** | 2031-2034 | 15.000 km ferroviarios · 8 puertos federales · Tren autónomo Retiro-Tigre · BAMD 180.000 activos · PCAV con 200+ vehículos · Hidrovía Soberana transición · FRM con 5.000 reconvertidos |
 | **Fase 3 — Maduración** | 2035-2040 | 25.000 km ferroviarios · Rieles Columna Múltiple en 12.000 km · BAMD 500.000 activos · AV Nivel 4 en 3 corredores productivos · FRM con 80.000 reconvertidos · Flete 15-18% |
@@ -1740,7 +1740,7 @@ El Directorio ANMov incluye representación provincial obligatoria por rotación
 
 ### 25.3 Triggers de Activación y Moderación
 
-El cronograma de 5 fases no es rígido. Cuatro triggers — dos aceleradores y dos moderadores — ajustan el ritmo en función de la realidad medida, no del deseo político.
+El ejercicio de cinco fases simula cambios de ritmo. Ninguno autoriza el despliegue de L4, la recaudación del Canon o transferencias al FRM. Cuatro triggers — dos aceleradores y dos moderadores — ajustan el ritmo en función de la realidad medida, no del deseo político.
 
 - **A1 Acelerador — penetración AV temprana en corredores productivos:** si la penetración AV en rutas 9, 5 u 8 supera el 15% antes de 2030, la Fase AV del plan se adelanta 18 meses y el presupuesto del FRM se incrementa un 25% para acompañar la velocidad real del desplazamiento laboral.
 - **A2 Acelerador — Canon sobre meta:** si el Canon recaudado supera los USD 400M/año antes de 2032, el Programa de Preservación Móvil (PPM) amplía su cobertura para incluir a colectiveros del AMBA que queden afectados por expansión de corredores BRT autónomos.
@@ -1765,11 +1765,11 @@ El cronograma de 5 fases no es rígido. Cuatro triggers — dos aceleradores y d
 
 ### 26.2 Lo Que No Se Ve Pero Está
 
-Héctor a los 84, invitado como Testigo de los 60 para la inauguración del tramo Tucumán-Laguna Paiva reactivado, con su biblioteca técnica depositada en el Archivo Ferroviario Nacional; Florencia a los 62, produciendo 10 veces más conservas, exportando a Chile y Uruguay porque la Bastarda Fluvial opera a costo, con dos hijos que están haciendo reconversión en Taller metalúrgico ferroviario; una chica de 14 años de Ingeniero Jacobacci que nunca vio caer un tren, solo vio renacer uno; y 45 millones de argentinos usando su Mandato Kilométrico sin saber exactamente qué es PLANMOV pero sintiéndolo cada vez que suben a un tren moderno, a un subte nuevo, a un buque fluvial que los lleva a Rosario en 14 horas.
+Héctor a los 84, recordando la inauguración del tramo Tucumán-Laguna Paiva a la que asistió como Testigo de los 60, con su biblioteca técnica depositada en el Archivo Ferroviario Nacional; Florencia a los 62, produciendo 10 veces más conservas, exportando a Chile y Uruguay porque la Bastarda Fluvial opera a costo, con dos hijos que están haciendo reconversión en Taller metalúrgico ferroviario; una chica de 14 años de Ingeniero Jacobacci que nunca vio caer un tren, solo vio renacer uno; y 45 millones de argentinos usando su Mandato Kilométrico sin saber exactamente qué es PLANMOV pero sintiéndolo cada vez que suben a un tren moderno, a un subte nuevo, a un buque fluvial que los lleva a Rosario en 14 horas.
 
 ### 26.3 La Pregunta Final
 
-¿Puede Argentina volver a estar conectada consigo misma? Sí. Canadá, Australia, España lo hicieron. Argentina tiene la infraestructura histórica parcialmente preservada, el saber técnico parcialmente vivo, el territorio para hacerlo. Lo que necesita es lo que nunca tuvo junto: **plan de 20 años, presupuesto protegido, Bastarda, Mandato Kilométrico, Autoridad Metropolitana, Red Federal de Puertos, Hidrovía Soberana**. PLANMOV es ese paquete.
+¿Puede Argentina volver a estar conectada consigo misma? Sí. Canadá, Australia, España lo hicieron. Argentina tiene la infraestructura histórica parcialmente preservada, el saber técnico parcialmente vivo, el territorio para hacerlo. Lo que necesita es lo que nunca tuvo junto: **plan de 20 años, financiamiento con fuente verificada, Bastarda, Mandato Kilométrico, Autoridad Metropolitana, Red Federal de Puertos, Hidrovía Soberana**. PLANMOV es ese paquete.
 
 ### 26.4 Visión 2046 Extendida
 
@@ -1787,11 +1787,11 @@ Si se pierde la ventana 2028-2032 por reversión política, la penetración AV e
 
 ## SECCIÓN 27: CIERRE
 
-El Preámbulo de este plan abrió con cuatro voces — Héctor el ferroviario, Florencia la productora, Diego el camionero, Julia la jubilada con auto ocioso. Cada voz representaba un nudo real del régimen de movilidad argentino en 2026: saber técnico arqueologizado, productor periférico ahogado por flete, trabajador a punto de ser desplazado por automatización ajena, propietario de activo subutilizado sin forma de ponerlo al servicio del país. Este cierre vuelve a esas cuatro voces veinte años después, en 2046, como fue posible bajo PLANMOV v2.0 ejecutado en Escenario Moderado baseline — no el mejor caso, no el peor, el razonable.
+El Preámbulo de este plan abrió con cuatro voces — Héctor el ferroviario, Florencia la productora, Diego el camionero, Julia la bibliotecaria con auto ocioso. Cada voz representaba un nudo real del régimen de movilidad argentino en 2026: saber técnico arqueologizado, productor periférico ahogado por flete, trabajador a punto de ser desplazado por automatización ajena, propietario de activo subutilizado sin forma de ponerlo al servicio del país. Este cierre vuelve a esas cuatro voces veinte años después, en 2046, como fue posible bajo PLANMOV v2.0 ejecutado en Escenario Moderado baseline — no el mejor caso, no el peor, el razonable.
 
 ### 27.1 Héctor a los 84
 
-Héctor Arredondo tiene 84 años. Asistió en 2032, con 70, como Testigo de los 60 a la inauguración del tramo Tucumán-Laguna Paiva del Belgrano Cargas reactivado — un tramo que él había recorrido durante 42 años como maquinista y que en 2018 lo vio cortar la última corrida antes del cierre. Depositó su biblioteca técnica completa — manuales, libretas de anotaciones, fotos de fallas mecánicas documentadas a mano — en el Archivo Ferroviario Nacional, y los modelos del LNMA de mantenimiento predictivo se entrenaron, entre otras fuentes, sobre sus anotaciones. Los ingenieros del LNMA lo consultaron semanalmente durante cuatro años, grabaron sus respuestas, las transcribieron, las incorporaron al dataset. Héctor murió tranquilo sabiendo que el saber que pasó cincuenta años acumulando no se perdió con él — quedó operativo, corriendo trenes que no lo conocieron.
+Héctor Arredondo tiene 84 años. Asistió en 2032, con 70, como Testigo de los 60 a la inauguración del tramo Tucumán-Laguna Paiva del Belgrano Cargas reactivado — un tramo que conocía de sus cuarenta y un años de ferroviario y cuya suspensión le anunciaron en 2017. Depositó su biblioteca técnica completa — manuales, libretas de anotaciones, fotos de fallas mecánicas documentadas a mano — en el Archivo Ferroviario Nacional, y los modelos del LNMA de mantenimiento predictivo se entrenaron, entre otras fuentes, sobre sus anotaciones. Los ingenieros del LNMA lo consultaron semanalmente durante cuatro años, grabaron sus respuestas, las transcribieron, las incorporaron al dataset. Héctor mira pasar los trenes desde Laguna Paiva. Le da tranquilidad saber que lo que anotó durante décadas sigue sirviendo en los talleres.
 
 ### 27.2 Florencia a los 62
 
@@ -1803,7 +1803,7 @@ Diego Maidana tiene 67 años. Trabajó diez años como Coordinador de Corredor A
 
 ### 27.4 Julia a los 72
 
-Julia Iannelli tiene 72 años. Se jubiló de la biblioteca municipal en 2038. En veinte años — entre 2028 y 2048 — aportó primero a la BAMD su Ford Fiesta 2018, que durante ocho años generó rendimiento estable sin que ella tuviera que preocuparse por nada, y después un Peugeot 208 eléctrico que compró en 2034 financiado parcialmente con los Créditos Kilométricos acumulados. El total de CK convertidos a pesos a lo largo de esas dos décadas equivale a USD 38.000 en poder adquisitivo real. Su Peugeot 208 eléctrico sigue aportado a la BAMD en 2046 y sigue generando CK mensuales. Julia hoy da charlas en centros de jubilados de su barrio explicando cómo funciona la Bastarda — lo hace con orgullo didáctico, porque le cambió la vida económica. Su jubilación sola no le hubiera alcanzado para vivir como vive. Hoy viaja a visitar a sus sobrinos en Chascomús usando MKC más BAMD, sin pagar un peso extra por el viaje.
+Julia Iannelli tiene 72 años. Se jubiló de la biblioteca municipal en 2038. Cuando abrió la BAMD en Villa Devoto, Julia aportó primero su Ford Fiesta 2018 y después un Peugeot 208 eléctrico que pagó en parte con lo que había ahorrado al liquidar sus Créditos de Kilómetros. Su Peugeot 208 eléctrico sigue aportado a la BAMD en 2046 y sigue generando CK mensuales. Julia hoy da charlas en centros de jubilados de su barrio explicando cómo funciona la Bastarda — lo hace con orgullo didáctico, porque le cambió la vida económica. Su jubilación sola no le hubiera alcanzado para vivir como vive. Hoy viaja a visitar a sus sobrinos en Chascomús usando MKC más BAMD, sin pagar un peso extra por el viaje.
 
 ### 27.5 La Cita Final
 
@@ -1818,10 +1818,10 @@ Este glosario define los términos técnicos e institucionales usados a lo largo
 - **ADIF** — Administración de Infraestructuras Ferroviarias. Empresa estatal responsable del mantenimiento de vías y estaciones. Interlocutor técnico de ANMov para obra de reactivación.
 - **AGP** — Administración General de Puertos. Ente autárquico de puertos públicos, contraparte institucional de la Red Federal de Puertos.
 - **AMBA-T** — Autoridad Metropolitana de Transporte del Área Metropolitana de Buenos Aires. Protocolo replicable en Gran Córdoba, Gran Rosario, Gran Mendoza, Gran Tucumán, Gran La Plata.
-- **ANDIG** — Agencia Nacional de Infraestructura Digital y Soberanía Tecnológica (PLANDIG). Opera ArgenCloud y la arquitectura de tres capas de datos.
-- **ANMov** — Agencia Nacional de Movilidad. Ente autárquico creado por Ley de Movilidad y Logística Federal. Gobierna PLANMOV, emite certificaciones PCAV, administra el FRM.
+- **ANDIG** — Agencia Nacional de Infraestructura Digital y Soberanía Tecnológica (PLANDIG). Administraría ArgenCloud si se habilita el estadio B. La infraestructura responde a la arquitectura de tres capas de PLANDIG.
+- **ANMov** — Agencia Nacional de Movilidad. Equipo de ejecución con eventual autarquía por ley tras estabilizar el tercer tramo. Gobierna PLANMOV, emite certificaciones PCAV, administra el FRM.
 - **Aportante** — persona física o jurídica que cede el uso de un activo (vehículo, infraestructura, cómputo, trabajo desplazado) a la BAMD bajo Contrato Bastardo.
-- **ArgenCloud** — infraestructura cloud soberana argentina (PLANDIG) que aloja datos y cómputo del LNMA y de los microservicios BAMD.
+- **ArgenCloud** — infraestructura cloud soberana argentina (PLANDIG) del estadio B que podría alojar datos y cómputo del LNMA y de los microservicios BAMD.
 - **BAMD** — Bastarda de Activos Móviles Disponibles. Empresa bastarda que agrega activos ociosos (autos particulares, cómputo, infraestructura, trabajo desplazado) en malla pública de movilidad.
 - **Bastarda** — figura empresarial PLANEB con arquitectura Fideicomiso de Propósito Perpetuo + DAO + panel ciudadano rotativo. Opera a costo, sin dueño, con gobernanza plural.
 - **BLF** — Bastarda Logística Federal. Empresa bastarda de flete de carga general, multimodal, at-cost, con tarifa pública regulada.
@@ -1843,8 +1843,8 @@ Este glosario define los términos técnicos e institucionales usados a lo largo
 - **Hidrovía Paraná-Paraguay** — eje fluvial clave para exportación argentina, actualmente concesionado. PLANMOV propone Bastarda Fluvial y recuperación de soberanía técnica (dragado, balizamiento, peaje).
 - **Human-in-the-Loop** — principio que obliga operador humano supervisando AV Nivel 3-4 en cabina o remoto durante la transición, hasta 2040 según PCAV.
 - **K-anonimato** — técnica de anonimización que garantiza que cada registro sea indistinguible de al menos k-1 otros. PLANMOV exige k=20 para datos agregados públicos.
-- **LANIA** — Laboratorio Nacional de Inteligencia Artificial (PLANDIG). Entrena modelos fundacionales que el LNMA especializa para movilidad.
-- **LNMA** — Laboratorio Nacional de Movilidad Autónoma. Capa vertical aplicada sobre LANIA, especializada en movilidad. Dispositivo 3.10 de PLANMOV.
+- **LANIA** — Laboratorio Nacional de Inteligencia Artificial (PLANDIG). El acceso del LNMA a sus modelos requiere habilitación del estadio B.
+- **LNMA** — Laboratorio Nacional de Movilidad Autónoma. Laboratorio sectorial de investigación con datos sintéticos. El uso de LANIA depende de la activación del estadio B. Dispositivo 3.10 de PLANMOV.
 - **MaaS** — Mobility as a Service. Modelo de suscripción multimodal integrada (precedente: Helsinki Whim).
 - **MKC** — Mandato Kilométrico Ciudadano. Cupo universal mínimo de kilómetros/año por ciudadano (2.400 km/año adulto, 1.200 menor), transferible y acumulable.
 - **MKC+** — kilómetros adicionales comprables a precio regulado, más allá del cupo MKC base.
@@ -1854,18 +1854,18 @@ Este glosario define los términos técnicos e institucionales usados a lo largo
 - **Pacto Federal AV** — acuerdo interjurisdiccional propuesto en PLANMOV que unifica estándares PCAV entre Nación y provincias para evitar fragmentación regulatoria.
 - **PCAV** — Protocolo de Certificación de Autonomía Vehicular. Régimen argentino que certifica AV por nivel SAE y por corredor específico.
 - **PPM** — Pensión Puente Móvil. Ingreso puente al 85% del último salario bruto durante la reconversión (hasta 5 años), financiada por FRM.
-- **Protocolo Bastardo** — marco jurídico-financiero PLANEB que articula a las Bastardas con cross-solidaridad y contribuciones cruzadas.
+- **Protocolo Bastardo** — infraestructura técnica de gobernanza de PLANDIG. PLANEB define las reglas de solidaridad y los aportes entre empresas.
 - **Red Federal de Puertos** — red desconcentrada de puertos federales (Ushuaia, Madryn, Bahía Blanca, Mar del Plata, Quequén, Barranqueras, Formosa, Posadas, Corrientes, Santa Fe, San Nicolás, Ibicuy).
 - **Red Metropolitana Federal** — extensión del AMBA Estructural a Gran Córdoba, Gran Rosario, Gran Mendoza, Gran Tucumán, Gran La Plata.
 - **Rieles Columna Múltiple** — estándar técnico que obliga a todo km de riel reconstruido a llevar simultáneamente riel + tendido eléctrico + fibra óptica + ductos gas/agua cuando el trazado lo justifique.
 - **SOFSE** — Sociedad Operadora Ferroviaria Sociedad del Estado. Opera trenes de pasajeros.
-- **Síndicos de Archivo** — figura de gobernanza plural para auditoría institucional (PLANMEMORIA + ANMov en PLANMOV) del repositorio LNMA y datasets públicos.
+- **Síndicos de Archivo** — personas con Credencial Consolidada en Memoria contratadas por la ANM de PLANMEMORIA. Un convenio delimita su tarea de custodia y verificación de la integridad documental en PLANMOV.
 - **Tablero Nacional de Movilidad** — tablero público con métricas técnicas y humanas operado por ANMov, actualizado en tiempo cuasi-real.
 - **Taller** — centro técnico regional PLANTALLER con capacitación dual (formación + práctica productiva). Sede de reconversión territorial financiada por FRM.
 - **Testigos de los 60** — figura ceremonial-técnica de PLANMEMORIA: trabajadores veteranos cuyo saber se archiva, se entrena y se honra antes del desplazamiento tecnológico.
 - **UTN** — Universidad Tecnológica Nacional. Red de universidades regionales con nuevas tecnicaturas en Automatización Logística, Coordinación AV y Mantenimiento Predictivo.
 - **V2X** — Vehicle-to-Everything. Comunicación vehículo-a-vehículo y vehículo-a-infraestructura, estándar técnico obligatorio en corredores AV certificados.
-- **Ventana 2028-2032** — período crítico identificado por el plan en el que Argentina debe instalar ANMov, LNMA piloto, BAMD masa crítica y Canon operativo antes de que la penetración AV extranjera capture el mercado.
+- **Ventana 2028-2032** — período en que el plan prevé presión competitiva externa. La investigación con datos sintéticos puede evaluar riesgos. Las fechas no autorizan el uso de ArgenCloud, el despliegue de vehículos autónomos ni el cobro del Canon.
 
 ---
 
@@ -1875,7 +1875,7 @@ Este anexo describe con nivel técnico operativo la arquitectura de la Bastarda 
 
 ### B.1 Arquitectura de la Plataforma
 
-Backend desplegado en ArgenCloud (PLANDIG) con arquitectura de microservicios independientes: onboarding (alta de aportantes y verificación KYC), matching (pareo usuario-activo), reserva (bloqueo atómico del activo), pagos CK (liquidación cuasi-moneda y conversión), telemetría (ingestión de datos de viaje), seguro (activación pólizas mutualista), certificación (estado PCAV del vehículo). API pública versionada en REST + GraphQL con documentación OpenAPI 3.1. Base de datos relacional PostgreSQL para transacciones; datalake (formato columnar) para analítica y entrenamiento de modelos LNMA. Sistema de mensajería asíncrona para eventos (telemetría, incidentes). Frontend ciudadano en web progresiva + apps nativas Android/iOS con SDK común.
+Infraestructura propuesta para ArgenCloud tras habilitar el estadio B de PLANDIG, con arquitectura de microservicios independientes: onboarding (alta de aportantes y verificación KYC), matching (pareo usuario-activo), reserva (bloqueo atómico del activo), pagos CK (liquidación cuasi-moneda y conversión), telemetría (ingestión de datos de viaje), seguro (activación pólizas mutualista), certificación (estado PCAV del vehículo). API pública versionada en REST + GraphQL con documentación OpenAPI 3.1. Base de datos relacional PostgreSQL para transacciones; datalake (formato columnar) para analítica y entrenamiento de modelos LNMA. Sistema de mensajería asíncrona para eventos (telemetría, incidentes). Frontend ciudadano en web progresiva + apps nativas Android/iOS con SDK común.
 
 ### B.2 APIs Públicas
 
@@ -1955,11 +1955,11 @@ La asimetría entre modos responde a que tren y buque fluvial tienen históricam
 
 ### C.4 Indexación del CAR
 
-El CAR se indexa mensualmente al IPC-INDEC más un factor de corrección proyectado por ANMov según necesidades del FRM (techo +2% real anual sobre IPC). Reporte trimestral al Congreso con desagregación por modo y corredor. La base USD 9,50/hora de 2026 se recalcula cada enero con publicación obligatoria en Boletín Oficial antes del 15 de febrero.
+ANMov actualiza el Costo Anual de Reconversión por hora una vez al año según el IPC-INDEC. Cualquier ajuste adicional requerirá revisión expresa de la fórmula. Reporte trimestral al Congreso con desagregación por modo y corredor. La base USD 9,50/hora de 2026 se recalcula cada enero con publicación obligatoria en Boletín Oficial antes del 15 de febrero.
 
 ### C.5 Aplicación a Flotas Mixtas
 
-Para una flota con 500 AV Nivel 4 camión + 200 AV Nivel 3 taxi, el cálculo es vehículo-por-vehículo y se agrega: (500 × USD 22.800) + (200 × taxi_N3_anual) = USD 11,4M + ajuste proporcional. Las flotas >50 unidades presentan declaración anual consolidada y pagos trimestrales anticipados. Auditoría cruzada ANMov/AFIP con telemetría ArgenCloud como prueba irrebatible de horas de operación efectivas.
+Para una flota con 500 AV Nivel 4 camión + 200 AV Nivel 3 taxi, el cálculo es vehículo-por-vehículo y se agrega: (500 × USD 22.800) + (200 × taxi_N3_anual) = USD 11,4M + ajuste proporcional. Las flotas >50 unidades presentan declaración anual consolidada y pagos trimestrales anticipados. Auditoría cruzada ANMov/ARCA con datos de operación verificables. El uso de telemetría en ArgenCloud requiere estadio B y autorización de L4.
 
 ---
 
@@ -2005,7 +2005,7 @@ ANMov revisa el escenario activo anualmente en abril, con publicación obligator
 
 ---
 
-## ANEXO E: PROTOCOLO DE CERTIFICACIÓN AV ARGENTINA (PCAV)
+## ANEXO E: PROTOCOLO DE CERTIFICACIÓN DE AUTONOMÍA VEHICULAR (PCAV)
 
 Este anexo describe el Protocolo de Certificación de Autonomía Vehicular argentino: cómo se solicita, cómo se audita, cómo se revoca, y qué niveles SAE son certificables en qué corredores a lo largo del horizonte 2028-2046. El PCAV es el instrumento soberano que impide que Argentina acepte pasivamente estándares de certificación definidos por fabricantes extranjeros.
 
@@ -2076,7 +2076,7 @@ Este anexo desarrolla la operativa del tercer mandamiento de la Doctrina del Dob
 
 ### G.1 Gobernanza del Repositorio LNMA
 
-Directorio LNMA con representación plural: Síndicos de Archivo (PLANMEMORIA), representantes de usuarios BAMD, academia (UTN + CONICET), sindicatos (Camioneros + La Fraternidad + taxi), ANMov como secretaría técnica. Políticas de acceso auditadas trimestralmente con publicación de log de accesos agregado. Código abierto de infraestructura en repositorios argentinos (GitLab argentino o instancia soberana federada). Ningún contrato con terceros puede clausurar datasets públicos.
+Consulta plural sobre el repositorio del LNMA, sin modificar el directorio de cinco miembros de §8: Síndicos de Archivo (PLANMEMORIA), representantes de usuarios BAMD, academia (UTN + CONICET), sindicatos (Camioneros + La Fraternidad + taxi), ANMov como secretaría técnica. El comité de enlace canaliza la participación de ANDIG sin agregar una vocalía. Políticas de acceso auditadas trimestralmente con publicación de log de accesos agregado. Código abierto de infraestructura en repositorios argentinos (GitLab argentino o instancia soberana federada). Ningún contrato con terceros puede clausurar datasets públicos.
 
 ### G.2 Acceso Diferenciado
 
@@ -2095,7 +2095,7 @@ Directorio LNMA con representación plural: Síndicos de Archivo (PLANMEMORIA), 
 
 ### G.4 Relación con Arquitectura de Tres Capas de PLANDIG
 
-El repositorio LNMA respeta la arquitectura de tres capas de PLANDIG: capa pública abierta (commons irrestricto con anonimización fuerte), capa intergubernamental auditada (acceso entre ANMov, ANDIG, AFIP, provincias bajo log público de consultas), capa ciudadana-privada cifrada (datos personales del aportante cifrados con llave controlada por el propio aportante). Ninguna capa permite exfiltración no auditable.
+En el escenario de habilitación del estadio B y de L4, el repositorio del LNMA respeta la arquitectura de tres capas de PLANDIG: capa pública abierta (commons irrestricto con anonimización fuerte), capa intergubernamental auditada (acceso entre ANMov, ANDIG, ARCA, provincias bajo log público de consultas), capa ciudadana-privada cifrada (datos personales del aportante cifrados con llave controlada por el propio aportante). Ninguna capa permite exfiltración no auditable.
 
 ### G.5 Ejemplos de Datasets Públicos
 
@@ -2111,7 +2111,7 @@ Cada dataset con ficha técnica (DOI argentino), licencia CC BY-SA 4.0, responsa
 
 **FIN DEL DOCUMENTO**
 
-*Documento técnico del vigésimo segundo mandato del Proyecto ¡BASTA! — Abril 2026*
+*Documento técnico del vigésimo segundo plan temático del Proyecto ¡BASTA! — Abril 2026*
 
 ---
 
@@ -2153,7 +2153,7 @@ Ver `LEGAL_OPINIONS/PLANMOV.md`. Stub identifica riesgos; opinión externa firma
 
 ## Líneas Operativas Internas de PLANMOV (insertadas en revisión profunda 2026-04-28)
 
-> **REVISIÓN 2026-04-26 (aplicada 2026-04-28):** PLANMOV se reorganiza en cuatro líneas operativas internas, sin partir el PLAN. **PLANMOV sigue siendo un solo PLAN — el 22° plan temático del ecosistema canónico (22 thematic + PLANRUTA).** Sin split. Una sola entrada en `PLAN_REGISTRY.yml`, un solo nodo en `DEPENDENCY_GRAPH.yml`, un solo top-3 adversarial agregado. Cada línea tiene gates separados, presupuesto separado y owner.
+> **REVISIÓN 2026-04-26 (aplicada 2026-04-28):** PLANMOV se reorganiza en cuatro líneas operativas internas, sin partir el PLAN. **PLANMOV sigue siendo un solo PLAN — el 22° plan temático del inventario de abril de 2026, hoy integrado en el conjunto de 27 temáticos más PLANRUTA.** Sin split. Una sola entrada en `PLAN_REGISTRY.yml`, un solo nodo en `DEPENDENCY_GRAPH.yml`, un solo top-3 adversarial agregado. Cada línea tiene gates separados, presupuesto separado y owner.
 
 ### Línea L1 — Movilidad básica
 
@@ -2196,7 +2196,7 @@ Ver `LEGAL_OPINIONS/PLANMOV.md`. Stub identifica riesgos; opinión externa firma
 - "Régimen AV pleno" → research-only indefinida (línea L4).
 - LNMA / PCAV / Canon de Automatización como entregables tranche-1/2 → diferidos.
 - BAMD/MKC como leyes tranche-1 → diferidos.
-- Agencia Nacional de Movilidad (ANMov) autónoma con presupuesto constitucional → execution cell hasta tranche-3 estable.
+- La ANMov opera como equipo de ejecución hasta estabilizar el tercer tramo. La eventual autarquía no crea un piso constitucional propio.
 
 ### Cap presupuestario agregado
 

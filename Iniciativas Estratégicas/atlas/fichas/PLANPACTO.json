@@ -4,9 +4,9 @@
   "version": "1.0 — Julio 2026",
   "tesis": "Antes de cualquier reforma tributaria hace falta acordar quién decide, con qué regla y con qué información pública: la Escalera y el Techo ordenan qué garantías se conservan, y once dispositivos publican, cobran, reparten y limitan la deuda.",
   "problema": "El reparto federal sigue regido por la Ley 23.548, transitoria desde 1988, y el artículo 75 inciso 2 de la Constitución lleva treinta años sin cumplirse. Hay unos 155 tributos, Ingresos Brutos en cascada, detracciones previas al reparto, aportes discrecionales y ninguna persona puede saber cuánto pagó ni adónde fue. Los pisos que reclaman los PLANes nunca se sumaron.",
-  "resumen": "Propone un eje, la Escalera y el Techo, y once dispositivos. La Escalera conserva un piso único de 2,40% del PBI (7,5% del gasto primario) ordenado en ocho escalones, y el Techo se parte en A y B. Dos dispositivos muestran (Libro Mayor Abierto, Recibo del Estado), cuatro cobran (Poda, IVA que Vuelve, LA MASA, sustitución de Ingresos Brutos), cuatro reparten (Fórmula Abierta, Giro Diario, Auxilio Ciego, Tercer Piso) y uno limita la deuda. El Consejo Federal Fiscal los opera.",
-  "horizonte": "Fase 0 (2027–2028) por decreto y convenios; Fase 1 (2029–2031) con la Fórmula en sombra y el IVA que Vuelve; Fase 2 (2032–2035) con ley-convenio, Giro Diario y sustitución de Ingresos Brutos; Fase 3 (2036–2042) de convergencia.",
-  "financiamiento": "USD 500–700 millones por año en régimen, 1.400–1.500 millones por año en transición y 12.400–22.000 millones a quince años, según la cabecera. El IVA que Vuelve cuesta aparte USD 2.800–4.700 millones por año, con fuente en la base ancha, monto pendiente.",
+  "resumen": "Propone un eje, la Escalera y el Techo, y once dispositivos. La Escalera reemplaza diecisiete pisos históricos por uno del 7,5% del gasto primario consolidado y lo distribuye en ocho escalones. Equivale al 2,40% del PBI si el gasto primario alcanza el 32% del PBI. El Techo se divide en A y B. Dos dispositivos muestran (Libro Mayor Abierto, Recibo del Estado), cuatro cobran (Poda, IVA que Vuelve, LA MASA, sustitución de Ingresos Brutos), cuatro reparten (Fórmula Abierta, Giro Diario, Auxilio Ciego, Tercer Piso) y uno limita la deuda. El Consejo Federal Fiscal los opera.",
+  "horizonte": "Fase 0 en 2027–2028, al cierre del primer tramo, con habilitación, partida y fuente confirmadas. Fórmula en sombra e IVA que Vuelve condicionado en 2029–2031, ley-convenio y Giro Diario en 2032–2035 y convergencia en 2036–2042.",
+  "financiamiento": "USD 500–700M anuales en régimen, 1.400–1.500M en transición y 12.400–22.000M en quince años. El IVA que Vuelve cuesta aparte USD 2.800–4.700M anuales. La recaudación de la base amplia requiere verificación antes de financiarlo.",
   "temas": [
     "fiscal-presupuesto",
     "estado-instituciones",
@@ -53,7 +53,7 @@
         "Piso Único Sustitutivo"
       ],
       "tipo": "norma",
-      "que_es": "Piso constitucional único de 7,5% del gasto primario (2,40% del PBI, banda 7–8%), bruto y sustitutivo de los diecisiete pisos declarados; las afectaciones específicas van adentro.",
+      "que_es": "Piso bruto del 7,5% del gasto primario consolidado, con banda de 7–8%. Incluye las afectaciones específicas. Reemplaza los diecisiete reclamos históricos y equivale al 2,40% del PBI en el escenario central.",
       "seccion": "4.4",
       "linea": 379,
       "cita": "el piso único de 2,40 sustituye a los diecisiete pisos declarados"
@@ -283,12 +283,12 @@
     {
       "nombre": "Sorteo canónico de paneles",
       "alias": [
-        "PLANJUS §400"
+        "sorteo"
       ],
       "origen": "PLANJUS",
       "para_que": "Forma del panel sorteado del Auxilio Ciego y de la firma de la Deuda con Nombre.",
       "linea": 593,
-      "cita": "es la forma canónica de `PLANJUS §400`"
+      "cita": "es la forma canónica de `PLANJUS:400`"
     },
     {
       "nombre": "Puente Sanitario",
@@ -296,9 +296,9 @@
         "Puente Sanitario"
       ],
       "origen": "PLANSUS",
-      "para_que": "Destino de la afectación del 5% de la recaudación de PLANSUS, que este PLAN recorta al costo declarado.",
+      "para_que": "El 5% hipotético de los tributos de PLANSUS se limita al costo acreditado del Puente durante 36 meses. El arranque requiere fuente propia.",
       "linea": 454,
-      "cita": "PLANSUS afecta el 5% de toda su recaudación tributaria al Puente Sanitario"
+      "cita": "**El 5% del Puente Sanitario.** El escenario comercial de PLANSUS está diferido."
     },
     {
       "nombre": "Bastarda Inmobiliaria",
@@ -356,7 +356,7 @@
     },
     {
       "concepto": "Piso único sustitutivo de la Escalera",
-      "valor": "7,5% del gasto primario consolidado (banda 7–8%) = 2,40% del PBI",
+      "valor": "7,5% del gasto primario consolidado (banda 7–8%). Equivale a 2,40% del PBI con gasto primario del 32% del PBI.",
       "tipo": "parametro",
       "linea": 373,
       "cita": "piso constitucional único de **7,5% del gasto primario consolidado**"
@@ -475,7 +475,7 @@
       "con": "PLANARCO",
       "que": "La Regla de Arco de la Sección 4.7 es el eje intergeneracional de la Escalera; PLANARCO remite a ella y no escribe regla de reparto propia.",
       "linea": 721,
-      "cita": "**PLANARCO** es el par recíproco más importante"
+      "cita": "Hoy **PLANARCO** aporta el Calendario de Umbrales y aplica la Regla de Arco de la Sección 4.7 como eje intergeneracional de la Escalera."
     },
     {
       "con": "PLANISV",
@@ -485,15 +485,15 @@
     },
     {
       "con": "PLANSUS",
-      "que": "El 5% afectado al Puente Sanitario va adentro del piso y se recorta al costo declarado; el excedente vuelve a la masa.",
+      "que": "Un 5% hipotético sobre USD 3.000–6.000M tributarios al año diez serían USD 150–300M anuales. El Puente necesita financiamiento previo y dura 36 meses.",
       "linea": 454,
-      "cita": "PLANSUS afecta el 5% de toda su recaudación tributaria al Puente Sanitario"
+      "cita": "Todo excedente vuelve a la masa y la afectación termina al mes treinta y seis. En el alcance vigente el ingreso por esta vía es cero."
     },
     {
       "con": "PLANEN",
-      "que": "Dueño de la reasignación de subsidios que figuraba como respaldo de cuatro PLANes; los otros tres cobran de su reparto. Su piso queda debajo de la línea de la Escalera.",
+      "que": "Economía administra F01. PLANEN certifica el ahorro reasignable y el Libro Mayor registra cada giro y el saldo restante por ejercicio.",
       "linea": 456,
-      "cita": "El dueño es el PLAN que produce la reasignación, PLANEN"
+      "cita": "El Ministerio de Economía administra F01 y PLANEN certifica el monto que puede liberarse."
     },
     {
       "con": "PLAN24CN",
@@ -509,7 +509,7 @@
     },
     {
       "con": "PLANCUIDADO",
-      "que": "Su piso de 0,45% del PBI pasa a ser el escalón 5, cuidado y arco, donde se ve primero la Regla de Arco.",
+      "que": "El piso histórico se reemplaza por el escalón 5 compartido con PLANARCO, equivalente a 0,25% del PBI en el escenario central.",
       "linea": 719,
       "cita": "entregan la exclusividad de sus pisos"
     },
@@ -520,38 +520,7 @@
       "cita": "el modelo adversarial de `PLANRUTA` pone primero"
     }
   ],
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "El cuerpo cuenta veintidós PLANes (diecisiete con piso y cinco sin él) mientras el canon declarado en la cabecera es de 27 temáticos más PLANRUTA.",
-      "linea": 88,
-      "cita": "Los pisos que los 22 PLANes reclaman por escrito"
-    },
-    {
-      "con": "interno",
-      "que": "Dice que hay 46.234 líneas en veintitrés documentos previos, cuando el corpus actual tiene 27 PLANes más PLANRUTA.",
-      "linea": 154,
-      "cita": "46.234 líneas de los veintitrés documentos anteriores a este"
-    },
-    {
-      "con": "PLANARCO",
-      "que": "La sección de integración dice que PLANARCO no existe, aunque la nota final de 2026-08-02 informa que ya está escrito y que el cuerpo no se corrige.",
-      "linea": 721,
-      "cita": "PLANARCO —que aún no existe— remite a ella"
-    },
-    {
-      "con": "interno",
-      "que": "El gasto consolidado de 42,8% del PBI se presenta como nivel argentino real de 2015–2023, pero el escenario central del mismo PLAN fija G en 34,9%.",
-      "linea": 369,
-      "cita": "es el nivel argentino de 2015–2023"
-    },
-    {
-      "con": "interno",
-      "que": "Afirma que veinticinco votos con doce provincias afines son mayoría, pero doce de veinticinco no alcanzan la mayoría simple de trece.",
-      "linea": 633,
-      "cita": "veinticinco votos con doce provincias afines son mayoría"
-    }
-  ],
+  "tensiones": [],
   "sin_resolver": [
     {
       "que": "La duración de la convergencia de la Fórmula depende del crecimiento nominal de la masa, que el documento no proyecta.",

@@ -4,46 +4,46 @@
 > **CANONICAL_ARCHITECTURE:** 27 thematic + PLANRUTA protocol
 > **REGISTRY:** ver `PLAN_REGISTRY.yml`
 > **MATRIZ VINCULANTE:** ver `MATRIZ_MISIONES_Y_PLANES_ES.md` (esta hoja de ruta la respeta; conflictos se resuelven a favor de la matriz)
-> **LAST_AUDIT:** 2026-04-26
+> **LAST_AUDIT:** 2026-12-13
 
 ## Principios de Secuenciación (post-auditoría 2026-04-26)
-
 - La matriz de misiones es vinculante (`MATRIZ_MISIONES_Y_PLANES_ES.md`).
 - Ningún PLAN `Rojo` arranca en tranche-1.
-- Cada wave introduce máximo 2 leyes nuevas y máximo 1 PLAN nuevo a operación.
-- Antes de cualquier launch, su PIA, opinión legal y top-3 adversarial deben estar firmados.
-- El conteo es **22 thematic + PLANRUTA**. PLANes que la auditoría sugería partir (PLANDIG, PLANTER, PLANMOV) operan con **estadios / líneas internas** dentro del mismo PLAN.
+- Cada semestre admite como máximo dos leyes nuevas. La preparación puede ser paralela. El PEO firma el inicio de cada piloto por separado con su instrumento, su cobertura financiera y sus responsables.
+- Antes de iniciar un piloto se exige la firma de las tres mitigaciones adversariales y de la evaluación de privacidad y el dictamen legal cuando correspondan. Los 90 días cuentan desde esa habilitación con fondos disponibles. M24 sigue siendo común.
+- El registro reúne **27 PLANes temáticos y PLANRUTA**. Las dependencias de régimen y las capacidades futuras se distinguen de los requisitos de inicio de `KILL_SCALE_GATES.md`.
 
 ## Tranche-1 (Meses 0–24, ventana 2026-05 a 2028-05)
-
 | Mes | PLAN | Acción | Misión | Pre-requisitos |
 |-----|------|--------|--------|----------------|
-| 0–6  | PLANRUTA | Activar protocolo readiness + PEO | Protocolo | Ninguno |
-| 0–6  | PLANDIG (estadio A) | Identidad-lite, datos públicos, audit logs, mensajería segura | Verde | PEO operativo |
-| 0–6  | PLANAGUA | Reparación de emergencia + mapeo de contaminación en 5 cuencas piloto | Verde | Censo de cuencas críticas |
-| 0–6  | PLANSAL | APS + medicamentos esenciales + materno-infantil + nutrición | Verde | Stock auditado |
-| 0–12 | PLANEDU | Alfabetización + asistencia + apoyo docente + tutoría | Verde | Censo escolar |
-| 0–12 | PLANVIV | Retrofit + alquileres protegidos + hogares críticos | Verde | RENABAP refresh |
-| 6–18 | PLANISV | 50–300 pilotos de suelo medidos | Verde | Convenio INTA |
-| 12–24| PLANEB | 1–2 Bastardas piloto bajo riesgo | Verde | Marco contable transparente |
-
+| 0–3 | PLANRUTA | Activar protocolo, registro, PEO y controles | Protocolo | LMV-08 en M0 |
+| 6–12 | PLANDIG (estadio A) | Identidad-lite, datos públicos, registros de auditoría y mensajería | Verde | PEO, LMV-02 y cupo F01 o F03 |
+| 0–12 | PLANAGUA | Emergencias con medios existentes desde LMV-01. Piloto financiado desde la habilitación | Verde | Mapa, convenios y desembolso F02 o respaldo verificado |
+| 3–12 | PLANSAL | APS, esenciales, atención materno-infantil y nutrición | Verde | LMV-04, inventario, agua segura local y desembolso F09 o cupo F01 |
+| 3–12 | PLANEDU | Alfabetización, asistencia, apoyo docente y tutoría | Verde | LMV-05, censo y recursos F01 o F10 confirmados |
+| 6–12 | PLANVIV | Retrofit en viviendas existentes, alquileres protegidos y hogares críticos | Verde | LMV-03, RENABAP actualizado y F04 o F03 disponible |
+| 6–18 | PLANISV | 50–300 pilotos de suelo medidos | Verde | LMV-07 y convenio INTA o cupo de F02 autorizado para suelo |
+| 12–18 | PLANEB | Habilitar el primer piloto de bajo riesgo y evaluar hasta dos al mes 24 | Verde | LMV-06 firmado, marco contable público y capital confirmado |
+| 12–21 | PLANPACTO | Fase 0 nacional del Libro Mayor y del Recibo | Verde | Decreto, partida propia identificada y control del PEO |
 ## Tranche-2 (Meses 24–48, ventana 2028-05 a 2030-05)
-
 | Mes | PLAN | Acción | Misión | Gate de entrada |
 |-----|------|--------|--------|-----------------|
 | 24–36 | PLANREP | Pilotos voluntarios + atrición + Procurement OS conjunto con PLANDIG (heredado) | Ámbar | Demanda real verificada |
 | 24–36 | PLANSEG | Estabilización + mando + integridad | Ámbar | Auditoría de fuerzas |
-| 24–36 | PLANMESA | Piloto deliberativo de portfolio | Verde | PEO maduro |
+| 24–36 | PLANMESA | Primer ciclo con consulta de precedentes firmada, manual hasta integrar PLANMEMORIA | Verde | PEO y archivo local disponible |
 | 24–36 | PLANTALLER | Pilotos certificados con seguro | Verde | Estándares de seguridad firmados |
 | 24–36 | PLANCUIDADO | Registro y soporte limitados | Verde | PIA aprobado |
 | 36–48 | PLANEN | Nodos de resiliencia + datos energéticos abiertos | Ámbar | Tranche-1 cumplido |
-| 36–48 | PLANCUL | Atado a escuelas/memoria/cuidado | Verde | Métricas de servicio |
+| 36–48 | PLANCUL | Escuelas, memoria y cuidado | Verde | Métricas de servicio y convenio de archivo transitorio |
+| 24–48 | PLANARCO | Relevar el padrón y los umbrales | Verde | Evaluación de privacidad y registro de fuentes |
+| 36–48 | PLANPREGUNTA | Censo de preguntas y devoluciones, incluso en papel | Verde | Partida para el registro, sin anticipar el fondo |
+| 24–48 | PLANFOCO | Primera red de bibliotecas tras la preparación de la pauta | Verde | Reasignación comprobada y convenios |
+| 24–48 | PLANPUERTA | Lista de vacantes y Marco antes de incentivos | Ámbar | Prueba civil sin partida pública, veto de subsidiariedad y capacidad local |
 
 ## Tranche-3 (Meses 48+, ventana 2030+) — sujeto a confianza visible
-
 | PLAN | Línea interna activable primero | Condición de activación |
 |------|-------------------------------|-------------------------|
-| PLANJUS (piloto) | mediación + anti-backlog | PLANSEG estabilizado + PIA aprobado |
+| PLANJUS (piloto) | mediación y reducción de expedientes pendientes | Gate 2 de PLANSEG firmado y evaluación de privacidad aprobada. La estabilización previa usa la justicia ordinaria |
 | PLANTER | L1 enforcement ambiental + L2 auditoría regalías + L3 consulta originaria piloto (todo dentro del mismo PLAN) | Sin litigios pendientes federales mayores |
 | PLANMOV | L1 movilidad básica + L2 flete ferroviario + L3 gobernanza AMBA-T (L4 AV permanece research-only) | Tranche-2 cerrado + procurement OS operativo |
 | PLANMEMORIA | memoria de política pública (no archivos personales sensibles) | PEO + PIA |
@@ -61,14 +61,14 @@
 ## Reglas de promoción entre tranches
 
 Un PLAN solo avanza al siguiente tranche si:
-1. Su fase actual cumplió métricas durante 24 meses continuos.
+1. En el primer cierre, la cartera cumplió al menos el 70% de las metas a M24. Para los cierres posteriores rigen las ventanas de cada gate.
 2. Su gate kill/scale firmó "scale" (ver `KILL_SCALE_GATES.md`).
 3. Su top-3 adversarial tiene mitigaciones operativas (ver `READINESS_GATES_ADVERSARIAL.md`).
-4. Su impacto fiscal está en el `SOURCE_OF_FUNDS_LEDGER.md` con confianza ≥ media.
+4. Su impacto fiscal está registrado y la cobertura efectiva tiene confianza al menos media. Una fuente de confianza baja sólo cuenta tras confirmación o reemplazo documentado.
 
 ## Conflictos con la versión anterior
 
-Esta versión reemplaza la lógica dual (16-plan base + 22-plan addendum). Cualquier referencia previa a "Año 0/1/2/3" se reinterpreta a través de las ventanas de meses absolutos especificadas arriba.
+Esta versión sustituye los calendarios generales previos. Para activar un piloto rigen las fechas y requisitos de las compuertas. Los calendarios de visión son condicionales.
 
 ---
 

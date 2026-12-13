@@ -19,7 +19,7 @@
 >
 > **Top-3 attack paths con mitigación, owner, fallback budget e indicador:** ver `READINESS_GATES_ADVERSARIAL.md` sección PLANGEO. Vinculante para promoción de tranche.
 >
-> **Kill/Scale gates:** ver `KILL_SCALE_GATES.md` sección PLANGEO. Tres gates con 5 criterios cada uno y condición de KILL automática.
+> **Kill/Scale gates:** ver `KILL_SCALE_GATES.md` sección PLANGEO. Cinco criterios por gate aplicable y condición de suspensión. Los gates sin aplicación no habilitan un piloto operativo.
 >
 > **PIA gate:** ver `PIA/PLANGEO.md` si existe; este PLAN no avanza a piloto sin PIA aprobado donde aplica.
 >
@@ -68,7 +68,7 @@ Aminata lo sabe. Lo sabe con la precisión fría de quien maneja las planillas. 
 
 Un martes de enero, un colega le reenvía un documento. Es un plan estratégico de un país sudamericano que ella conoce vagamente por el fútbol y por los problemas económicos que salen en las noticias internacionales. El documento describe algo que Aminata no había visto antes: una entidad de seguros sin dueño, sin accionistas, gobernada por los propios asegurados, con cada peso auditado en tiempo real por cualquier ciudadano. Costo real. Transparencia radical. Cero extracción. Y al final del documento, algo que la hace detenerse: el código es abierto. La arquitectura es exportable. Cualquier país puede adaptarla.
 
-Aminata pasa las siguientes 72 horas leyendo todo lo que encuentra. Descubre que no es un plan aislado. Son diez. Interconectados. Uno para el sistema de salud. Uno para la infraestructura digital soberana. Uno para la gestión del agua. Uno para ciudades nuevas. Uno para reformar la justicia. Uno para transformar la relación entre las personas y el trabajo. Cada uno produce herramientas — no teorías, no white papers, no recomendaciones del FMI que dicen lo mismo desde 1985 — sino infraestructura funcional, código desplegable, protocolos adoptables.
+Aminata pasa las siguientes 72 horas leyendo todo lo que encuentra. Descubre que no es un plan aislado. Lee diez de los 27 mandatos temáticos y sigue sus conexiones. Uno para el sistema de salud. Uno para la infraestructura digital soberana. Uno para la gestión del agua. Uno para ciudades nuevas. Uno para reformar la justicia. Uno para transformar la relación entre las personas y el trabajo. Cada uno produce herramientas — no teorías, no white papers, no recomendaciones del FMI que dicen lo mismo desde 1985 — sino infraestructura funcional, código desplegable, protocolos adoptables.
 
 Aminata levanta el teléfono. Llama a la embajada argentina en Dakar. Le atiende un funcionario que no tiene idea de qué le están hablando.
 
@@ -76,7 +76,7 @@ Eso es lo que este plan viene a corregir.
 
 ---
 
-Hay una filosofía que atraviesa los dieciséis mandatos del proyecto ¡BASTA!. La llamamos *El Instante del Hombre Gris*. La premisa: vivimos en una sociedad que apaga a las personas — que les roba la capacidad de crear, de sentir su potencia, de transformar el mundo. Personas dormidas, reducidas a engranajes. El Hombre Gris es el que despierta. Gris como la **plata** que se pule hasta brillar — porque Argentina es argentum, y argentum es plata. Gris como el amanecer antes de que el sol estalle. El instante del Hombre Gris es el momento en que alguien dice *basta de vivir apagado*.
+Hay una filosofía que atraviesa los 27 mandatos temáticos del proyecto ¡BASTA!. La llamamos *El Instante del Hombre Gris*. La premisa: vivimos en una sociedad que apaga a las personas — que les roba la capacidad de crear, de sentir su potencia, de transformar el mundo. Personas dormidas, reducidas a engranajes. El Hombre Gris es el que despierta. Gris como la **plata** que se pule hasta brillar — porque Argentina es argentum, y argentum es plata. Gris como el amanecer antes de que el sol estalle. El instante del Hombre Gris es el momento en que alguien dice *basta de vivir apagado*.
 
 Pero el Hombre Gris que despierta en un país aislado es un Hombre Gris vulnerable. Puede encender su espíritu — y el sistema internacional puede apagar su economía. Puede construir soberanía — y un bloqueo financiero puede demolerla en meses. El instante del Hombre Gris no sobrevive sin escudo. PLANGEO es ese escudo. No protege escondiéndose — protege haciéndose indispensable. Cada herramienta que ¡BASTA! construye para los argentinos se convierte en infraestructura que el mundo necesita. Y cuando cincuenta países dependen de tu infraestructura, atacarte deja de ser geopolítica y se convierte en sabotaje. El Hombre Gris que despierta en un país conectado con el mundo no es un rebelde solitario — es un nodo de una red que crece con cada país que dice *basta* al mismo sistema que los apaga.
 
@@ -110,7 +110,7 @@ Argentina es, objetivamente, uno de los países mejor dotados del planeta para e
 | Biodiversidad | 6 ecorregiones, 15 eco-zonas | 10.006 especies de plantas vasculares | Bioeconomía, farmacología, patentes genéticas |
 | Capital humano | Mayor % universitarios en América Latina | 6,3 investigadores por cada 1.000 PEA | Capacidad de innovación y exportación de conocimiento |
 | Plataforma continental | Una de las más extensas del mundo | 6,58 millones km² (incluyendo extensión aprobada ONU 2016) | Recursos pesqueros, minerales submarinos, proyección atlántica |
-| Posición geográfica | Cono Sur, biocéanica, puerta antártica | 5.117 km de costa atlántica, paso bioceánico | Nodo logístico entre Atlántico, Pacífico y Antártida |
+| Posición geográfica | Cono Sur, biocéanica, puerta antártica | Costa oceánica según la referencia de PLANTER en 27.1, paso bioceánico | Nodo logístico entre Atlántico, Pacífico y Antártida |
 
 Y sin embargo.
 
@@ -218,7 +218,7 @@ La clave del modelo es **cero lock-in**. Argentina NO busca crear dependencia. E
 
 ### 2.3 Los Siete Stacks
 
-¡BASTA! produce dieciséis mandatos populares (PLANEB, PLANDIG, PLANSUS, PLANSAL, PLANREP, PLANEDU, PLAN24CN, PLANAGUA, PLANISV, PLANJUS, PLANMON, PLANEN, PLANSEG, PLANVIV, PLANCUL). PLANGEO los agrupa en siete Stacks de Soberanía exportables:
+¡BASTA! reúne 27 mandatos temáticos y PLANRUTA. La tabla siguiente presenta una selección de las interfaces externas previstas en el diseño original.
 
 **TABLA 5: Los Siete Stacks de Soberanía**
 
@@ -243,7 +243,7 @@ A diferencia de las once agencias autónomas de los otros mandatos de ¡BASTA!, 
 | Agencia | PLAN origen | Función |
 |---|---|---|
 | ANEB | PLANEB | Gobernanza de la Red Bastarda y Protocolo Bastardo |
-| ANSUS | PLANSUS | Regulación de sustancias y mercado legal de drogas |
+| ANSUS | PLANSUS | Agencia hipotética del escenario diferido. En los tranches actuales sólo se prevén investigación y atención sanitaria |
 | ANVIP | PLANSAL | Agencia Nacional de Vitalidad Popular — sistema de salud integrado |
 | ANCE | PLANEDU | Calidad educativa y credencialización |
 | ANJUS | PLANJUS | Supervisión del sistema de justicia ciudadana |
@@ -259,7 +259,7 @@ El CNEG es un **órgano asesor del Poder Ejecutivo**, compuesto por:
 | Rol | Cantidad | Selección | Mandato |
 |---|---|---|---|
 | Estrategas geopolíticos | 5 | Concurso público + evaluación por pares | 4 años, renovable una vez |
-| Representantes de agencias ¡BASTA! | 6 | Un delegado de cada agencia autónoma (ANEB, ANSUS, ANVIP, ANCE, ANJUS, ANAGUA), rotativo | Rotativo, 2 años |
+| Representantes sectoriales | 6 | Un delegado por área habilitada. Las agencias diferidas no ocupan cargos anticipadamente | Rotativo, 2 años |
 | Embajadores estratégicos | 3 | Designación presidencial con acuerdo del Senado | Según función |
 | Académicos/expertos | 4 | Universidades nacionales (rotativo entre regiones) | 3 años |
 | Representante de inteligencia | 1 | Director AFI o delegado | Permanente |
@@ -493,7 +493,7 @@ PLANREP (post-trabajo) y PLANEDU (educación adaptativa) producen un paquete int
 | Componente | Descripción | Demanda global |
 |---|---|---|
 | Índice de Contribución | Métrica alternativa al salario que reconoce valor social, no solo productivo. Definido por Paneles Ciudadanos de Contribución — no por burócratas ni algoritmos. | Todos los países con automatización acelerada |
-| Dividendo Nacional de Productividad (DNP) | Sistema de ingresos de tres pilares que reemplaza gradualmente el salario como única fuente de sustento | Países donde la automatización destruye empleos más rápido de lo que los crea |
+| Dividendo Nacional de Productividad (DNP) | Ingreso periódico individual que complementa el trabajo en los horizontes 1 y 2 de PLANREP | Países que estudian el efecto de la automatización |
 | Fideicomisos Productivos de Propósito Perpetuo | Vehículo de inversión pública que crea infraestructura y empleo sin deuda externa — misma base legal que las Empresas Bastardas (CCyC Art. 1666-1707) | Países en desarrollo con restricciones de endeudamiento |
 | Centros de la Vida | Red de 120+ espacios físicos de formación continua, producción comunitaria, cuidado y transición laboral — el nodo donde el ciudadano accede al sistema post-laboral | Replicable en cualquier contexto urbano |
 | Educación Adaptativa (ANCE) | Sistema educativo que se personaliza sin depender de plataformas privadas, administrado por la Agencia Nacional de Calidad Educativa | 180+ países con sistemas educativos en crisis |
@@ -531,7 +531,7 @@ PLANSAL (salud pública integrada) + PLANSUS (soberanía sobre sustancias) produ
 | Protocolo de transparencia farmacéutica | Desglose obligatorio de costos en toda la cadena | Países hartos de la extracción farmacéutica |
 | Red de telemedicina soberana | Sin dependencia de plataformas privadas estadounidenses | 130+ países |
 
-**Componente PLANSUS:**
+**Componente PLANSUS del escenario diferido.** La tabla es un ejercicio de análisis. Ninguno de sus instrumentos está habilitado para implementación ni exportación.
 
 | Herramienta | Descripción | Demanda |
 |---|---|---|
@@ -658,7 +658,7 @@ La Red Soberana no es un bloque geopolítico. No es el No-Alineamiento 2.0. No e
 
 La Red no crece por proselitismo. Crece por necesidad.
 
-**Fase 1 (2026-2028): La Prueba Doméstica.** Argentina implementa ¡BASTA! internamente. La primera Bastarda (seguros) lanza. PLANDIG despliega ArgenCloud. PLANSUS avanza la cascada. El mundo observa. No se invita a nadie. Se publica todo.
+**Fase 1 (2026–2028).** La prueba doméstica limita PLANDIG al estadio A. ArgenCloud requiere habilitación del estadio B desde tranche-3. PLANSUS se limita a investigación y acciones sanitarias. Las tres fases siguientes son escenarios históricos de cooperación. La exportación sigue diferida al horizonte 2040+.
 
 **Fase 2 (2028-2030): Los Primeros Adoptantes.** Uruguay, Costa Rica y 2-3 países africanos adoptan los primeros módulos. Argentina ofrece asistencia técnica. Se forma la comunidad. Los primeros "Embajadores Bastardos" (ingenieros, no diplomáticos) se despliegan.
 
@@ -1022,7 +1022,7 @@ Argentina gasta el 0,7% de su PBI en defensa — uno de los más bajos del mundo
 
 | Área | Acción | Inversión estimada |
 |---|---|---|
-| Ciberdefensa | Crear Comando de Ciberdefensa con capacidad defensiva y ofensiva | USD 200-400M (5 años) |
+| Resiliencia digital | Referencia histórica sustituida por la sección 28.6. Sólo se considera continuidad y recuperación de servicios. El costo revisado queda por determinar | USD 200-400M (5 años) del escenario retirado |
 | Contrainteligencia | Reforzar capacidad de detección de operaciones encubiertas | USD 100-200M (5 años) |
 | Defensa de infraestructura crítica | Protección física y digital de nodos de ArgenCloud, plantas de litio, puertos GNL | USD 300-500M (5 años) |
 | Capacidad naval → **cobertura satelital y no tripulada** | Constelación SAOCOM ampliada + enjambre de drones no armados. **Esta línea se REASIGNA, no se suma** — ver Sección 27.4: el problema es de cobertura y de mercado, no de intercepción | USD 500-800M (10 años) reasignados desde la línea naval, sin cambio en el total de la Tabla 14 |
@@ -1319,7 +1319,7 @@ Tiempo estimado: 5-10 años. Pero el resultado es permanente. Los estándares t�
 
 **Protocolo:**
 - **Prevención:** ¡BASTA! no debe ser un proyecto de un gobierno. Debe ser un proyecto del pueblo — implementado por ley, con agencias autónomas protegidas constitucionalmente, con presupuestos garantizados. Si un cambio de gobierno puede deshacer ¡BASTA!, ¡BASTA! es frágil. Si deshacer ¡BASTA! requiere reformar la Constitución, ¡BASTA! es resiliente.
-- **Blindaje institucional:** Las agencias (ANEB, ANSUS, etc.) tienen mandatos de 6 años no coincidentes con el ciclo presidencial. Los presupuestos son constitucionales, no legislativos. Los protocolos son open-source y no dependen de servidores gubernamentales.
+- **Continuidad institucional.** En tranche-1 ANEB es una célula de ejecución de Producción. ANSUS queda diferida y su diseño contempla cinco años para la dirección y tres para los asientos ciudadano y provincial. Cada figura depende de su norma específica y de partidas aprobadas bajo PLANPACTO.
 - **Blindaje de horizonte:** El blindaje constitucional protege contra el cambio de gobierno, pero lo que se crea por vía interna se deroga por la misma vía interna. Para la clase acotada de compromisos que solo rinden a veinte años —el repositorio antártico, el ordenamiento pesquero regional— la protección es el **Compromiso de Horizonte de la Sección 26.7**: el compromiso se escribe hacia afuera, con contrapartes que no votan en Argentina. **No reemplaza al blindaje constitucional: lo complementa**, y solo para esa clase. Sus tres límites verificables están en la Sección 26.8, y sin ellos el mecanismo sería la mejor herramienta de captura de este documento.
 - **Blindaje social:** Si ¡BASTA! funciona — si los argentinos pagan menos por seguros, tienen mejor salud, acceden a mejor educación — deshacerlo tiene un costo electoral que ningún opositor racional pagaría. La mejor defensa contra la desestabilización es que ¡BASTA! mejore la vida de la gente de forma medible y visible.
 
@@ -1421,24 +1421,24 @@ La integración ¡BASTA! define el orden en que las iniciativas se proyectan int
 
 **Fase 3 (2030-2033): Los Confrontativos.** PLANSUS (denuncia de convenciones de drogas), PLANREP (modelo post-laboral que desafía la ortodoxia económica). Estos se lanzan internacionalmente cuando la Red Soberana tiene masa crítica y las defensas están en posición.
 
-*[Nota: Esta sección contiene cronogramas confrontativos que en la versión pública se presentarán sin fechas específicas.]*
+*La secuencia de exportación anterior se conserva como diseño histórico. Las iniciativas operativas internacionales requieren evaluación en 2040 o después. La cooperación acotada no habilita la exportación de programas diferidos.*
 
 **Fase 4 (2033-2040): Los Transformativos.** DAOs transnacionales, Calificadora Soberana, Franquicias de Gobernanza municipal. Estos cambian las reglas del juego global — y se lanzan cuando Argentina tiene la posición, las alianzas y la infraestructura para sostenerlos.
 
 ### 24.3 Hoja de Ruta Consolidada
 
-**TABLA 15: Hoja de Ruta PLANGEO — Iniciativas por Año**
+**TABLA 15: Calendario de revisión y cooperación pública acotada**
 
-| Año | Doméstico | Diplomático | Infraestructura | Bilateral | Hito clave |
-|---|---|---|---|---|---|
-| **2026** | PLANEB lanza primera Bastarda (seguros). PLANDIG inicia ArgenCloud. | CNEG se constituye. Caja Negra Abierta operativa. | Protocolo Bastardo publicado en GitHub. | Acuerdo con Uruguay para piloto Stack Gobernanza. | Primer código ¡BASTA! open-source publicado |
-| **2027** | PLANEDU reforma operativa. PLANISV escala. | Propuesta en UNCTAD. Acercamiento UE para equivalencia GDPR. | Primer nodo ArgenCloud fuera de Argentina (Montevideo). ISN metodología publicada. | MoU con Senegal (Stack Sanitario). MoU con Costa Rica (Stack Gobernanza). | Primera adopción internacional de un módulo |
-| **2028** | PLANSUS inicia cascada (cannabis Año 1). PLANSAL despliega ANVIP. | Coalición reformista de drogas: 8+ países. Acuerdo GNL con UE. | 3 nodos internacionales. Sistema de pagos soberano v1. ISN piloto 20 países. | Acuerdo litio-genéricos con India. Swap ampliado con China. | Argentina como proveedor de GNL a Europa |
-| **2029** | PLAN24CN primera ciudad (piloto). Red Bastarda 5+ sectores. | Propuesta Mercosur 2.0 formal. Acuerdo UE-Mercosur reformulado. | Red de Ciudades Soberanas: 10+ municipios. ISN publicación oficial. | DAO del Guaraní: propuesta formal a Brasil/Uruguay/Paraguay. Estrategia India: UPI interoperabilidad. | ISN primera publicación global |
-| **2030** | PLANSUS cascada completa (Año 3). PLANREP piloto en 3 regiones. | Denuncia formal de convenciones de drogas (con coalición). | Red Soberana: 15-20 países adoptantes. Standards track: primer draft IEEE. | Alianza Austral formalizada (Chile, Sudáfrica, Australia, NZ). Coordinación BRICS+ como observador. | Denuncia de convenciones + coalición |
-| **2031-2033** | PLANJUS reforma completa. PLANREP escala nacional. | Hub logístico Ushuaia operativo. Posición antártica consolidada. | DAO del Guaraní operativa. Red: 30+ países. | Acuerdos de Soberanía Compartida con 10+ países. | DAO transnacional funcionando |
-| **2033-2035** | Transición FMI completa. Autonomía financiera. | Fondo de Estabilización Soberano operativo. | Protocolo Bastardo: estándar IEEE. ISN citado por 50+ medios/gobiernos. | Red de Ciudades: 100+ municipios. | Independencia financiera de FMI |
-| **2035-2040** | Todas las iniciativas ¡BASTA! maduras. Economía diversificada. | Argentina reconocida como "forja de gobernanza." | Red Soberana: 50-67 países. 340+ ciudades. | Franquicias de Gobernanza activas en 30+ ciudades no-¡BASTA!. | Red Soberana como estándar global de facto |
+| Período | Revisión interna | Cooperación posible | Condición pendiente |
+|---|---|---|---|
+| 2026 | Preparación de servicios de PLANDIG en estadio A | Intercambio de métodos de evaluación | No se comprometen nodos de ArgenCloud |
+| 2027 | Revisión de los primeros pilotos | Conversaciones técnicas con contrapartes interesadas | Sin acuerdos de despliegue |
+| 2028 | Balance de los 24 meses comunes | Difusión de resultados verificados | Las medidas sanitarias no habilitan ventas bajo PLANSUS |
+| 2029 | Revisión del diseño de PLAN24CN | Comparación de estándares urbanos | Sin autorización de obras |
+| 2030 | Revisión de las condiciones del piloto de PLANJUS | Intercambio sobre mediación | Gate 2 de PLANSEG firmado |
+| 2031–2033 | Revisión de resultados de PLANREP | Formación e investigación por convenio | No se anticipan excedentes |
+| 2033–2035 | Revisión de riesgos de financiamiento | Cooperación multilateral | Sin comprometer recursos del fondo |
+| 2035–2040 | Evaluación de los módulos con resultados comprobados | Estudio de demanda | Exportación sujeta a decisión posterior desde 2040 |
 
 ### 24.4 Diplomacia Cultural: El Soft Power Argentino
 
@@ -1628,7 +1628,7 @@ Lo que sí se puede afirmar es la comparación relevante, porque no depende de l
 
 ### 26.7 El Compromiso de Horizonte
 
-Los seis mecanismos anteriores no tienen punto de cesión humano. Les queda, sin embargo, un punto de cesión **político**: el gobierno que viene.
+Los mecanismos anteriores no tienen punto de cesión humano. Les queda, sin embargo, un punto de cesión **político**: el gobierno que viene.
 
 El problema es estructural y este documento tiene que nombrarlo sin eufemismo. El repositorio de datos antárticos de la Sección 27.6 rinde en 2048. La Organización de Pesquerías del Atlántico Sudoccidental de la Sección 27.3 tarda años en constituirse y décadas en dar resultado. **Son cinco o seis gobiernos argentinos.** Y sostener una política de Estado durante veinte años es, con exactitud, lo que la Argentina no hace — es el defecto que el Proyecto ¡BASTA! existe para corregir.
 
@@ -1810,7 +1810,7 @@ La Sección 5 afirma que cada expedición documentada y cada conjunto de datos c
 
 Es la Diplomacia de Código de la Sección 21.7 aplicada al hielo: no se disputa el territorio, se ocupa la capa de conocimiento. Y esa capa no se desaloja.
 
-**Una corrección de hecho que este documento arrastra y que acá se enmienda.** La Sección 5 afirma que "el Tratado Antártico vence en 2048". Es doblemente inexacto:
+**Aclaración sobre el horizonte de 2048.** La versión original confundía revisión y vencimiento. Este pasaje y la Sección 5 utilizan el mismo criterio.
 
 - Lo que se puede revisar a partir de 2048 es el **Protocolo al Tratado Antártico sobre Protección del Medio Ambiente** —el Protocolo de Madrid, firmado el 4 de octubre de 1991 y en vigor desde el 14 de enero de 1998—, no el Tratado Antártico. Su artículo 25.2 habilita a cualquier Parte Consultiva a convocar una conferencia de revisión a partir de ese año.
 - La prohibición de toda actividad sobre recursos minerales, salvo con fines científicos, está en el **artículo 7 del Protocolo**.
@@ -1892,7 +1892,7 @@ Este documento **no cuantifica el grado de dependencia argentina en principios a
 
 *Esta sub-sección reemplaza a la Sección 18.2.4.*
 
-La Sección 18.2.4 sostiene que Argentina necesita "capacidad ofensiva disuasoria": la aptitud técnica de responder un ciberataque con un ciberataque equivalente, y que los adversarios potenciales sepan que esa capacidad existe.
+La primera versión de la sección 18.2.4 proponía una capacidad de disuasión que se ha retirado. La tabla de la sección 18.1 identifica el importe anterior para poder conciliar el cambio de alcance.
 
 **Es falso, y sostenerlo debilita al resto de la Sección 18.** Argentina no gana una escalada cibernética ofensiva contra ningún actor con capacidad e interés real de atacarla. No la gana con USD 200-400 millones ni con diez veces eso. Prometer una capacidad que no se va a tener no disuade a nadie: informa al adversario de que el documento no distingue entre lo que quiere y lo que puede.
 
@@ -1936,8 +1936,8 @@ Ninguno requiere un ejército. Ninguno requiere ganar una votación en un foro m
 **FIN DEL DOCUMENTO ESTRATÉGICO**
 
 **Preparado por:** Consejo Nacional de Estrategia Geopolítica (CNEG)
-**Versión:** 1.0
-**Fecha:** Marzo 2026
+**Versión:** 1.2
+**Fecha:** Agosto 2026
 **Clasificación:** DOCUMENTO ESTRATÉGICO — PARA REVISIÓN AUTORIZADA
 **Integración:** Plataforma ¡BASTA! — Décimo Mandato Popular
 
@@ -1951,20 +1951,20 @@ Esta sección documenta cómo PLANGEO se acopla al resto del ecosistema de manda
 
 | Plan destinatario | Naturaleza | Tipo | Qué aporta |
 |---|---|---|---|
-| **PLANDIG** | IMPORTANT | INSTITUTIONAL | IDS produce ArgenCloud como producto exportable que PLANGEO comercializa en la Red Soberana de América Latina |
-| **PLANSUS** | IMPORTANT | LEGAL | Cuerpo legal de salida de convenciones internacionales de drogas provisto por PLANSUS permite a PLANGEO ejecutar la cascada diplomática |
-| **PLANMON** | IMPORTANT | INSTITUTIONAL | Peso-canasta y Pulso son exportables como estándar monetario regional para el comercio Mercosur |
-| **PLANEB** | IMPORTANT | INSTITUTIONAL | Protocolo Bastardo open-source es la pieza central del estándar internacional de empresas al costo que PLANGEO promociona |
+| **PLANDIG** | IMPORTANT | INSTITUTIONAL | Evaluación de demanda y acuerdos externos para una eventual exportación de ArgenCloud desde 2040. |
+| **PLANSUS** | IMPORTANT | LEGAL | Análisis internacional de alternativas legales para el escenario diferido, sin activar cambios en los tratados. |
+| **PLANMON** | IMPORTANT | INSTITUTIONAL | Evaluación de compatibilidad regional del Peso-canasta y del Pulso como escenarios de investigación. |
+| **PLANEB** | IMPORTANT | INSTITUTIONAL | Estudio de convenios y de compatibilidad exterior del Protocolo Bastardo, sin despliegue internacional comprometido. |
 
 ### Lo que PLANGEO necesita de otros
 
 | Plan fuente | Naturaleza | Tipo | Qué recibe |
 |---|---|---|---|
 | **PLANDIG** | IMPORTANT | INSTITUTIONAL | ArgenCloud como producto exportable para Red Soberana |
-| **PLANSUS** | IMPORTANT | LEGAL | Cascada diplomática para denuncia de convenciones de drogas |
+| **PLANSUS** | IMPORTANT | LEGAL | Cascada diplomática como hipótesis de investigación sobre las convenciones, sin denuncia ni fecha comprometidas |
 | **PLANMON** | IMPORTANT | INSTITUTIONAL | Peso-canasta regional para comercio Mercosur |
 | **PLANEB** | IMPORTANT | INSTITUTIONAL | Protocolo Bastardo como estándar internacional open-source |
-
+| **PLANPUERTA** | MINOR | INSTITUTIONAL | El Techo de Origen y la continuidad del MERCOSUR como referencias de cooperación |
 
 ---
 
@@ -1982,7 +1982,7 @@ Esta sección documenta cómo PLANGEO se acopla al resto del ecosistema de manda
 Análisis interno + diplomacia sobria. Material confrontacional permanece privado.
 
 ### 3. Kill/Scale gates
-Ver `KILL_SCALE_GATES.md` sección `PLANGEO`. Tres gates con 5 criterios cada uno y condición de KILL automática. El PEO no firma promoción sin gate cerrado.
+Ver `KILL_SCALE_GATES.md` sección `PLANGEO`. Cinco criterios por gate aplicable y condición de suspensión. Los gates sin aplicación no habilitan un piloto operativo. El PEO no firma promoción sin gate cerrado.
 
 ### 4. Top-3 attack paths
 Ver `READINESS_GATES_ADVERSARIAL.md` sección `PLANGEO`. Cada attack path con mitigación nombrada, owner, fallback budget e indicador de activación. Vinculante para promoción de tranche.
@@ -1992,7 +1992,7 @@ Ver `READINESS_GATES_ADVERSARIAL.md` sección `PLANGEO`. Cada attack path con mi
 
 ### 6. Dependencias canónicas
 Ver `DEPENDENCY_GRAPH.yml` sección `PLANGEO`. Esta prosa cede ante el grafo en caso de conflicto.
-- Depende de: PLANRUTA.
+- Depende de PLANRUTA y, para la decisión popular previa al Compromiso de Horizonte, de PLANMESA.
 - Provee a: análisis interno.
 
 ### 7. Privacy Impact Assessment

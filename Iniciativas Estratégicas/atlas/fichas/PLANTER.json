@@ -4,15 +4,22 @@
   "version": "1.0 — Abril 2026",
   "tesis": "Los recursos del subsuelo y el territorio pasan de ser concesionados a bienes comunes custodiados por personas territoriales, con licencias de 12 años y cuatro requisitos concurrentes en lugar del RIGI, y con regalías que financian un dividendo ciudadano mensual.",
   "problema": "El RIGI de 2024 concede concesiones de treinta años con estabilidad tributaria. Las regalías no llegan al territorio afectado. El reconocimiento constitucional de los pueblos originarios no se ejecuta y la consulta previa es ritual. Ríos, bosques y Mar Argentino no tienen personalidad jurídica para comparecer, y la deforestación y la pesca ilegal no tienen consecuencia efectiva.",
-  "resumen": "Crea la figura de Persona Territorial: ríos, acuíferos, bosques y el Mar Argentino pasan a tener representación legal por tres síndicos, con capacidad de comparecer y vetar proyectos. Declara el subsuelo bien común intergeneracional y envía todas las regalías al Fondo Soberano Ciudadano, que paga un Dividendo Ciudadano Mensual a cada adulto. Reemplaza el RIGI por una Licencia Territorial de doce años que exige cuatro requisitos concurrentes. Reconoce co-soberanía con 35 pueblos originarios, amplía los Guardacostas y propone deforestación cero con responsabilidad penal nominal. Todo lo administra la ANTSPO.",
+  "resumen": "Crea la figura de Persona Territorial: ríos, acuíferos, bosques y el Mar Argentino pasan a tener representación legal por tres síndicos, con capacidad de comparecer y vetar proyectos. Declara el subsuelo bien común intergeneracional y envía todas las regalías al Fondo Soberano Ciudadano, que paga un Dividendo Ciudadano Mensual a cada adulto. Reemplaza el RIGI por una Licencia Territorial de doce años que exige cuatro requisitos concurrentes. Reconoce co-soberanía con 35 pueblos originarios, amplía los Guardacostas y propone deforestación cero con responsabilidad penal nominal. Una comisión interministerial ejecuta las primeras tres líneas. La ANTSPO autárquica queda para el horizonte 2040.",
   "horizonte": "Tranche 3 con tres líneas: L1 enforcement ambiental (2030-2031), L2 auditoría de regalías (2031-2033) y L3 pilotos de consulta originaria (2033-2035). Régimen pleno, DCM universal y reforma constitucional quedan en horizonte 2040.",
-  "financiamiento": "Las regalías extractivas van al 100% al Fondo Soberano Ciudadano. Ingresos proyectados en régimen pleno: USD 16.500-31.000M anuales. La ANTSPO tiene presupuesto constitucional de 0.20% del PBI.",
-  "temas": ["territorio-ambiente", "moneda-finanzas", "estado-instituciones", "democracia-participacion"],
-
+  "financiamiento": "En régimen pleno, el FSC centraliza regalías, cánones, multas y rendimientos realizados. Los USD 16.500–31.000M anuales proyectados se reparten en seis líneas. El 40% va al dividendo y el 10% a operación. Antes rigen partidas temporales aprobadas.",
+  "temas": [
+    "territorio-ambiente",
+    "moneda-finanzas",
+    "estado-instituciones",
+    "democracia-participacion"
+  ],
   "conceptos": [
     {
       "nombre": "Persona Territorial",
-      "alias": ["Persona Territorial", "Personas Territoriales"],
+      "alias": [
+        "Persona Territorial",
+        "Personas Territoriales"
+      ],
       "tipo": "figura",
       "que_es": "Categoría jurídica nueva para ríos, acuíferos, bosques, montañas y el Mar Argentino. Cada una tiene tres síndicos rotativos, capacidad de comparecer en juicio y derecho de veto sobre proyectos que amenacen su integridad.",
       "seccion": "3.1",
@@ -21,25 +28,33 @@
     },
     {
       "nombre": "Fondo Soberano Ciudadano",
-      "alias": ["Fondo Soberano Ciudadano", "FSC"],
+      "alias": [
+        "Fondo Soberano Ciudadano",
+        "FSC"
+      ],
       "tipo": "fondo",
-      "que_es": "Ente autárquico que centraliza el 100% de regalías, cánones y multas extractivas, las audita mensualmente y las reparte según una fórmula protocolizada entre seis líneas, incluido el Dividendo Ciudadano Mensual.",
+      "que_es": "Fondo único bajo PLANTER. Concentra regalías, cánones, multas y rendimientos realizados. Distribuye cada ingreso una sola vez entre seis destinos, incluido el Dividendo Ciudadano Mensual.",
       "seccion": "3.3",
       "linea": 349,
       "cita": "Fondo Soberano Ciudadano (FSC) y Dividendo Ciudadano Mensual (DCM)"
     },
     {
       "nombre": "Dividendo Ciudadano Mensual",
-      "alias": ["Dividendo Ciudadano Mensual", "DCM"],
+      "alias": [
+        "Dividendo Ciudadano Mensual",
+        "DCM"
+      ],
       "tipo": "mecanismo",
-      "que_es": "Pago mensual a cada argentino mayor de 18 años, depositado en cuenta bancaria declarada, no transferible y calibrado según el ciclo de commodities.",
+      "que_es": "Pago desde los 18 años cumplidos, sujeto a la constitución del fondo, los ingresos efectivos, el padrón y la regla de estabilización.",
       "seccion": "3.3",
       "linea": 375,
-      "cita": "**Dividendo Ciudadano Mensual:**"
+      "cita": "**Dividendo Ciudadano Mensual (visión 2040, condicionado a la constitución del FSC y al cobro efectivo de sus ingresos):**"
     },
     {
       "nombre": "Fondo Intergeneracional",
-      "alias": ["Fondo Intergeneracional"],
+      "alias": [
+        "Fondo Intergeneracional"
+      ],
       "tipo": "fondo",
       "que_es": "Línea del Fondo Soberano Ciudadano destinada a preservar capital para generaciones futuras y a servir de reserva contra el colapso del Dividendo.",
       "seccion": "3.3",
@@ -48,7 +63,9 @@
     },
     {
       "nombre": "Licencia Territorial",
-      "alias": ["Licencia Territorial"],
+      "alias": [
+        "Licencia Territorial"
+      ],
       "tipo": "mecanismo",
       "que_es": "Autorización para proyectos extractivos que reemplaza al RIGI. Exige cuatro requisitos concurrentes: voto territorial, consentimiento del síndico, consulta originaria y costo ecológico internalizado. Plazo máximo de doce años.",
       "seccion": "3.4",
@@ -57,7 +74,9 @@
     },
     {
       "nombre": "Commons del Subsuelo",
-      "alias": ["Commons del Subsuelo"],
+      "alias": [
+        "Commons del Subsuelo"
+      ],
       "tipo": "norma",
       "que_es": "Declaración de que los recursos del subsuelo pertenecen al cuerpo ciudadano intergeneracional como bien común irrepartible. Ninguna concesión confiere propiedad, solo un derecho temporal de explotación.",
       "seccion": "3.2",
@@ -66,16 +85,21 @@
     },
     {
       "nombre": "ANTSPO",
-      "alias": ["ANTSPO", "Agencia Nacional de Tierra, Subsuelo y Pueblos Originarios"],
+      "alias": [
+        "ANTSPO",
+        "Agencia Nacional de Tierra, Subsuelo y Pueblos Originarios"
+      ],
       "tipo": "institucion",
-      "que_es": "Ente autárquico que administra el Fondo Soberano Ciudadano, coordina la red de síndicos, gestiona el registro de personas territoriales y opera la Licencia Territorial y el monitoreo forestal. Directorio de once miembros, cinco de ellos originarios.",
+      "que_es": "Agencia del escenario 2040 sujeta a ley. Administraría el Fondo, la red de síndicos, el registro de personas territoriales, las licencias y el monitoreo forestal.",
       "seccion": "4",
       "linea": 439,
       "cita": "LA AGENCIA NACIONAL DE TIERRA, SUBSUELO Y PUEBLOS ORIGINARIOS (ANTSPO)"
     },
     {
       "nombre": "Red Federal de Síndicos Territoriales",
-      "alias": ["Red Federal de Síndicos Territoriales"],
+      "alias": [
+        "Red Federal de Síndicos Territoriales"
+      ],
       "tipo": "institucion",
       "que_es": "Red coordinada por ANTSPO que agrupa a los síndicos de las personas territoriales.",
       "seccion": null,
@@ -84,7 +108,9 @@
     },
     {
       "nombre": "Consejo de Co-Soberanía",
-      "alias": ["Consejo de Co-Soberanía"],
+      "alias": [
+        "Consejo de Co-Soberanía"
+      ],
       "tipo": "institucion",
       "que_es": "Órgano permanente con representación proporcional de los pueblos originarios y del gobierno, cuya consulta es obligatoria en materias que afecten derechos indígenas.",
       "seccion": "3.5",
@@ -93,7 +119,9 @@
     },
     {
       "nombre": "Co-Soberanía Intercultural",
-      "alias": ["Co-Soberanía Intercultural"],
+      "alias": [
+        "Co-Soberanía Intercultural"
+      ],
       "tipo": "programa",
       "que_es": "Reconocimiento operativo de los 35 pueblos originarios como co-fundadores, con doble pista jurisdiccional, escaños reservados, veto vinculante sobre proyectos extractivos en territorio ancestral y bilingüismo operativo.",
       "seccion": "3.5",
@@ -102,7 +130,9 @@
     },
     {
       "nombre": "Mar Argentino Soberano",
-      "alias": ["Mar Argentino Soberano"],
+      "alias": [
+        "Mar Argentino Soberano"
+      ],
       "tipo": "programa",
       "que_es": "Dispositivo para recuperar el control efectivo de la zona económica exclusiva mediante Guardacostas ampliados, sensores, régimen de cuotas como commons y sanción con incautación de buques.",
       "seccion": "3.6",
@@ -111,16 +141,21 @@
     },
     {
       "nombre": "Servicio de Guardacostas ampliado",
-      "alias": ["Servicio de Guardacostas ampliado", "Servicio Ampliado de Guardacostas"],
+      "alias": [
+        "Servicio de Guardacostas ampliado",
+        "Servicio Ampliado de Guardacostas"
+      ],
       "tipo": "programa",
       "que_es": "Expansión de la flota de patrullaje marítimo, de 15 a 60 buques operativos, operada por ANTSPO.",
       "seccion": "3.6",
       "linea": 421,
-      "cita": "Servicio de Guardacostas ampliado de 15 a 60 buques operativos en 7 años"
+      "cita": "Servicio de Guardacostas ampliado de 15 a 60 buques, con incorporación en 7 años y operación plena en la etapa 3 (inversión USD 4.200M)."
     },
     {
       "nombre": "Referentes de Territorio",
-      "alias": ["Referentes de Territorio"],
+      "alias": [
+        "Referentes de Territorio"
+      ],
       "tipo": "figura",
       "que_es": "Rol remunerado de verificación terrestre de la deforestación, articulado con PLANMEMORIA y PLANTALLER. Se prevén 2.500 en régimen pleno.",
       "seccion": "3.6",
@@ -129,7 +164,9 @@
     },
     {
       "nombre": "Fondo de Compra de Tierras",
-      "alias": ["Fondo de Compra de Tierras"],
+      "alias": [
+        "Fondo de Compra de Tierras"
+      ],
       "tipo": "fondo",
       "que_es": "Fondo para reconstituir territorios ancestrales que están bajo dominio privado, con consentimiento de los propietarios.",
       "seccion": "3.5",
@@ -138,18 +175,22 @@
     },
     {
       "nombre": "Factor de estabilización",
-      "alias": ["Factor de estabilización"],
+      "alias": [
+        "Factor de estabilización"
+      ],
       "tipo": "mecanismo",
       "que_es": "Regla que amortigua la volatilidad de las regalías: transfiere hasta 4% del capital intergeneracional en caídas y reserva 50% de los excedentes extraordinarios.",
       "seccion": "5.1",
       "linea": 485,
-      "cita": "Factor de estabilización amortigua volatilidad de commodities"
+      "cita": "**Factor de estabilización.** El ajuste se registra aparte."
     }
   ],
   "usa": [
     {
       "nombre": "Mesa Civil de Territorio",
-      "alias": ["Mesa Civil de Territorio"],
+      "alias": [
+        "Mesa Civil"
+      ],
       "origen": "PLANMESA",
       "para_que": "Cuerpo decisional que evalúa la internalización de costos ecológicos de cada Licencia Territorial.",
       "linea": 93,
@@ -157,7 +198,9 @@
     },
     {
       "nombre": "Credencial de Materia en Tierra",
-      "alias": ["Credencial de Materia en Tierra"],
+      "alias": [
+        "Credencial de Materia"
+      ],
       "origen": "PLANMESA",
       "para_que": "Requisito para ser sorteado como síndico territorial y para integrar las mesas de Licencia.",
       "linea": 333,
@@ -165,39 +208,49 @@
     },
     {
       "nombre": "Archivo Territorial",
-      "alias": ["Archivo Territorial"],
+      "alias": [
+        "Archivo Territorial"
+      ],
       "origen": "PLANMEMORIA",
-      "para_que": "Depósito de testimonios y documentos de comunidades originarias, consultable por cada Mesa de Licencia.",
+      "para_que": "El Archivo Territorial reúne los antecedentes de consulta y las decisiones de las comunidades conforme a sus reglas de acceso.",
       "linea": 647,
-      "cita": "PLANMEMORIA aloja el Archivo Territorial"
+      "cita": "El Archivo Territorial reúne los antecedentes de consulta y las decisiones de las comunidades conforme a sus reglas de acceso."
     },
     {
       "nombre": "Consulta Ancestral",
-      "alias": ["Consulta Ancestral"],
+      "alias": [
+        "Consulta Ancestral"
+      ],
       "origen": "PLANMEMORIA",
       "para_que": "Paso obligatorio de cada Licencia Territorial, previo a la resolución vinculante.",
       "linea": 93,
       "cita": "Consulta Ancestral obligatoria en toda Licencia"
     },
     {
-      "nombre": "Pactos de Cuidado Intercultural",
-      "alias": ["Pactos de Cuidado Intercultural"],
+      "nombre": "Pacto de Cuidado intercultural",
+      "alias": [
+        "Pacto de Cuidado"
+      ],
       "origen": "PLANCUIDADO",
       "para_que": "Reconocen parentescos originarios que PLANTER toma en cuenta en su tramo de co-soberanía.",
       "linea": 93,
-      "cita": "Pactos de Cuidado Intercultural que reconocen formas de parentesco originarias"
+      "cita": "modalidades de Pacto de Cuidado intercultural que reconocen formas de parentesco originarias"
     },
     {
       "nombre": "Fondo de la Pregunta",
-      "alias": ["Fondo de la Pregunta"],
+      "alias": [
+        "Fondo de la Pregunta"
+      ],
       "origen": "PLANPREGUNTA",
       "para_que": "Recibe 8% de los egresos del Fondo Soberano Ciudadano; su flujo se subordina en años de derrumbe del Dividendo.",
       "linea": 363,
       "cita": "8% Fondo de la Pregunta — PLANPREGUNTA"
     },
     {
-      "nombre": "Bastardas Pesqueras",
-      "alias": ["Bastardas Pesqueras"],
+      "nombre": "Bastardas en el sector pesquero",
+      "alias": [
+        "Bastardas"
+      ],
       "origen": "PLANEB",
       "para_que": "Ejecutores productivos cooperativos que reemplazan las concesiones de pesca en el Mar Argentino Soberano.",
       "linea": 424,
@@ -205,9 +258,11 @@
     },
     {
       "nombre": "Fondo Soberano Bastardo",
-      "alias": ["Fondo Soberano Bastardo"],
+      "alias": [
+        "Fondo Soberano Bastardo"
+      ],
       "origen": "PLANMON",
-      "para_que": "Reconciliación de flujos con el Fondo Soberano Ciudadano, según el dictamen de PLANARCO.",
+      "para_que": "Nombre histórico del fondo único de PLANTER, según PLANARCO §4.5.",
       "linea": 373,
       "cita": "el Fondo Soberano Bastardo de `PLANMON`"
     }
@@ -215,10 +270,10 @@
   "cifras": [
     {
       "concepto": "Dividendo Ciudadano Mensual por adulto",
-      "valor": "USD 40-120 mensuales por adulto",
+      "valor": "USD 16,67–31,31 por mes antes de estabilización",
       "tipo": "parametro",
-      "linea": 93,
-      "cita": "calibrado inicialmente entre USD 40-120 mensuales por adulto según año del ciclo de commodities"
+      "linea": 379,
+      "cita": "Con el flujo de la tabla 11.1 y 33 millones de adultos, la referencia mensual por persona es **USD 16,67–31,31 antes de estabilización**. El pago varía con la recaudación efectiva y el padrón."
     },
     {
       "concepto": "Reparto del Fondo Soberano Ciudadano hacia el DCM",
@@ -235,11 +290,11 @@
       "cita": "| **TOTAL** | **16.500-31.000** |"
     },
     {
-      "concepto": "Presupuesto constitucional de ANTSPO",
-      "valor": "0.20% del PBI (USD 1.280M)",
+      "concepto": "Operación de ANTSPO, monitoreo y Guardacostas",
+      "valor": "10% del flujo del FSC en régimen",
       "tipo": "presupuesto",
       "linea": 444,
-      "cita": "**Presupuesto constitucional:** 0.20% del PBI (USD 1.280M)"
+      "cita": "En régimen, la operación se imputa dentro del 10% de la tabla 11.2 y cualquier faltante requiere crédito aprobado por separado."
     },
     {
       "concepto": "Costo operativo anual de ANTSPO en régimen pleno",
@@ -249,18 +304,18 @@
       "cita": "| **TOTAL OPERATIVO ANUAL** | **1.480-2.200** |"
     },
     {
-      "concepto": "Flujo anual del DCM con 33 millones de adultos y USD 80 mensuales",
-      "valor": "USD 31.680M por año",
+      "concepto": "Flujo anual del dividendo para 33 millones de adultos",
+      "valor": "USD 6.600–12.400M",
       "tipo": "presupuesto",
       "linea": 383,
-      "cita": "el flujo anual es aproximadamente USD 31.680M"
+      "cita": "Al dividendo le corresponden USD 6.600–12.400M anuales, el 40% del flujo proyectado de USD 16.500–31.000M."
     },
     {
       "concepto": "Guardacostas ampliado",
-      "valor": "15 a 60 buques operativos en 7 años (inversión USD 4.200M)",
+      "valor": "De 15 a 60 buques, incorporados en 7 años y operativos en la tercera etapa (USD 4.200M)",
       "tipo": "meta",
       "linea": 421,
-      "cita": "Servicio de Guardacostas ampliado de 15 a 60 buques operativos en 7 años (inversión USD 4.200M)"
+      "cita": "Servicio de Guardacostas ampliado de 15 a 60 buques, con incorporación en 7 años y operación plena en la etapa 3 (inversión USD 4.200M)."
     },
     {
       "concepto": "Plazo máximo de la Licencia Territorial",
@@ -322,9 +377,9 @@
   "acoples": [
     {
       "con": "PLANMON",
-      "que": "PLANTER aporta el FSC como palanca de soberanía monetaria. La reconciliación con el Fondo Soberano Bastardo de PLANMON sigue el dictamen de PLANARCO.",
+      "que": "PLANMON contrasta escenarios con el balance del fondo único a cargo de PLANTER.",
       "linea": 640,
-      "cita": "Fondo Soberano Ciudadano es palanca macro de la soberanía monetaria"
+      "cita": "**PLANMON** | IMPORTANT | FINANCIAL | El laboratorio monetario consulta el balance del Fondo Soberano Ciudadano sin administrar sus flujos"
     },
     {
       "con": "PLANEN",
@@ -340,33 +395,33 @@
     },
     {
       "con": "PLANSEG",
-      "que": "PLANSEG extiende protección a defensores territoriales y amplía la Guardia Costera para la soberanía marítima, que PLANTER necesita para el Mar Argentino.",
+      "que": "Requerimientos comunitarios de resguardo y consulta territorial a coordinar con las autoridades competentes.",
       "linea": 643,
-      "cita": "PLANSEG extiende protección formal a defensores territoriales"
+      "cita": "Requerimientos comunitarios de resguardo y consulta territorial a coordinar con las autoridades competentes."
     },
     {
       "con": "PLANJUS",
-      "que": "Implementa la co-jurisdicción con derecho originario y arbitra las disputas territoriales entre pueblos originarios y Estado.",
+      "que": "Delimitación de asuntos de consulta y jurisdicción territorial para una eventual intervención por convenio.",
       "linea": 644,
-      "cita": "JUS implementa la co-jurisdicción con derecho originario"
+      "cita": "Delimitación de asuntos de consulta y jurisdicción territorial para una eventual intervención por convenio."
     },
     {
       "con": "PLANDIG",
-      "que": "Provee el monitoreo satelital, el registro ciudadano territorial y el tablero del dividendo sobre los que PLANTER opera.",
+      "que": "Requisitos del registro territorial y de los indicadores de distribución del dividendo.",
       "linea": 645,
-      "cita": "IDS provee monitoreo satelital soberano"
+      "cita": "Requisitos del registro territorial y de los indicadores de distribución del dividendo."
     },
     {
       "con": "PLANCUIDADO",
-      "que": "Los Pactos de PLANCUIDADO reconocen parentescos interculturales de comunidades originarias, que PLANTER toma como Pactos Interculturales.",
+      "que": "Criterios de consulta y reconocimiento de formas de parentesco de las comunidades participantes.",
       "linea": 646,
-      "cita": "La red de Pactos reconoce y formaliza los parentescos interculturales"
+      "cita": "Criterios de consulta y reconocimiento de formas de parentesco de las comunidades participantes."
     },
     {
       "con": "PLANMEMORIA",
-      "que": "El Archivo Territorial de PLANMEMORIA recibe depósitos de comunidades originarias, y cada Licencia Territorial exige Consulta Ancestral registrada allí.",
+      "que": "El Archivo Territorial reúne los antecedentes de consulta y las decisiones de las comunidades conforme a sus reglas de acceso.",
       "linea": 647,
-      "cita": "PLANMEMORIA aloja el Archivo Territorial"
+      "cita": "El Archivo Territorial reúne los antecedentes de consulta y las decisiones de las comunidades conforme a sus reglas de acceso."
     },
     {
       "con": "PLANEB",
@@ -387,38 +442,7 @@
       "cita": "los ríos con personalidad jurídica son los mismos cuya cuenca se gestiona en PLANAGUA"
     }
   ],
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "La sección 3.3 proyecta una media de USD 70-90 mensuales a régimen; la sección 5.2 calcula USD 18, 32 y 45 mensuales en sus tres escenarios.",
-      "linea": 379,
-      "cita": "rango proyectado USD 40-120 mensuales a régimen con proyección media de USD 70-90"
-    },
-    {
-      "con": "interno",
-      "que": "La sección 3.3 calcula USD 31.680M anuales para el DCM; la sección 11.2 le asigna el 40% de USD 16.500-31.000M, es decir USD 6.600-12.400M.",
-      "linea": 383,
-      "cita": "el flujo anual es aproximadamente USD 31.680M"
-    },
-    {
-      "con": "interno",
-      "que": "La sección 3.6 fija 60 buques en siete años; la sección 8.1 los ubica en la tercera etapa, años 8 a 12.",
-      "linea": 421,
-      "cita": "Servicio de Guardacostas ampliado de 15 a 60 buques operativos en 7 años"
-    },
-    {
-      "con": "interno",
-      "que": "La tabla de integración llama Dividendo del Suelo a lo que el resto del documento llama Dividendo Ciudadano Mensual; el nombre no coincide.",
-      "linea": 658,
-      "cita": "El Dividendo del Suelo y el FSC son la palanca territorial"
-    },
-    {
-      "con": "interno",
-      "que": "La sección 6.3 permite extender la Licencia hasta 18 años totales, pero la sección 3.4 fija 12 años como plazo máximo.",
-      "linea": 544,
-      "cita": "hasta 18 años totales"
-    }
-  ],
+  "tensiones": [],
   "sin_resolver": [
     {
       "que": "Cómo responderán las empresas con concesiones RIGI.",

@@ -9,7 +9,7 @@
 
 ## Principio rector
 
-PLANDIG no se divide en dos PLANes. PLANDIG es **un solo PLAN** con dos estadios operativos internos. Esto preserva el conteo canónico (22 thematic + PLANRUTA) y evita inflar la coordinación.
+PLANDIG no se divide en dos PLANes. PLANDIG es **un solo PLAN** con dos estadios operativos internos. Esto preserva el conteo canónico (27 temáticos + PLANRUTA) y evita inflar la coordinación.
 
 ## Estadio A — Núcleo Digital (tranche-1, dentro de PLANDIG)
 
@@ -20,7 +20,7 @@ PLANDIG no se divide en dos PLANes. PLANDIG es **un solo PLAN** con dos estadios
 - Logs de auditoría inmutables (stack open source).
 - Mensajería segura entre agencias.
 - Reglas de interoperabilidad publicadas.
-- Dashboards públicos básicos por PLAN.
+- Cinco tableros públicos por PLAN del primer tramo y registros de auditoría inmutables a los 90 días de la habilitación del piloto con fondos disponibles y LMV-02 vigente.
 - Cyber resilience básica (SOC 24/7, red team trimestral, certificación externa anual).
 - Offline-first as policy: todo servicio público crítico debe operar 30 días sin PLANDIG.
 
@@ -38,7 +38,7 @@ PLANDIG no se divide en dos PLANes. PLANDIG es **un solo PLAN** con dos estadios
 - Computación cuántica.
 - Blockchain protocolar.
 
-**Costo del estadio A:** USD 1.2B operativo anual + USD 1.2B inversión en 24 meses (línea PLANDIG del libro mayor).
+**Costo del estadio A:** USD 400M anuales de operación (USD 800M en dos años completos) + USD 1.200M de inversión en 24 meses = USD 2.000M en total. F01 solo por la porción reasignada por Economía tras certificación de Energía. F03 según colocación y asignación efectivas.
 **Owner del estadio A:** Subsecretaría de Datos (execution cell en Jefatura de Gabinete).
 
 ## Estadio B — Capacidades Soberanas (tranche-3+, dentro de PLANDIG)
@@ -64,10 +64,10 @@ Cada PLAN consumidor declara qué capacidad de PLANDIG necesita y de qué estadi
 
 | PLAN consumidor | Capacidad estadio A | Capacidad estadio B | Acción si estadio B aún no está |
 |-----------------|---------------------|---------------------|----------------------------------|
-| PLANAGUA | datos cuenca | — | OK |
+| PLANAGUA | Datos de cuenca | ArgenCloud opcional | Gemelo hídrico sobre nube convencional con datos anonimizados |
 | PLANVIV | registro | — | OK |
 | PLANSAL | HCE básica | — | OK |
-| PLANEDU | asistencia | — | OK |
+| PLANEDU | Asistencia e interoperabilidad | ArgenCloud opcional | PAA en infraestructura disponible y modo sin conexión |
 | PLANSEG | logs | SAPI parcial | operación degradada manual |
 | PLANJUS | datos parciales | AI audit | piloto solo en tranche-3 |
 | PLANMON | — | rieles | diferido por defecto |
@@ -78,7 +78,7 @@ Cada PLAN consumidor declara qué capacidad de PLANDIG necesita y de qué estadi
 | PLANGEO | — | parcial | diferido |
 | PLAN24CN | — | gemelo digital ciudad | solo labs |
 | PLANEN | datos abiertos | — | OK |
-| PLANEB | registro DAO básico | — | OK |
+| PLANEB | Registro básico y auditoría | ArgenCloud opcional | Nube convencional con datos cifrados |
 | PLANREP | datos empleo + Procurement OS | — | OK |
 | PLANISV | datos suelo | — | OK |
 | PLANCUL | — | — | OK |

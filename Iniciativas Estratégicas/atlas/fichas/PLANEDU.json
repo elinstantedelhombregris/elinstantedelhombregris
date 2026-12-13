@@ -2,11 +2,11 @@
   "code": "PLANEDU",
   "nombre": "Plan Nacional de Refundación Educativa para la Soberanía del Conocimiento Humano",
   "version": "Versión 2.0 — Marzo 2026",
-  "tesis": "Reemplazar el currículo enciclopédico por Siete Capacidades, con Maestros Creadores bien pagados, aprendizaje por dominio mediado por una plataforma adaptativa y creación como evaluación, sostenido por una agencia autárquica (ANCE) y una Red de 500 Escuelas del Futuro.",
+  "tesis": "El piloto prioriza alfabetización, asistencia, apoyo docente y tutorías. La expansión propone siete capacidades, Maestros Creadores, aprendizaje adaptativo y una red de 500 Escuelas del Futuro.",
   "problema": "Argentina ocupa el puesto 63 de 81 en PISA 2022: el 46% no alcanza el nivel mínimo de lectura y el 69% el de matemáticas, y cerca de la mitad no termina la secundaria. Los docentes ganan poco y trabajan en varias escuelas; el sistema premia la antigüedad y la repetición, y cada ministro reinicia los programas.",
-  "resumen": "Propone refundar la escuela como Taller de Humanidad. Un bloque matutino de tres horas de dominio adaptativo con la PAA y sesiones socráticas, y cinco horas de talleres, proyectos y emprendimientos, sin tarea. La lectura es condición previa (Leer para Encender). Crea la carrera de Maestro Creador con piso salarial de 1.5 veces el salario mediano profesional, la ANCE como ente autárquico, 500 Escuelas del Futuro que irradian al resto, el Pacto de la Dignidad con los sindicatos, pactos bilaterales con las provincias bajo el modelo 70/30, y un Portfolio Ciudadano Único que acompaña a cada persona toda la vida.",
-  "horizonte": "Cuatro fases: Siembra 2027-2028, Demostración 2029-2031 (50 Escuelas del Futuro), Irradiación 2031-2036 (500 escuelas, 25.000 Maestros Creadores) y Transformación Sistémica 2036-2041. Tres horizontes de transición: 2026-2035, 2035-2045 y 2045 en adelante.",
-  "financiamiento": "Costo incremental de USD 3.000–10.000M/año sobre un gasto actual de ~USD 30.000M, con seis fuentes: reasignación administrativa, ahorro de PLANREP desde 2030, suba del 5% al 7% del PBI, sinergias de PLAN24CN, alianzas edtech y créditos internacionales.",
+  "resumen": "Propone refundar la escuela como Taller de Humanidad. Un bloque matutino de tres horas de dominio adaptativo con la PAA y sesiones socráticas, y cinco horas de talleres, proyectos y emprendimientos, sin tarea. La lectura es condición previa (Leer para Encender). Crea la carrera de Maestro Creador con piso salarial de 1.5 veces el salario mediano profesional, una unidad ministerial y una eventual ANCE autárquica, 500 Escuelas del Futuro que irradian al resto, el Pacto de la Dignidad con los sindicatos, pactos bilaterales con las provincias bajo el modelo 70/30, y un Portfolio Ciudadano Único que acompaña a cada persona toda la vida.",
+  "horizonte": "Siembra en 2027–2028, demostración en 2029–2031 e irradiación hasta 2038. Se proyectan 25.000 Maestros Creadores para 2036 y 500 Escuelas del Futuro para 2038. La transformación sistémica sigue hasta 2041.",
+  "financiamiento": "USD 600M anuales de operación y USD 800M de inversión en 24 meses. F01 y F10 requieren disponibilidad confirmada. F06 solo puede financiar expansión tras un excedente sostenido, verificado y transferido por PLANREP, previsto por primera vez en 2032–2036.",
   "temas": [
     "educacion-conocimiento",
     "cuidado-ciclo-de-vida",
@@ -14,20 +14,25 @@
     "digital-datos",
     "trabajo-produccion"
   ],
-
   "conceptos": [
     {
       "nombre": "ANCE — Agencia Nacional de Calidad Educativa",
-      "alias": ["ANCE", "Agencia Nacional de Calidad Educativa"],
+      "alias": [
+        "ANCE",
+        "Agencia Nacional de Calidad Educativa"
+      ],
       "tipo": "institucion",
-      "que_es": "Ente autárquico con directorio de 9 miembros, mandatos escalonados de 6 años y piso del 0.5% del PBI. Define estándares, certifica Maestros Creadores, mantiene la PAA, evalúa y administra el Fondo de Convergencia.",
+      "que_es": "El equipo ministerial inicia el piloto. Tras evaluación y ley, la ANCE podrá operar con autarquía para definir estándares, certificar docentes, mantener la PAA y administrar el Fondo de Convergencia.",
       "seccion": "8.2",
-      "linea": 937,
-      "cita": "La ANCE: Agencia Nacional de Calidad Educativa"
+      "linea": 1631,
+      "cita": "Preparación de la ANCE | Unidad técnica del Ministerio de Educación en operación | 2027 (tranche-1), Semestre 1 | Poder Ejecutivo | Si se demora el proyecto de ley | El equipo ministerial"
     },
     {
       "nombre": "Maestro Creador",
-      "alias": ["Maestro Creador", "Maestros Creadores"],
+      "alias": [
+        "Maestro Creador",
+        "Maestros Creadores"
+      ],
       "tipo": "figura",
       "que_es": "Docente seleccionado del tercio superior, formado como mentor en el modelo 3+5, con carrera de cuatro niveles (Maestro Creador, Senior, Formador, Referente Nacional) y salario de nivel profesional.",
       "seccion": "Pilar I",
@@ -36,7 +41,9 @@
     },
     {
       "nombre": "Siete Capacidades",
-      "alias": ["Siete Capacidades"],
+      "alias": [
+        "Siete Capacidades"
+      ],
       "tipo": "termino",
       "que_es": "Marco curricular que reemplaza las materias aisladas: Crear, Cuidar, Pensar, Comunicar, Construir, Colaborar y Conocer. Se enseñan por proyectos y se evalúan por portfolio.",
       "seccion": "4.2",
@@ -45,7 +52,10 @@
     },
     {
       "nombre": "PAA — Plataforma de aprendizaje y Dash Argentino",
-      "alias": ["PAA", "Dash Argentino"],
+      "alias": [
+        "PAA",
+        "Dash Argentino"
+      ],
       "tipo": "mecanismo",
       "que_es": "Plataforma open-source, socrática y adaptativa, con motor de orquestación (Dash Argentino): ruta individual, repetición espaciada, tablero docente, seguimiento de portfolio y emprendimientos, y modo offline.",
       "seccion": "Pilar II",
@@ -54,7 +64,10 @@
     },
     {
       "nombre": "Escuelas del Futuro",
-      "alias": ["Escuelas del Futuro", "Escuela del Futuro"],
+      "alias": [
+        "Escuelas del Futuro",
+        "Escuela del Futuro"
+      ],
       "tipo": "programa",
       "que_es": "Red de 500 escuelas modelo, mínimo 10 por provincia, abiertas de 7:00 a 21:00 los 350 días, con talleres, huerta, biblioteca e incubación de emprendimientos. Mentorean a las escuelas vecinas.",
       "seccion": "Pilar III",
@@ -63,7 +76,9 @@
     },
     {
       "nombre": "Modelo 3+5",
-      "alias": ["Modelo 3+5"],
+      "alias": [
+        "Modelo 3+5"
+      ],
       "tipo": "mecanismo",
       "que_es": "Jornada de tres horas matutinas de dominio adaptativo (PAA más sesión socrática del Maestro) y cinco horas de talleres, proyectos y emprendimientos. Sin tarea domiciliaria.",
       "seccion": "4.6",
@@ -72,7 +87,9 @@
     },
     {
       "nombre": "Leer para Encender",
-      "alias": ["Leer para Encender"],
+      "alias": [
+        "Leer para Encender"
+      ],
       "tipo": "programa",
       "que_es": "Pilar Cero del plan: aceleración lectora en la PAA para quien lee por debajo de su nivel, lectura integrada en todos los talleres, sistema de umbrales, tutores humanos y gamificación.",
       "seccion": "4.5",
@@ -81,7 +98,10 @@
     },
     {
       "nombre": "Programa de Alfabetización Familiar (Encender en Casa)",
-      "alias": ["Encender en Casa", "Alfabetización Familiar"],
+      "alias": [
+        "Encender en Casa",
+        "Alfabetización Familiar"
+      ],
       "tipo": "programa",
       "que_es": "Línea de seis frentes para que las familias lean: módulo PAA para adultos, círculos de lectura en la Escuela Abierta, alianzas intergeneracionales, desafíos familiares, talleres de crianza lectora y conexión con los CDT.",
       "seccion": "4.5.4",
@@ -90,7 +110,9 @@
     },
     {
       "nombre": "Aprendizaje por Dominio",
-      "alias": ["Aprendizaje por Dominio"],
+      "alias": [
+        "Aprendizaje por Dominio"
+      ],
       "tipo": "mecanismo",
       "que_es": "Progresión por demostración de competencia y no por edad ni calendario: el alumno avanza cuando domina, con la IA identificando qué no entendió. El diploma certifica capacidades reales.",
       "seccion": "4.3",
@@ -99,7 +121,10 @@
     },
     {
       "nombre": "Portfolio Ciudadano Único",
-      "alias": ["Portfolio Ciudadano Único", "Portfolio Ciudadano"],
+      "alias": [
+        "Portfolio Ciudadano Único",
+        "Portfolio Ciudadano"
+      ],
       "tipo": "mecanismo",
       "que_es": "Registro único, sobre estándar abierto y propiedad del ciudadano, que nace a los seis años y documenta creaciones, residencias y participación cívica. En la vida adulta amplifica el dividendo de la Economía de la Contribución.",
       "seccion": "20",
@@ -108,7 +133,9 @@
     },
     {
       "nombre": "Pacto de la Dignidad Docente",
-      "alias": ["Pacto de la Dignidad"],
+      "alias": [
+        "Pacto de la Dignidad"
+      ],
       "tipo": "norma",
       "que_es": "Acuerdo formal con los sindicatos docentes: piso salarial indexado, un asiento sindical en la ANCE, co-diseño de la evaluación, 100 horas de formación paga y mérito sumado a la antigüedad.",
       "seccion": "10.2",
@@ -117,16 +144,22 @@
     },
     {
       "nombre": "Fondo de Convergencia Educativa",
-      "alias": ["Fondo de Convergencia Educativa", "Fondo de Convergencia"],
+      "alias": [
+        "Fondo de Convergencia Educativa",
+        "Fondo de Convergencia"
+      ],
       "tipo": "fondo",
-      "que_es": "Partida de USD 1.000–2.000M/año administrada por la ANCE con fórmula automática, inversamente proporcional a resultados y directamente a pobreza infantil, condicionada a adoptar las Siete Capacidades y firmar el Pacto Bilateral.",
+      "que_es": "Fondo de expansión educativa con objetivo de USD 1.000–2.000M anuales en régimen. Se limita a los fondos realmente transferidos dentro de F06.",
       "seccion": "12.4",
-      "linea": 1346,
-      "cita": "El Fondo de Convergencia Educativa"
+      "linea": 1354,
+      "cita": "**Tamaño del Fondo** | Objetivo de USD 1.000–2.000M/año a régimen | Parte de la asignación educativa de F06 con tope en lo efectivamente recibido. La primera ventana posible es 2032–2036, tras"
     },
     {
       "nombre": "Pactos Educativos Bilaterales",
-      "alias": ["Pactos Educativos Bilaterales", "Pacto Bilateral"],
+      "alias": [
+        "Pactos Educativos Bilaterales",
+        "Pacto Bilateral"
+      ],
       "tipo": "mecanismo",
       "que_es": "Acuerdos entre la ANCE y cada gobierno provincial con compromisos mutuos sobre escuelas, docentes, plataforma, evaluación y financiamiento. Se firman por tandas: 6-8 provincias el primer año, el resto hasta el año 5.",
       "seccion": "12.3",
@@ -135,7 +168,9 @@
     },
     {
       "nombre": "Modelo 70/30",
-      "alias": ["Modelo 70/30"],
+      "alias": [
+        "Modelo 70/30"
+      ],
       "tipo": "mecanismo",
       "que_es": "Reparto federal del diseño educativo: 70% nacional (estándares, evaluación, plataforma) definido por la ANCE y 30% provincial (contenidos locales, tercer idioma, proyectos).",
       "seccion": "12.2",
@@ -144,7 +179,11 @@
     },
     {
       "nombre": "Centros de Desarrollo Temprano",
-      "alias": ["Centros de Desarrollo Temprano", "CDT", "Centros de Primera Infancia"],
+      "alias": [
+        "Centros de Desarrollo Temprano",
+        "CDT",
+        "Centros de Primera Infancia"
+      ],
       "tipo": "programa",
       "que_es": "Red de centros para niños de 0 a 3 años, uno cada 5.000 habitantes, integrados a la salud pública, con personal de título terciario, estimulación, detección temprana y apoyo a familias.",
       "seccion": "7.1",
@@ -153,7 +192,10 @@
     },
     {
       "nombre": "Tablero Nacional de Educación",
-      "alias": ["Tablero Nacional de Educación", "Tablero Nacional PLANEDU"],
+      "alias": [
+        "Tablero Nacional de Educación",
+        "Tablero Nacional PLANEDU"
+      ],
       "tipo": "metrica",
       "que_es": "Tablero público con 16 indicadores y metas a 2031, 2036 y 2041: capacidades, lectura, bilingüismo, graduación, inserción, emprendimientos, participación familiar. Todos con responsable, casi siempre la ANCE.",
       "seccion": "8.4",
@@ -162,7 +204,9 @@
     },
     {
       "nombre": "Residencia de Transformación",
-      "alias": ["Residencia de Transformación"],
+      "alias": [
+        "Residencia de Transformación"
+      ],
       "tipo": "programa",
       "que_es": "Formación intensiva de 12 meses en las Siete Capacidades para la cohorte fundacional de 2.000-5.000 docentes del top 1-3%, que mantienen su salario y cobran el nuevo desde el primer día.",
       "seccion": "Pilar I",
@@ -171,7 +215,9 @@
     },
     {
       "nombre": "Micro-Emprendimiento Educativo",
-      "alias": ["Micro-Emprendimiento Educativo"],
+      "alias": [
+        "Micro-Emprendimiento Educativo"
+      ],
       "tipo": "norma",
       "que_es": "Figura legal simplificada para emprendimientos estudiantiles de 14 años en adelante: facturación simple, exención impositiva hasta un umbral, protección del menor y supervisión del Maestro Creador. El alumno conserva las ganancias.",
       "seccion": "4.7.2",
@@ -180,7 +226,10 @@
     },
     {
       "nombre": "Residencia de Contribución",
-      "alias": ["Residencia de Contribución", "Residencias de Contribución"],
+      "alias": [
+        "Residencia de Contribución",
+        "Residencias de Contribución"
+      ],
       "tipo": "programa",
       "que_es": "Modalidad desde el Horizonte 2 en que el alumno trabaja en un Nodo de Actividad como contribuidor, sin jefe ni horario, en un proyecto comunitario que elige. Complementa las pasantías.",
       "seccion": "13.3",
@@ -189,7 +238,9 @@
     },
     {
       "nombre": "Ley de Refundación Educativa Nacional",
-      "alias": ["Ley de Refundación Educativa"],
+      "alias": [
+        "Ley de Refundación Educativa"
+      ],
       "tipo": "norma",
       "que_es": "Ley central con diez contenidos mínimos: crea la ANCE, las Siete Capacidades como marco curricular, la carrera de Maestro Creador, el portfolio, la PAA y el Fondo Nacional de Refundación Educativa. Complementa la Ley 26.206 sin derogarla.",
       "seccion": "9.1",
@@ -198,7 +249,9 @@
     },
     {
       "nombre": "Paritaria de Calidad",
-      "alias": ["Paritaria de Calidad"],
+      "alias": [
+        "Paritaria de Calidad"
+      ],
       "tipo": "mecanismo",
       "que_es": "Reforma de la paritaria docente: el salario se indexa solo por IPC más un coeficiente de productividad, y la negociación semestral pasa a condiciones de aula, carga horaria, formación y criterios de mérito.",
       "seccion": "10.3",
@@ -207,7 +260,9 @@
     },
     {
       "nombre": "Taller de Humanidad",
-      "alias": ["Taller de Humanidad"],
+      "alias": [
+        "Taller de Humanidad"
+      ],
       "tipo": "termino",
       "que_es": "Nueva categoría de escuela que reemplaza a la «escuela fábrica»: desarrolla capacidades humanas completas, progresa por dominio, evalúa con portfolio y está abierta a la comunidad.",
       "seccion": "4.1",
@@ -215,11 +270,12 @@
       "cita": "De fábrica de ciudadanos alfabetizados a **Taller de Humanidad**"
     }
   ],
-
   "usa": [
     {
       "nombre": "Centros de la Vida",
-      "alias": ["Centros de la Vida"],
+      "alias": [
+        "Centros de la Vida"
+      ],
       "origen": "PLANREP",
       "para_que": "Espacio de taller ampliado, equipamiento y mentores donde nacen y crecen los emprendimientos estudiantiles de 14 años en adelante.",
       "linea": 671,
@@ -227,23 +283,30 @@
     },
     {
       "nombre": "Maestros de Oficio",
-      "alias": ["Maestros de Oficio"],
+      "alias": [
+        "Maestros de Oficio"
+      ],
       "origen": "PLANREP",
       "para_que": "Mentorean pasantías y emprendimientos estudiantiles y garantizan estándares de calidad profesional; los graduados PLANREP se vuelven docentes de oficio.",
       "linea": 672,
       "cita": "**Maestros de Oficio**"
     },
     {
-      "nombre": "Nodos de Actividad",
-      "alias": ["Nodos de Actividad"],
+      "nombre": "Centros de la Vida",
+      "alias": [
+        "Centros de la Vida"
+      ],
       "origen": "PLANREP",
-      "para_que": "Sede de las Residencias de Contribución de los alumnos a partir del Horizonte 2.",
+      "para_que": "Sedes posibles de una Residencia de Contribución a partir del Horizonte 2.",
       "linea": 1463,
-      "cita": "**Nodos de Actividad** (los espacios comunitarios de trabajo y contribución establecidos por PLANREP)"
+      "cita": "**Centros de la Vida** de PLANREP"
     },
     {
       "nombre": "Dividendo Nacional de Productividad",
-      "alias": ["Dividendo Nacional de Productividad", "DNP"],
+      "alias": [
+        "Dividendo Nacional de Productividad",
+        "DNP"
+      ],
       "origen": "PLANREP",
       "para_que": "Concepto post-laboral que los alumnos aprenden en la Capacidad Conocer; el portfolio verificado amplifica el DNP base.",
       "linea": 739,
@@ -251,7 +314,9 @@
     },
     {
       "nombre": "Fideicomisos de Propósito Perpetuo",
-      "alias": ["Fideicomisos de Propósito Perpetuo"],
+      "alias": [
+        "Fideicomisos de Propósito Perpetuo"
+      ],
       "origen": "PLANREP",
       "para_que": "Se enseñan como alfabetización post-laboral y como caso de estudio y deliberación simulada en las Escuelas del Futuro.",
       "linea": 737,
@@ -259,7 +324,9 @@
     },
     {
       "nombre": "Economía de la Contribución",
-      "alias": ["Economía de la Contribución"],
+      "alias": [
+        "Economía de la Contribución"
+      ],
       "origen": "PLANREP",
       "para_que": "Marco que reconoce valor más allá del mercado; el Portfolio Ciudadano Único registra las contribuciones que ese marco recompensa.",
       "linea": 741,
@@ -267,47 +334,51 @@
     },
     {
       "nombre": "ArgenCloud",
-      "alias": ["ArgenCloud"],
+      "alias": [
+        "ArgenCloud"
+      ],
       "origen": "PLANDIG",
-      "para_que": "Infraestructura soberana sobre la que correría la PAA en la integración declarada; en tranche-1 se reformula como dependiente del estadio A de PLANDIG.",
-      "linea": 1862,
-      "cita": "corre sobre ArgenCloud con modelos educativos abiertos y gobernanza pública"
-    },
-    {
-      "nombre": "Red Digital Nacional",
-      "alias": ["Red Digital Nacional"],
-      "origen": "PLAN24CN",
-      "para_que": "Conectividad troncal pública para la PAA y para las Escuelas del Futuro, con última milla privada donde haga falta.",
-      "linea": 1413,
-      "cita": "Red Digital Nacional (PLAN24CN) + operadores privados"
+      "para_que": "El piloto de la PAA usa recursos disponibles y puede funcionar sin conexión hasta que se habilite ArgenCloud.",
+      "linea": 1869,
+      "cita": "**PLANDIG** | IMPORTANT | TECHNICAL | Asistencia e interoperabilidad del estadio A. La PAA usa infraestructura disponible y modo sin conexión hasta que se habilite ArgenCloud."
     },
     {
       "nombre": "Rondas de Escucha y Dendritas",
-      "alias": ["Rondas de Escucha", "Dendritas"],
+      "alias": [
+        "Rondas de Escucha",
+        "Dendritas"
+      ],
       "origen": "PLANCUL",
-      "para_que": "Las escuelas enseñan las Rondas de Escucha desde primaria, de modo que los niños crecen como Dendritas nativas.",
+      "para_que": "Rondas de Escucha y experiencias de las Dendritas como insumos para actividades escolares.",
       "linea": 1872,
-      "cita": "La escuela enseña Rondas de Escucha desde primaria"
+      "cita": "Rondas de Escucha y experiencias de las Dendritas como insumos para actividades escolares."
     },
     {
       "nombre": "Credencial de Materia",
-      "alias": ["Credencial de Materia"],
+      "alias": [
+        "Credencial de Materia"
+      ],
       "origen": "PLANMESA",
-      "para_que": "PLANEDU construye su Capa de Estudio: currículum obligatorio y evaluación continua de los servidores de Mesa.",
+      "para_que": "Criterios de estudio y acreditación de la Credencial de Materia para orientar los módulos de aprendizaje.",
       "linea": 1873,
-      "cita": "PLANEDU construye la Capa de Estudio de la Credencial de Materia"
+      "cita": "Criterios de estudio y acreditación de la Credencial de Materia para orientar los módulos de aprendizaje."
     },
     {
       "nombre": "Bastón Memorial",
-      "alias": ["Bastón Memorial"],
+      "alias": [
+        "Bastón Memorial"
+      ],
       "origen": "PLANMEMORIA",
-      "para_que": "Rito cívico a los 12 años que la escuela incorpora como ceremonia de ingreso a la memoria activa.",
+      "para_que": "Materiales del Bastón Memorial para actividades escolares de consulta y transmisión de antecedentes.",
       "linea": 1875,
-      "cita": "la escuela incorpora el rito cívico del Bastón Memorial a los 12 años"
+      "cita": "Materiales del Bastón Memorial para actividades escolares de consulta y transmisión de antecedentes."
     },
     {
       "nombre": "Biblioteca Viva y Acervo de PLANFOCO",
-      "alias": ["Biblioteca Viva", "Acervo de PLANFOCO"],
+      "alias": [
+        "Biblioteca Viva",
+        "Acervo de PLANFOCO"
+      ],
       "origen": "PLANFOCO",
       "para_que": "Aporta el material de ejemplos con procedencia trazable para el Desmontaje, y mediadores que trabajan con adultos.",
       "linea": 1947,
@@ -315,14 +386,15 @@
     },
     {
       "nombre": "Desmontaje",
-      "alias": ["Desmontaje"],
+      "alias": [
+        "Desmontaje"
+      ],
       "origen": "PLANFOCO",
       "para_que": "Práctica de cinco preguntas sobre piezas de comunicación, incorporada como anexo desde PLANFOCO y evaluada por portfolio en Pensar, Comunicar y Conocer.",
       "linea": 1937,
       "cita": "**Qué es el Desmontaje.**"
     }
   ],
-
   "cifras": [
     {
       "concepto": "Presupuesto canónico declarado en la cabecera",
@@ -332,11 +404,11 @@
       "cita": "0.6B/año + 0.8B inv 24m (línea PLANEDU del `SOURCE_OF_FUNDS_LEDGER.md`)"
     },
     {
-      "concepto": "Costo incremental total por fase (USD M/año)",
-      "valor": "~3.400 (2027-2029) · ~5.680 (2030-2033) · ~6.780 (2034-2038) · ~10.280 (régimen 2038+)",
+      "concepto": "Costo incremental medio anual de las cuatro etapas",
+      "valor": "USD 2.050M, 4.130M, 6.230M y 10.280M",
       "tipo": "presupuesto",
       "linea": 1188,
-      "cita": "**~3.400** | **~5.680** | **~6.780** | **~10.280**"
+      "cita": "**TOTAL INCREMENTAL** | **2.050** | **4.130** | **6.230** | **10.280** | Promedios anuales de diseño sobre el gasto existente, sujetos a habilitación y financiamiento."
     },
     {
       "concepto": "Ruta del gasto educativo como porcentaje del PBI",
@@ -346,11 +418,11 @@
       "cita": "Del 5% al 7% del PBI en 12 Años"
     },
     {
-      "concepto": "Piso presupuestario de la ANCE",
-      "valor": "0.5% del PBI, asignación automática",
+      "concepto": "Referencia de educación obligatoria en el escalón 3 de PLANPACTO",
+      "valor": "0,45% del PBI para la función educativa",
       "tipo": "parametro",
       "linea": 949,
-      "cita": "0.5% del PBI, asignación automática, no sujeta a discrecionalidad"
+      "cita": "**Protección presupuestaria** | La educación obligatoria ocupa el tercer escalón de PLANPACTO, equivalente a 0,45% del PBI en el escenario central. La ANCE se financia con su partida aprobada"
     },
     {
       "concepto": "Piso salarial docente",
@@ -367,25 +439,25 @@
       "cita": "Techo salarial (Maestro Referente Nacional) | 4× piso (~USD 4.800/mes)"
     },
     {
-      "concepto": "Tamaño del Fondo de Convergencia Educativa",
-      "valor": "USD 1.000–2.000M/año a régimen (2031+)",
+      "concepto": "Fondo de Convergencia sujeto a transferencias efectivas",
+      "valor": "USD 1.000–2.000M anuales en régimen. Primera ventana en 2032–2036.",
       "tipo": "presupuesto",
       "linea": 1354,
-      "cita": "USD 1.000–2.000M/año (a régimen, 2031+ (tranche-2))"
+      "cita": "**Tamaño del Fondo** | Objetivo de USD 1.000–2.000M/año a régimen | Parte de la asignación educativa de F06 con tope en lo efectivamente recibido. La primera ventana posible es 2032–2036, tras"
     },
     {
-      "concepto": "Asignación del ahorro neto de PLANREP a educación",
-      "valor": "10-15% del ahorro neto, USD 1.500-3.500M/año desde 2030",
+      "concepto": "Participación educativa en el excedente verificado de PLANREP",
+      "valor": "10% en transición y 10–15% en régimen. Primer giro posible en 2032–2036.",
       "tipo": "fuente",
       "linea": 1206,
-      "cita": "Asignación consolidada: 10-15% del ahorro neto de PLANREP"
+      "cita": "El 10% del saldo ilustrativo de USD 12.050M daría USD 1.205M en transición. A régimen, 10–15% del saldo real, incluido el Fondo de Convergencia."
     },
     {
-      "concepto": "Cantidad de Escuelas del Futuro",
-      "valor": "500 operativas en 24 provincias al 2036",
+      "concepto": "Escuelas del Futuro en operación",
+      "valor": "500 en las 24 provincias en 2038",
       "tipo": "meta",
       "linea": 1667,
-      "cita": "Todas operativas, distribuidas en 24 provincias | 2036 (tranche-3 maduración)"
+      "cita": "500 Escuelas del Futuro | Todas operativas, distribuidas en 24 provincias | 2038 (tranche-3 maduración) | ANCE + gobiernos provinciales | Si ritmo <40 nuevas/año → | Priorizar calidad sobre"
     },
     {
       "concepto": "Estructura del día en el modelo 3+5",
@@ -402,11 +474,11 @@
       "cita": "el 80% de los alumnos por debajo del nivel alcanzan el nivel esperado dentro de los 18 meses"
     },
     {
-      "concepto": "Meta de bilingüismo (B2 de inglés a los 16) en el Pilar IV",
-      "valor": "70% de los alumnos de 16 años en 2036",
+      "concepto": "Meta de inglés B2 a los 16 años en 2036",
+      "valor": "50% en Escuelas del Futuro y 20% en el sistema",
       "tipo": "meta",
       "linea": 837,
-      "cita": "Objetivo: 70% de los alumnos de 16 años en nivel B2 de inglés en el 2036"
+      "cita": "La meta de nivel B2 de inglés a los 16 años es 50% en las Escuelas del Futuro y 20% en el sistema en 2036."
     },
     {
       "concepto": "Meta de bilingüismo en el Tablero Nacional",
@@ -437,25 +509,24 @@
       "cita": "**USD 50.000–75.000M/año**"
     }
   ],
-
   "acoples": [
     {
       "con": "PLANREP",
-      "que": "Aporta el ahorro fiscal que financia la educación desde 2030 y los Centros de la Vida, Maestros de Oficio y Nodos que alojan emprendimientos y residencias estudiantiles.",
+      "que": "El Fondo de Convergencia queda dentro de la asignación de PLANREP. La expansión depende del excedente verificado y transferido, con primera ventana posible en 2032–2036.",
       "linea": 1206,
-      "cita": "Ahorro fiscal de PLANREP (asignación consolidada)"
+      "cita": "**Ahorro fiscal de PLANREP (asignación consolidada)** | 1.500–3.500 a régimen | Primer giro posible en 2032–2036 | F06 solo tras superávit sostenido, verificado y distribuido. El 10% del saldo"
     },
     {
       "con": "PLANDIG",
-      "que": "La PAA se declara apoyada en la infraestructura de PLANDIG (ArgenCloud) con modelos educativos abiertos y gobernanza pública.",
-      "linea": 1862,
-      "cita": "corre sobre ArgenCloud con modelos educativos abiertos y gobernanza pública"
+      "que": "El estadio A apoya la interoperabilidad de la PAA de PLANEDU. El piloto funciona con infraestructura disponible y modo sin conexión.",
+      "linea": 1869,
+      "cita": "**PLANDIG** | IMPORTANT | TECHNICAL | Asistencia e interoperabilidad del estadio A. La PAA usa infraestructura disponible y modo sin conexión hasta que se habilite ArgenCloud."
     },
     {
       "con": "PLAN24CN",
-      "que": "Las Escuelas del Futuro comparten infraestructura urbana y digital de las ciudades nuevas, lo que baja su costo de construcción.",
+      "que": "Las 24 escuelas que podrían compartir infraestructura urbana son un escenario condicional. Se presupuestan al costo íntegro.",
       "linea": 833,
-      "cita": "La integración con PLAN24CN reduce el costo por escuela en un 20-30%"
+      "cita": "El diseño de PLAN24CN permite estudiar si compartir conectividad, energía y espacios públicos reduciría entre 20 y 30% el costo de construcción en 24 escuelas."
     },
     {
       "con": "PLANISV",
@@ -465,27 +536,27 @@
     },
     {
       "con": "PLANMESA",
-      "que": "PLANEDU construye la Capa de Estudio de la Credencial de Materia: currículum y evaluación de quienes sirven en Mesa.",
+      "que": "Criterios de estudio y acreditación de la Credencial de Materia para orientar los módulos de aprendizaje.",
       "linea": 1873,
-      "cita": "PLANEDU construye la Capa de Estudio de la Credencial de Materia"
+      "cita": "Criterios de estudio y acreditación de la Credencial de Materia para orientar los módulos de aprendizaje."
     },
     {
       "con": "PLANMEMORIA",
-      "que": "La escuela celebra el rito cívico del Bastón Memorial a los 12 años como ingreso a la memoria activa.",
+      "que": "Materiales del Bastón Memorial para actividades escolares de consulta y transmisión de antecedentes.",
       "linea": 1875,
-      "cita": "la escuela incorpora el rito cívico del Bastón Memorial a los 12 años"
+      "cita": "Materiales del Bastón Memorial para actividades escolares de consulta y transmisión de antecedentes."
     },
     {
       "con": "PLANCUL",
-      "que": "La escuela enseña Rondas de Escucha desde primaria y forma niños como Dendritas nativas.",
+      "que": "Rondas de Escucha y experiencias de las Dendritas como insumos para actividades escolares.",
       "linea": 1872,
-      "cita": "La escuela enseña Rondas de Escucha desde primaria"
+      "cita": "Rondas de Escucha y experiencias de las Dendritas como insumos para actividades escolares."
     },
     {
       "con": "PLANCUIDADO",
-      "que": "PLANEDU aporta currículum de cuidado desde primaria y formación inicial diferenciada para cada tipo de Pacto.",
+      "que": "Contenidos y prácticas supervisadas de cuidado para el currículo, sin imponer tareas laborales al alumnado.",
       "linea": 1874,
-      "cita": "PLANEDU incluye currículum de cuidado desde primaria"
+      "cita": "Contenidos y prácticas supervisadas de cuidado para el currículo, sin imponer tareas laborales al alumnado."
     },
     {
       "con": "PLANFOCO",
@@ -512,46 +583,7 @@
       "cita": "mediación PLANJUS para disputas"
     }
   ],
-
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "La cabecera prohíbe nuevas agencias autónomas en tranche-1, pero la hoja de ruta crea la ANCE como ente autárquico en 2027, también tranche-1.",
-      "linea": 18,
-      "cita": "sin nuevas agencias autónomas en tranche-1"
-    },
-    {
-      "con": "interno",
-      "que": "El presupuesto canónico de cabecera es 0.6B/año más 0.8B de inversión, mientras el cuerpo calcula un costo incremental de USD 3.000–10.000M/año.",
-      "linea": 12,
-      "cita": "0.6B/año + 0.8B inv 24m (línea PLANEDU del `SOURCE_OF_FUNDS_LEDGER.md`)"
-    },
-    {
-      "con": "PLANDIG",
-      "que": "La integración declara que PLANEDU recibe la PAA de PLANDIG, y la sigla se expande como Plataforma de Aprendizaje Adaptativo; el cuerpo la desarrolla como Plataforma Argentina de Aprendizaje a cargo de la ANCE.",
-      "linea": 1869,
-      "cita": "Plataforma de Aprendizaje Adaptativo (PAA)"
-    },
-    {
-      "con": "PLANREP",
-      "que": "La integración dice que PLANREP aporta el 15% del ahorro neto; la sección de financiamiento habla de 10-15% como asignación consolidada.",
-      "linea": 1863,
-      "cita": "15% del ahorro neto fiscal de la reconversión financia el lanzamiento de PLANEDU"
-    },
-    {
-      "con": "interno",
-      "que": "El Pilar IV fija 70% de alumnos con B2 de inglés en 2036; el Tablero Nacional fija 50% en las EdF y 20% en el sistema para el mismo año.",
-      "linea": 837,
-      "cita": "Objetivo: 70% de los alumnos de 16 años en nivel B2 de inglés en el 2036"
-    },
-    {
-      "con": "interno",
-      "que": "El preámbulo y el cierre hablan de dieciséis mandatos del proyecto ¡BASTA!, cuando el canon vigente es de 27 PLANes más PLANRUTA.",
-      "linea": 91,
-      "cita": "dieciséis mandatos estratégicos interconectados"
-    }
-  ],
-
+  "tensiones": [],
   "sin_resolver": [
     {
       "que": "El documento admite que el timing y la forma de cada transición entre horizontes serán distintos de lo proyectado.",

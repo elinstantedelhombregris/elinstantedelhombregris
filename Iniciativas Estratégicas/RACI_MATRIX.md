@@ -34,7 +34,12 @@
 | Activación de línea interna de PLANTER (L1, L2 o L3) | PLANTER | Cabeza PLANTER | Director PEO + auditor externo | INAI, provincias | público |
 | Activación de línea interna de PLANMOV (L1, L2, L3) — L4 NO se activa operativamente | PLANMOV | Cabeza PLANMOV | Director PEO + Mesa Gobierno | Sindicatos transporte, AMBA gobernadores | público |
 | Conflicto AMBA-provincias en PLANMOV L3 | PLANMOV / provincias | Cabeza PLANMOV | Director PEO | Gobernadores AMBA | público |
-| Promoción de PLANJUS de research a piloto | PLANJUS / PLANSEG | Cabeza PLANJUS | Director PEO + Mesa Gobierno | Sociedad civil técnica | público |
+| Promoción de PLANJUS de investigación a piloto, una vez firmado el Gate 2 de PLANSEG | PLANJUS / PLANSEG | Cabeza PLANJUS | Mesa de Gobierno | Director PEO y asociaciones de magistrados | público |
+| Cupos de F01 y reservas de respaldo | PLANEN / PLANEDU / PLANDIG / PLANAGUA / PLANSAL / PLANVIV | PLANEN certifica y el Tesorero concilia | Economía | Responsables de cada destino | público |
+| Separación de F02 en usos autorizados | PLANAGUA / PLANISV | Tesorero PEO | Hacienda | BID e INTA | público |
+| Padrón único y medición del retrofit | PLANVIV / PLANEN | PLANVIV registra viviendas y PLANEN mide energía | Director PEO | Provincias y hogares | público |
+| Disponibilidad y graduación por oficio | PLANREP / PLANVIV / PLANPUERTA | PLANREP | Director PEO | Autoridades educativas y de vivienda | público |
+| Desvío de una meta común al mes 24 | Todos | Director PEO | Mesa de Gobierno | Tesorero y auditor externo | público |
 | Conflicto de uso de suelo entre PLANISV y PLANTER L1 | PLANISV / PLANTER | Cabeza PLANISV | Director PEO | INTA, comunidades | provincias |
 
 ## Reglas

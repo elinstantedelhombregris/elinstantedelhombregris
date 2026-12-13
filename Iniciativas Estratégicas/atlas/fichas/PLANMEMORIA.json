@@ -4,24 +4,32 @@
   "version": "1.0 — Abril 2026",
   "tesis": "Argentina repite sus reversiones porque no consulta su propia memoria operativa. Un archivo federado con depósitos ciudadanos, consulta obligatoria de precedentes antes de cada decisión e inscripción permanente de capturas obliga a cada gobierno a pesar sobre lo ya ocurrido.",
   "problema": "Argentina tiene memoria literaria pero no operativa: las decisiones no consultan lo ya intentado. Más del 40% de las políticas públicas estructurales se revierten en el siguiente gobierno, la rotación técnica al primer año es del 60% y solo el 11% de las decisiones de alto impacto consulta precedentes.",
-  "resumen": "PLANMEMORIA crea un Archivo de Depósito Ciudadano distribuido en siete nodos con hash criptográfico. Cada persona deposita historias heredadas, cicatrices, aprendizajes y deseos en tres momentos de vida: a los 12 (Bastón Memorial), a los 30 y a los 60. Toda Mesa Civil debe traer la Consulta Ancestral de precedentes antes de diseñar, las capturas de política pública se inscriben con el nombre del responsable y una Agencia Nacional de Memoria administra el sistema y publica un tablero.",
-  "horizonte": "Tranche-3. 2030-2031: protocolo v1.0, dos nodos y primeros 300 Síndicos. 2031-2032: siete nodos y 2.000 Síndicos. 2032-2033: protocolo v2.0 y Bastón Memorial como política nacional. Régimen pleno en los años 6 a 10.",
-  "financiamiento": "Fase inicial con presupuesto público, convenios con universidades y con organizaciones memoriales existentes. Costo anual en régimen pleno de USD 792-1.184 millones según la tabla 8.1 del documento.",
-  "temas": ["cultura-memoria", "digital-datos", "estado-instituciones"],
-
+  "resumen": "El programa comienza por los archivos de políticas públicas. La comisión asesora inicia la red con dos nodos y la amplía a siete. Las Mesas firman la consulta de precedentes desde su primer ciclo. Los registros manuales se incorporan al Archivo al integrarse en 2032–2033. El trabajo de archivo aporta evidencia a las cinco capas de la Credencial de Materia. Los testimonios personales son voluntarios.",
+  "horizonte": "Dos nodos en 2030–2031 y siete en 2031–2032. Integración con PLANMESA en 2032–2033. La autarquía se evalúa después de 2037, con al menos 24 meses de prueba.",
+  "financiamiento": "Presupuesto y convenios vigentes. El régimen pleno cuesta USD 792–1.184M anuales. Con un PBI de USD 640.000M, el costo conjunto con PLANMESA excede el escalón 7 compartido en USD 252–854M anuales.",
+  "temas": [
+    "cultura-memoria",
+    "digital-datos",
+    "estado-instituciones"
+  ],
   "conceptos": [
     {
       "nombre": "Agencia Nacional de Memoria (ANM)",
-      "alias": ["Agencia Nacional de Memoria", "ANM"],
+      "alias": [
+        "Agencia Nacional de Memoria",
+        "ANM"
+      ],
       "tipo": "institucion",
-      "que_es": "Ente que administra el Protocolo Memorial, custodia la integridad del hash, coordina los nodos y publica el Tablero Nacional de Memoria. En tranche-3 inicial opera como comisión asesora.",
+      "que_es": "Una comisión asesora interministerial inicia los nodos federados. La eventual autarquía de la ANM requiere evaluación después de 2037, resultados públicos y ley.",
       "seccion": null,
-      "linea": 90,
-      "cita": "**Agencia Nacional de Memoria (ANM)** — ente autárquico con presupuesto constitucional protegido"
+      "linea": 108,
+      "cita": "**Tranche-3:** la Comisión Asesora Interministerial de Memoria inicia la red de nodos federados. La eventual autarquía de la ANM se evalúa después de 2037 y exige al menos 24 meses de prueba"
     },
     {
       "nombre": "Archivo de Depósito Ciudadano",
-      "alias": ["Archivo de Depósito Ciudadano"],
+      "alias": [
+        "Archivo de Depósito Ciudadano"
+      ],
       "tipo": "mecanismo",
       "que_es": "Archivo federado en siete nodos que recibe depósitos de cada ciudadano en tres momentos vitales, con cuatro componentes: historia heredada, cicatriz comunitaria, aprendizaje de fracaso y deseo.",
       "seccion": "3.1",
@@ -30,7 +38,9 @@
     },
     {
       "nombre": "Bastón Memorial",
-      "alias": ["Bastón Memorial"],
+      "alias": [
+        "Bastón Memorial"
+      ],
       "tipo": "programa",
       "que_es": "Rito cívico a los 12 años en la escuela: el chico deposita tres historias de sus mayores, una cicatriz comunitaria y un deseo, y recibe un objeto simbólico.",
       "seccion": "3.1",
@@ -39,34 +49,43 @@
     },
     {
       "nombre": "Testimonio de los 60",
-      "alias": ["Testimonio de los 60"],
+      "alias": [
+        "Testimonio de los 60"
+      ],
       "tipo": "mecanismo",
-      "que_es": "Testimonio extenso de saber vivido de un adulto mayor, acompañado por un Síndico de Archivo, con los niveles de acceso que elige el depositante. Otorga Credencial Memorial Consolidada.",
+      "que_es": "Testimonio voluntario de una persona mayor, con acompañamiento de un Síndico. Acredita una contribución memorial. La Credencial Consolidada sigue las cinco capas de PLANMESA.",
       "seccion": "3.1",
-      "linea": 310,
-      "cita": "Testimonio de los 60"
+      "linea": 319,
+      "cita": "El Testimonio de los 60 es voluntario. Su presentación acredita una contribución memorial y habilita una compensación simbólica equivalente a un mes de jubilación mínima. La Credencial"
     },
     {
       "nombre": "Ratificación de los 30",
-      "alias": ["Ratificación de los 30"],
+      "alias": [
+        "Ratificación de los 30"
+      ],
       "tipo": "mecanismo",
-      "que_es": "Momento voluntario a los 30 años: el adulto revisa su depósito de los 12, agrega aprendizajes de fracasos propios y ratifica su archivo. Cuenta para la Capa Memorial de la Credencial.",
+      "que_es": "A los 30 años la persona puede ratificar su depósito y registrar trabajo de archivo como evidencia de Estudio o Producción.",
       "seccion": "3.1",
-      "linea": 299,
-      "cita": "Ratificación de los 30"
+      "linea": 308,
+      "cita": "Incentivo adicional de la Ratificación voluntaria para documentar trabajo de archivo en las capas de Estudio o Producción de PLANMESA."
     },
     {
       "nombre": "Consulta Ancestral Obligatoria",
-      "alias": ["Consulta Ancestral Obligatoria", "Consulta Ancestral"],
+      "alias": [
+        "Consulta Ancestral Obligatoria",
+        "Consulta Ancestral"
+      ],
       "tipo": "mecanismo",
-      "que_es": "Operación automática al inicio de la Fase APRENDER de cada Mesa Civil que trae precedentes, destino de resoluciones y capturas. Termina en un dossier que la Mesa debe firmar antes de diseñar.",
+      "que_es": "Revisión de precedentes durante APRENDER. La búsqueda comienza manualmente y se automatiza con la integración del Archivo en 2032–2033. Siempre exige firma antes de DISEÑAR.",
       "seccion": "3.2",
-      "linea": 321,
-      "cita": "La Consulta Ancestral Obligatoria"
+      "linea": 323,
+      "cita": "**Definición:** revisión de precedentes al inicio de APRENDER en cada Mesa Civil. Desde los pilotos de 2028–2030 se consultan manualmente actas, resoluciones y registros públicos. La búsqueda"
     },
     {
       "nombre": "Precedentes Considerados",
-      "alias": ["Precedentes Considerados"],
+      "alias": [
+        "Precedentes Considerados"
+      ],
       "tipo": "termino",
       "que_es": "Dossier estructurado con síntesis, casos con evidencia, actores, patrones y preguntas abiertas, que la Mesa firma para pasar a la Fase DISEÑAR.",
       "seccion": "3.2",
@@ -75,7 +94,10 @@
     },
     {
       "nombre": "Inscripción de Captura en Tiempo Real",
-      "alias": ["Inscripción de Captura en Tiempo Real", "Inscripción de Captura"],
+      "alias": [
+        "Inscripción de Captura en Tiempo Real",
+        "Inscripción de Captura"
+      ],
       "tipo": "mecanismo",
       "que_es": "Registro permanente de desvíos de resoluciones, iniciativas vaciadas y conflictos de interés, con derecho a defensa del actor. No es sanción penal; pesa en la Credencial del actor.",
       "seccion": "3.3",
@@ -84,7 +106,9 @@
     },
     {
       "nombre": "Memoria Operativa del Arquitecto",
-      "alias": ["Memoria Operativa del Arquitecto"],
+      "alias": [
+        "Memoria Operativa del Arquitecto"
+      ],
       "tipo": "mecanismo",
       "que_es": "Biografía completa de cada iniciativa del Arquitecto: veces intentada, versiones, resultados medidos, presupuesto, capturas y cicatrices en el territorio.",
       "seccion": "3.4",
@@ -93,7 +117,10 @@
     },
     {
       "nombre": "Síndico de Archivo",
-      "alias": ["Síndico de Archivo", "Síndicos de Archivo"],
+      "alias": [
+        "Síndico de Archivo",
+        "Síndicos de Archivo"
+      ],
       "tipo": "figura",
       "que_es": "Ciudadano con Credencial Consolidada en Memoria, contratado por la ANM, que custodia partes del corpus, valida depósitos y marca precedentes. Dedicación de tiempo completo con rotación entre temas.",
       "seccion": "3.5",
@@ -102,7 +129,9 @@
     },
     {
       "nombre": "Siete Nodos Federados",
-      "alias": ["Siete Nodos Federados"],
+      "alias": [
+        "Siete Nodos Federados"
+      ],
       "tipo": "mecanismo",
       "que_es": "Red de siete nodos: Archivo General de la Nación, cinco nodos regionales rotativos entre universidades y un nodo cooperativo ciudadano. Replicación en menos de 30 segundos y hash SHA-256.",
       "seccion": "4.1",
@@ -111,7 +140,9 @@
     },
     {
       "nombre": "Protocolo Memorial",
-      "alias": ["Protocolo Memorial"],
+      "alias": [
+        "Protocolo Memorial"
+      ],
       "tipo": "norma",
       "que_es": "Protocolo nacional unificado de inscripción, con adaptación provincial, que rige el depósito, la consulta y la curaduría del archivo.",
       "seccion": "0.6",
@@ -120,7 +151,9 @@
     },
     {
       "nombre": "Comisión Asesora Interministerial de Memoria",
-      "alias": ["Comisión Asesora Interministerial de Memoria"],
+      "alias": [
+        "Comisión Asesora Interministerial de Memoria"
+      ],
       "tipo": "institucion",
       "que_es": "Execution cell de tranche-3 que gobierna el archivo con consejo plural rotativo y auditoría externa, hasta que se evalúe su conversión en agencia autárquica.",
       "seccion": "0.1",
@@ -129,7 +162,9 @@
     },
     {
       "nombre": "Mesa Civil Permanente de Memoria",
-      "alias": ["Mesa Civil Permanente de Memoria"],
+      "alias": [
+        "Mesa Civil Permanente de Memoria"
+      ],
       "tipo": "institucion",
       "que_es": "Mesa Civil federal permanente que delibera sobre qué se inscribe, cómo se actualiza el Protocolo, cómo se resuelven disputas y la política de delay y desclasificación.",
       "seccion": "6.1",
@@ -138,7 +173,9 @@
     },
     {
       "nombre": "Mesa de Emergencia Memorial",
-      "alias": ["Mesa de Emergencia Memorial"],
+      "alias": [
+        "Mesa de Emergencia Memorial"
+      ],
       "tipo": "institucion",
       "que_es": "Mesa que se convoca en 48 horas ante un ataque técnico, politización severa o falla de integridad, con facultad de suspender nodos comprometidos.",
       "seccion": "10.2",
@@ -147,7 +184,9 @@
     },
     {
       "nombre": "Mayor Acompañante",
-      "alias": ["Mayor Acompañante"],
+      "alias": [
+        "Mayor Acompañante"
+      ],
       "tipo": "figura",
       "que_es": "Mayor del territorio, no familiar directo, que acompaña el depósito del Bastón Memorial y formaliza la relación con un Pacto de Cuidado ligero.",
       "seccion": "3.6",
@@ -158,7 +197,9 @@
   "usa": [
     {
       "nombre": "Ciclo LDEA",
-      "alias": ["LDEA"],
+      "alias": [
+        "LDEA"
+      ],
       "origen": "PLANMESA",
       "para_que": "Método de deliberación de cada Mesa Civil; PLANMEMORIA lo aplica también a su propio archivo.",
       "linea": 90,
@@ -166,31 +207,39 @@
     },
     {
       "nombre": "Mesa Civil",
-      "alias": ["Mesa Civil"],
+      "alias": [
+        "Mesa Civil"
+      ],
       "origen": "PLANMESA",
-      "para_que": "Unidad deliberativa que dispara la Consulta Ancestral en su Fase APRENDER y firma los Precedentes Considerados.",
+      "para_que": "La Mesa Civil busca precedentes y firma el acta antes de diseñar, desde los pilotos de 2028–2030.",
       "linea": 323,
-      "cita": "de cualquier Mesa Civil (PLANMESA)"
+      "cita": "**Definición:** revisión de precedentes al inicio de APRENDER en cada Mesa Civil. Desde los pilotos de 2028–2030 se consultan manualmente actas, resoluciones y registros públicos. La búsqueda"
     },
     {
       "nombre": "Credencial de Materia",
-      "alias": ["Credencial de Materia"],
+      "alias": [
+        "Credencial de Materia"
+      ],
       "origen": "PLANMESA",
-      "para_que": "Su Capa Memorial se alimenta de depósitos cumplidos, consultas realizadas y contribución curatorial.",
+      "para_que": "Las consultas y la curaduría pueden documentar Estudio o Producción dentro de la Credencial de Materia de PLANMESA.",
       "linea": 90,
-      "cita": "Capa Memorial de la Credencial de Materia (PLANMESA)"
+      "cita": "Las consultas y la curaduría del Archivo pueden acreditar Estudio o Producción dentro de las cinco capas de la Credencial de Materia de PLANMESA."
     },
     {
       "nombre": "Infraestructura Digital Soberana",
-      "alias": ["IDS"],
+      "alias": [
+        "IDS"
+      ],
       "origen": "PLANDIG",
-      "para_que": "Provee la red de siete nodos federados con hash donde vive el archivo distribuido.",
+      "para_que": "Requisitos de conservación y acceso para los siete nodos del Archivo. La IDS es la credencial de identidad.",
       "linea": 578,
-      "cita": "IDS provee los 7 nodos federados con hash criptográfico resistente a borrado"
+      "cita": "Requisitos de conservación y acceso para los siete nodos del Archivo. La IDS es la credencial de identidad."
     },
     {
       "nombre": "Pacto de Cuidado",
-      "alias": ["Pacto de Cuidado"],
+      "alias": [
+        "Pacto de Cuidado"
+      ],
       "origen": "PLANCUIDADO",
       "para_que": "Formaliza la relación del Mayor Acompañante con el chico o chica del Bastón Memorial.",
       "linea": 419,
@@ -206,11 +255,11 @@
       "cita": "**TOTAL ANUAL RÉGIMEN** | **792-1.184**"
     },
     {
-      "concepto": "Presupuesto de la ANM en régimen pleno",
-      "valor": "0.10-0.14% del PBI (USD 680-920M anuales)",
+      "concepto": "Escalón 7 de PLANPACTO compartido con PLANMESA",
+      "valor": "0,15% del PBI para ambos planes",
       "tipo": "presupuesto",
       "linea": 486,
-      "cita": "0.10-0.14% del PBI (USD 680-920M anuales en régimen pleno)"
+      "cita": "**Presupuesto:** costo anual en régimen de USD 792-1.184M. El escalón 7 de PLANPACTO reserva el equivalente de 0,15% del PBI para deliberación y memoria en conjunto. El reparto con PLANMESA"
     },
     {
       "concepto": "Fase inicial del tranche-3",
@@ -293,33 +342,33 @@
   "acoples": [
     {
       "con": "PLANMESA",
-      "que": "La Consulta Ancestral entra en la Fase APRENDER de cada ciclo LDEA; las Resoluciones se inscriben automáticamente y la Credencial de Materia se alimenta del archivo.",
+      "que": "El Archivo recibe los registros manuales y automatiza la búsqueda de precedentes en 2032–2033. La firma del acta sigue siendo obligatoria.",
       "linea": 575,
-      "cita": "Consulta Ancestral obligatoria en Fase APRENDER de cada ciclo LDEA"
+      "cita": "**PLANMESA** | CRITICAL | INSTITUTIONAL | El Archivo aporta los precedentes de APRENDER automáticamente desde la integración de 2032–2033. Hasta entonces rige la consulta manual firmada."
     },
     {
       "con": "PLANDIG",
-      "que": "Aporta la infraestructura federada y criptográfica donde vive el archivo: siete nodos con hash que detecta cualquier alteración.",
+      "que": "Requisitos de conservación y acceso para los siete nodos del Archivo. La IDS es la credencial de identidad.",
       "linea": 578,
-      "cita": "IDS provee los 7 nodos federados con hash criptográfico resistente a borrado"
+      "cita": "Requisitos de conservación y acceso para los siete nodos del Archivo. La IDS es la credencial de identidad."
     },
     {
       "con": "PLANEDU",
-      "que": "Las escuelas ejecutan el Bastón Memorial a los 12 años como ceremonia de ingreso, y los depósitos sirven de material pedagógico.",
+      "que": "Materiales del Bastón Memorial para actividades escolares de consulta y transmisión de antecedentes.",
       "linea": 579,
-      "cita": "la escuela incorpora el rito cívico del Bastón Memorial a los 12 años"
+      "cita": "Materiales del Bastón Memorial para actividades escolares de consulta y transmisión de antecedentes."
     },
     {
       "con": "PLANJUS",
-      "que": "La Inscripción de Captura coopera con investigaciones judiciales sin reemplazarlas; la inscripción no es sanción penal.",
+      "que": "Antecedentes y actas del Archivo para la Inscripción de Captura, sujetos a control de acceso.",
       "linea": 580,
-      "cita": "JUS coopera con la Inscripción de Captura en investigaciones"
+      "cita": "Antecedentes y actas del Archivo para la Inscripción de Captura, sujetos a control de acceso."
     },
     {
       "con": "PLANTER",
-      "que": "Aloja el Archivo Territorial con los testimonios y documentos de las comunidades originarias, con consentimiento de cada pueblo.",
+      "que": "El Archivo Territorial reúne los antecedentes de consulta y las decisiones de las comunidades conforme a sus reglas de acceso.",
       "linea": 590,
-      "cita": "PLANMEMORIA aloja el Archivo Territorial con los depósitos testimoniales y documentales de comunidades originarias"
+      "cita": "El Archivo Territorial reúne los antecedentes de consulta y las decisiones de las comunidades conforme a sus reglas de acceso."
     },
     {
       "con": "PLANCUIDADO",
@@ -352,44 +401,7 @@
       "cita": "la cultura viva es archivo viviente; rituales públicos incorporan consulta al Archivo"
     }
   ],
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "La sección 5.1 describe la ANM como ente autárquico con presupuesto constitucional protegido, pero la revisión de 2026-04-28 difiere esa figura a tranche-3+ (líneas 108 y 633).",
-      "linea": 484,
-      "cita": "Ente autárquico con presupuesto constitucional protegido"
-    },
-    {
-      "con": "interno",
-      "que": "La tabla 8.1 suma USD 792-1.184M anuales; el texto de la sección 5.1 y la tesis dan USD 680-920M anuales para el mismo régimen pleno.",
-      "linea": 611,
-      "cita": "**TOTAL ANUAL RÉGIMEN** | **792-1.184**"
-    },
-    {
-      "con": "interno",
-      "que": "El parche dice que depende solo de PLANDIG y PLANRUTA, pero la tabla de integración (líneas 584-591) lista también a PLANEDU, PLANJUS, PLANMESA, PLANTER y PLANMOV como fuentes.",
-      "linea": 892,
-      "cita": "Depende de: PLANDIG, PLANRUTA"
-    },
-    {
-      "con": "interno",
-      "que": "Menciona una Fase 0 que la hoja de ruta no define; el cronograma arranca en la Etapa M1 con dos nodos iniciales, no con siete.",
-      "linea": 587,
-      "cita": "Fase 0 de PLANMEMORIA es arranque del archivo federado de 7 nodos"
-    },
-    {
-      "con": "interno",
-      "que": "La tabla 1.1 mide el costo en 30 años; la tesis (línea 90) mide las reversiones entre 2000 y 2024, que son 24 años.",
-      "linea": 186,
-      "cita": "Costo estimado en 30 años"
-    },
-    {
-      "con": "interno",
-      "que": "El parche asigna el plan a tranche-3, pero esta línea sigue hablando de tranche-1.",
-      "linea": 899,
-      "cita": "No requiere opinión legal stub específica en tranche-1"
-    }
-  ],
+  "tensiones": [],
   "sin_resolver": [
     {
       "que": "Desconoce la tasa real de adopción voluntaria de la Ratificación de los 30 y del Testimonio de los 60.",

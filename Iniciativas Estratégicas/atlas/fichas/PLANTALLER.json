@@ -4,15 +4,21 @@
   "version": "1.0 — Abril 2026",
   "tesis": "Dar a cada ciudadano con oficio un galpón con herramental compartido, hipótesis productiva declarada y canal de venta al costo, organizado en una red federal de Talleres con método LDEA y archivo público de hallazgos.",
   "problema": "Hay unos 4,5 millones de personas con oficio demostrable fuera del empleo formal que no tienen dónde producir sin capital propio. Los programas de empleo financian capacitación y subsidios, y casi no construyen infraestructura productiva compartida.",
-  "resumen": "Crea el Taller Federal: un espacio público con máquinas compartidas, insumo a costo, mentores y un método de cuatro fases (Aprender, Diseñar, Experimentar, Analizar). Cualquier argentino con Credencial Básica puede entrar, declarar qué quiere producir y vender al costo por la Red Bastarda. Cada Taller publica sus hallazgos y sus fracasos en un archivo federal. La Agencia Nacional de Talleres administra el Protocolo común, certifica nuevos Tallers y audita la red, sin gobernar a cada Taller. El primer prototipo se propone en La Matanza, para reparación de electrodomésticos.",
-  "horizonte": "Tranche-2 (2028-2030): estándares de seguridad y seguro obligatorio firmados, primer Taller en La Matanza y 20 Tallers en 8 provincias. 200 Tallers hacia 2032; 4.000 en el horizonte 2040, como visión.",
-  "financiamiento": "Fase 1 con reasignación presupuestaria de Trabajo, Desarrollo Social y Producción, sin deuda nueva. Después, el Fondo Federal de Tallers: 0.10% del PBI para la ANT, aportes de la Red Bastarda y convenios estatales. Costo anual por Taller tipo: USD 156.000-250.000.",
-  "temas": ["trabajo-produccion", "educacion-conocimiento", "estado-instituciones", "fiscal-presupuesto"],
-
+  "resumen": "Crea el Taller Federal: un espacio público con máquinas compartidas, insumo a costo, mentores y un método de cuatro fases (Aprender, Diseñar, Experimentar, Analizar). Cualquier argentino con Credencial Básica puede entrar, declarar qué quiere producir y vender al costo por la Red Bastarda. Cada Taller publica sus hallazgos y sus fracasos en un archivo federal. La Agencia Nacional de Talleres administra el Protocolo común, certifica nuevos Talleres y audita la red, sin gobernar a cada Taller. El primer prototipo se propone en La Matanza, para reparación de electrodomésticos.",
+  "horizonte": "Tranche-2 (2028-2030): estándares de seguridad y seguro obligatorio firmados, primer Taller en La Matanza y 20 Talleres en 8 provincias. 200 Talleres hacia 2032; 4.000 en el horizonte 2040, como visión.",
+  "financiamiento": "Pilotos por reasignación y convenios. La ANT carece de piso propio bajo PLANPACTO. El costo de instalación por Taller se estima en USD 120–180 mil.",
+  "temas": [
+    "trabajo-produccion",
+    "educacion-conocimiento",
+    "estado-instituciones",
+    "fiscal-presupuesto"
+  ],
   "conceptos": [
     {
       "nombre": "Taller Federal",
-      "alias": ["Taller Federal"],
+      "alias": [
+        "Taller Federal"
+      ],
       "tipo": "mecanismo",
       "que_es": "Espacio físico con herramental compartido, operado bajo el Protocolo Taller, que produce con hipótesis declarada, método LDEA, archivo público y venta al costo.",
       "seccion": "3.1",
@@ -21,7 +27,9 @@
     },
     {
       "nombre": "Protocolo Taller",
-      "alias": ["Protocolo Taller"],
+      "alias": [
+        "Protocolo Taller"
+      ],
       "tipo": "mecanismo",
       "que_es": "Infraestructura común de la red: inventario de herramental, trazabilidad de insumos, registro de horas, plantilla de hipótesis, canal a Bastardas y publicación de hallazgos.",
       "seccion": null,
@@ -30,34 +38,43 @@
     },
     {
       "nombre": "Agencia Nacional de Talleres (ANT)",
-      "alias": ["Agencia Nacional de Talleres", "ANT"],
+      "alias": [
+        "Agencia Nacional de Talleres",
+        "ANT"
+      ],
       "tipo": "institucion",
-      "que_es": "Ente autárquico que administra el Protocolo Taller, certifica nuevos Tallers, audita la red y articula con la Red Bastarda y la AMCC. No gobierna Tallers individuales.",
+      "que_es": "Ente autárquico que administra el Protocolo Taller, certifica nuevos Talleres, audita la red y articula con la Red Bastarda y la AMCC. No gobierna Talleres individuales.",
       "seccion": "5",
       "linea": 506,
-      "cita": "LA AGENCIA NACIONAL DE TALLERS (ANT)"
+      "cita": "LA AGENCIA NACIONAL DE TALLERES (ANT)"
     },
     {
-      "nombre": "Fondo Federal de Tallers",
-      "alias": ["Fondo Federal de Tallers"],
+      "nombre": "Fondo Federal de Talleres",
+      "alias": [
+        "Fondo Federal de Talleres"
+      ],
       "tipo": "fondo",
-      "que_es": "Fondo de capitalización mixta para apertura de Tallers, herramental rotativo, investigación aplicada y emergencias productivas regionales.",
+      "que_es": "Fondo de capitalización mixta para apertura de Talleres, herramental rotativo, investigación aplicada y emergencias productivas regionales.",
       "seccion": "6.4",
       "linea": 603,
-      "cita": "El Fondo Federal de Tallers"
+      "cita": "El Fondo Federal de Talleres"
     },
     {
       "nombre": "Fondo de Herramental Compartido",
-      "alias": ["Fondo de Herramental Compartido"],
+      "alias": [
+        "Fondo de Herramental Compartido"
+      ],
       "tipo": "fondo",
-      "que_es": "Compra centralizada de herramientas caras, con rotación entre Tallers, administrada por la ANT.",
+      "que_es": "Compra centralizada de herramientas caras, con rotación entre Talleres, administrada por la ANT.",
       "seccion": "5.4",
       "linea": 545,
       "cita": "Administración del Fondo de Herramental Compartido"
     },
     {
       "nombre": "Archivo Federal de Hallazgos Productivos",
-      "alias": ["Archivo Federal de Hallazgos Productivos"],
+      "alias": [
+        "Archivo Federal de Hallazgos Productivos"
+      ],
       "tipo": "mecanismo",
       "que_es": "Registro público y auditable de hipótesis, procesos, costos, resultados y fracasos de cada Taller, con igual peso para éxitos y fracasos.",
       "seccion": "3.5",
@@ -66,7 +83,9 @@
     },
     {
       "nombre": "Coordinador/a del Taller",
-      "alias": ["Coordinador/a del Taller"],
+      "alias": [
+        "Coordinador/a del Taller"
+      ],
       "tipo": "figura",
       "que_es": "Ciudadano con Credencial Productiva Consolidada, elegido por el Taller entre sus miembros, con mandato rotativo de 18 meses; responde de la operación diaria.",
       "seccion": "3.3",
@@ -75,7 +94,9 @@
     },
     {
       "nombre": "Coordinación Técnica",
-      "alias": ["Coordinación Técnica"],
+      "alias": [
+        "Coordinación Técnica"
+      ],
       "tipo": "figura",
       "que_es": "Uno o dos técnicos responsables del mantenimiento del herramental, la seguridad operativa y la formación inicial en máquinas.",
       "seccion": "3.3",
@@ -84,7 +105,9 @@
     },
     {
       "nombre": "Practicantes activos",
-      "alias": ["Practicantes activos"],
+      "alias": [
+        "Practicantes activos"
+      ],
       "tipo": "figura",
       "que_es": "Ciudadanos con Credencial Básica o superior que producen en el Taller; no tienen relación laboral con él y cobran por lo que producen y se vende al costo.",
       "seccion": "3.3",
@@ -93,16 +116,20 @@
     },
     {
       "nombre": "Secretarías Regionales",
-      "alias": ["Secretarías Regionales"],
+      "alias": [
+        "Secretarías Regionales"
+      ],
       "tipo": "institucion",
-      "que_es": "Seis unidades regionales (NEA, NOA, Cuyo, Patagonia, Centro-Pampas, AMBA) que articulan Tallers, herramental rotativo regional y mentoría cruzada.",
+      "que_es": "Seis unidades regionales (NEA, NOA, Cuyo, Patagonia, Centro-Pampas, AMBA) que articulan Talleres, herramental rotativo regional y mentoría cruzada.",
       "seccion": "5.6",
       "linea": 559,
       "cita": "Secretarías Regionales"
     },
     {
       "nombre": "Mesa de Emergencia Taller",
-      "alias": ["Mesa de Emergencia Taller"],
+      "alias": [
+        "Mesa de Emergencia Taller"
+      ],
       "tipo": "mecanismo",
       "que_es": "Órgano de crisis que la ANT activa en 72 horas ante robo masivo, accidente grave o captura documentada; puede suspender operaciones.",
       "seccion": "9.2",
@@ -111,25 +138,31 @@
     },
     {
       "nombre": "Tablero Nacional de Talleres",
-      "alias": ["TABLERO NACIONAL DE TALLERS"],
+      "alias": [
+        "TABLERO NACIONAL DE TALLERES"
+      ],
       "tipo": "metrica",
-      "que_es": "Panel agregado de la red: Tallers activos, practicantes, hipótesis en curso, hallazgos publicados, volumen producido y ahorro popular capturado.",
+      "que_es": "Panel agregado de la red: Talleres activos, practicantes, hipótesis en curso, hallazgos publicados, volumen producido y ahorro popular capturado.",
       "seccion": "11",
       "linea": 762,
-      "cita": "TABLERO NACIONAL DE TALLERS"
+      "cita": "TABLERO NACIONAL DE TALLERES"
     },
     {
       "nombre": "Cédula Productiva",
-      "alias": ["Cédula Productiva"],
+      "alias": [
+        "Cédula Productiva"
+      ],
       "tipo": "mecanismo",
-      "que_es": "Registro biográfico de práctica productiva de cada ciudadano, sincronizado con sus Tallers; según la visión 2040 es un documento tan real como el DNI.",
+      "que_es": "Registro biográfico de práctica productiva de cada ciudadano, sincronizado con sus Talleres; según la visión 2040 es un documento tan real como el DNI.",
       "seccion": null,
       "linea": 91,
       "cita": "sincronización con Cédula Productiva del participante"
     },
     {
       "nombre": "Taller de Reparación de Electrodomésticos y Reconstrucción Doméstica",
-      "alias": ["Taller de Reparación de Electrodomésticos y Reconstrucción Doméstica"],
+      "alias": [
+        "Taller de Reparación de Electrodomésticos y Reconstrucción Doméstica"
+      ],
       "tipo": "programa",
       "que_es": "Primer Taller prototipo, previsto en La Matanza; ataca el derecho a reparar y reduce el gasto de reposición de artefactos domésticos.",
       "seccion": "4.1",
@@ -138,9 +171,11 @@
     },
     {
       "nombre": "Cláusula de Continuidad Digna",
-      "alias": ["Cláusula de Continuidad Digna"],
+      "alias": [
+        "Cláusula de Continuidad Digna"
+      ],
       "tipo": "norma",
-      "que_es": "Si el sistema entra en crisis catastrófica, los Tallers siguen bajo figura cooperativa tradicional y el Archivo Federal se preserva.",
+      "que_es": "Si el sistema entra en crisis catastrófica, los Talleres siguen bajo figura cooperativa tradicional y el Archivo Federal se preserva.",
       "seccion": "16.2",
       "linea": 884,
       "cita": "Cláusula de Continuidad Digna"
@@ -149,15 +184,19 @@
   "usa": [
     {
       "nombre": "Red Bastarda",
-      "alias": ["Red Bastarda"],
+      "alias": [
+        "Red Bastarda"
+      ],
       "origen": "PLANEB",
-      "para_que": "Canal de salida al costo para la producción de los Tallers.",
+      "para_que": "Canal de salida al costo para la producción de los Talleres.",
       "linea": 637,
-      "cita": "Red Bastarda es canal de salida at-cost de producción de Tallers"
+      "cita": "Red Bastarda es canal de salida at-cost de producción de Talleres"
     },
     {
       "nombre": "ANEB",
-      "alias": ["ANEB"],
+      "alias": [
+        "ANEB"
+      ],
       "origen": "PLANEB",
       "para_que": "Coordinación Bastarda; un representante integra el Directorio de la ANT.",
       "linea": 515,
@@ -165,7 +204,9 @@
     },
     {
       "nombre": "AMCC",
-      "alias": ["AMCC"],
+      "alias": [
+        "AMCC"
+      ],
       "origen": "PLANMESA",
       "para_que": "Articulación del Protocolo Taller con la infraestructura de Mesas.",
       "linea": 515,
@@ -173,7 +214,9 @@
     },
     {
       "nombre": "Ciclo LDEA",
-      "alias": ["LDEA"],
+      "alias": [
+        "LDEA"
+      ],
       "origen": "PLANMESA",
       "para_que": "Método de cuatro fases que cada Taller aplica a su producción.",
       "linea": 91,
@@ -181,7 +224,9 @@
     },
     {
       "nombre": "Credencial de Materia",
-      "alias": ["Credencial de Materia"],
+      "alias": [
+        "Credencial de Materia"
+      ],
       "origen": "PLANMESA",
       "para_que": "Registro biográfico de práctica por materia de cada participante.",
       "linea": 91,
@@ -189,15 +234,19 @@
     },
     {
       "nombre": "Capa de Estudio de la Credencial",
-      "alias": ["Capa de Estudio de la Credencial"],
+      "alias": [
+        "Capa de Estudio de la Credencial"
+      ],
       "origen": "PLANEDU",
-      "para_que": "Parte de estudio de la Credencial que se completa dentro de los Tallers.",
+      "para_que": "Parte de estudio de la Credencial que se completa dentro de los Talleres.",
       "linea": 91,
-      "cita": "la Capa de Estudio de la Credencial se construye parcialmente en Tallers"
+      "cita": "la Capa de Estudio de la Credencial se construye parcialmente en Talleres"
     },
     {
       "nombre": "Círculos de Cuidado",
-      "alias": ["Círculos de Cuidado"],
+      "alias": [
+        "Círculos de Cuidado"
+      ],
       "origen": "PLANCUIDADO",
       "para_que": "Sostienen a practicantes en momentos de sobrecarga.",
       "linea": 91,
@@ -205,20 +254,22 @@
     },
     {
       "nombre": "Infraestructura de estadio A de PLANDIG",
-      "alias": ["estadio A de PLANDIG"],
+      "alias": [
+        "estadio A"
+      ],
       "origen": "PLANDIG",
-      "para_que": "Datos abiertos, audit logs e interoperabilidad sobre los que corre el Protocolo Taller.",
+      "para_que": "El Protocolo Taller define registros de práctica y requisitos de intercambio compatibles con el estadio A.",
       "linea": 630,
-      "cita": "Protocolo Taller corre sobre **estadio A de PLANDIG**"
+      "cita": "El Protocolo Taller define registros de práctica y requisitos de intercambio compatibles con el estadio A."
     }
   ],
   "cifras": [
     {
-      "concepto": "Presupuesto de la ANT",
-      "valor": "0.10% del PBI (aproximadamente USD 640M anuales en régimen)",
+      "concepto": "Referencia original de ANT sustituida por PLANPACTO",
+      "valor": "0,10% del PBI, sin piso propio",
       "tipo": "presupuesto",
       "linea": 523,
-      "cita": "0.10% del PBI (aproximadamente USD 640M anuales en régimen)"
+      "cita": "la referencia original del 0,10% del PBI"
     },
     {
       "concepto": "Inversión inicial por Taller",
@@ -242,18 +293,18 @@
       "cita": "Costo por practicante activo: USD 5.200-8.300 año."
     },
     {
-      "concepto": "Tallers en la primera etapa",
-      "valor": "20 Tallers en 8 provincias piloto",
+      "concepto": "Talleres en la primera etapa",
+      "valor": "20 Talleres en 8 provincias piloto",
       "tipo": "meta",
       "linea": 728,
-      "cita": "20 Tallers en 8 provincias piloto."
+      "cita": "20 Talleres en 8 provincias piloto."
     },
     {
-      "concepto": "Tallers operativos en régimen pleno (horizonte 2040, visión)",
-      "valor": "4.000 Tallers",
+      "concepto": "Talleres operativos en régimen pleno (horizonte 2040, visión)",
+      "valor": "4.000 Talleres",
       "tipo": "meta",
       "linea": 748,
-      "cita": "4.000 Tallers. Régimen pleno."
+      "cita": "4.000 Talleres. Régimen pleno."
     },
     {
       "concepto": "Ventana de entrada a tranche-2",
@@ -308,33 +359,33 @@
   "acoples": [
     {
       "con": "PLANMESA",
-      "que": "Mesa envía a los Tallers propuestas para piloto acotado en la Fase EXPERIMENTAR; los Tallers devuelven hallazgos a Mesa.",
+      "que": "Mesa envía a los Talleres propuestas para piloto acotado en la Fase EXPERIMENTAR; los Talleres devuelven hallazgos a Mesa.",
       "linea": 628,
-      "cita": "Tallers son ejecutores de Fase EXPERIMENTAR del ciclo LDEA"
+      "cita": "Talleres son ejecutores de Fase EXPERIMENTAR del ciclo LDEA"
     },
     {
       "con": "PLANEB",
-      "que": "Canal de distribución al costo de la producción de los Tallers, con insumos a Bastardas y excedentes al mercado popular.",
+      "que": "Los Talleres informan qué bienes pueden producir y a qué costo para su eventual distribución por la Red Bastarda.",
       "linea": 629,
-      "cita": "Red Bastarda es el canal de distribución at-cost de todo lo que produce la Red Taller"
+      "cita": "Los Talleres informan qué bienes pueden producir y a qué costo para su eventual distribución por la Red Bastarda."
     },
     {
       "con": "PLANDIG",
-      "que": "Datos abiertos, audit logs e interoperabilidad sobre los que corre el Protocolo Taller; la capacidad del estadio B queda diferida a tranche-3+.",
+      "que": "El Protocolo Taller define registros de práctica y requisitos de intercambio compatibles con el estadio A.",
       "linea": 630,
-      "cita": "Protocolo Taller corre sobre **estadio A de PLANDIG**"
+      "cita": "El Protocolo Taller define registros de práctica y requisitos de intercambio compatibles con el estadio A."
     },
     {
       "con": "PLANREP",
-      "que": "Personal público reconvertido pasa a coordinación, mentoría técnica y gestión operativa de los Tallers.",
+      "que": "Vacantes de coordinación y mentoría técnica para la reconversión voluntaria hacia los Talleres.",
       "linea": 631,
-      "cita": "Empleo público reconvertido se redirige hacia coordinación, mentoría técnica y gestión operativa de los Tallers federales"
+      "cita": "Vacantes de coordinación y mentoría técnica para la reconversión voluntaria hacia los Talleres."
     },
     {
       "con": "PLANEDU",
-      "que": "La Capa de Estudio de la Credencial se construye en parte dentro de los Tallers.",
+      "que": "La Capa de Estudio de la Credencial se construye en parte dentro de los Talleres.",
       "linea": 91,
-      "cita": "con **PLANEDU** (la Capa de Estudio de la Credencial se construye parcialmente en Tallers)"
+      "cita": "con **PLANEDU** (la Capa de Estudio de la Credencial se construye parcialmente en Talleres)"
     },
     {
       "con": "PLANCUIDADO",
@@ -380,24 +431,17 @@
     },
     {
       "con": "PLAN24CN",
-      "que": "Cada Ciudad Nueva nace con 6 a 10 Tallers incorporados a su diseño urbano base.",
+      "que": "Cada Ciudad Nueva nace con 6 a 10 Talleres incorporados a su diseño urbano base.",
       "linea": 813,
-      "cita": "Cada Ciudad Nueva nace con 6-10 Tallers incorporados al diseño urbano"
+      "cita": "Cada Ciudad Nueva nace con 6-10 Talleres incorporados al diseño urbano"
     }
   ],
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "La Sección 5 y la 6.4 fijan un presupuesto constitucional para la ANT (0.10% del PBI); el cronograma dice sin constitucionalización en tranche-3 y lo difiere a 2040.",
-      "linea": 744,
-      "cita": "Presupuesto operativo estable (sin constitucionalización)."
-    }
-  ],
+  "tensiones": [],
   "sin_resolver": [
     {
-      "que": "Tasa de sobrevivencia de los Tallers a cinco años; se ajustará con los pilotos.",
+      "que": "Tasa de sobrevivencia de los Talleres a cinco años; se ajustará con los pilotos.",
       "linea": 755,
-      "cita": "Tasa exacta de sobrevivencia de Tallers a 5 años"
+      "cita": "Tasa exacta de sobrevivencia de Talleres a 5 años"
     },
     {
       "que": "Demanda sostenida real de cada sector de Taller.",

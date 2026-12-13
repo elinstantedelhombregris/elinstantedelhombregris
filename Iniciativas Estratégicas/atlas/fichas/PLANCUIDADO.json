@@ -4,15 +4,20 @@
   "version": "1.0 — Abril 2026",
   "tesis": "Reconocer el cuidado como infraestructura cívica: un Pacto de Cuidado registrado bilateralmente, con efectos legales, horas redimibles en un Libro de Cuidado y un Registro Nacional de Vínculos opt-in, organiza el sostén entre personas.",
   "problema": "El cuidado no remunerado, realizado en un 82% por mujeres, no figura en las cuentas nacionales, no cotiza para jubilación y no tiene estatuto legal. El Código Civil reconoce solo el parentesco de sangre, matrimonio e hijos, y la soledad de adultos mayores no dispara protocolo hasta que hay crisis visible.",
-  "resumen": "Crea un Pacto de Cuidado, figura jurídica bilateral que registra un vínculo de cuidado con tipo, frecuencia y efectos legales. Crea un Libro de Cuidado que registra horas dadas y recibidas, redimibles en créditos previsionales, días de licencia, atención sanitaria y puntaje habitacional. Propone la Jornada 6+2, con dos horas de cuidado comunitario dentro de la jornada laboral. Crea el Registro Nacional de Vínculos, la Alerta de Soledad Total para ofrecer acompañamiento a personas sin Pactos activos, y el Referente Territorial de Cuidado, administrado por la Agencia Nacional de Cuidado y Vínculo.",
-  "horizonte": "Piloto 2028-2030 con 500 Referentes y 10 provincias; consolidación 2030-2032; obligatoriedad de la Jornada 6+2 para empresas de más de 500 empleados en 2032-2034; régimen pleno como visión a 2040.",
-  "financiamiento": "Presupuesto constitucional de 0,45% del PBI en régimen pleno, aportes de empleadores por la Jornada 6+2, contribución de Red Bastarda del 5% del ahorro de Bastarda Sanitaria y co-financiamiento provincial. Costo anual de régimen: USD 4.800-7.200 M.",
-  "temas": ["cuidado-ciclo-de-vida", "trabajo-produccion", "estado-instituciones"],
-
+  "resumen": "Propone registrar los vínculos de cuidado mediante un Pacto bilateral. El Libro de Cuidado permite convertir horas validadas en créditos previsionales, licencias y atención sanitaria. La aplicación de puntaje habitacional requiere acuerdo aparte. El programa interministerial coordina el registro piloto, el acompañamiento territorial y la prueba voluntaria de la Jornada 6+2. El sistema prevé una Alerta de Soledad Total para ofrecer acompañamiento a personas sin Pactos activos.",
+  "horizonte": "Piloto 2028–2030, consolidación 2030–2032 y ampliación voluntaria en 2032–2034, también para empresas con más de 500 empleados. Toda obligación requiere evaluación y ley posterior. La agencia autárquica queda para el horizonte 2040.",
+  "financiamiento": "El costo anual proyectado es USD 5.497–7.360M con reserva. El quinto escalón de PLANPACTO, compartido con PLANARCO, equivale a 0,25% del PBI en el escenario central. Las partidas requieren autorización y la redención previsional se cuenta una sola vez.",
+  "temas": [
+    "cuidado-ciclo-de-vida",
+    "trabajo-produccion",
+    "estado-instituciones"
+  ],
   "conceptos": [
     {
       "nombre": "Pacto de Cuidado",
-      "alias": ["Pacto de Cuidado"],
+      "alias": [
+        "Pacto de Cuidado"
+      ],
       "tipo": "mecanismo",
       "que_es": "Figura jurídica bilateral que registra una relación de cuidado entre dos personas, con consentimiento mutuo, tipo de vínculo, frecuencia, protocolo y efectos legales.",
       "seccion": "3.1",
@@ -21,7 +26,9 @@
     },
     {
       "nombre": "Libro de Cuidado",
-      "alias": ["Libro de Cuidado"],
+      "alias": [
+        "Libro de Cuidado"
+      ],
       "tipo": "mecanismo",
       "que_es": "Registro de horas de cuidado dadas y recibidas por cada ciudadano, con privacidad opt-in, redimibles en derechos previsionales, licencias, atención sanitaria y vivienda.",
       "seccion": "3.2",
@@ -30,16 +37,20 @@
     },
     {
       "nombre": "Jornada 6+2",
-      "alias": ["Jornada 6+2"],
+      "alias": [
+        "Jornada 6+2"
+      ],
       "tipo": "mecanismo",
-      "que_es": "Jornada laboral de 6 horas de trabajo remunerado más 2 horas de cuidado comunitario acreditable, con aplicación progresiva que inicia como piloto voluntario.",
+      "que_es": "Piloto voluntario de seis horas de trabajo más dos de cuidado comunitario al 75% de la tarifa laboral. La obligatoriedad requeriría una ley posterior.",
       "seccion": "3.3",
       "linea": 347,
-      "cita": "jornada laboral estándar redefinida como 6 horas de trabajo remunerado"
+      "cita": "jornada voluntaria de prueba organizada como 6 horas de trabajo remunerado + 2 horas de cuidado comunitario acreditable"
     },
     {
       "nombre": "Registro Nacional de Vínculos",
-      "alias": ["Registro Nacional de Vínculos"],
+      "alias": [
+        "Registro Nacional de Vínculos"
+      ],
       "tipo": "mecanismo",
       "que_es": "Base de datos federal administrada por la ANCV que registra los Pactos activos, con datos agregados públicos e identidades privadas por defecto.",
       "seccion": "3.4",
@@ -48,7 +59,9 @@
     },
     {
       "nombre": "Alerta de Soledad Total",
-      "alias": ["Alerta de Soledad Total"],
+      "alias": [
+        "Alerta de Soledad Total"
+      ],
       "tipo": "mecanismo",
       "que_es": "Detección algorítmica de usuarios sin Pactos activos ni actividad social con señales de necesidad latente, que dispara un contacto territorial no coercitivo.",
       "seccion": "3.5",
@@ -57,7 +70,10 @@
     },
     {
       "nombre": "Referente Territorial de Cuidado",
-      "alias": ["Referente Territorial de Cuidado", "Referente Territorial"],
+      "alias": [
+        "Referente Territorial de Cuidado",
+        "Referente Territorial"
+      ],
       "tipo": "figura",
       "que_es": "Ciudadano con Credencial Completa en Cuidado que acompaña Pactos en su territorio, detecta sobrecargas, media conflictos y articula con los demás órganos.",
       "seccion": "4.1",
@@ -66,25 +82,21 @@
     },
     {
       "nombre": "Agencia Nacional de Cuidado y Vínculo",
-      "alias": ["Agencia Nacional de Cuidado y Vínculo", "ANCV"],
+      "alias": [
+        "Agencia Nacional de Cuidado y Vínculo",
+        "ANCV"
+      ],
       "tipo": "institucion",
-      "que_es": "Ente autárquico que administra el Protocolo de Pacto, el Registro Nacional de Vínculos y la Red de Referentes, y gestiona el Fondo Federal de Cuidado.",
+      "que_es": "El programa interministerial coordina el piloto. Una agencia autárquica para el régimen pleno requerirá ley y financiamiento verificado.",
       "seccion": "6.1",
       "linea": 513,
-      "cita": "**Forma jurídica:** Ente autárquico."
-    },
-    {
-      "nombre": "Síndicos de Archivo",
-      "alias": ["Síndicos de Archivo"],
-      "tipo": "figura",
-      "que_es": "Dos de los once miembros del Directorio de la ANCV, con el rol de síndicos del archivo.",
-      "seccion": "6.2",
-      "linea": 524,
-      "cita": "2 Síndicos de Archivo"
+      "cita": "**Forma jurídica.** Programa interministerial durante el piloto. La ANCV autárquica se evalúa para 2040, previa ley y con financiamiento verificado."
     },
     {
       "nombre": "Fondo Federal de Cuidado",
-      "alias": ["Fondo Federal de Cuidado"],
+      "alias": [
+        "Fondo Federal de Cuidado"
+      ],
       "tipo": "fondo",
       "que_es": "Fondo federal que la ANCV gestiona para financiar la operación del sistema de cuidado.",
       "seccion": "6.3",
@@ -93,7 +105,9 @@
     },
     {
       "nombre": "Tablero Nacional de Cuidado",
-      "alias": ["Tablero Nacional de Cuidado"],
+      "alias": [
+        "Tablero Nacional de Cuidado"
+      ],
       "tipo": "metrica",
       "que_es": "Tablero de métricas agregadas del sistema: Pactos activos, horas registradas, redenciones, alertas respondidas, Referentes activos y Jornada 6+2 implementada.",
       "seccion": "14",
@@ -102,7 +116,9 @@
     },
     {
       "nombre": "Cláusula de Continuidad",
-      "alias": ["Cláusula de Continuidad"],
+      "alias": [
+        "Cláusula de Continuidad"
+      ],
       "tipo": "termino",
       "que_es": "Cláusula según la cual, si el sistema colapsa, los Pactos activos persisten como contrato civil con efectos legales limitados.",
       "seccion": "18.2",
@@ -113,7 +129,9 @@
   "usa": [
     {
       "nombre": "Credencial de Materia",
-      "alias": ["Credencial de Materia"],
+      "alias": [
+        "Credencial de Materia"
+      ],
       "origen": "PLANMESA",
       "para_que": "La Capa de Vínculo de la Credencial depende de Pactos activos con evidencia de bienestar bilateral para materias de cuidado.",
       "linea": 94,
@@ -121,51 +139,69 @@
     },
     {
       "nombre": "Agencia de Mesa y Cédula Civil (AMCC)",
-      "alias": ["AMCC"],
+      "alias": [
+        "AMCC"
+      ],
       "origen": "PLANMESA",
       "para_que": "Paga la función de Referente Territorial de Cuidado.",
       "linea": 94,
       "cita": "pago por la AMCC (PLANMESA)"
     },
     {
-      "nombre": "Archivo de Memoria",
-      "alias": ["Archivo de Memoria"],
+      "nombre": "Archivo de Depósito Ciudadano",
+      "alias": [
+        "Archivo de Depósito Ciudadano"
+      ],
       "origen": "PLANMEMORIA",
       "para_que": "Recibe el testimonio de cuidados sostenidos durante décadas y sirve de consulta de experiencias previas.",
       "linea": 170,
-      "cita": "El Archivo de Memoria guarda testimonio de cuidados sostenidos décadas"
+      "cita": "El Archivo de Depósito Ciudadano guarda testimonio de cuidados sostenidos décadas"
     },
     {
       "nombre": "IDS",
-      "alias": ["IDS"],
+      "alias": [
+        "IDS"
+      ],
       "origen": "PLANDIG",
-      "para_que": "Aloja el Registro Nacional de Vínculos, el Libro de Cuidado y la Alerta de Soledad Total.",
+      "para_que": "Permisos de acceso al Libro de Cuidado. La IDS acredita identidad y se mantiene separada de los datos sensibles.",
       "linea": 611,
-      "cita": "IDS aloja el Registro Nacional de Vínculos"
+      "cita": "Permisos de acceso al Libro de Cuidado. La IDS acredita identidad y se mantiene separada de los datos sensibles."
     },
     {
       "nombre": "APS territorial",
-      "alias": ["APS territorial"],
+      "alias": [
+        "APS territorial"
+      ],
       "origen": "PLANSAL",
-      "para_que": "Lee los Pactos como dato clínico y articula con los Referentes en la ventana de atención primaria.",
+      "para_que": "La Red de Cuidado canaliza necesidades y derivaciones autorizadas hacia la APS territorial.",
       "linea": 607,
-      "cita": "APS territorial provee la ventana clínica que lee Pactos como dato de salud"
+      "cita": "La Red de Cuidado canaliza necesidades y derivaciones autorizadas hacia la APS territorial."
+    },
+    {
+      "nombre": "Síndicos de Archivo",
+      "alias": [
+        "Síndicos de Archivo"
+      ],
+      "origen": "PLANMEMORIA",
+      "para_que": "Aportar dos representantes del archivo al directorio previsto de la ANCV.",
+      "linea": 524,
+      "cita": "2 Síndicos de Archivo"
     }
   ],
   "cifras": [
     {
       "concepto": "Costo anual del sistema en régimen pleno",
-      "valor": "USD 4.800-7.200 M por año",
+      "valor": "USD 5.497–7.360M por año",
       "tipo": "presupuesto",
       "linea": 569,
-      "cita": "**TOTAL ANUAL RÉGIMEN** | **4.800-7.200**"
+      "cita": "**TOTAL ANUAL RÉGIMEN** | **5.497–7.360**"
     },
     {
-      "concepto": "Presupuesto constitucional de la ANCV",
-      "valor": "0,45% del PBI en régimen pleno",
+      "concepto": "Escalón compartido por PLANCUIDADO y PLANARCO",
+      "valor": "0,25% del PBI en el escenario central",
       "tipo": "fuente",
       "linea": 515,
-      "cita": "**Presupuesto constitucional:** 0.45% del PBI en régimen pleno."
+      "cita": "el escalón 5 de PLANPACTO, compartido con PLANARCO. Equivale a 0,25% del PBI en el escenario central."
     },
     {
       "concepto": "Contribución de Red Bastarda",
@@ -224,11 +260,11 @@
       "cita": "entrada 24-30m, ventana 2028-2030"
     },
     {
-      "concepto": "Punto de equilibrio del sistema",
-      "valor": "4-6 años",
-      "tipo": "plazo",
+      "concepto": "Costo anual neto tras el ahorro directo proyectado",
+      "valor": "USD 297–2.160M si se ahorran USD 5.200M",
+      "tipo": "presupuesto",
       "linea": 586,
-      "cita": "ROI: Break-even a 4-6 años"
+      "cita": "Incluso si se concretaran los USD 5.200M de ahorro directo anual, quedarían USD 297–2.160M de costo anual neto."
     },
     {
       "concepto": "Costo anual de las intervenciones no realizadas",
@@ -252,11 +288,11 @@
       "cita": "Personas en tareas de cuidado no remunerado (mínimo diario) | 16,2 millones"
     },
     {
-      "concepto": "Aumento del costo laboral para el empleador por la Jornada 6+2",
-      "valor": "aproximadamente 15%",
+      "concepto": "Costo del piloto 6+2 con igual tarifa horaria, sin reemplazos",
+      "valor": "6,25% menos por jornada y 25% más por hora productiva",
       "tipo": "parametro",
       "linea": 364,
-      "cita": "aumento aproximado del 15% en costo laboral"
+      "cita": "la cuenta simple da 6,25% menos por jornada y 25% más por hora de trabajo productivo."
     }
   ],
   "acoples": [
@@ -268,33 +304,33 @@
     },
     {
       "con": "PLANSAL",
-      "que": "La APS territorial lee los Pactos como dato de salud y los Referentes articulan con médicos de cabecera.",
+      "que": "La Red de Cuidado canaliza necesidades y derivaciones autorizadas hacia la APS territorial.",
       "linea": 607,
-      "cita": "APS territorial provee la ventana clínica que lee Pactos como dato de salud"
+      "cita": "La Red de Cuidado canaliza necesidades y derivaciones autorizadas hacia la APS territorial."
     },
     {
       "con": "PLANREP",
-      "que": "Reconversión de cuidadoras domiciliarias informales en Referentes Territoriales con salario, formación y protección.",
+      "que": "Perfiles de referentes y necesidades de formación para la reconversión voluntaria en tareas de cuidado.",
       "linea": 608,
-      "cita": "Cuidadoras domiciliarias informales son reconvertidas por PLANREP en Referentes Territoriales"
+      "cita": "Perfiles de referentes y necesidades de formación para la reconversión voluntaria en tareas de cuidado."
     },
     {
       "con": "PLANDIG",
-      "que": "Alojamiento del Registro, del Libro de Cuidado y de la Alerta de Soledad Total con criptografía y consentimiento granular.",
+      "que": "Permisos de acceso al Libro de Cuidado. La IDS acredita identidad y se mantiene separada de los datos sensibles.",
       "linea": 611,
-      "cita": "IDS aloja el Registro Nacional de Vínculos"
+      "cita": "Permisos de acceso al Libro de Cuidado. La IDS acredita identidad y se mantiene separada de los datos sensibles."
     },
     {
       "con": "PLANEDU",
-      "que": "Currículum de cuidado desde primaria y formación inicial diferenciada para cada tipo de Pacto.",
+      "que": "Contenidos y prácticas supervisadas de cuidado para el currículo, sin imponer tareas laborales al alumnado.",
       "linea": 609,
-      "cita": "PLANEDU incluye currículum de cuidado desde primaria"
+      "cita": "Contenidos y prácticas supervisadas de cuidado para el currículo, sin imponer tareas laborales al alumnado."
     },
     {
       "con": "PLANJUS",
-      "que": "Mediación de disputas de Pactos en primera instancia no jurisdiccional antes de escalar al sistema formal.",
+      "que": "Los Pactos delimitan controversias que pueden remitirse a mediación voluntaria en materias habilitadas.",
       "linea": 610,
-      "cita": "JUS provee mediación de disputas de Pactos en primera instancia no-jurisdiccional"
+      "cita": "Los Pactos delimitan controversias que pueden remitirse a mediación voluntaria en materias habilitadas."
     },
     {
       "con": "PLANTER",
@@ -321,38 +357,7 @@
       "cita": "la red de Pactos es la primera línea de detección de violencia de género y abuso"
     }
   ],
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "La tabla de acoples pone la Ley ANCV en la Fase 0; la sección 13 difiere la ANCV autárquica a horizonte 2040.",
-      "linea": 617,
-      "cita": "Fase 0 de PLANCUIDADO es Ley ANCV + piloto registral"
-    },
-    {
-      "con": "interno",
-      "que": "La sección 9 describe la Jornada 6+2 como universal y no opcional; la sección 3.3 la deja como piloto voluntario hasta 2032.",
-      "linea": 633,
-      "cita": "Jornada 6+2 universal (no opcional por género)"
-    },
-    {
-      "con": "interno",
-      "que": "Las partidas de la tabla 7.1, con la reserva incluida, suman unos 5.495 a 7.483 M, por encima del total declarado de 4.800-7.200 en ambos extremos.",
-      "linea": 569,
-      "cita": "**TOTAL ANUAL RÉGIMEN** | **4.800-7.200**"
-    },
-    {
-      "con": "interno",
-      "que": "El bloque de dependencias declara que PLANCUIDADO provee solo a PLANEB y PLANCUL, pero la tabla de integración lista también a PLANMESA, PLANTER y otros.",
-      "linea": 918,
-      "cita": "Provee a: PLANEB, PLANCUL."
-    },
-    {
-      "con": "PLANVIV",
-      "que": "El efecto legal 6 atribuye a PLANVIV una vivienda intergeneracional que PLANVIV no escribe; el documento lo declara no exigible.",
-      "linea": 317,
-      "cita": "Preferencia en adjudicación de vivienda pública intergeneracional (PLANVIV)"
-    }
-  ],
+  "tensiones": [],
   "sin_resolver": [
     {
       "que": "Tasa de adopción real del Pacto, que el documento declara no conocer.",

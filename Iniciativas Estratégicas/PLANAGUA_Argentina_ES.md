@@ -7,9 +7,9 @@
 >
 > **Tranche assignment:** tranche-1 (misión matrix: Verde).
 >
-> **Alcance entregable:** emergencia hídrica + acceso seguro + mapa de contaminación + canon piloto provincial.
+> **Alcance entregable:** emergencia hídrica, acceso seguro, mapa de contaminación y diseño del canon de uso en dos cuencas. El cobro piloto queda para tranche-2.
 >
-> **Presupuesto canónico:** 1.2B/año + 3.5B inv 24m (línea PLANAGUA del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** F02 (BID línea agua), F03 (bonos largos).
+> **Presupuesto canónico:** 1.2B/año + 3.5B inv 24m (línea PLANAGUA del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** F02 efectivamente desembolsado, descontado cualquier cupo autorizado a PLANISV. F03 solo por el monto colocado y asignado a agua. F01 como respaldo de emergencia si PLANEN certifica el ahorro y Economía lo asigna expresamente.
 >
 > **Instrumento legal:** LMV-01 (Decreto emergencia hídrica + reparaciones).
 >
@@ -39,13 +39,13 @@
 > | Año 10 | 2036 | tranche-3 maduración |
 > | Año 15+ | 2041+ | Horizonte 2040 (Visión, no compromiso operativo) |
 >
-> **Reglas de tranche aplicadas:** "Reparación de emergencia + acceso seguro + mapa de contaminación; IoT solo ≤ 5 cuencas piloto; Agencia Nacional de Aguas → execution cell en MinAmbiente; canon de uso → tranche-2 piloto provincial; constitucionalización derecho al agua diferida"
+> **Reglas de tranche aplicadas:** 90 días después de la primera puerta, con LMV-01 firmado, convenios y fondos confirmados, se publica el mapa de contaminación en cinco cuencas y se verifica acceso seguro para al menos 100.000 personas adicionales. Al mes 24 desde el inicio del programa, la meta acumulada es un millón de personas adicionales y el diseño del canon con convenios preparados en dos cuencas. La aprobación provincial y el cobro piloto se tramitan en tranche-2.
 >
-> **Presupuesto canónico:** 1.2B/año + 3.5B inv 24m — fuentes: F02 (BID), F03 (bonos largos). **Future returns prohibidos como fuente activa de tranche-1.**
+> **Presupuesto canónico:** USD 1.200M anuales de operación y USD 3.500M de inversión en 24 meses, USD 5.900M en total. El piloto requiere desembolso F02 o respaldo disponible. El canon F05 solo se reconoce contra cobro efectivo desde tranche-2.
 >
 > **Instrumento legal:** LMV-01. Reformas constitucionales **diferidas a horizonte 2040** por defecto.
 >
-> **REFORMAS CONSTITUCIONALES DE PLANAGUA — ESTADO POST-AUDITORÍA 2026-04-26:** este PLAN propone en su cuerpo varias reformas constitucionales (Presupuesto Mínimo Hídrico 0.15% PBI, Derecho de Primer Trago, Personería Jurídica de Ríos y Acuíferos, Constitucionalización del Derecho al Agua). **TODAS estas reformas constitucionales están diferidas a horizonte 2040+ (Visión, no compromiso operativo de remediación).** En tranche-1/2/3, PLANAGUA opera con: (a) decreto LMV-01 + ley ordinaria, (b) ANAGUA como execution cell en MinAmbiente con presupuesto operativo (no constitucional), (c) protección de ríos/acuíferos vía leyes ambientales existentes + adhesión provincial. Cuerpo del PLAN preserva la propuesta constitucional como aspiración de largo plazo; los compromisos de tranche-1/2/3 NO incluyen reforma constitucional.
+> **Marco institucional y fiscal:** en tranche-1 ejecuta una subsecretaría de MinAmbiente con LMV-01, presupuesto autorizado y convenios provinciales. La autarquía de ANAGUA requiere 24 meses de prueba y ley marco. El 0,15% del PBI es una referencia dentro del escalón 1 de PLANPACTO, compartido con PLANISV. Las eventuales reformas constitucionales sobre agua se evalúan recién en el horizonte 2040+.
 
 ---
 
@@ -200,7 +200,7 @@ Todo lo que PLANAGUA propone es la *primera mejor alternativa* basada en la mejo
 
 ---
 
-**Tesis Central:** La Argentina tiene más agua dulce per cápita que casi cualquier país del mundo — y siete millones de argentinos no pueden abrir la canilla y tomar lo que sale. No tenemos una crisis de escasez. Tenemos una crisis de gestión, de infraestructura, de voluntad política, y de imaginación institucional. PLANAGUA propone la primera arquitectura integral de soberanía hídrica que trata al agua como lo que es: un derecho humano, un activo estratégico, y un ser vivo con derechos propios. Lo hace a través de dos pistas convergentes — la **Pista Infraestructura** (tecnología de tratamiento de vanguardia, redes de monitoreo IoT, gemelos digitales, procesos de oxidación avanzada, desalinización, retrofitting de 40.000 km de cañería que pierde el 40% de lo que transporta, reúso de agua, ciencia ciudadana) y la **Pista Derechos** (personería jurídica para ríos y acuíferos, Ley de Criosfera, derechos indígenas del agua, créditos hídricos no especulativos, diplomacia bilateral para recursos transfronterizos). Ambas pistas convergen en la **ANAGUA** (Agencia Nacional del Agua y Resiliencia Climática), ente autárquico con presupuesto constitucional protegido, gobernado por sorteo democrático, representación técnica, y — por primera vez en una agencia ¡BASTA! — representación indígena obligatoria en el directorio; y en las **Bastardas Hídricas** — empresas de propósito perpetuo que proveen servicio de agua al costo real, sin extracción, con transparencia radical, organizadas por cuenca hidrográfica, más una **Bastarda Ambiental** nacional dedicada exclusivamente a la remediación de ríos contaminados (Riachuelo, Reconquista, Salí-Dulce, Bermejo), entidad de misión que se disuelve cuando la misión se completa. El **Censo Nacional del Agua** — el primer inventario completo de cada gota, cada cañería, cada napa, cada glaciar del territorio — es la línea base sobre la que todo se construye. Porque no podés gestionar lo que no medís, y la Argentina nunca midió su agua de forma integral. La **Ley de Criosfera** — que protege glaciares, permafrost, glaciares de escombros, humedales altoandinos y mantos de nieve persistentes como reservas estratégicas de agua — haría de Argentina el primer país del mundo con legislación integral de criosfera. La **personería jurídica** del Paraná, del Río de la Plata y del Acuífero Guaraní los convierte en sujetos de derecho con guardianes designados — representantes indígenas, científicos y ciudadanos — capaces de demandar a quien los contamine. Los **Créditos Hídricos No Especulativos** crean un mercado donde las industrias que reducen su consumo ganan créditos y las que exceden pagan — sin derivados, sin futuros, sin financiarización: anti-Wall Street por diseño constitucional. El **Cuerpo de Diplomacia Hídrica** gestiona los recursos transfronterizos — el Acuífero Guaraní compartido con Brasil, Uruguay y Paraguay; la criosfera andina compartida con Chile — con un cuerpo diplomático especializado que no existe en ningún país del mundo. La inversión estimada es de USD 15.000–25.000M en 10 años. El costo de no actuar — en infraestructura perdida, salud pública, productividad agrícola, migración climática forzada y pérdida irreversible de reservas glaciares — supera los USD 50.000M en el mismo período. Cada dólar invertido en soberanía hídrica devuelve entre 4 y 8 dólares en valor económico, sanitario y ambiental. PLANAGUA es el noveno mandato de ¡BASTA!. Se integra con los otros quince mandatos: con PLANISV (el suelo sano retiene agua, el agua limpia alimenta suelo sano), con PLAN24CN (las ciudades nuevas nacen con infraestructura hídrica de siglo XXI), con PLANSAL (agua limpia es la primera medicina), con PLANEB (Bastardas Hídricas proveen agua al costo), con PLANJUS (las disputas hídricas se resuelven en el sistema JUS en semanas, no en años), con PLANEDU (educación hídrica y ciencia ciudadana en las Escuelas del Futuro), con PLANREP (los oficios del agua como rama del trabajo vivo), y con PLANSUS (protección de cuencas contra contaminación agroindustrial). Este plan lo escribió alguien que trabaja en tratamiento de aguas. Cada tecnología descrita existe y está desplegada en algún lugar del mundo. El obstáculo no es el conocimiento. Es la voluntad.
+**Tesis Central:** La Argentina tiene más agua dulce per cápita que casi cualquier país del mundo — y siete millones de argentinos no pueden abrir la canilla y tomar lo que sale. No tenemos una crisis de escasez. Tenemos una crisis de gestión, de infraestructura, de voluntad política, y de imaginación institucional. PLANAGUA propone la primera arquitectura integral de soberanía hídrica que trata al agua como lo que es: un derecho humano, un activo estratégico, y un ser vivo con derechos propios. Lo hace a través de dos pistas convergentes — la **Pista Infraestructura** (tecnología de tratamiento de vanguardia, redes de monitoreo IoT, gemelos digitales, procesos de oxidación avanzada, desalinización, retrofitting de 40.000 km de cañería que pierde el 40% de lo que transporta, reúso de agua, ciencia ciudadana) y la **Pista Derechos** (personería jurídica para ríos y acuíferos, Ley de Criosfera, derechos indígenas del agua, créditos hídricos no especulativos, diplomacia bilateral para recursos transfronterizos). Ambas pistas convergen en la **ANAGUA** (Agencia Nacional del Agua y Resiliencia Climática), unidad ejecutora en MinAmbiente en el piloto y eventual ente autárquico sujeto a evaluación y ley, gobernado por sorteo democrático, representación técnica, y — por primera vez en una agencia ¡BASTA! — representación indígena obligatoria en el directorio; y en las **Bastardas Hídricas** — empresas de propósito perpetuo que proveen servicio de agua al costo real, sin extracción, con transparencia radical, organizadas por cuenca hidrográfica, más una **Bastarda Ambiental** nacional dedicada exclusivamente a la remediación de ríos contaminados (Riachuelo, Reconquista, Salí-Dulce, Bermejo), entidad de misión que se disuelve cuando la misión se completa. El **Censo Nacional del Agua** — el primer inventario completo de cada gota, cada cañería, cada napa, cada glaciar del territorio — es la línea base sobre la que todo se construye. Porque no podés gestionar lo que no medís, y la Argentina nunca midió su agua de forma integral. La **Ley de Criosfera** — que protege glaciares, permafrost, glaciares de escombros, humedales altoandinos y mantos de nieve persistentes como reservas estratégicas de agua — haría de Argentina el primer país del mundo con legislación integral de criosfera. La **personería jurídica** del Paraná, del Río de la Plata y del Acuífero Guaraní los convierte en sujetos de derecho con guardianes designados — representantes indígenas, científicos y ciudadanos — capaces de demandar a quien los contamine. Los **Créditos Hídricos No Especulativos** crean un mercado donde las industrias que reducen su consumo ganan créditos y las que exceden pagan — sin derivados, sin futuros, sin financiarización: anti-Wall Street por diseño constitucional. El **Cuerpo de Diplomacia Hídrica** gestiona los recursos transfronterizos — el Acuífero Guaraní compartido con Brasil, Uruguay y Paraguay; la criosfera andina compartida con Chile — con un cuerpo diplomático especializado que no existe en ningún país del mundo. La meta de inversión en diez años es USD 15.000–25.000M. La cartera completa de programas cuesta USD 16.300–27.800M y requiere priorización. El costo de no actuar — en infraestructura perdida, salud pública, productividad agrícola, migración climática forzada y pérdida irreversible de reservas glaciares — se estima en USD 33.500–67.000M en el mismo período. El retorno proyectado de los siete programas evaluados es de 3,3 a 4,3 dólares por dólar invertido. PLANAGUA es uno de los 27 planes temáticos de ¡BASTA!. Se integra con PLANISV (el suelo sano retiene agua, el agua limpia alimenta suelo sano), con PLAN24CN (las ciudades nuevas nacen con infraestructura hídrica de siglo XXI), con PLANSAL (agua limpia es la primera medicina), con PLANEB (Bastardas Hídricas proveen agua al costo), con PLANJUS (las disputas hídricas se resuelven en el sistema JUS en semanas, no en años), con PLANEDU (educación hídrica y ciencia ciudadana en las Escuelas del Futuro), con PLANREP (los oficios del agua como rama del trabajo vivo), y con PLANSUS (protección de cuencas contra contaminación agroindustrial). Este plan lo escribió alguien que trabaja en tratamiento de aguas. Cada tecnología descrita existe y está desplegada en algún lugar del mundo. El obstáculo no es el conocimiento. Es la voluntad.
 
 ---
 
@@ -667,7 +667,7 @@ El Censo no es un evento — es la creación de un **sistema permanente de infor
 
 ---
 
-### 5.2 Red Nacional de Monitoreo IoT — 50.000 Sensores, Un Solo Tablero
+### 5.2 Red Nacional de Monitoreo IoT — Al menos 50.000 sensores en un solo tablero
 
 Si el Censo es la fotografía, la Red IoT es la película. El Censo te dice cómo está el agua hoy. La Red IoT te dice cómo está **ahora** — en este instante — y cómo cambió desde la última vez que miraste.
 
@@ -716,11 +716,11 @@ Sensor → Gateway local → Nodo provincial ANAGUA → Centro Nacional de Datos
 
 | Fase | Período | Sensores desplegados | Cobertura | Inversión (USD M) |
 |---|---|---|---|---|
-| Fase 0: Piloto | Meses 1–12 | 2.000 (cuencas críticas: Matanza-Riachuelo, tramo inferior Paraná, conurbano sur) | 3 cuencas + AMBA | 40–60 |
-| Fase 1: Cuencas principales | Meses 6–24 | 12.000 (Paraná-Plata, Bermejo, Salí-Dulce, Colorado, Negro) | 60% caudal nacional | 150–200 |
-| Fase 2: Redes urbanas + criosfera | Meses 12–36 | 18.000 (redes de distribución urbanas + estaciones de criosfera) | Todas las ciudades >50.000 hab. + glaciares de referencia | 180–250 |
+| Fase 0: Piloto | Meses 1–12 | Hasta 2.000 en Reconquista, Riachuelo y Mendoza Norte, incluidos en la fase 1 de esta tabla | Tres cuencas piloto | 40–60 |
+| Fase 1: Cuencas principales | Meses 12–36 | 12.000 acumulados, incluidos los del piloto. Al menos 3.000 operativos al mes 24. | Hasta cinco cuencas piloto durante los primeros 24 meses. Expansión posterior sujeta a aprobación. | 150–200 |
+| Fase 2: Redes urbanas + criosfera | Meses 24–36 | 18.000 (redes de distribución urbanas + estaciones de criosfera) | Todas las ciudades >50.000 hab. + glaciares de referencia | 180–250 |
 | Fase 3: Acuíferos + zonas rurales | Meses 24–48 | 10.000 (piezómetros, cuencas menores, zonas rurales) | 80% territorio | 100–150 |
-| Fase 4: Densificación + ciencia ciudadana | Meses 36–60 | 15.000+ (kits ciudadanos + estaciones complementarias) | 95%+ territorio | 80–120 |
+| Fase 4: Densificación + ciencia ciudadana | Meses 36–60 | 15.000 estaciones complementarias. Los kits ciudadanos se registran aparte. | 95%+ territorio | 80–120 |
 | **TOTAL** | **5 años** | **~55.000** | **Cobertura integral** | **550–780** |
 
 **Costo de operación:** USD 60–90M/año una vez desplegada completamente. Incluye mantenimiento, calibración, reemplazo de sensores (vida útil media: 5–7 años), comunicaciones y personal.
@@ -767,7 +767,7 @@ Todo en tiempo real. Todo verificable. Todo abierto.
 
 **Inversión estimada:** USD 150–250M para desarrollo e implementación del Gemelo Digital (incluye software, hardware de procesamiento, equipo de modelado, integración con la Red IoT). Operación: USD 30–50M/año.
 
-**Cronograma:** Desarrollo paralelo a la Red IoT. Prototipo funcional con cuencas piloto en el 2028 (tranche-1). Gemelo completo operativo en el 2030 (tranche-2). Refinamiento continuo a medida que la Red IoT se densifica.
+**Cronograma:** prototipo del Gemelo Digital del Agua en las cuencas piloto en 2028 y modelo sectorial operativo al mes 48 (2030). Hasta la habilitación del estadio B de PLANDIG se usa nube convencional con datos anonimizados e interoperabilidad del estadio A. La migración a ArgenCloud queda sujeta a esa habilitación.
 
 **Precedente:** Deltares (Países Bajos) opera el Digital Twin del Delta del Rin-Mosa-Escalda — uno de los gemelos digitales de agua más avanzados del mundo. Singapur tiene un gemelo digital de su sistema de agua completo operado por PUB. La empresa danesa DHI desplegó gemelos digitales de agua en más de 50 ciudades. La tecnología existe, está madura, y está probada. Lo que no existe es la voluntad de aplicarla a escala nacional en un país emergente. PLANAGUA propone ser el primero.
 
@@ -791,7 +791,7 @@ Esto no es un problema técnico misterioso. Es un problema de mantenimiento dife
 - **Priorización por impacto:** Primero los tramos con mayores pérdidas absolutas (litros/día perdidos), que típicamente son las cañerías troncales más antiguas.
 
 **Componente 2: Reemplazo de cañería.**
-- **Objetivo:** Reemplazar 25.000 km de cañería en 10 años — aproximadamente la mitad de la red más deteriorada.
+- **Objetivo:** reemplazar 25.000–30.000 km de amianto-cemento y 10.000–15.000 km de hierro o acero en diez años. La referencia conjunta es de 40.000 km (sección 12.4).
 - **Materiales:** Polietileno de alta densidad (PEAD) o fundición dúctil, según diámetro y presión. Eliminación definitiva del amianto-cemento de la red argentina.
 - **Método:** Trenchless technology (tecnología sin zanja) donde sea posible — pipe bursting, slip lining, CIPP (Cured-In-Place Pipe) — para minimizar la excavación urbana y reducir costos.
 - **Ritmo:** 2.500 km/año. Para referencia, China reemplaza ~50.000 km/año de cañería de agua; la Argentina propone un ritmo que es el 5% del chino, ajustado a su escala.
@@ -1071,24 +1071,24 @@ PLANAGUA propone una **Ley de Criosfera** que reemplace y amplíe la 26.639, con
 
 **Sistema de zonificación:**
 
-La Ley de Criosfera establece un sistema de tres zonas para cada objeto protegido:
+La propuesta de Ley de Criosfera distingue tres zonas. Las distancias se miden desde el borde de cada formación. Las franjas siguientes son alternativas de diseño sujetas a delimitación técnica por cuenca y aprobación legislativa.
 
 | Zona | Descripción | Actividades prohibidas | Actividades permitidas |
 |---|---|---|---|
-| **Zona Núcleo** | El cuerpo criosférico en sí y su área de influencia directa (buffer de 500 m a 2 km según el caso) | Toda actividad extractiva (minería, petróleo, gas), infraestructura permanente, vertido de efluentes, depósito de residuos, tránsito vehicular motorizado | Investigación científica autorizada, monitoreo, acceso peatonal regulado |
-| **Zona Buffer** | Área circundante (2–5 km) | Minería a cielo abierto, vertido de efluentes, depósito de residuos | Infraestructura de monitoreo, senderos, ganadería trashumante tradicional, actividades que no alteren el régimen hídrico ni térmico |
-| **Zona de Transición** | Área de influencia hídrica indirecta (5–15 km, definida por cuenca) | Actividades que alteren significativamente el régimen hídrico de la cuenca de cabecera | Actividades productivas con evaluación de impacto criosférico positiva y monitoreo continuo |
+| **Zona Núcleo** | El cuerpo criosférico en sí y su área de influencia directa (límite propuesto de 500 m a 2 km según la cuenca) | Toda actividad extractiva (minería, petróleo, gas), infraestructura permanente, vertido de efluentes, depósito de residuos, tránsito vehicular motorizado | Investigación científica autorizada, monitoreo, acceso peatonal regulado |
+| **Zona Buffer** | Desde el límite del núcleo hasta un límite exterior propuesto de 2 a 5 km, siempre mayor que el del núcleo. La alternativa de exigir un mínimo de 5 km queda sin aprobar. | Minería a cielo abierto, vertido de efluentes, depósito de residuos | Infraestructura de monitoreo, senderos, ganadería trashumante tradicional, actividades que no alteren el régimen hídrico ni térmico |
+| **Zona de Transición** | Desde el límite exterior de la zona buffer hasta el límite de influencia hídrica indirecta, propuesto entre 5 y 15 km según la cuenca | Actividades que alteren significativamente el régimen hídrico de la cuenca de cabecera | Actividades productivas con evaluación de impacto criosférico positiva y monitoreo continuo |
 
-**Penalidades:**
+**Régimen sancionatorio propuesto, sujeto a revisión jurídica y aprobación legislativa:**
 
 | Tipo de daño | Penalidad |
 |---|---|
 | Daño reversible a zona buffer o transición | Multa + obligación de remediación + costos de monitoreo por 10 años |
 | Daño reversible a zona núcleo | Multa agravada + remediación + suspensión de actividad + inhabilitación del responsable por 5 años |
-| **Daño irreversible a cualquier zona** | **Multa máxima + remediación a la máxima extensión posible + responsabilidad penal con pena de prisión efectiva (2–8 años) + inhabilitación perpetua** |
+| **Daño irreversible a cualquier zona** | Se proponen multa, remediación e inhabilitación. Las escalas penales de 2 a 8 años y de 3 a 10 años de prisión son alternativas en revisión. La propuesta aún no adopta ninguna. |
 | Reincidencia | Duplicación de todas las penalidades |
 
-**La frase "daño irreversible con pena de prisión"** es la innovación más controversial — y más necesaria — de la Ley de Criosfera. Si destruís un glaciar que tardó 10.000 años en formarse y que provee agua a 500.000 personas, eso no es una infracción administrativa. Es un crimen. Y los crímenes tienen consecuencias penales. La Argentina tiene penas de prisión por destruir un auto. ¿Por qué no por destruir un glaciar?
+La revisión jurídica debe precisar qué se considera daño irreversible, cómo se atribuye responsabilidad y qué sanción resultaría proporcional. El proyecto deja la escala penal para la discusión legislativa.
 
 **Integración con la Red IoT:** Cada zona núcleo tiene estaciones de monitoreo de la Red IoT. Cada alteración de temperatura, albedo, caudal de deshielo, o presencia humana no autorizada genera una alerta automática al Consejo de Guardianes correspondiente y a ANAGUA.
 
@@ -1164,7 +1164,7 @@ Los **Créditos Hídricos No Especulativos** de PLANAGUA son el mecanismo para i
 | ¿Riesgo de burbuja? | Mínimo — precios controlados, expiración, no derivados | Alto — documentado en mercados de carbono |
 | Objetivo | Reducir consumo, internalizar externalidades | Generar instrumentos financieros transables |
 
-**Ingresos estimados del sistema de créditos:** El sistema genera ingresos por dos vías: (a) las **tasas por uso hídrico** que pagan las industrias y explotaciones agrícolas que extraen agua por encima del umbral (USD 150–300M/año a régimen, a partir del 2031 (tranche-2)), y (b) la **compraventa de créditos** entre usuarios (USD 30–80M/año a régimen). En los primeros años, los ingresos son menores (USD 30–40M acumulados en los primeros 3 años de piloto). A régimen completo (2031+ (tranche-2)), el sistema puede generar USD 150–350M/año que se destinan íntegramente al Fondo ANAGUA para financiar remediación, monitoreo, y las Bastardas Hídricas. El sistema se autofinancia parcialmente — pero su valor principal no es financiero sino conductual: internaliza el costo del agua en cada decisión industrial y agrícola.
+**Ingresos estimados del sistema de créditos:** el canon de uso F05 requiere aprobación provincial y cobro efectivo desde la segunda etapa. La proyección de USD 150–300M anuales desde 2031 corresponde a tasas en régimen pleno. La compraventa de créditos se estima por separado en USD 30–40M acumulados entre los años 3 y 10 (sección 26.1). Ninguna de las dos fuentes financia el lanzamiento.
 
 **Precedente:** Los mercados de créditos de carbono — con sus éxitos y fracasos — ofrecen lecciones cruciales. El principal fracaso del mercado de carbono europeo (EU ETS) fue la sobreemisión de permisos gratuitos, que colapsó el precio del carbono durante años. PLANAGUA evita esto con el presupuesto hídrico ajustado anualmente por datos reales (Red IoT + Gemelo Digital). El principal fracaso del mercado de agua en Wall Street (futuros sobre el Nasdaq Veles California Water Index, lanzados en diciembre de 2020) fue convertir el agua en un activo financiero para especuladores que nunca tocan una gota. PLANAGUA previene esto por diseño: solo operan usuarios hídricos reales, y la prohibición de derivados es constitucional.
 
@@ -1176,7 +1176,7 @@ Los **Créditos Hídricos No Especulativos** de PLANAGUA son el mecanismo para i
 
 ### 5.13 Bastardas Hídricas — Agua al Costo, Gobernada por la Gente
 
-Las **Bastardas Hídricas** son la aplicación del modelo PLANEB (Sección 8 del mandato PLANEB) al sector del agua. Son **entidades de propósito perpetuo** — sin dueño, sin accionistas, sin fines de lucro — que proveen servicio de agua y saneamiento **al costo real**, con **transparencia radical**, gobernadas por los usuarios a través de **sorteo democrático y paneles ciudadanos**.
+Las **Bastardas Hídricas** son la aplicación del modelo PLANEB al sector del agua. Son **entidades de propósito perpetuo** — sin dueño, sin accionistas, sin fines de lucro — que proveen servicio de agua y saneamiento **al costo real**, con **transparencia radical**, gobernadas por los usuarios a través de **sorteo democrático y paneles ciudadanos**.
 
 La Argentina tiene más de 600 cooperativas de agua que ya operan bajo un modelo similar — sin lucro, gobernadas por asambleas de usuarios. Las Bastardas Hídricas no inventan el modelo — lo profesionalizan, lo escalan, lo integran con la Red Bastarda de PLANEB, y lo arman con la tecnología de la Red IoT, el Gemelo Digital, y los procesos de oxidación avanzada.
 
@@ -1269,7 +1269,7 @@ La Argentina tiene un historial trágico: la inundación de Santa Fe en 2003 mat
 | 5.1 Censo Nacional del Agua | 575–825 | 50–80 (actualización continua) | Línea base para todo lo demás |
 | 5.2 Red IoT (55.000 sensores) | 550–780 | 60–90 | Alerta temprana, gestión en tiempo real |
 | 5.3 Gemelo Digital Nacional | 150–250 | 30–50 | Predicción, optimización, planificación |
-| 5.4 Retrofitting de infraestructura | 4.000–6.000 | — (la inversión ES la operación) | USD 500–900M/año en agua recuperada |
+| 5.4 Retrofitting prioritario de la sección 5 (alcance parcial de las redes de 11.2) | 4.000–6.000 | — (la inversión ES la operación) | USD 500–900M/año en agua recuperada |
 | 5.5 Procesos de Oxidación Avanzada | 1.500–2.500 | 200–350 | 90% de la población con agua libre de emergentes |
 | 5.6 Desalinización estratégica | 420–615 | 80–120 | 1,1M personas + contingencia |
 | 5.7 Reúso de agua | 800–1.200 | 50–80 | 30% de reúso = miles de M litros/día liberados |
@@ -1277,9 +1277,9 @@ La Argentina tiene un historial trágico: la inundación de Santa Fe en 2003 mat
 | 5.9–5.12 Pista Derechos (leyes, personería, créditos, indígenas) | 500–700 (incluye emergencia indígena) | 40–60 | Protección legal permanente |
 | 5.13 Bastardas Hídricas | 500–800 (capitalización inicial) | Autofinanciadas | Agua al costo para millones |
 | 5.14 Diplomacia Hídrica | 150–250 (5 años) | 30–50 | Protección transfronteriza |
-| **SUBTOTAL INVERSIÓN DIRECTA (Sección 5)** | **USD 9.175–13.970M** | **USD 548–895M/año** | **ROI social 4:1 a 8:1** |
+| **SUBTOTAL INVERSIÓN DIRECTA (Sección 5)** | **USD 9.175–13.970M** | **USD 548–895M/año** | Ver evaluación de programas en 11.4 |
 
-**Nota:** Esta tabla cubre exclusivamente los componentes de inversión directa descritos en la Sección 5. La inversión total de PLANAGUA — incluyendo infraestructura institucional ANAGUA, contingencias, integración con otros PLANs, y programas de remediación ampliados — se detalla en la Sección 11 (Modelo Financiero) y asciende a **USD 15.000–25.000M en 10 años**. La diferencia entre ambas cifras se explica por programas transversales (capacitación, diplomacia, ciencia ciudadana a escala), la reserva de contingencia (10%), y la co-inversión con PLAN24CN, PLANISV y PLANREP en infraestructura hídrica compartida.
+**Nota:** esta tabla describe la configuración técnica de la sección 5. La sección 11.2 cuantifica la cartera ampliada en USD 16.300–27.800M, con reserva y costos institucionales. Los dos cálculos se superponen. Los convenios con PLAN24CN, PLANISV y PLANREP se computan una sola vez al aprobarse.
 
 Es menos de lo que la sequía de 2022–23 costó a la Argentina en un solo evento (Sección 9). Es menos de lo que el país gasta en subsidios energéticos en un año. Es menos de lo que la inacción va a costar en la próxima década (TABLA 1.5). Cada dólar invertido devuelve entre 4 y 8 dólares en valor económico, sanitario, ambiental y social. **No hay inversión pública en la Argentina con mejor retorno que el agua.**
 
@@ -1568,9 +1568,9 @@ La Dra. Valentina Quiroga — la glacióloga del Preámbulo — mide el glaciar 
 
 El Piloto Este no es una excepción. Es el patrón.
 
-El **Inventario Nacional de Glaciares** (ING), completado por el IANIGLA-CONICET en cumplimiento de la Ley 26.639, identificó más de **16.000 cuerpos de hielo** en el territorio argentino, cubriendo una superficie total de aproximadamente **8.484 km²**. De estos, la gran mayoría están en los Andes, desde Jujuy hasta Tierra del Fuego.
+El **Inventario Nacional de Glaciares** (ING) es la fuente prevista para establecer la línea de base. Las estimaciones de trabajo de 8.484 km² y aproximadamente 5.700 km² quedan sin confirmar. Antes de publicar el indicador 15 se deben cotejar edición, fecha de corte, territorio cubierto y tipos de hielo incluidos. La tabla siguiente suma unos 16.000 cuerpos y 8.500 km² en cifras regionales redondeadas y no sustituye esa verificación.
 
-**Distribución de los glaciares argentinos:**
+**Distribución regional preliminar de los glaciares, pendiente de cotejo con el inventario:**
 
 | Región | Número de cuerpos | Superficie (km²) | % del total | Dependencia hídrica |
 |---|---|---|---|---|
@@ -1644,7 +1644,7 @@ La **Ley de Criosfera** que propone PLANAGUA (detallada en 5.10) resuelve cada u
 
 2. **Sistema de zonificación** — Núcleo, Buffer, Transición — con actividades prohibidas y permitidas claras para cada zona.
 
-3. **Penalidad penal para daño irreversible** — prisión efectiva de 2 a 8 años. Destruir un glaciar es un crimen, no una multa.
+3. **Daño irreversible.** El proyecto propone responsabilidad penal y remediación. La escala de penas queda sujeta a la revisión jurídica de la sección 5.10.
 
 4. **Autoridad de aplicación nacional** — ANAGUA, no las provincias. Elimina el conflicto de interés.
 
@@ -1957,9 +1957,9 @@ La ANAGUA sigue el patrón institucional de las agencias del marco ¡BASTA! — 
 
 El agua no puede ser la prioridad de un gobierno y el olvido del siguiente. No puede tener presupuesto en año electoral y ajuste en año de consolidación fiscal. No puede ser la foto del gobernador inaugurando una planta y el silencio cuando esa planta se queda sin insumos tres meses después.
 
-**Naturaleza jurídica:** Ente autárquico creado por ley del Congreso de la Nación (ver Sección 16.7: Ley de Creación de ANAGUA). Personería jurídica propia. Patrimonio propio. Independencia funcional del Poder Ejecutivo Nacional. No depende de ningún ministerio. No reporta a ningún ministro. Reporta al Congreso (informe semestral obligatorio), a la ciudadanía (tablero público en tiempo real), y a sí misma (auditoría interna permanente + auditoría externa anual).
+**Naturaleza jurídica:** la subsecretaría de MinAmbiente ejecuta el piloto. Luego de 24 meses de operación y evaluación favorable se puede proponer la autarquía por ley del Congreso (sección 16.7), con patrimonio propio, informes semestrales, tablero público y auditoría externa anual.
 
-**Presupuesto constitucional protegido:** 0.15% del PBI como piso constitucional. Ningún gobierno puede bajar de ese piso — requiere reforma constitucional. El piso se actualiza automáticamente con el PBI nominal: si la economía crece, el presupuesto crece; si la economía se contrae, el piso absorbe parte del golpe pero nunca desaparece.
+**Presupuesto de referencia:** 0,15% del PBI para agua dentro del escalón 1 de PLANPACTO, que reúne agua y alimento por un equivalente conjunto de 0,25% del PBI. La distribución indicativa contempla 0,10% para PLANISV. El reparto se confirma por presupuesto, sin pisos constitucionales independientes.
 
 | Escenario PBI | PBI estimado (USD) | 0.15% PBI (USD) | Comparación |
 |---|---|---|---|
@@ -2100,9 +2100,9 @@ La ANAGUA estructura su operación en seis direcciones, cada una con personal t�
 
 ---
 
-### 10.6 Presupuesto: 0.15% del PBI
+### 10.6 Referencia hídrica dentro del escalón 1 de PLANPACTO
 
-El presupuesto constitucional de la ANAGUA — 0.15% del PBI — parece un número pequeño. Es una fracción de un porcentaje. Suena a nada.
+El equivalente al 0,15% del PBI permite comparar escenarios anuales de gasto hídrico con distintas hipótesis de producto.
 
 Pero poné ese número en contexto:
 
@@ -2120,20 +2120,20 @@ Pero poné ese número en contexto:
 
 La Argentina gasta 4-5 veces más en defensa que lo que PLANAGUA propone para el agua. Nadie invadió la Argentina en 150 años. Siete millones de argentinos no tienen agua segura *hoy*.
 
-El presupuesto no es un gasto — es una inversión. Y como toda inversión, tiene retorno. Los cálculos detallados están en Sección 11, pero la síntesis es esta: cada dólar invertido en soberanía hídrica devuelve entre 4 y 8 dólares en valor sanitario, económico, ambiental y social. Dejar de perder el 40% del agua tratada — solo con retrofitting — ahorra más en diez años que todo lo que ANAGUA cuesta.
+Los siete programas de la sección 11.4 proyectan un retorno sanitario, económico, ambiental y social de 3,3 a 4,3 dólares por dólar invertido, al comparar los escenarios bajo y alto.
 
-**Fuentes del presupuesto:**
+**Fuentes anuales indicativas en expansión, sujetas a aprobación y desembolso:**
 
 | Fuente | Monto estimado (USD M/año) | Mecanismo |
 |---|---|---|
-| Piso constitucional (0.15% PBI) | 750-900 | Partida presupuestaria automática, no negociable |
-| Créditos Hídricos (tasas por uso industrial/agrícola) | 80-150 | Ingresos propios de ANAGUA |
-| Contribución de Bastardas Hídricas (2% de ingresos, igual que ANEB) | 30-60 (creciente) | Alineado con Fondo de Solidaridad Bastarda |
+| Asignación de referencia dentro del escalón 1 (0,15% del PBI) | 750-900 | Según el PBI de la tabla 10.6a y el reparto aprobado con PLANISV |
+| Canon de uso industrial y agrícola en expansión | 80-150 | Solo desde tranche-2 y contra cobro. La proyección en régimen pleno se detalla en 11.3. |
+| Contribución de Bastardas Hídricas a ANAGUA | 0 | El 3–5% solidario y el eventual 1–2% de soberanía de PLANEB tienen destinos distintos. |
 | Financiamiento internacional (GCF, BID, Banco Mundial) | 100-300 (variable) | Proyectos específicos, no operación corriente |
 | Cofinanciamiento provincial | 50-100 | Convenios por cuenca |
-| **TOTAL ESTIMADO** | **1.010-1.510** | — |
+| **TOTAL ESTIMADO** | **980-1.450** | Escenario anual de expansión, separado del presupuesto de lanzamiento |
 
-**Protección constitucional del piso:** El 0.15% del PBI no puede reducirse por decreto, por ley ordinaria, ni por decisión del Poder Ejecutivo. Es un piso constitucional — como el 6% del PBI para educación que la Ley de Educación Nacional establece (y que nunca se cumple, porque no está en la Constitución). La diferencia es que PLANAGUA propone poner el piso en la Constitución, no en una ley que cualquier gobierno puede modificar. Para bajarlo, se necesita una reforma constitucional. Para subirlo, alcanza con una ley.
+**Regla de cobertura:** las afectaciones específicas consumen el espacio del escalón 1 de PLANPACTO. Toda partida adicional necesita aprobación expresa. El presupuesto operativo del piloto se verifica antes de iniciar compromisos.
 
 ---
 
@@ -2209,9 +2209,9 @@ La transición no es de un día. Es de 3-5 años:
 
 > *"Decir 'no hay plata' es la forma argentina de decir 'no me importa.' La plata está. Siempre estuvo. Lo que falta es la decisión de gastarla en lo que importa."*
 
-### 11.1 La Inversión Total: USD 15.000-25.000M en 10 Años
+### 11.1 Meta de inversión de USD 15.000–25.000M a diez años
 
-PLANAGUA requiere una inversión total estimada de USD 15.000 a 25.000 millones en un horizonte de 10 años (2027-2036). Es mucho dinero. Es más de lo que la Argentina invirtió en infraestructura hídrica en las últimas tres décadas combinadas. Y es una fracción de lo que cuesta no hacerlo.
+La meta de inversión para 2027–2036 es de USD 15.000–25.000M. El costo de ejecutar la cartera completa se detalla en 11.2. La diferencia obliga a priorizar obras y documentar la cobertura de cada una. La inversión de lanzamiento ya forma parte de estos programas y se distingue del gasto operativo.
 
 ¿Es realista? Miremos los números en contexto:
 
@@ -2230,7 +2230,7 @@ PLANAGUA requiere una inversión total estimada de USD 15.000 a 25.000 millones 
 | Costo de inundaciones en el Litoral 2015-2016 | 2.000-4.000M | 1 año |
 | Subsidios a energía en Argentina (2023) | ~15.000M/año | 1 año |
 
-La Argentina gasta USD 15.000M por año en subsidiar la energía. PLANAGUA pide la misma cifra *en diez años*. La Argentina perdió USD 3.000-5.000M en dos años por la bajante del Paraná — un evento que un sistema de monitoreo y gestión integrada hubiera atenuado significativamente. La Argentina gasta 0.27-0.45% del PBI por año en el recurso del que depende literalmente toda la vida en el territorio. ¿Es mucho? ¿O es lo mínimo?
+El extremo inferior de la meta decenal coincide con la referencia histórica de subsidios energéticos de 2023. El esfuerzo de inversión propuesto equivale a 0,27–0,45% anual del PBI de referencia. La comparación no implica una transferencia a PLANAGUA.
 
 ---
 
@@ -2238,48 +2238,48 @@ La Argentina gasta USD 15.000M por año en subsidiar la energía. PLANAGUA pide 
 
 **TABLA 11.2: Inversión por Programa — 10 Años (2027-2036)**
 
-| Programa | Inversión (USD M) | % del total | Período principal | Descripción |
+| Programa | Inversión (USD M) | % bajo / alto | Período principal | Descripción |
 |---|---|---|---|---|
-| **Retrofitting de redes de distribución** | 8.000-12.000 | 45-50% | Años 1-10 (continuo) | Reemplazo de 40.000+ km de cañerías de amianto-cemento y hierro fundido. Detección acústica de pérdidas con IA. Smart metering. Reducción de pérdidas de 40% a <15%. |
-| **Procesos de Oxidación Avanzada (AOP)** | 1.000-2.000 | 6-9% | Años 2-8 | Instalación de AOP (ozono, UV/H₂O₂, Fenton, fotocatálisis TiO₂) en plantas de tratamiento prioritarias. Remoción de agroquímicos, fármacos, microplásticos, arsénico. |
-| **Red IoT Nacional** | 500-800 | 3-4% | Años 1-5 | 50.000+ nodos sensores. LoRaWAN/NB-IoT + satélite. Monitoreo en tiempo real de pH, turbiedad, OD, temperatura, conductividad, arsénico, nitratos, agroquímicos, caudal, presión. |
-| **Gemelo Digital Nacional** | 200-400 | 1-2% | Años 2-6 | Plataforma de modelado en tiempo real que integra datos IoT + satelital + meteorológico + PLANISV suelo + balance de masa glaciar. Predicción de sequía, inundaciones, contaminación. |
-| **Desalinización estratégica** | 1.000-2.000 | 6-9% | Años 3-9 | Plantas de ósmosis inversa en ubicaciones costeras y áridas estratégicas. Energía renovable integrada. Gestión de salmuera. Zero-liquid-discharge donde sea viable. |
-| **Remediación de cuencas contaminadas** | 2.000-4.000 | 12-17% | Años 1-10 (continuo) | Riachuelo, Reconquista, Salí-Dulce, Bermejo, otros. Nanoburbujas (nexo PLANISV). Humedales construidos. Control de fuentes. Monitoreo post-remediación. |
-| **Monitoreo de criosfera** | 200-400 | 1-2% | Años 1-10 (continuo) | Estaciones automáticas en glaciares de referencia. Monitoreo satelital de permafrost. Balance de masa. Modelado de retroceso. Red de alerta temprana. |
-| **Infraestructura institucional ANAGUA** | 1.000-2.000 | 6-9% | Años 1-5 (intensivo), 6-10 (operación) | Sedes, sistemas IT, capacitación de personal, integración de INA/ENOHSA, despliegue de direcciones operativas. |
-| **Bastardas Hídricas (capitalización inicial)** | 300-600 | 2-3% | Años 2-7 | Co-financiamiento del Estado + capitalización ciudadana para las primeras Bastardas Hídricas (AMBA, Córdoba, Mendoza, Rosario, Tucumán). |
-| **Reúso de agua** | 300-500 | 2-3% | Años 3-8 | Plantas de tratamiento terciario, infraestructura de distribución de agua reciclada, readecuación normativa. |
-| **Emergencia indígena — 100% agua segura en 2 años** | 200-400 | 1-2% | Años 1-2 (URGENTE) | Instalación de sistemas de potabilización (osmosis inversa, desarseniadores, UV) en TODAS las comunidades indígenas sin agua segura. Sin excepciones. |
-| **Diplomacia Hídrica + Ciencia Ciudadana + Atlas Hídrico** | 100-200 | 0.5-1% | Años 1-10 | Cuerpo diplomático, programa de ciencia ciudadana, Atlas Hídrico Indígena, Tablero Nacional del Agua. |
-| **Reserva de contingencia (10%)** | 1.500-2.500 | 10% | — | Para imprevistos, variaciones de costo, oportunidades tecnológicas, emergencias climáticas. |
-| **TOTAL** | **15.300-26.800** | **100%** | **10 años** | — |
+| **Retrofitting de redes de distribución** | 8.000-12.000 | 49,1% / 43,2% | Años 1-10 (continuo) | Reemplazo de unos 40.000 km de cañerías de amianto-cemento y hierro fundido. Detección acústica de pérdidas con IA. Smart metering. Reducción de pérdidas de 40% a <15%. |
+| **Procesos de Oxidación Avanzada (AOP)** | 1.000-2.000 | 6,1% / 7,2% | Años 2-8 | Instalación de AOP (ozono, UV/H₂O₂, Fenton, fotocatálisis TiO₂) en plantas de tratamiento prioritarias. Remoción de agroquímicos, fármacos, microplásticos, arsénico. |
+| **Red IoT Nacional** | 500-800 | 3,1% / 2,9% | Años 1-5 | 50.000+ nodos sensores. LoRaWAN/NB-IoT + satélite. Monitoreo en tiempo real de pH, turbiedad, OD, temperatura, conductividad, arsénico, nitratos, agroquímicos, caudal, presión. |
+| **Gemelo Digital Nacional** | 200-400 | 1,2% / 1,4% | Años 2-6 | Plataforma de modelado en tiempo real que integra datos IoT + satelital + meteorológico + PLANISV suelo + balance de masa glaciar. Predicción de sequía, inundaciones, contaminación. |
+| **Desalinización estratégica** | 1.000-2.000 | 6,1% / 7,2% | Años 3-9 | Plantas de ósmosis inversa en ubicaciones costeras y áridas estratégicas. Energía renovable integrada. Gestión de salmuera. Zero-liquid-discharge donde sea viable. |
+| **Remediación de cuencas contaminadas** | 2.000-4.000 | 12,3% / 14,4% | Años 1-10 (continuo) | Riachuelo, Reconquista, Salí-Dulce, Bermejo, otros. Nanoburbujas (nexo PLANISV). Humedales construidos. Control de fuentes. Monitoreo post-remediación. |
+| **Monitoreo de criosfera** | 200-400 | 1,2% / 1,4% | Años 1-10 (continuo) | Estaciones automáticas en glaciares de referencia. Monitoreo satelital de permafrost. Balance de masa. Modelado de retroceso. Red de alerta temprana. |
+| **Infraestructura institucional ANAGUA** | 1.000-2.000 | 6,1% / 7,2% | Años 1-5 (intensivo), 6-10 (operación) | Sedes, sistemas IT, capacitación de personal, integración de INA/ENOHSA, despliegue de direcciones operativas. |
+| **Bastardas Hídricas (capitalización inicial)** | 300-600 | 1,8% / 2,2% | Años 2-7 | Co-financiamiento del Estado + capitalización ciudadana para las primeras Bastardas Hídricas (AMBA, Córdoba, Mendoza, Rosario, Tucumán). |
+| **Reúso de agua** | 300-500 | 1,8% / 1,8% | Años 3-8 | Plantas de tratamiento terciario, infraestructura de distribución de agua reciclada, readecuación normativa. |
+| **Emergencia indígena — 100% agua segura en 2 años** | 200-400 | 1,2% / 1,4% | Años 1-2 (URGENTE) | Instalación de sistemas de potabilización (osmosis inversa, desarseniadores, UV) en TODAS las comunidades indígenas sin agua segura. Sin excepciones. |
+| **Diplomacia Hídrica + Ciencia Ciudadana + Atlas Hídrico** | 100-200 | 0,6% / 0,7% | Años 1-10 | Cuerpo diplomático, programa de ciencia ciudadana, Atlas Hídrico Indígena, Tablero Nacional del Agua. |
+| **Reserva de contingencia (aprox. 10% del subtotal)** | 1.500-2.500 | 9,2% / 9,0% | — | Para imprevistos, variaciones de costo, oportunidades tecnológicas, emergencias climáticas. |
+| **TOTAL** | **16.300-27.800** | **100%** | **10 años** | Costo de la cartera completa |
 
-La estructura tiene una lógica clara: **la mitad de la plata va a retrofitting** — porque perder el 40% del agua que ya tratás es la ineficiencia más obscena y la más fácil de corregir. Cada litro que dejás de perder es un litro que no necesitás tratar de nuevo. La inversión en redes se paga a sí misma.
+La estructura tiene una lógica clara: **entre 43% y 49% de la inversión va a retrofitting** — porque perder el 40% del agua que ya tratás es la ineficiencia más obscena y la más fácil de corregir. Cada litro que dejás de perder es un litro que no necesitás tratar de nuevo. La inversión en redes se paga a sí misma.
 
 ---
 
 ### 11.3 Fuentes de Financiamiento
 
-No todo lo paga el Estado. El modelo financiero de PLANAGUA tiene cinco fuentes:
+El modelo evalúa seis fuentes potenciales. Se contabilizan una sola vez, netas de operación y de cupos compartidos con otros planes. Los porcentajes indican la participación en cada escenario de recursos, antes de confirmar su disponibilidad.
 
 **TABLA 11.3: Fuentes de Financiamiento — 10 Años**
 
-| Fuente | Monto estimado (USD M, 10 años) | % del total | Mecanismo | Certeza |
+| Fuente | Monto estimado (USD M, 10 años) | % bajo / alto | Mecanismo | Certeza |
 |---|---|---|---|---|
-| **Presupuesto constitucional ANAGUA (0.15% PBI)** | 7.500-9.000 | 40-50% | Partida automática, no negociable. Piso constitucional ajustado por PBI. | Alta — depende de reforma constitucional |
-| **Créditos Hídricos (tasas por uso industrial y agrícola)** | 1.500-3.000 | 10-15% | Industrias que extraen agua pagan según volumen y calidad de retorno. Quienes consumen menos ganan créditos. Administrado por ANAGUA. | Media-alta — requiere ley |
-| **Financiamiento climático internacional** | 2.000-5.000 | 15-25% | Green Climate Fund (GCF), Banco Mundial (IBRD/IDA), BID, CAF, fondos bilaterales (UE, Alemania KfW, Japón JICA). Proyectos específicos: remediación, desalinización, criosfera, IoT. | Media — competitivo, pero Argentina tiene argumentos fuertes (Guaraní, criosfera, Paraná) |
-| **Bastardas Hídricas (auto-financiamiento + 2% Fondo Solidaridad)** | 500-1.500 | 3-8% | Capitalización ciudadana de las Bastardas Hídricas + reinversión de excedentes + contribución al fondo. Creciente a medida que las Bastardas escalan. | Media — depende del éxito de PLANEB |
-| **Cofinanciamiento provincial** | 1.000-2.500 | 7-12% | Convenios cuenca por cuenca. Las provincias aportan contrapartida para acceder a los fondos de ANAGUA. Incentivo: sin contrapartida, sin fondos. | Media-baja — depende de voluntad provincial |
-| **Ahorro por reducción de pérdidas (reinversión)** | 1.500-3.000 | 10-15% | Cada punto porcentual de reducción de pérdidas en red libera agua que no necesita tratarse de nuevo. El ahorro operativo se reinvierte en más retrofitting. Círculo virtuoso. | Alta — demostrado internacionalmente |
-| **TOTAL** | **14.000-24.000** | **100%** | — | — |
+| **Asignación hídrica de referencia dentro del escalón 1** | 7.500-9.000 | 56,0% / 39,5% | Equivalente de 0,15% del PBI en los escenarios de la tabla 10.6a. Solo se imputa a inversión la parte disponible tras cubrir operación. | Sujeta al reparto con PLANISV y al presupuesto |
+| **Canon F05 por uso industrial y agrícola** | 900-1.800 | 6,7% / 7,9% | Seis años completos de 2031 a 2036 a USD 150–300M por año. Se excluyen ingresos inciertos de los pilotos previos. | Sujeto a convenio y cobro desde tranche-2 |
+| **Financiamiento climático internacional** | 2.000-5.000 | 14,9% / 21,9% | Green Climate Fund (GCF), Banco Mundial (IBRD/IDA), BID, CAF, fondos bilaterales (UE, Alemania KfW, Japón JICA). Proyectos específicos: remediación, desalinización, criosfera, IoT. | Media — competitivo, pero Argentina tiene argumentos fuertes (Guaraní, criosfera, Paraná) |
+| **Bastardas Hídricas** | 500-1.500 | 3,7% / 6,6% | Escenario de capitalización ciudadana y reinversión de excedentes verificados, excluidos los aportes solidarios y de soberanía. | Depende de la expansión de PLANEB |
+| **Cofinanciamiento provincial** | 1.000-2.500 | 7,5% / 11,0% | Convenios cuenca por cuenca. Las provincias aportan contrapartida para acceder a los fondos de ANAGUA. Incentivo: sin contrapartida, sin fondos. | Media-baja — depende de voluntad provincial |
+| **Ahorro por reducción de pérdidas (reinversión)** | 1.500-3.000 | 11,2% / 13,2% | Cada punto porcentual de reducción de pérdidas en red libera agua que no necesita tratarse de nuevo. El ahorro operativo se reinvierte en más retrofitting. Círculo virtuoso. | Alta — demostrado internacionalmente |
+| **TOTAL POTENCIAL BRUTO** | **13.400-22.800** | **100%** | Antes de descontar operación, superposiciones y partidas sin confirmar | — |
 
-**¿Y si no alcanza?** El rango inferior (USD 15.000M) es el mínimo viable — prioriza retrofitting, emergencia indígena, y AOP en plantas críticas. El rango superior (USD 25.000M) es el plan completo — incluye desalinización, gemelo digital pleno, y remediación total. Si el financiamiento internacional es menor al esperado, se priorizan los programas con mayor impacto per dólar: retrofitting (ROI directo), emergencia indígena (imperativo moral), y AOP (salud pública). Lo que no se negocia bajo ningún escenario: los USD 200-400M para agua segura en comunidades indígenas en los primeros 2 años.
+**Cobertura pendiente.** Al comparar los escenarios bajo y alto, la cartera completa supera las fuentes potenciales brutas en USD 2.900M y USD 5.000M, respectivamente. El faltante crece al descontar los recursos destinados a operación o sin confirmar. Se priorizan el acceso seguro de emergencia, las redes con mayores pérdidas y las plantas críticas. Todo riesgo para la meta pública se eleva al PEO.
 
 ---
 
-### 11.4 ROI: USD 1 Invertido → USD 4-8 Devueltos
+### 11.4 Retorno proyectado de los siete programas evaluados
 
 La inversión en agua no es un gasto — es una de las inversiones con mayor retorno social que existe. La evidencia internacional es abrumadora:
 
@@ -2294,7 +2294,7 @@ La inversión en agua no es un gasto — es una de las inversiones con mayor ret
 | Desalinización | 1.000-2.000 | 2.000-4.000 | **2:1** | Nueva fuente de agua en zonas áridas. Habilitación de desarrollo económico. Reducción de presión sobre acuíferos. |
 | Monitoreo de criosfera | 200-400 | 2.000-6.000 | **10:1 a 15:1** | Prevención de pérdida irreversible de reservas de agua estratégica. Planificación de riego. Alertas tempranas de sequía. |
 | Emergencia indígena | 200-400 | 800-2.000 | **4:1 a 5:1** | Reducción de mortalidad infantil. Reducción de enfermedades hídricas. Productividad. Dignidad. (El retorno moral es incalculable.) |
-| **TOTAL** | **15.000-25.000** | **43.300-95.200** | **3:1 a 4:1 (conservador) a 4:1 a 8:1 (optimista)** | — |
+| **SUBTOTAL EVALUADO** | **13.100-22.000** | **43.300-95.200** | **3,3 a 4,3 por dólar** | Escenarios bajo y alto de los siete programas. El beneficio social no financia el lanzamiento. |
 
 La OMS calcula que cada USD 1 invertido en agua potable y saneamiento devuelve USD 4.3 en salud y productividad (datos globales). En países con infraestructura deteriorada como Argentina, el retorno es mayor porque el punto de partida es peor — hay más ineficiencia que corregir, más enfermedad que prevenir, más agua que recuperar. Los cálculos de PLANAGUA son conservadores: usan retornos por debajo de los promedios OMS para retrofitting y remediación, y por encima para criosfera y IoT (donde el costo de no actuar es particularmente catastrófico).
 
@@ -2848,7 +2848,7 @@ Cada ciudad argentina — nueva o existente — que tenga más de 50.000 habitan
 | **Servicio** | Agua potable + cloacas + tratamiento de efluentes |
 | **Integración** | Red ANAGUA (estándares nacionales) + Red Bastarda (Protocolo Bastardo) |
 | **Infraestructura** | Puede construir propia o alquilar/comprar infraestructura del operador existente |
-| **Contribución al sistema** | 2% de ingresos al Fondo de Solidaridad Hídrica (análogo al Fondo Bastardo) |
+| **Contribución al sistema** | El escenario hídrico propone destinar dos puntos del 3–5% del Fondo de Solidaridad Bastarda de PLANEB a la cuenca, sujeto a aprobación de la Red. No genera ingresos adicionales de ANAGUA. |
 
 > *"Una ciudad que trata a su agua como enemigo — que la entuba, la esconde, la tira — es una ciudad que no se entiende a sí misma. Una ciudad que vive con su agua — que la absorbe, la recicla, la celebra — es una ciudad que sabe de dónde viene y a dónde va."*
 
@@ -2995,8 +2995,8 @@ Pero tiene limitaciones que la realidad climática de 2026 expone con brutalidad
 | **Alcance** | Glaciares descubiertos + ambiente periglacial | Todo lo que congela o retiene agua en la montaña: glaciares descubiertos, cubiertos, de escombros (rock glaciers), permafrost, ambiente periglacial, humedales altoandinos, turberas de altura, mantos de nieve persistentes |
 | **Inventario** | Nacional de Glaciares (completado con limitaciones) | Inventario Nacional de Criosfera — ampliado a todas las formas criosféricas, actualizado cada 2 años con monitoreo satelital continuo |
 | **Monitoreo** | No establece monitoreo permanente | Red de monitoreo permanente: estaciones automáticas en glaciares de referencia + permafrost + humedales altoandinos + satélite |
-| **Prohibición de actividades** | Minería e hidrocarburos en glaciares y periglacial | Minería, hidrocarburos, y toda actividad que altere el balance hídrico en toda la zona de criosfera. Incluye represas, ski resorts, caminos de montaña, infraestructura turística sin estudio de impacto criosférico |
-| **Sanciones** | Débiles — pocas causas penales desde 2010 | Penales: prisión de 3-10 años para quien destruya criosfera. Civiles: recomposición obligatoria + daño ambiental colectivo. Administrativas: clausura inmediata + multa de hasta 10.000 salarios mínimos |
+| **Prohibición de actividades** | Alcance a cotejar con la normativa aplicable | La propuesta sigue las tres zonas de la sección 5.10. Prohíbe extracción en el núcleo y minería a cielo abierto en la zona buffer. La delimitación requiere evaluación por cuenca y aprobación legislativa. |
+| **Sanciones** | Régimen vigente a cotejar | Propuesta de remediación, multa, inhabilitación y responsabilidad penal por daño irreversible. La escala penal permanece abierta en la sección 5.10. |
 | **Autoridad de aplicación** | Difusa — Min. Ambiente + IANIGLA | ANAGUA (Dirección de Criosfera y Clima) con IANIGLA-CONICET como brazo científico |
 | **Persona jurídica** | No contempla | Los cuerpos de criosfera son sujetos de derecho — con guardianes designados que pueden demandar |
 | **Consulta indígena** | No contempla | CLPI obligatorio para toda actividad en zona de criosfera con presencia indígena (kolla, diaguita, mapuche, huarpe) |
@@ -3115,7 +3115,7 @@ Los Créditos Hídricos son un mecanismo de mercado para la conservación del ag
 | Activos especulativos | No se pueden acumular créditos sin intención de uso. Créditos no usados en 12 meses expiran automáticamente y vuelven al pool de la cuenca. |
 | Transables entre cuencas | El agua de la cuenca del Paraná no "cubre" el consumo excesivo en la cuenca del Colorado. Cada cuenca es un mercado cerrado. |
 | Propiedad privada sobre el agua | Los créditos son licencia de uso temporal, no propiedad. ANAGUA puede ajustar asignaciones si las condiciones de la cuenca cambian. |
-| Commodities | No se listan en bolsas. No se tradean por algoritmo. Se negocian bilateralmente o en plataforma de ANAGUA. |
+| Commodities | ANAGUA es la única contraparte. No se negocian bilateralmente, en bolsa ni por algoritmo. |
 
 **Anti-Wall Street por diseño constitucional.** La ley establece que cualquier financiarización de los créditos hídricos — creación de derivados, listado en bolsa, titulización — es nula de nulidad absoluta e insanable. No se necesita una ley posterior para prohibirlo — la prohibición está en el ADN del instrumento. El agua no es commodity. El crédito hídrico no es un activo financiero. Es un mecanismo de asignación eficiente de un recurso vital — y si algún ingeniero financiero encuentra la forma de especular con él, lo que diseñó es nulo.
 
@@ -3173,7 +3173,7 @@ La ley que crea la ANAGUA como ente autárquico es la piedra angular del marco l
 | **I — Creación y naturaleza jurídica** | Crea ANAGUA como ente autárquico. Personería jurídica propia. Patrimonio propio. Independencia funcional del PEN. |
 | **II — Misión y funciones** | Gestión integral de recursos hídricos. Regulación. Monitoreo. Infraestructura. Diplomacia hídrica. Remediación. Criosfera. Derechos. |
 | **III — Gobernanza** | Directorio de 13 miembros (detalle de Sección 10.3). Selección, mandatos, rotación, quórum, mayorías. |
-| **IV — Presupuesto** | Piso constitucional de 0.15% PBI. Fuentes adicionales. Mecanismo de ajuste. Auditoría. |
+| **IV — Presupuesto** | Reparto del escalón 1 de PLANPACTO, fuentes adicionales autorizadas y auditoría. |
 | **V — Relación con organismos existentes** | Absorción de INA y ENOHSA. Convenio con AySA. Reforma de COFEMA. Integración de ACUMAR. Coordinación con IANIGLA. |
 | **VI — Mecanismos anti-captura** | Cooling-off, declaración patrimonial, alarma ciudadana, incompatibilidades, auditoría rotativa, guardián ambiental. |
 | **VII — Sedes regionales** | 6 sedes + descentralización operativa por cuenca. |
@@ -3183,15 +3183,15 @@ La ley que crea la ANAGUA como ente autárquico es la piedra angular del marco l
 
 ---
 
-### 16.8 Presupuesto Mínimo Hídrico — Piso Constitucional
+### 16.8 Prioridad hídrica y financiamiento
 
-PLANAGUA propone incorporar al texto constitucional — vía reforma parcial (Art. 30 CN) — un piso mínimo de inversión hídrica:
+La asignación para agua se tramita dentro del escalón 1 de PLANPACTO junto con la de PLANISV.
 
-*"El Estado Nacional garantiza una inversión anual no inferior al 0.15% del Producto Bruto Interno en soberanía hídrica, protección de la criosfera, y acceso universal a agua segura, administrada por la Agencia Nacional del Agua y Resiliencia Climática."*
+La referencia de 0,15% del PBI para agua forma parte del equivalente conjunto de 0,25% para agua y alimento. La ley de presupuesto publica el reparto y los créditos disponibles.
 
-**¿Por qué en la Constitución y no en una ley?** Porque las leyes se cambian. El 6% del PBI para educación está en la Ley de Educación Nacional — y nunca se cumplió. El 1% del PBI para ciencia y tecnología estaba en leyes que cada gobierno desfinanció. Si el presupuesto hídrico depende de la voluntad del presidente de turno, un gobierno con prioridades diferentes lo recorta en el primer presupuesto. La Constitución no se recorta en un presupuesto. Se necesitan dos tercios de ambas cámaras para convocar una convención constituyente.
+La autoridad ejecutora informa qué parte corresponde a operación y qué parte a obras por cuenca, con detalle de convenios y desembolsos.
 
-**Esto no es una rigidez fiscal irresponsable — es una prioridad civilizatoria.** El agua es más importante que el presupuesto militar. Es más importante que los subsidios a la energía. Es más importante que la promoción industrial. Es más importante que cualquier cosa que un gobierno pueda financiar, porque sin agua no hay gobierno, no hay industria, no hay energía, no hay nada. Ponerlo en la Constitución es decir: esto no se negocia. Esto no se ajusta. Esto es piso — y del piso para arriba, lo que la política y la economía permitan.
+El eventual reconocimiento constitucional del derecho al agua se difiere al horizonte 2040+ y no crea una segunda garantía presupuestaria.
 
 ---
 
@@ -3229,9 +3229,9 @@ No es retórica. Es norma. Y si es constitucional, ningún decreto, ninguna ley,
 
 | # | Ley | Propósito | Brecha actual | Plazo legislativo estimado | Secuencia estratégica |
 |---|---|---|---|---|---|
-| 1 | **Ley de Creación de ANAGUA** | Crear la agencia que implementa todo lo demás | No existe autoridad hídrica nacional integral | 2027 (tranche-1) — **primera ley** (sin ANAGUA no hay quién ejecute) | 1° |
-| 2 | **Presupuesto Mínimo Hídrico (reforma constitucional)** | Garantizar 0.15% PBI como piso no negociable | Presupuesto hídrico depende de voluntad del gobierno de turno | 2027-2028 (tranche-1) (convocatoria a convención) | 2° (simultáneo con Ley ANAGUA) |
-| 3 | **Derecho de Primer Trago (reforma constitucional)** | Prioridad constitucional del consumo humano | No existe prioridad legal explícita | 2027-2028 (tranche-1) (misma convención constituyente) | 2° (mismo paquete constitucional) |
+| 1 | **LMV-01 y eventual ley de ANAGUA** | Habilitar la respuesta de emergencia | Coordinación hídrica fragmentada | Unidad en MinAmbiente en tranche-1. Autarquía sujeta a 24 meses de operación, evaluación y ley. | 1° |
+| 2 | **Asignación hídrica** | Acreditar presupuesto y convenios | Cobertura por confirmar | Antes del piloto y en cada presupuesto posterior | 2° |
+| 3 | **Derecho de Primer Trago** | Priorizar el consumo humano | Coordinación de usos | Ley ordinaria y convenios al inicio. Eventual reforma constitucional en 2040+. | 2° |
 | 4 | **Ley de Criosfera** | Proteger todo el sistema criosférico como reserva estratégica | Ley 26.639 es insuficiente — solo glaciares y periglacial | 2027-2028 (tranche-1) | 3° |
 | 5 | **Ley de Personería Jurídica Hídrica** | Dar derechos legales a ríos, acuíferos, glaciares | No existe en Argentina | 2028-2029 (tranche-2 entrada) | 4° |
 | 6 | **Ley de Créditos Hídricos** | Crear mercado anti-especulativo de asignación eficiente | No existe mecanismo de mercado para asignación de agua | 2028-2029 (tranche-2 entrada) | 5° |
@@ -3241,15 +3241,15 @@ No es retórica. Es norma. Y si es constitucional, ningún decreto, ninguna ley,
 
 **Secuencia estratégica explicada:**
 
-La secuencia no es arbitraria. Cada ley depende de la anterior:
+La ejecución de la emergencia y las reformas institucionales siguen plazos distintos.
 
-1. **Primero ANAGUA** — porque sin la agencia no hay quién implemente nada. Una ley de criosfera sin una autoridad que la aplique es papel.
-2. **Después el piso presupuestario y el Derecho de Primer Trago** — porque ANAGUA sin presupuesto protegido es un edificio vacío.
+1. **LMV-01 y unidad ejecutora en MinAmbiente** para organizar el piloto mientras se evalúa la eventual agencia.
+2. **Disponibilidad de fondos y convenios provinciales** antes del piloto. Se protege el consumo humano desde la emergencia.
 3. **Después la Ley de Criosfera** — porque es lo más urgente ambientalmente y lo que posiciona a Argentina como líder global.
 4. **Después personería jurídica + créditos + reúso** — porque estos mecanismos requieren una ANAGUA operativa con datos (Censo Nacional del Agua) para funcionar.
 5. **Finalmente la reforma del Código de Aguas** — porque integra todo lo anterior en un marco coherente que rige la asignación, el uso y la protección del agua en todo el territorio.
 
-El paquete completo requiere entre 4 y 5 años legislativos. No es imposible — es ambicioso. Pero la alternativa es seguir con el mosaico legal actual, que nos trajo a donde estamos: siete millones de argentinos sin agua segura, el 40% de pérdidas, ríos que son cloacas, glaciares que desaparecen, y una Constitución que dice cosas hermosas que nadie cumple.
+El paquete de leyes ordinarias requiere entre 4 y 5 años legislativos. No es imposible — es ambicioso. Pero la alternativa es seguir con el mosaico legal actual, que nos trajo a donde estamos: siete millones de argentinos sin agua segura, el 40% de pérdidas, ríos que son cloacas, glaciares que desaparecen, y una Constitución que dice cosas hermosas que nadie cumple.
 
 > *"No faltan leyes. Faltan las leyes correctas — las que convierten derechos escritos en agua en la canilla. Las que convierten principios en presupuesto. Las que convierten discursos en infraestructura. PLANAGUA necesita nueve leyes y la voluntad de cumplirlas. Las leyes las podemos escribir. La voluntad la tenemos que construir."*
 
@@ -3323,7 +3323,7 @@ El Tablero mide 47 indicadores agrupados en las cinco categorías. Acá van los 
 | 12 | Caudal del Paraná en Rosario (m³/s) | Cuencas | Estaciones hidrológicas + IoT | Continua | Monitoreo predictivo con 90 días de anticipación | ~12.000-16.000 m³/s (alta variabilidad) |
 | 13 | Índice de Calidad Ambiental del Riachuelo (ICA) | Cuencas | Muestreo multi-parámetro | Mensual | ICA >60 (apto recreación con contacto) | ICA ~15-25 (no apto para ningún uso) |
 | 14 | Nivel del Acuífero Guaraní — pozos de referencia (m) | Cuencas | Freatímetros + IoT | Mensual | Estabilidad ±2% interanual | En monitoreo parcial, tendencia variable |
-| 15 | Superficie glaciar total (km²) | Criosfera | Teledetección satelital + medición in situ | Anual | Reducir tasa de pérdida en 30% vs. tendencia | ~5.700 km² (pérdida ~1-2% anual) |
+| 15 | Superficie glaciar total (km²) | Criosfera | Inventario Nacional de Glaciares, teledetección y medición in situ | Anual | Reducir la tasa de pérdida un 30% respecto de la tendencia comparable | Línea de base pendiente de verificación de la sección 8.1 |
 | 16 | Balance de masa Glaciar Piloto Este (m eq. agua) | Criosfera | Medición glaciológica directa | Anual | Balance negativo <50% del promedio 2010-2025 | Balance negativo ~0,5-1,0 m/año |
 | 17 | Permafrost activo — profundidad capa activa (m) | Criosfera | Perforaciones + temperatura | Anual | Monitoreo de 50+ sitios de referencia | <10 sitios monitoreados |
 | 18 | Población con acceso a agua segura por red (%) | Acceso | Censo + verificación IoT | Semestral | ≥97% | ~85% |
@@ -3339,7 +3339,7 @@ El Tablero mide 47 indicadores agrupados en las cinco categorías. Acá van los 
 
 El Tablero no se alimenta solo de sensores profesionales y análisis de laboratorio. Se alimenta también de los ciudadanos que miden su propia agua.
 
-Los kits de ciencia ciudadana (Sección 5.8 y Sección 18.6) producen datos. Esos datos entran al Tablero — pero no en bruto. El sistema tiene tres filtros de validación:
+Los datos de los kits de ciencia ciudadana de la sección 5.8 pasan por tres filtros de validación antes de entrar al Tablero.
 
 **Filtro 1 — Consistencia interna.** El dato reportado por el ciudadano se compara con los rangos esperados para su zona. Si un ciudadano en Palermo reporta arsénico de 500 μg/L, es probablemente un error de medición. El sistema lo marca como "pendiente de verificación" y no lo incorpora al promedio hasta que un laboratorio lo confirme o lo descarte.
 
@@ -3418,7 +3418,7 @@ Eso no es un tablero. Es justicia. Es la herramienta que convierte a un ciudadan
 > *"El Tablero Nacional del Agua no es un sistema de información. Es un sistema de poder popular. La información es la primera infraestructura del agua — sin ella, todo lo demás es ciego."*
 
 ---
-## INTEGRACIÓN CON EL MARCO ¡BASTA!
+## SECCIÓN 18: INTEGRACIÓN CON EL MARCO ¡BASTA!
 
 Esta sección documenta cómo PLANAGUA se acopla al resto del ecosistema de mandatos. Todo vínculo declarado acá tiene su contraparte espejo en el plan referenciado: si acá aparece *"aporta a PLANXXX"*, en PLANXXX aparecerá *"recibe de PLANAGUA"*.
 
@@ -3427,16 +3427,16 @@ Esta sección documenta cómo PLANAGUA se acopla al resto del ecosistema de mand
 | Plan destinatario | Naturaleza | Tipo | Qué aporta |
 |---|---|---|---|
 | **PLAN24CN** | IMPORTANT | TECHNICAL | Infraestructura hídrica para ciudades en construcción (necesaria cuando llegan residentes, no en fase de diseño) |
-| **PLANVIV** | IMPORTANT | TECHNICAL | 1800 urbanizaciones necesitan co-ejecución hídrica con ANAGUA |
-| **PLANDIG** | CRITICAL | DATA | ArgenCloud y la Red IoT soberana alojan el Gemelo Digital del Agua y la telemetría de cuencas |
-
+| **PLANVIV** | IMPORTANT | TECHNICAL | ANAGUA coordina conexión, tratamiento y reúso en 1.800 barrios existentes a urbanizar. |
+| **PLANDIG** | IMPORTANT | DATA | Mediciones anonimizadas de cuencas para interoperabilidad y pruebas. La simulación admite nube convencional. |
+| **PLANPUERTA** | IMPORTANT | DATA | Margen de agua disponible por localidad antes de abrir una Ventana de arraigo. |
 ### Lo que PLANAGUA necesita de otros
 
 | Plan fuente | Naturaleza | Tipo | Qué recibe |
 |---|---|---|---|
-| **PLANDIG** | CRITICAL | DATA | Red IoT y Gemelo Digital del Agua sobre nodos soberanos |
-| **PLAN24CN** | IMPORTANT | TECHNICAL | Red hídrica troncal, acueductos y tratamiento provistos por ANAGUA cuando la ciudad pasa de diseño a ocupación |
-| **PLANVIV** | IMPORTANT | TECHNICAL | Co-ejecución hídrica con ANAGUA para las 1800 urbanizaciones nuevas: conexión, tratamiento y rehúso |
+| **PLANDIG** | CRITICAL | DATA | Interoperabilidad del estadio A y nube convencional con datos anonimizados hasta que el estadio B habilite la migración a ArgenCloud. |
+| **PLAN24CN** | IMPORTANT | TECHNICAL | Proyecciones de población y necesidades de agua para que ANAGUA evalúe la viabilidad de cada emplazamiento. |
+| **PLANVIV** | IMPORTANT | TECHNICAL | PLANVIV identifica y prioriza las intervenciones en 1.800 barrios existentes para coordinar con ANAGUA. |
 
 ## SECCIÓN 19: ESTRATEGIA DE STAKEHOLDERS — TEJER, NO DESTRUIR
 
@@ -3451,13 +3451,13 @@ PLANAGUA toca intereses poderosos. La minería, el agronegocio, los operadores d
 | Actor | Posición inicial | Poder de bloqueo | Interés principal | Estrategia PLANAGUA | Mecanismo específico |
 |---|---|---|---|---|---|
 | **AySA y operadores provinciales** | Defensiva — ven amenaza a su territorio | Alto (operan la infraestructura) | Preservar control operativo, evitar reestructuración | Reconversión, no reemplazo. Los operadores existentes se integran a Bastardas Hídricas, no compiten con ellas. Personal reconvertido, no despedido. | Protocolo de transición: cada operador puede convertirse en operador técnico de la Bastarda de su cuenca. Se le garantiza empleo por 5 años + capacitación AOP. |
-| **Industria minera** | Oposición fuerte — Ley de Criosfera amenaza operaciones en altura | Muy alto (lobby, empleo en provincias mineras) | Acceso a agua para procesos, operación en zonas de criosfera, certidumbre regulatoria | Coexistencia con salvaguardas estrictas, no prohibición. Zonas de buffer, no zonas de exclusión total. Certidumbre a cambio de cumplimiento. | Buffer de criosfera: 5 km mínimo de toda formación protegida. Ley de Criosfera prohíbe actividad extractiva DENTRO de formaciones, no en todo el ecosistema. Agua industrial en circuito cerrado obligatorio. |
+| **Industria minera** | Oposición prevista a las restricciones en altura | Muy alto | Acceso al agua y certidumbre regulatoria | Aplicar las tres zonas propuestas en la sección 5.10 | Prohibición de extracción en el núcleo y de minería a cielo abierto en la zona buffer. El límite exterior requiere evaluación por cuenca y decisión legislativa. |
 | **Agronegocio** | Oposición moderada — regulación de agroquímicos afecta modelo productivo | Alto (exportaciones, empleo, cadena de valor) | Acceso a agua de riego, libertad de uso de agroquímicos, costos bajos | Integración con PLANISV: reconversión gradual + franjas riparias + incentivos por reducción de contaminación. | Créditos hídricos: el productor que reduce contaminación gana créditos. El que contamina paga. Incentivo de mercado, no prohibición regulatoria. |
 | **Comunidades indígenas** | Aliadas naturales — históricamente excluidas del agua | Bajo (formal), Alto (moral y legal) | Acceso a agua potable, reconocimiento de derechos, co-gobernanza | Representación obligatoria en gobernanza, co-manejo de cuencas, Atlas Hídrico Indígena, emergencia arsén. | 2+ representantes indígenas en todo Panel Ciudadano de Bastarda Hídrica en cuenca con comunidades originarias. Derecho de veto en decisiones que afecten agua de sus territorios. |
 | **Científicos / CONICET / INA / IANIGLA** | Aliados naturales — generan el conocimiento | Medio (legitimidad técnica, no poder político) | Financiamiento, relevancia, autonomía | Liderazgo técnico: los científicos no asesoran — dirigen el componente técnico. | Consejo Técnico de ANAGUA con 50% de miembros del sistema científico. Presupuesto de investigación protegido (3% del presupuesto ANAGUA). |
 | **Construcción e ingeniería** | Aliados (el retrofitting es demanda masiva) | Medio | Contratos de obra pública, trabajo sostenido | Garantía de demanda: 40.000 km de cañería para reemplazar, 200+ plantas para construir/modernizar. | Programa de licitaciones transparentes con participación obligatoria de PYMEs locales (mínimo 30% del valor de cada obra). |
 | **ONGs ambientalistas** | Aliados críticos — coinciden en objetivos, desconfían de ejecución | Medio (capacidad de movilización, presencia mediática) | Protección real (no de papel), participación genuina, accountability | Partners técnicos + watchdogs. No co-optación — independencia preservada. | Asientos en Consejo Consultivo de ANAGUA (voz sin voto). Acceso completo al Tablero Nacional del Agua. Financiamiento de monitoreo independiente (1% del presupuesto ANAGUA). |
-| **Provincias** | Variable — el agua es competencia provincial constitucional | Muy alto (constitucional) | Preservar autonomía, no ceder control al gobierno federal | Pactos Federales Hídricos: los mismos incentivos que el modelo ANCE de PLANEDU. | Coparticipación hídrica condicionada: las provincias que adhieren al Pacto acceden a un fondo federal adicional del 15%. Las que no, no se las obliga — pero no acceden al fondo. |
+| **Provincias** | Variable — el agua es competencia provincial constitucional | Muy alto (constitucional) | Preservar autonomía, no ceder control al gobierno federal | Pactos Federales Hídricos: adhesión voluntaria inspirada en los Pactos Educativos Bilaterales de PLANEDU. | Coparticipación hídrica condicionada: las provincias que adhieren al Pacto acceden a un fondo federal adicional del 15%. Las que no, no se las obliga — pero no acceden al fondo. |
 | **Cancillería** | Neutral-positiva — el Cuerpo de Diplomacia Hídrica es una innovación | Bajo | Relevancia institucional, capacidad negociadora | Upgrade: la Cancillería incorpora una Dirección de Diplomacia Hídrica permanente con personal especializado. | 20 diplomáticos especializados formados en hidrología + derecho internacional del agua. Primeros destinados a Brasilia, Asunción, Montevideo, Santiago. |
 | **Congreso** | Variable — depende de la composición política | Muy alto (legislación) | Visibilidad, consenso, no desgaste electoral | Ley de Criosfera como flagship: primera ley en el mundo, Argentina líder global. Difícil votar en contra. | Campaña legislativa focalizada: presentación técnica a comisiones de Medio Ambiente + Obras Públicas + Relaciones Exteriores. Respaldo científico masivo. Audiencias públicas con Valentina Quiroga y sus datos. |
 
@@ -3469,7 +3469,7 @@ La minería no va a aplaudir la Ley de Criosfera. No hay forma de que lo haga. L
 
 ¿Cómo? Separando el lobby minero de la opinión pública. La minería tiene recursos. Pero no tiene legitimidad cuando se trata de glaciares. En una encuesta de 2024, el 78% de los argentinos apoyó proteger los glaciares "sin excepciones." La Ley de Criosfera se presenta como lo que es: proteger la fuente de agua de millones de argentinos. El que vote en contra tiene que explicar por qué los glaciares importan menos que las minas.
 
-Para las provincias, la estrategia es el mismo modelo que funcionó en PLANEDU con los Acuerdos Nacionales de Compromiso Educativo (ANCE): no imposición, sino incentivos tan potentes que no adherir sea políticamente insostenible. El Pacto Federal Hídrico ofrece financiamiento federal masivo a las provincias que adhieren. Las que no adhieren no pierden nada de lo que ya tienen — pero pierden acceso al fondo de inversión hídrica que financia el 70% de la obra de infraestructura. Es una zanahoria, no un garrote. Pero es una zanahoria que vale miles de millones.
+El Pacto Federal Hídrico toma como referencia los **Pactos Educativos Bilaterales** de PLANEDU. La Agencia Nacional de Calidad Educativa (ANCE) es la contraparte educativa prevista en ese modelo. En materia hídrica cada provincia puede adherir mediante un convenio con la autoridad del agua. Mantiene los recursos existentes y accede al cofinanciamiento adicional solo si hay fondos aprobados y cumple las condiciones del convenio.
 
 **Actores de resistencia moderada (agronegocio, operadores):**
 
@@ -3495,7 +3495,7 @@ Los científicos del CONICET y del INA han producido décadas de investigación 
 
 La objeción más predecible. Y la más fácil de responder.
 
-El costo de PLANAGUA es USD 15.000-25.000M en 10 años. Suena a mucho. Es mucho. Pero comparemos:
+La meta de inversión de PLANAGUA es USD 15.000-25.000M en 10 años. Suena a mucho. Es mucho. Pero comparemos:
 
 - **El costo de NO actuar** (Tabla 1.5, Sección 1; Tabla 11.5, Sección 11): USD 33.500-67.000M en el mismo período. Entre 2 y 3 veces más caro que PLANAGUA. No hacer nada es la opción más cara de todas.
 - **Subsidios energéticos anuales de Argentina (2015-2023):** entre USD 8.000 y 15.000M por año. La Argentina gasta en UN AÑO de subsidios a la energía lo que PLANAGUA propone gastar en DIEZ años en agua. ¿Qué prioridad es más urgente — subsidiar el gas de departamentos en Puerto Madero o garantizar agua sin arsénico para comunidades wichí?
@@ -3541,7 +3541,7 @@ No es un disparate. Es una tendencia global del derecho ambiental del siglo XXI.
 
 No. Va a matar las operaciones mineras que destruyen glaciares. Que no es lo mismo.
 
-La Ley de Criosfera establece zonas de protección alrededor de formaciones criosféricas (glaciares, glaciares de escombros, permafrost, humedales altoandinos). Dentro de la formación: actividad extractiva prohibida. En zona buffer (5 km): actividad extractiva con evaluación de impacto reforzada y monitoreo permanente. Fuera del buffer: actividad normal con estándares ambientales estándar.
+La propuesta de la sección 5.10 prohíbe la extracción dentro del núcleo y la minería a cielo abierto en la zona buffer. El límite exterior de esa franja queda sujeto a evaluación por cuenca y decisión legislativa. En la zona de transición se exige evaluación de impacto favorable y monitoreo continuo.
 
 Eso no es "matar la minería." Eso es decirle a la minería: podés operar, pero no sobre los glaciares. Del mismo modo que le decimos a cualquier industria: podés operar, pero no en un hospital.
 
@@ -3557,7 +3557,7 @@ PLANAGUA lo sabe. Por eso los Créditos Hídricos son **anti-especulativos por d
 
 - **Vencimiento de 12 meses.** Un crédito hídrico que no se usa en 12 meses expira. No se puede acumular. No se puede holdear esperando que suba de precio. Expira.
 - **No derivados.** Está constitucionalmente prohibido crear derivados financieros sobre créditos hídricos. No hay futuros. No hay opciones. No hay swaps. No hay CDOs de agua. Nada.
-- **No mercado secundario.** Los créditos se emiten por ANAGUA y se retiran por ANAGUA. Se pueden transferir entre empresas dentro de la misma cuenca (para flexibilidad operativa), pero no se pueden vender en un mercado abierto. No hay bolsa de créditos hídricos.
+- **Sin mercado secundario.** ANAGUA emite y retira los créditos. Toda reasignación entre usuarios de una misma cuenca se canaliza por ANAGUA, sin compraventa directa entre empresas.
 - **Cap y floor de precio.** El precio del crédito hídrico tiene un techo (cap) y un piso (floor) fijados por ANAGUA anualmente, basados en el costo real de tratamiento y distribución de agua. No puede subir ni bajar más allá de esos límites.
 - **Verificación IoT + auditoría.** Cada crédito se emite basándose en datos verificados por la Red IoT. No hay auto-reporte. No hay "offsetting" dudoso. Los sensores miden, ANAGUA certifica, el crédito se emite. Si los sensores no confirman la reducción, el crédito no existe.
 
@@ -3572,9 +3572,9 @@ La Argentina tiene sobrada experiencia con organismos que nacen con buenas inten
 - **Sorteo democrático:** el Directorio de ANAGUA incluye miembros elegidos por sorteo ciudadano (el mecanismo de PLANEB). No se postulan. No los nombra el Presidente. No dependen de ningún partido. Son ciudadanos que gobiernan por un período limitado y se van.
 - **Representación técnica obligatoria:** 50% del Consejo Técnico proviene del sistema científico (CONICET, INA, universidades). La captura política no puede eliminar la competencia técnica.
 - **Representación indígena obligatoria:** mínimo 2 representantes indígenas en el Directorio. No consultivos — con voto.
-- **Presupuesto constitucional:** el presupuesto de ANAGUA está protegido constitucionalmente (como la educación en el artículo 75 inc. 19). No se puede reducir por debajo del mínimo sin reforma constitucional. No depende de la buena voluntad del ministro de turno.
+- **Presupuesto:** se auditan los créditos asignados a agua dentro del escalón 1 de PLANPACTO y los recursos adicionales efectivamente disponibles por cuenca.
 - **Tablero de transparencia radical:** cada peso que entra y sale de ANAGUA es público en tiempo real. No hay partida discrecional. No hay "gastos reservados." No hay "fondo de uso institucional." Todo es visible.
-- **Auditoría ciudadana permanente:** la Alarma Ciudadana (5.000 firmas verificadas) dispara revisión obligatoria de cualquier decisión de ANAGUA. No hace falta esperar al período electoral para pedir cuentas — se pueden pedir en cualquier momento.
+- **Auditoría ciudadana permanente.** La Alarma Ciudadana de ANAGUA requiere 3.000 firmas verificadas para revisar la conducta de un integrante del Directorio conforme a la sección 10. El umbral de 5.000 corresponde a la ANEB de PLANEB.
 
 ¿Garantiza todo esto que ANAGUA nunca será capturada? No. Nada lo garantiza al 100%. Pero cada uno de estos mecanismos es un obstáculo concreto que un capturador tiene que superar. Y la acumulación de obstáculos hace que la captura sea tan difícil, tan costosa, y tan visible que el incentivo de intentarla se reduce drásticamente.
 
@@ -3597,7 +3597,7 @@ No tenemos un problema de conocimiento. No tenemos un problema de tecnología. N
 | Crítica | Núcleo de la objeción | Respuesta | Evidencia |
 |---|---|---|---|
 | "Es demasiado caro" | Restricción fiscal | Costo de inacción es 3x más. Inversión per cápita es 1/4 de Israel. | Tabla 5 (S1), comparación internacional |
-| "Es competencia provincial" | Soberanía constitucional | Pactos Federales voluntarios con incentivos, no imposición | Modelo ANCE de PLANEDU |
+| "Es competencia provincial" | Soberanía constitucional | Pactos Federales voluntarios con incentivos, no imposición | Pactos Educativos Bilaterales de PLANEDU |
 | "Personería de ríos es un disparate" | Resistencia jurídica | Corporaciones tienen personería. 5 países ya lo hicieron con ríos. | Whanganui, Atrato, Ganges, Ecuador, Erie |
 | "Ley de Criosfera mata la minería" | Interés económico sectorial | Solo afecta <5% de proyectos. Buffer, no prohibición total. | Datos IANIGLA, mapeo de concesiones |
 | "Créditos hídricos = especulación" | Riesgo de financiarización | Anti-especulativos por diseño: vencimiento, no derivados, no mercado secundario, cap/floor | Diseño constitucional |
@@ -3683,29 +3683,29 @@ La cascada de PLANAGUA se despliega en 4 fases durante 10 años. Cada fase tiene
 
 ### 22.1 Fase 1: DIAGNÓSTICO Y EMERGENCIA (2026 (tranche-1 inicial) - 2028 (tranche-1))
 
-Los primeros dos años no son de construcción a gran escala. Son de emergencia + medición + diseño. No podés construir una casa sin planos — y los planos de la Argentina del agua no existen. El Censo Nacional del Agua los crea.
+A los 90 días de la aprobación del piloto con LMV-01, convenios y fondos disponibles, se exige el mapa de contaminación de Riachuelo, Salí-Dulce, Reconquista, Suquía y Mendoza Norte, junto con 100.000 personas adicionales con agua segura. Al mes 24 del programa se mide el millón acumulado y se completa el diseño del canon en dos cuencas, sin cobros.
 
-**Hitos de Fase 1:**
+**Proyectos indicativos de fase 1, sujetos a cobertura.** Las partidas detalladas forman parte de la inversión de lanzamiento. La ejecución se limita al alcance habilitado por el programa.
 
 | Hito | Plazo | Inversión (USD M) | Responsable | Indicador de éxito |
 |---|---|---|---|---|
 | Lanzamiento del Censo Nacional del Agua | Mes 1 | 50-80 | ANAGUA (en formación) + INA + ENOHSA | Decreto de lanzamiento + equipo de 10.000 censistas en capacitación |
-| Constitución de ANAGUA | Mes 6 | 30-50 | Poder Ejecutivo + Congreso | Ente constituido con directorio sorteado + técnico + indígena |
+| Unidad ejecutora ANAGUA | Mes 6 | 30-50 | MinAmbiente | Subsecretaría operativa con equipo técnico y consulta indígena |
 | Emergencia agua indígena: 100% de comunidades con agua potable | Mes 24 | 300-500 | ANAGUA + Bastardas piloto + ejército (ingenieros) | 0 comunidades indígenas sin agua potable al cierre de Y2 |
 | Emergencia arsénico: plantas de ósmosis inversa en 500 localidades más afectadas | Mes 18-24 | 200-350 | ANAGUA + PLANSAL | Arsénico <10 μg/L en las 500 localidades prioritarias |
-| IoT piloto en 3 cuencas (Paraná-Rosario, Riachuelo, Mendoza) | Mes 12-24 | 80-120 | ANAGUA + proveedores tecnológicos | 3.000+ sensores operativos |
-| Gemelo Digital — prototipo | Mes 18-24 | 40-60 | ANAGUA + universidades | Modelo operativo para cuenca del Paraná (Rosario-Campana) |
+| IoT piloto en 3 cuencas (Reconquista, Riachuelo, Mendoza Norte) | Mes 12-24 | 80-120 | ANAGUA + proveedores tecnológicos | 3.000+ sensores operativos |
+| Gemelo Digital — prototipo | Mes 18-24 | 40-60 | ANAGUA + universidades | Prototipo en cuencas piloto, con datos anonimizados |
 | Ley de Criosfera en Congreso | Mes 12 | 5 (lobby + comunicación) | ANAGUA + bloque legislativo + IANIGLA | Proyecto presentado con 20+ firmas multipartidarias |
 | Cuerpo de Diplomacia Hídrica: primeros 10 diplomáticos | Mes 12-18 | 15-20 | Cancillería + ANAGUA | 10 diplomáticos formados, 4 destinados (Brasilia, Asunción, Montevideo, Santiago) |
-| Primera Bastarda Hídrica piloto | Mes 18-24 | 30-50 | ANEB + ANAGUA + comunidad piloto | Bastarda constituida, 5.000+ usuarios |
+| Diseño de la primera Bastarda Hídrica | Mes 18-24 | 30-50 | ANEB + ANAGUA + comunidad piloto | Estudio de viabilidad y consulta. La prestación requiere una autorización posterior de PLANEB. |
 | Kits de ciencia ciudadana: primeras 5.000 escuelas | Mes 6-18 | 3-5 | PLANEDU + ANAGUA | 5.000 kits distribuidos, 2.000 reportando datos |
-| **TOTAL FASE 1** | **0-24 meses** | **USD 753-1.235M** | | |
+| **SUBTOTAL DE PROYECTOS FASE 1** | **0-24 meses** | **USD 753-1.240M** | | Dentro de los USD 3.500M de inversión del programa |
 
 **La urgencia moral de Fase 1:** los primeros 24 meses no son opcionales. Comunidades indígenas sin agua potable — eso se resuelve en 2 años o se resuelve en 2 años. No hay Fase 2 posible si la emergencia del Fase 1 no se atiende. No es aceptable decir "primero medimos, después actuamos" cuando hay niños tomando arsénico. Se mide Y se actúa al mismo tiempo. El Censo avanza mientras las plantas de ósmosis inversa se instalan. Los sensores se despliegan mientras los camiones cisterna llegan a las comunidades. No hay secuencia — hay simultaneidad.
 
 ### 22.2 Fase 2: CONSTRUCCIÓN (2028 (tranche-1) - 2031 (tranche-2))
 
-Con el Censo completo, el Gemelo Digital operativo, y ANAGUA consolidada, comienza la construcción a escala.
+La construcción avanza por cuenca conforme a los relevamientos y fondos aprobados. El despliegue del Gemelo Digital continúa en paralelo. El piloto provincial del canon se habilita con aprobación y convenio en esta etapa. Solo se registra lo efectivamente cobrado.
 
 **Hitos de Fase 2:**
 
@@ -3713,17 +3713,17 @@ Con el Censo completo, el Gemelo Digital operativo, y ANAGUA consolidada, comien
 |---|---|---|---|---|
 | Censo Nacional del Agua completado | Mes 30 | (cont. desde F1) | ANAGUA + INA | 100% del territorio mapeado, datos publicados en Tablero |
 | Red IoT: 50.000+ nodos operativos | Mes 36-60 | 500-800 | ANAGUA + proveedores | 50.000 sensores calibrados, transmitiendo, integrados al Tablero |
-| Gemelo Digital Nacional operativo | Mes 36 | 100-150 | ANAGUA + universidades | Modelo de todas las cuencas principales con capacidad predictiva a 90 días |
+| Gemelo Digital Nacional operativo | Mes 48 | 100-150 | ANAGUA + universidades | Modelo de todas las cuencas principales con capacidad predictiva a 90 días |
 | AOP en 20 plantas potabilizadoras | Mes 36-60 | 400-600 | ANAGUA + operadores + Bastardas | 20 plantas con ozonización + UV operativas (prioridad: zonas con arsénico + contaminantes emergentes) |
 | Pérdidas en red: 40% → 30% | Mes 36-60 | 800-1.200 | Operadores + Bastardas | Medición IoT confirma reducción |
 | Ley de Criosfera promulgada | Mes 30-36 | 10 (comunicación + implementación) | Congreso | Ley publicada en Boletín Oficial |
 | Personería jurídica del Paraná y del Guaraní | Mes 36-48 | 20-30 | Congreso + ANAGUA + PLANJUS | Guardianes designados, primer caso en JUS |
 | Créditos hídricos — piloto en 2 cuencas | Mes 36-48 | 15-25 | ANAGUA | 5.000+ créditos emitidos, mercado operativo |
 | 5 Bastardas Hídricas operativas | Mes 36-60 | 100-150 | ANEB + ANAGUA | 5 cuencas con Bastarda, 100.000+ usuarios totales |
-| Primera ciudad PLAN24CN con infraestructura hídrica completa | Mes 48-60 | (integrado en PLAN24CN) | PLAN24CN + ANAGUA | Ciudad con pérdidas <5%, AOP, reúso, SUDS, IoT nativa |
+| Diseño hídrico de la primera ciudad de PLAN24CN | Mes 48-60 | (integrado en PLAN24CN) | PLAN24CN + ANAGUA | Proyecto sujeto a aprobación de la ciudad y a su calendario de ocupación |
 | Remediación lanzada: Riachuelo, Reconquista, Salí-Dulce | Mes 30-48 | 300-500 | Bastarda Ambiental + ACUMAR | Plan ejecutivo aprobado, obras iniciadas, ICA base medido |
 | Pactos Federales Hídricos firmados | Mes 24-48 | (incentivos en fondo federal) | ANAGUA + 24 provincias | Mínimo 18 provincias adheridas |
-| **TOTAL FASE 2** | **24-60 meses** | **USD 2.245-3.505M** | | |
+| **TOTAL FASE 2** | **24-60 meses** | **USD 2.245-3.465M** | | |
 
 ### 22.3 Fase 3: EXPANSIÓN (2031 (tranche-2) - 2034 (tranche-3))
 
@@ -3735,13 +3735,13 @@ La infraestructura base está. El Tablero funciona. Las Bastardas operan. Ahora 
 |---|---|---|---|---|
 | AOP en 100+ plantas potabilizadoras | Mes 60-96 | 1.500-2.500 | ANAGUA + Bastardas + operadores | 100 plantas con AOP (75% de la población urbana cubierta) |
 | Pérdidas en red: <20% | Mes 60-96 | 2.000-3.500 | Operadores + Bastardas | Medición IoT confirma |
-| Desalinización operativa en 3 ubicaciones | Mes 60-84 | 500-800 | ANAGUA + PLANEN | 3 plantas (Patagonia atlántica, Buenos Aires sur, Mendoza) |
+| Desalinización operativa en 3 ubicaciones | Mes 60-84 | 500-800 | ANAGUA + PLANEN | Meta de tres emplazamientos de la Tabla 5.6, sujetos a evaluación y presupuesto. Mendoza queda como alternativa sin estudio ni asignación en esa tabla. |
 | 30% de reúso industrial de agua | Mes 60-96 | 300-500 | Industrias + créditos hídricos | Verificación IoT |
 | 20+ Bastardas Hídricas operativas | Mes 60-96 | 200-350 | ANEB + ANAGUA | 20+ cuencas, 500.000+ usuarios |
 | Comisiones bilaterales Guaraní y criosfera operativas | Mes 60-84 | 30-50 | Cancillería + Diplomacia Hídrica | Reuniones semestrales con Brasil, Uruguay, Paraguay, Chile |
 | Co-manejo indígena en todas las cuencas con comunidades | Mes 60-96 | 50-80 | ANAGUA + comunidades | 100% de cuencas con comunidades tienen co-manejo |
 | Riachuelo ICA >40 (mejoría significativa) | Mes 84-96 | (cont. remediación) | Bastarda Ambiental | Medición trimestral confirma |
-| Red IoT: 80.000+ nodos | Mes 60-96 | 300-400 | ANAGUA | Cobertura del 90% del territorio con servicios de agua |
+| Ampliación condicional de la Red IoT | Mes 60-96 | 300-400 | ANAGUA | La sección 5.2 proyecta unos 55.000 sensores y estaciones al quinto año. Alcanzar 80.000 nodos totales en la fase 3 depende de resultados, cobertura y fondos adicionales aprobados. |
 | **TOTAL FASE 3** | **60-96 meses** | **USD 4.880-8.180M** | | |
 
 ### 22.4 Fase 4: CONSOLIDACIÓN (2034 (tranche-3) - 2036 (tranche-3 maduración))
@@ -3767,13 +3767,13 @@ Los últimos dos años son de consolidación, optimización, y preparación para
 
 | Fase | Período | Inversión (USD M) | Hitos clave | Responsable principal |
 |---|---|---|---|---|
-| **F1: Diagnóstico y Emergencia** | 2026-2028 (tranche-1) | 753-1.235 | Censo, ANAGUA, emergencia indígena, emergencia arsénico, IoT piloto, Ley de Criosfera presentada, primera Bastarda | ANAGUA + Poder Ejecutivo |
-| **F2: Construcción** | 2028-2031 (tranche-2) | 2.245-3.505 | Censo completo, 50K IoT, Gemelo Digital, 20 AOP, pérdidas 30%, Criosfera ley, personería jurídica, 5 Bastardas, remediación iniciada | ANAGUA + Bastardas |
+| **F1: Diagnóstico y Emergencia** | 2026-2028 (tranche-1) | 753-1.240 | Censo, ANAGUA, emergencia indígena, emergencia arsénico, IoT piloto, Ley de Criosfera presentada, diseño de la primera Bastarda y del canon | ANAGUA + Poder Ejecutivo |
+| **F2: Construcción** | 2028-2031 (tranche-2) | 2.245-3.465 | Censo completo, 50K IoT, Gemelo Digital, 20 AOP, pérdidas 30%, Criosfera ley, personería jurídica, 5 Bastardas, remediación iniciada | ANAGUA + Bastardas |
 | **F3: Expansión** | 2031-2034 (tranche-3) | 4.880-8.180 | 100+ AOP, pérdidas <20%, desalinización, 30% reúso, 20+ Bastardas, diplomacia bilateral, co-manejo indígena | ANAGUA + Bastardas + Diplomacia |
 | **F4: Consolidación** | 2034-2036 (tranche-3 maduración) | 2.620-4.230 | Pérdidas <15%, AOP estándar, Riachuelo nadable, 50% reúso, líder global, autosustentable | ANAGUA + Bastardas + sistema |
-| **TOTAL** | **10 años** | **USD 10.498-17.150M** | | |
+| **TOTAL** | **10 años** | **USD 10.498-17.115M** | | |
 
-**Nota sobre la inversión total:** La cascada detalla USD 10.498–17.150M en inversión directa ejecutada por ANAGUA y las Bastardas Hídricas. El Modelo Financiero (Sección 11.2) totaliza USD 15.300–26.800M porque incluye partidas que la cascada no desglosa individualmente: la reserva de contingencia (10%, USD 1.500–2.500M), la infraestructura institucional de ANAGUA (USD 1.000–2.000M en los primeros años), y la co-inversión con otros PLANs (PLAN24CN financia la infraestructura hídrica de las ciudades nuevas; PLANREP financia la capacitación de los oficios del agua; PLANISV financia la remediación compartida suelo-agua). La Tesis Central utiliza el rango redondeado de USD 15.000–25.000M, que refleja la inversión total del ecosistema PLANAGUA incluyendo estas co-inversiones. Las tres cifras son consistentes — representan diferentes niveles de alcance del mismo plan.
+**Alcance de la inversión:** los hitos con monto explícito de la cascada suman USD 10.498–17.115M en diez años. La cartera ampliada de la sección 11.2 cuesta USD 16.300–27.800M, incluidos gastos institucionales y contingencias. Son estimaciones superpuestas con distinto alcance. Se verifica cada partida antes de consolidar convenios. Si se aprueban los convenios y hay fondos disponibles, PLANREP financia la capacitación de los oficios del agua, PLANISV la remediación compartida y PLAN24CN la infraestructura de ciudades habilitadas.
 
 > *"La cascada no es un cronograma flexible. Es un compromiso. Cada hito tiene un responsable con nombre. Cada plazo tiene una consecuencia si no se cumple. La Argentina tiene demasiada experiencia con planes que se anuncian y después se olvidan. PLANAGUA no se va a olvidar — porque el Tablero Nacional del Agua va a mostrar, en tiempo real, si cada hito se cumplió o no. Y 47 millones de argentinos van a poder verlo."*
 
@@ -3793,7 +3793,7 @@ PLANAGUA no resuelve esta tensión aboliéndola. La resuelve creando mecanismos 
 
 ### 23.2 Pactos Federales Hídricos
 
-El modelo es el ANCE (Acuerdos Nacionales de Compromiso Educativo) de PLANEDU: adhesión voluntaria con incentivos tan potentes que no adherir sea irracional.
+Los Pactos Educativos Bilaterales de PLANEDU sirven como modelo de adhesión voluntaria de cada provincia, con compromisos recíprocos e incentivos sujetos a financiamiento.
 
 **Estructura del Pacto Federal Hídrico:**
 
@@ -3941,7 +3941,7 @@ Todo es público. Todo es inmediato. Todo es coordinado. Porque el Guaraní no e
 
 ### 24.3 Cláusula de Muerte Digna para Bastardas Hídricas
 
-El patrón es exactamente el de PLANEB (Sección 23.3). Una Bastarda Hídrica que fracasa — genuinamente fracasa, después de agotar todas las alternativas — muere con dignidad.
+El patrón es exactamente el de PLANEB. Una Bastarda Hídrica que fracasa — genuinamente fracasa, después de agotar todas las alternativas — muere con dignidad.
 
 **Protocolo de cierre ordenado:**
 
@@ -4073,7 +4073,7 @@ Valentina ya no sube al glaciar. Pero su Ley de Criosfera — SU ley, la que luc
 
 > *"No me hables de soberanía hídrica si no me podés decir quién paga, cuánto paga, y a dónde va cada peso. La soberanía que no se puede auditar no es soberanía — es discurso."*
 
-PLANAGUA requiere entre USD 10.500 y 17.150M en 10 años (Tabla 22A). Esa plata tiene que venir de algún lado, tiene que moverse de alguna forma, y tiene que llegar a donde se necesita sin que nadie se lleve una tajada en el camino. Esta sección define las cuatro fuentes de financiamiento y sus mecanismos operativos.
+PLANAGUA requiere entre USD 10.498 y 17.115M en hitos detallados en 10 años (Tabla 22A). Esa plata tiene que venir de algún lado, tiene que moverse de alguna forma, y tiene que llegar a donde se necesita sin que nadie se lleve una tajada en el camino. Esta sección define las cuatro fuentes de financiamiento y sus mecanismos operativos.
 
 ### 26.1 Créditos Hídricos — El Mercado que No Es Wall Street
 
@@ -4114,11 +4114,11 @@ Una industria que excede su línea base de consumo paga créditos. Si tu planta 
 | No mercado secundario | Los créditos se compran y venden exclusivamente a ANAGUA. No hay exchange. No hay marketplace. | ANAGUA es la única contraparte. Si aparece un mercado paralelo, es ilegal. |
 | Cap y floor | Precio fijado por ANAGUA anualmente. Publicado en el Tablero. | Automatizado en el sistema de emisión |
 | Verificación IoT | Cada crédito requiere datos IoT verificados. Sin datos = sin crédito. | ANAGUA audita el 100% de las emisiones, muestreo aleatorio del 20% de las reducciones |
-| Límite de transferencia | Los créditos solo se transfieren dentro de la misma cuenca. No cross-cuenca. | Registro blockchain por cuenca. Transferencia inter-cuenca bloqueada por diseño. |
+| Límite de transferencia | Toda reasignación exige retiro y nueva emisión por ANAGUA dentro de la misma cuenca. | Registro por cuenca con control de origen y destino. |
 
 **Proyección de ingresos:**
 
-| Año | Créditos emitidos | Precio promedio (USD/m³) | Ingresos (USD M) |
+| Año | Miles de créditos vendidos (1 m³ cada uno) | Precio promedio (USD/m³) | Ingresos (USD M) |
 |---|---|---|---|
 | Y3 (piloto) | 5.000 | 0,10 | 0,5 |
 | Y5 | 15.000 | 0,12 | 1,8 |
@@ -4132,7 +4132,7 @@ La tabla anterior muestra los ingresos por **compraventa de créditos entre usua
 
 **Bastarda Hídrica de Cuenca:**
 
-La Bastarda Hídrica de Cuenca es un Fideicomiso de Propósito Perpetuo (PLANEB, Sección 3). Su arquitectura financiera es simple por diseño:
+La Bastarda Hídrica de Cuenca es un Fideicomiso de Propósito Perpetuo (PLANEB). Su arquitectura financiera es simple por diseño:
 
 **Ingresos:**
 - Tarifa de agua potable y saneamiento (al costo, sin margen)
@@ -4146,7 +4146,7 @@ La Bastarda Hídrica de Cuenca es un Fideicomiso de Propósito Perpetuo (PLANEB,
 - Salarios (operadores, técnicos, administración: 25-30%)
 - Mantenimiento (cañerías, bombas, sensores: 10-15%)
 - Inversión (expansión, retrofitting: variable, financiado por Fondo Federal)
-- Fondo de Solidaridad Hídrica (2% de ingresos)
+- Fondo de Solidaridad Hídrica propuesto dentro del 3–5% de solidaridad de PLANEB. Se requieren aprobación y desglose de la parte común y la de cuenca.
 
 **Excedente:**
 - Si la Bastarda tiene excedente operativo (ingresos > egresos), el excedente se destina a:
@@ -4173,7 +4173,7 @@ No hay dividendos. No hay distribución a accionistas. No hay bonus a ejecutivos
 | Mantenimiento de red e instalaciones | 120.000 | 11% |
 | IoT y sistemas | 45.000 | 4% |
 | Administrativos y legales | 60.000 | 6% |
-| Fondo de Solidaridad Hídrica (2%) | 21.300 | 2% |
+| Fondo de Solidaridad Hídrica (porción propuesta dentro del aporte de PLANEB) | 21.300 | 2% |
 | Reserva de contingencia | 58.700 | 6% |
 | **TOTAL EGRESOS** | **1.065.000** | **100%** |
 
@@ -4256,7 +4256,7 @@ PLANAGUA despliega una de las redes de infraestructura crítica más grandes del
 - Actualización de firmware OTA (over-the-air) solo desde servidores certificados de ANAGUA, con firma digital.
 
 **Capa 3 — Centro de datos.**
-- Los datos de la Red IoT se almacenan en infraestructura de nube soberana (servidores en territorio argentino). No en AWS Virginia. No en Azure Irlanda. En Argentina.
+- Los datos identificables quedan bajo custodia local. El Gemelo Digital puede procesar la telemetría anonimizada de la red IoT en nube convencional. La migración a nodos soberanos queda sujeta a la habilitación del estadio B de PLANDIG.
 - Respaldo cada 6 horas en ubicación geográficamente separada (Buenos Aires + Córdoba).
 - Acceso por rol: operadores ven datos de su cuenca, ANAGUA ve todo, ciudadanos ven lo publicado en el Tablero. Nadie ve más de lo que necesita.
 
@@ -4416,7 +4416,7 @@ El agua que perdemos es la vida que nos falta. Es hora de dejar de perderla.
 
 ---
 
-*PLANAGUA es el noveno mandato del proyecto ¡BASTA!. Se integra con PLANISV (soberanía del suelo), PLAN24CN (ciudades nuevas), PLANSAL (salud pública), PLANEB (empresas bastardas), PLANJUS (justicia popular), PLANEDU (refundación educativa), PLANREP (reconversión laboral), y PLANSUS (soberanía sobre sustancias). Juntos, los dieciséis mandatos componen la arquitectura de una Argentina donde el pueblo diseña y el gobierno ejecuta.*
+*PLANAGUA es uno de los 27 planes temáticos del proyecto ¡BASTA!. Se integra con PLANISV (soberanía del suelo), PLAN24CN (ciudades nuevas), PLANSAL (salud pública), PLANEB (empresas bastardas), PLANJUS (justicia popular), PLANEDU (refundación educativa), PLANREP (reconversión laboral), y PLANSUS (soberanía sobre sustancias). Juntos, los 27 planes temáticos y el protocolo PLANRUTA componen la arquitectura de una Argentina donde el pueblo diseña y el gobierno ejecuta.*
 
 *Versión 1.0 — Marzo 2026*
 *Documento estratégico preparado en el marco de El Instante del Hombre Gris*
@@ -4449,7 +4449,7 @@ El agua que perdemos es la vida que nos falta. Es hora de dejar de perderla.
 - **Justificación:** ver `MATRIZ_MISIONES_Y_PLANES_ES.md` y `HOJA_DE_RUTA_CONSOLIDADA_BASTA.md`.
 
 ### 2. Lo que NO haremos en fase 1 / qué simplificamos
-Reparación de emergencia + mapa de contaminación + canon piloto.
+Reparación de emergencia, mapa de contaminación y diseño del canon en dos cuencas. La aprobación provincial y el cobro requieren tranche-2.
 
 ### 3. Kill/Scale gates
 Ver `KILL_SCALE_GATES.md` sección `PLANAGUA`. Tres gates con 5 criterios cada uno y condición de KILL automática. El PEO no firma promoción sin gate cerrado.
@@ -4458,7 +4458,7 @@ Ver `KILL_SCALE_GATES.md` sección `PLANAGUA`. Tres gates con 5 criterios cada u
 Ver `READINESS_GATES_ADVERSARIAL.md` sección `PLANAGUA`. Cada attack path con mitigación nombrada, owner, fallback budget e indicador de activación. Vinculante para promoción de tranche.
 
 ### 5. Promesa pública medible
-> "En 24 meses, un millón de personas más en Argentina van a tener agua segura medida y publicada."
+> "Al mes 24 del programa vamos a publicar mediciones que acrediten el acceso a agua segura de al menos un millón de personas adicionales."
 
 ### 6. Dependencias canónicas
 Ver `DEPENDENCY_GRAPH.yml` sección `PLANAGUA`. Esta prosa cede ante el grafo en caso de conflicto.

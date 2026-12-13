@@ -1,11 +1,11 @@
 # CASCADA LEGAL ¡BASTA!
 
-> **STATUS:** current (LMV de 8 instrumentos para tranche-1 al inicio; histórico 16-mandatos preservado abajo)
+> **STATUS:** current (nueve instrumentos para el primer tramo, con el anexo histórico al final)
 > **CANONICAL_ARCHITECTURE:** 27 thematic + PLANRUTA protocol
 > **REGISTRY:** ver `PLAN_REGISTRY.yml`
-> **LMV TRANCHE-1:** ver primera sección abajo (8 instrumentos)
-> **NOTA AUDITORÍA 2026-04-26:** El conteo "16 Mandatos" abajo corresponde a versión obsoleta. Conteo canónico: 22 thematic + PLANRUTA.
-> **LAST_AUDIT:** 2026-04-26
+> **LMV TRANCHE-1:** nueve instrumentos para las nueve entradas del registro.
+> **ALCANCE:** los 16 mandatos del anexo corresponden al documento histórico. El registro vigente reúne 27 temáticos y PLANRUTA.
+> **LAST_AUDIT:** 2026-12-13
 
 ## Paquete Legal Mínimo Viable (LMV) — Tranche-1 (CANÓNICO post-auditoría 2026-04-26)
 
@@ -22,7 +22,7 @@ Cada instrumento legal tiene una clase:
 - `constitutional`: reforma constitucional. **Diferida a tranche-3+ por defecto.**
 - `not_needed_phase_1`: existe pero se difiere.
 
-### Tabla LMV (8 instrumentos para tranche-1)
+### Tabla LMV del primer tramo
 
 | ID | Instrumento | Clase | PLAN | Ventana | Riesgo legal |
 |----|-------------|-------|------|---------|--------------|
@@ -34,8 +34,8 @@ Cada instrumento legal tiene una clase:
 | LMV-06 | Marco contable de Empresas Bastardas (piloto) | ordinary_law | PLANEB | 12–18m | medio |
 | LMV-07 | Convenios INTA-pilotos suelo | decree | PLANISV | 0–6m | bajo |
 | LMV-08 | Protocolo PLANRUTA readiness | decreto interno | PLANRUTA | 0m | nulo |
-
-**Total instrumentos LMV: 8** (vs 58 de la cascada original 16-mandatos).
+| LMV-09 | Decreto del Libro Mayor y tramo nacional del Recibo. Convenios para ampliar la cobertura | decree | PLANPACTO | 12–21m | Por evaluar antes de firmar |
+**Nueve instrumentos.** La ley-convenio de PLANPACTO corresponde a su Fase 2. La preparación de PLANFOCO y la prueba civil de PLANPUERTA no habilitan gasto nuevo por esta tabla.
 
 ### Diferidos por defecto
 

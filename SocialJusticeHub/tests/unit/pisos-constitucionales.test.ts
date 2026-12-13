@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { PLAN_NODES, ECOSYSTEM_METRICS } from '../../shared/arquitecto-data';
-import { runValidationsByCategory } from '../../shared/validation-engine';
+import { PLANES_SIN_PISO, runValidationsByCategory } from '../../shared/validation-engine';
 
 /**
  * Canon de los pisos constitucionales.
@@ -97,6 +97,8 @@ describe('pisos constitucionales (canon contra el taller)', () => {
   });
 
   it('los PLANes sin piso siguen sin piso', () => {
+    expect(PLANES_SIN_PISO).toEqual(new Set(SIN_PISO));
+    expect(runValidationsByCategory('TERM').filter(v => v.ruleId === 'V-TERM-05')).toEqual([]);
     for (const id of SIN_PISO) {
       const nodo = PLAN_NODES.find((p) => p.id === id);
       expect(nodo?.constitutionalFloor, `${id}: le apareció un piso`).toBeNull();

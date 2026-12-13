@@ -4,6 +4,414 @@
 
 Cada entrada es una foto del corpus: qué documentos cambiaron desde la anterior, qué desarmonías dejaron de estar y cuáles aparecieron. El número entre paréntesis es el commit sobre el que se tomó.
 
+## 1 · 2026-12-13 — Armonización de los 27 planes temáticos y PLANRUTA. Se conciliaron costos, plazos, responsabilidades y requisitos. Se separaron los escenarios sin fondos confirmados y se revisaron 51 relaciones con 115 citas.
+
+Quedan abiertas 0 rotas, 0 para revisar y 19 notas; 201 cerradas a mano. (sobre `0be5a0b1`)
+
+- **Documentos que cambiaron:** PLAN24CN (+0 líneas, -376 palabras) · PLANAGUA (+0 líneas, -16 palabras) · PLANARCO (+0 líneas, -189 palabras) · PLANCUIDADO (+0 líneas, +343 palabras) · PLANCUL (+0 líneas, -44 palabras) · PLANDIG (+0 líneas, +255 palabras) · PLANEB (+0 líneas, +203 palabras) · PLANEDU (+0 líneas, +236 palabras) · PLANEN (+0 líneas, +248 palabras) · PLANFOCO (+0 líneas, +94 palabras) · PLANGEO (+0 líneas, -74 palabras) · PLANISV (+0 líneas, +92 palabras) · PLANJUS (+0 líneas, -30 palabras) · PLANMEMORIA (+0 líneas, +164 palabras) · PLANMESA (+0 líneas, +330 palabras) · PLANMON (+0 líneas, -620 palabras) · PLANMOV (+0 líneas, +575 palabras) · PLANPACTO (+0 líneas, -8 palabras) · PLANPREGUNTA (+0 líneas, +122 palabras) · PLANPUERTA (+0 líneas, -177 palabras) · PLANREP (+0 líneas, +112 palabras) · PLANRUTA (+0 líneas, -496 palabras) · PLANSAL (+0 líneas, -107 palabras) · PLANSEG (+0 líneas, +12 palabras) · PLANSUS (+0 líneas, -953 palabras) · PLANTALLER (+0 líneas, +21 palabras) · PLANTER (+0 líneas, +394 palabras) · PLANVIV (+0 líneas, -449 palabras)
+- **Dejaron de estar (401):**
+  - `c53a1471` PLANSUS — Dice que necesita a PLANPUERTA, y PLANPUERTA no dice que le aporta _(dejó de aparecer)_
+  - `78ae863e` PLANPUERTA — No está en DEPENDENCY_GRAPH.yml _(dejó de aparecer)_
+  - `e50d6a68` PLANPACTO — Cita PLANJUS §400 y esa sección no existe _(dejó de aparecer)_
+  - `42ad1b5b` PLANPACTO — Cita PLANJUS §400 y esa sección no existe _(dejó de aparecer)_
+  - `660b4eec` PLANPUERTA — Cita PLANMEMORIA §7 y esa sección no existe _(dejó de aparecer)_
+  - `ed3f1b64` PROTOCOLOS_OPERATIVOS_BASTA.md — Cita PLANDIG §18 y esa sección no existe _(dejó de aparecer)_
+  - `c40d51ab` PROTOCOLOS_OPERATIVOS_BASTA.md — Cita PLANAGUA §18 y esa sección no existe _(dejó de aparecer)_
+  - `5792ab56` PROTOCOLOS_OPERATIVOS_BASTA.md — Cita PLANSEG §10 y esa sección no existe _(dejó de aparecer)_
+  - `5e9cf579` PLANCUL — Nombra a PLANTRA, que no es un PLAN del registro _(dejó de aparecer)_
+  - `d63b7413` PLANEB — Nombra a PLANED, que no es un PLAN del registro _(dejó de aparecer)_
+  - `6a54d7e3` PLANMESA — Nombra a PLANCÍRCULOS, que no es un PLAN del registro _(dejó de aparecer)_
+  - `a61f2f0e` PLANSUS — Nombra a PLANSALUD, que no es un PLAN del registro _(dejó de aparecer)_
+  - `3be18d45` PLANSUS — Nombra a PLANSALUD, que no es un PLAN del registro _(dejó de aparecer)_
+  - `9a3dcd52` PLANSUS — Nombra a PLANSALUD, que no es un PLAN del registro _(dejó de aparecer)_
+  - `917e45fd` PLANSUS — Nombra a PLANSALUD, que no es un PLAN del registro _(dejó de aparecer)_
+  - `84a7d5ea` PLANSUS — Nombra a PLANSALUD, que no es un PLAN del registro _(dejó de aparecer)_
+  - `1bbf84f1` PLANCUIDADO — «Síndicos de Archivo» figura como propio en PLANCUIDADO y PLANMEMORIA _(dejó de aparecer)_
+  - `e4398f5d` PLANDIG — «Protocolo Bastardo» figura como propio en PLANDIG y PLANEB _(dejó de aparecer)_
+  - `6a88ea2c` PLANEB — «Fideicomiso de Propósito Perpetuo» figura como propio en PLANEB y PLANREP _(dejó de aparecer)_
+  - `6f27d78e` PLANEDU — «Portfolio Ciudadano Único» figura como propio en PLANEDU y PLANREP _(dejó de aparecer)_
+  - `6099663a` PLANFOCO — «Panel de Legalidad de Publicación» figura como propio en PLANFOCO y PLANJUS _(dejó de aparecer)_
+  - `82ee1ad0` PLANMEMORIA — «Consulta Ancestral» figura como propio en PLANMEMORIA y PLANMESA _(dejó de aparecer)_
+  - `981f1bd3` PLANREP — «Panel de Adversarios» figura como propio en PLANREP y PLANSUS _(dejó de aparecer)_
+  - `6d2f073c` PLAN24CN — Dice «16 mandatos» _(dejó de aparecer)_
+  - `a9e07783` PLANAGUA — Dice «16 mandatos» _(dejó de aparecer)_
+  - `718870eb` PLANARCO — Dice «22 PLANes» _(dejó de aparecer)_
+  - `ed5c8398` PLANEB — Dice «16 mandatos» _(dejó de aparecer)_
+  - `fc367c0e` PLANEDU — Dice «16 mandatos» _(dejó de aparecer)_
+  - `6c1c7fae` PLANEDU — Dice «16 mandatos» _(dejó de aparecer)_
+  - `ebe5d5bb` PLANEDU — Dice «16 mandatos» _(dejó de aparecer)_
+  - `97331303` PLANEDU — Dice «16 mandatos» _(dejó de aparecer)_
+  - `713eea58` PLANGEO — Dice «16 mandatos» _(dejó de aparecer)_
+  - `b42e275b` PLANISV — Dice «16 mandatos» _(dejó de aparecer)_
+  - `0a852b9e` PLANISV — Dice «16 mandatos» _(dejó de aparecer)_
+  - `30d732ec` PLANPACTO — Dice «22 PLANes» _(dejó de aparecer)_
+  - `955d1c46` PLANPACTO — Dice «22 PLANes» _(dejó de aparecer)_
+  - `0032f726` PLANPREGUNTA — Dice «26 PLANes» _(dejó de aparecer)_
+  - `1f093905` PLANPREGUNTA — Dice «26 PLANes» _(dejó de aparecer)_
+  - `678b5f1e` PLANPUERTA — Dice «26 PLANes» _(dejó de aparecer)_
+  - `0e5b4cb1` PLANPUERTA — Dice «26 PLANes» _(dejó de aparecer)_
+  - `a7beef43` PLANPUERTA — Dice «26 PLANes» _(dejó de aparecer)_
+  - `1416913d` PLANRUTA — Dice «22 PLANes» _(dejó de aparecer)_
+  - `a63d07ab` PLANRUTA — Dice «22 PLANes» _(dejó de aparecer)_
+  - `56096757` PLANRUTA — Dice «22 PLANes» _(dejó de aparecer)_
+  - `217ba0d0` PLANRUTA — Dice «17 mandatos» _(dejó de aparecer)_
+  - `5df27abd` PLANRUTA — Dice «16 mandatos» _(dejó de aparecer)_
+  - `cd0052f5` PLANRUTA — Dice «16 PLANes» _(dejó de aparecer)_
+  - `b26baf20` PLANRUTA — Dice «16 PLANes» _(dejó de aparecer)_
+  - `8b7f6e1a` PLANRUTA — Dice «16 PLANes» _(dejó de aparecer)_
+  - `9a2f7c9b` PLANRUTA — Dice «16 PLANs» _(dejó de aparecer)_
+  - `5065981b` PLANRUTA — Dice «16 PLANs» _(dejó de aparecer)_
+  - `7bddfe42` PLANRUTA — Dice «16 mandatos» _(dejó de aparecer)_
+  - `769d45aa` PLANRUTA — Dice «16 mandatos» _(dejó de aparecer)_
+  - `7c537056` PLANRUTA — Dice «16 Mandatos» _(dejó de aparecer)_
+  - `b1de87a1` PLANRUTA — Dice «17 mandatos» _(dejó de aparecer)_
+  - `02f2d167` PLANSEG — Dice «16 mandatos» _(dejó de aparecer)_
+  - `9f922e39` PLANSEG — Dice «16 mandatos» _(dejó de aparecer)_
+  - `acebe7fb` PLANVIV — Dice «16 mandatos» _(dejó de aparecer)_
+  - `bd756833` PLANVIV — Dice «16 mandatos» _(dejó de aparecer)_
+  - `191976d1` PLANVIV — Dice «16 mandatos» _(dejó de aparecer)_
+  - `e846021d` PLANVIV — Dice «16 planes» _(dejó de aparecer)_
+  - `c532cb91` PLANVIV — Dice «16 mandatos» _(dejó de aparecer)_
+  - `077a6ae0` PLAN24CN — «Economía de la Vida»: PLANREP llama al destino de las ocho ramas de oficios «Economía de la Vida» y no tiene ninguna «Economía de la Belleza»; PLAN24CN lo nombra «Economía de la Belleza» _(resuelta a mano: PLAN24CN en la línea 2147 distingue la Economía de la Vida de su rama artesanal La Belleza.)_
+  - `cc61699f` PLAN24CN — «Economía de la Contribución»: PLANREP define siete categorías (cuidado comunitario, creación cultural, regeneración ambiental, mentoría y enseñanza, mediación y cohesión social, investigación, construcción y reparación); PLAN24CN las nombra con «emprendimiento social» y «mediación ambiental», que no figuran en la lista del dueño _(resuelta a mano: La enumeración de PLAN24CN en la línea 2169 sigue las siete categorías de PLANREP §15.4.)_
+  - `2eedb70a` PLANAGUA — «ANEB»: PLANEB fija 1-2% de ingresos con destino al Fondo Soberano (y 3-5% para el Fondo de Solidaridad); PLANAGUA dice 2% «igual que ANEB» y «alineado con Fondo de Solidaridad» _(resuelta a mano: El aporte solidario del 3–5% admite una reserva hídrica sólo por acuerdo. El 1–2% de soberanía requiere un convenio distinto.)_
+  - `e27f40a5` PLANAGUA — «ANCE»: PLANEDU expande ANCE como Agencia Nacional de Calidad Educativa; PLANAGUA la expande como Acuerdos Nacionales de Compromiso Educativo _(resuelta a mano: ANCE denomina a la Agencia Nacional de Calidad Educativa. Los convenios provinciales se comparan con los Pactos Educativos Bilaterales.)_
+  - `ff1c1607` PLANAGUA — «ANCE»: PLANEDU expande ANCE como Agencia Nacional de Calidad Educativa; PLANAGUA vuelve a expandirla como Acuerdos Nacionales de Compromiso Educativo, aunque en PLANAGUA:1956 la cuenta entre las agencias _(resuelta a mano: El Pacto Federal Hídrico remite al modelo de adhesión bilateral sin emplear ANCE como nombre de un acuerdo.)_
+  - `556a4b21` PLANDIG — «Cédula Civil»: «PLANMESA define la Cédula Civil como perfil público de servicio cívico (Credenciales, Mesas, Talleres, Pactos, Memoria, Semillas); PLANDIG le hace llevar datos de tiempo por plataforma, publicidad recibida y perfilado para recomendación» _(resuelta a mano: PLANDIG entrega el informe de atención al titular. Queda fuera de la Cédula Civil y la Credencial de Materia.)_
+  - `595868a2` PLANEB — «Protocolo Bastardo»: PLANDIG lista como componentes sorteo, votación, transparencia y registro inmutable de decisiones; PLANEB le suma identidad descentralizada y tesorería on-chain, que PLANDIG no incluye _(resuelta a mano: El piloto usa el registro y la auditoría comunitaria. Los componentes digitales avanzados del protocolo son opcionales y posteriores.)_
+  - `eca81c22` PLANEB — «Protocolo Bastardo»: PLANDIG asigna a ANDIG desarrollar y mantener el Protocolo Bastardo (y dice que PLANDIG «lo define y lo construye»); PLANEB asigna a la ANEB mantener y evolucionar su código abierto _(resuelta a mano: ANEB mantiene la aplicación y los adaptadores del protocolo. PLANDIG mantiene los servicios técnicos comunes.)_
+  - `6f1f2a97` PLANEB — «Bastarda Inmobiliaria»: PLANVIV dice que el suelo es propiedad perpetua del fideicomiso y los residentes no lo compran; PLANEB describe el mismo fideicomiso como propiedad perpetua del ocupante _(resuelta a mano: PLANEB y PLANVIV distinguen titularidad del hogar sobre la vivienda y dominio del fideicomiso sobre el suelo.)_
+  - `d208653a` PLANEDU — «Dividendo Nacional de Productividad»: PLANREP fija el piloto del DNP en 3-5 provincias (2033-2037); PLANEDU lo describe funcionando en ocho provincias _(resuelta a mano: El piloto del dividendo se proyecta para tres a cinco provincias en 2033–2037. El horizonte 2040 pertenece a la expansión condicional.)_
+  - `c681920c` PLANEN — «LANIA»: PLANDIG difiere LANIA a tranche-3+ como estadio B condicional; PLANEN hace que el LANEF use su cómputo como si ya existiera _(resuelta a mano: PLANEN condiciona el uso de LANIA al estadio B de PLANDIG. El segundo tramo funciona sin esa capacidad.)_
+  - `d71959bc` PLANGEO — «Dividendo Nacional de Productividad»: PLANREP define el DNP como un único ingreso periódico por ciudadano, complemento del trabajo en los Horizontes 1 y 2; PLANGEO lo presenta como un sistema de tres pilares que reemplaza gradualmente el salario _(resuelta a mano: PLANGEO describe el DNP como ingreso periódico complementario del trabajo conforme a PLANREP.)_
+  - `fee623c5` PLANGEO — «ArgenCloud»: PLANDIG difiere ArgenCloud al estadio B, tranche-3+ y condicional; PLANGEO dice que PLANDIG lo despliega en la Fase 1 (2026-2028) _(resuelta a mano: La prueba nacional y la tabla 15 de PLANGEO limitan el arranque al estadio A. ArgenCloud queda para el estadio B.)_
+  - `bc1d71d4` PLANGEO — «ANEB»: La cabecera de PLANEB dice que en tranche-1 la ANEB es una celda de ejecución en MinProducción y no una agencia autónoma con presupuesto protegido; PLANGEO le atribuye mandatos de 6 años y presupuesto constitucional _(resuelta a mano: La ANEB de arranque se identifica como célula de Producción. PLANGEO retira el mandato y el blindaje generales.)_
+  - `0d2849f7` PLANGEO — «ANSUS»: PLANSUS da a la dirección de ANSUS un mandato de 5 años (3 los asientos ciudadano y provincial del Directorio); PLANGEO dice que ANSUS tiene mandatos de 6 años _(resuelta a mano: PLANGEO distingue los cinco años de la dirección de la eventual ANSUS de los tres años de sus asientos ciudadano y provincial.)_
+  - `9b3c0e3b` PLANISV — «Economía de la Vida»: PLANREP nombra a ese destino «Economía de la Vida»; PLANISV le atribuye a PLANREP una «Economía de la Belleza» que PLANREP no contiene _(resuelta a mano: PLANISV usa Economía de la Vida para el conjunto del trabajo presencial y La Belleza para una de sus ramas.)_
+  - `dbae2e48` PLANMEMORIA — «Credencial de Materia»: PLANMESA define la Credencial con cinco capas (estudio, declaración, decisión, producción, vínculo), sin capa memorial; PLANMEMORIA exige una «Capa Memorial» activa para alcanzar la Credencial Consolidada en cualquier materia _(resuelta a mano: En PLANMEMORIA el trabajo de archivo acredita Estudio o Producción dentro de las cinco capas de PLANMESA.)_
+  - `79ccc34d` PLANMESA — «El Mapa»: PLANDIG define El Mapa como sensores orbitales, IoT y reportes ciudadanos ambientales y de infraestructura; PLANMESA lo consulta como registro de sueños, necesidades, recursos ofrecidos y cuidados declarados, que PLANDIG no incluye _(resuelta a mano: PLANMESA distingue declaraciones cívicas de reportes ambientales. El registro local cubre el período previo a la integración.)_
+  - `2de77f2e` PLANMESA — «Síndico de Archivo»: PLANMEMORIA exige Credencial Consolidada en Memoria para ser Síndico de Archivo; PLANMESA dice que cualquier Credencial Nivel 3 Consolidada, de cualquier materia, habilita ese rol _(resuelta a mano: La postulación a Síndico exige credencial consolidada en Memoria, consulta verificable y experiencia curatorial.)_
+  - `edea8951` PLANMON — «Fondo Soberano Ciudadano»: PLANTER define los ingresos del FSC como regalías extractivas, cánones y multas; PLANMON (y PLANSUS:2477 igual) dice que el FSC absorbe la recaudación fiscal de sustancias legalizadas _(resuelta a mano: PLANMON y PLANSUS excluyen las ventas de sustancias del fondo único administrado según PLANTER.)_
+  - `65879eb9` PLANMOV — «ArgenCloud»: PLANDIG difiere ArgenCloud a tranche-3+; PLANMOV lo usa como base operativa del data-logging obligatorio ya en 2028-2032 _(resuelta a mano: PLANMOV prevé registros locales. El uso de ArgenCloud requiere el estadio B y la habilitación de la línea correspondiente.)_
+  - `a18b3d21` PLANMOV — «Síndico de Archivo»: PLANMEMORIA define al Síndico de Archivo como contratado por la ANM (Agencia Nacional de Memoria); PLANMOV lo presenta como «Síndicos de Archivo del PLANDIG» _(resuelta a mano: La ANM contrata a los Síndicos de Archivo. PLANDIG aporta infraestructura.)_
+  - `d1ef549a` PLANMOV — «ANDIG»: PLANDIG expande ANDIG como Agencia Nacional de Infraestructura Digital y Soberanía Tecnológica; PLANMOV la expande como Agencia Nacional de Datos, Información y Gobernanza _(resuelta a mano: PLANMOV adopta el nombre de ANDIG que define PLANDIG en la sección de la agencia.)_
+  - `062f5152` PLANMOV — «LANIA»: PLANDIG difiere LANIA a tranche-3+ como estadio B condicional; PLANMOV da por disponibles sus modelos fundacionales para el LNMA _(resuelta a mano: Los modelos de LANIA se condicionan al estadio B. La investigación inicial de PLANMOV admite datos sintéticos.)_
+  - `fe356420` PLANMOV — «Fondo Soberano Ciudadano»: PLANTER reparte el FSC en 40% DCM, 20% territorios, 7% intergeneracional, 8% Pregunta, 15% restauración y 10% ANTSPO, sin línea para infraestructura; PLANMOV cuenta con una parte de las regalías del FSC para infraestructura ferroviaria _(resuelta a mano: PLANMOV excluye las regalías de su presupuesto ferroviario. PLANTER ya distribuye el 100% de los ingresos.)_
+  - `e65c2726` PLANMOV — «ANDIG»: PLANDIG la llama Agencia Nacional de Infraestructura Digital y Soberanía Tecnológica; PLANMOV, en otra sección, Agencia Nacional Digital _(resuelta a mano: PLANMOV distingue la agencia digital del directorio del laboratorio de movilidad y unifica su denominación.)_
+  - `822e08ed` PLANMOV — «Protocolo Bastardo»: PLANDIG lo define como infraestructura técnica de gobernanza; PLANMOV lo describe como marco jurídico-financiero de PLANEB que articula cross-solidaridad entre Bastardas _(resuelta a mano: PLANMOV distingue el soporte técnico de PLANDIG de los convenios, aportes y avales propios de PLANEB.)_
+  - `ef4f481e` PLANRUTA — «Red Nacional de Centros de Vitalidad»: PLANSAL dice que los Centros no son estatales sino comunitarios; PLANRUTA lista un «Centro de Vitalidad municipal» como la fase inicial de la salud _(resuelta a mano: El Centro de Vitalidad es comunitario y recibe apoyo municipal.)_
+  - `f7d527ed` PLANRUTA — «Bastarda Inmobiliaria»: PLANVIV dice que la Bastarda Inmobiliaria no tiene inversionistas que buscan retorno; PLANRUTA financia la Bastarda con miembros de la Red que invierten como ahorristas, no como donantes _(resuelta a mano: La Red admite contribuciones de los miembros sin participación patrimonial ni derecho a rendimientos por membresía.)_
+  - `fa5b459c` PLANRUTA — «ANEB»: PLANEB define una sola ANEB nacional creada por ley del Congreso; PLANRUTA prevé una «ANEB provincial» _(resuelta a mano: La referencia territorial es un enlace de la ANEB nacional y no crea una segunda agencia.)_
+  - `66865c3f` PLANRUTA — «Bastarda Energética»: PLANEN define la Bastarda Energética como una EPP sin propietarios; PLANRUTA la describe como «Cooperativa energética provincial» _(resuelta a mano: PLANRUTA adopta la entidad de propósito perpetuo de PLANEB y PLANEN. Las cooperativas pueden participar por convenio.)_
+  - `00fee363` PLANSAL — «Casas JUS»: PLANJUS define las Casas JUS en su sección 5.5 (la Sección 6 trata de los panelistas); PLANSAL remite a la «Sección 6 de PLANJUS» para las Casas JUS _(resuelta a mano: PLANSAL remite a la sección 5.5 de PLANJUS para las Casas JUS.)_
+  - `1a8d7763` PLANSAL — «Peso-canasta»: «PLANMON compone la canasta con commodities y productos que Argentina produce (soja, gas, litio, etc.); PLANSAL dice que los costos médicos de la Bastarda Sanitaria y la ANVIP alimentan la canasta» _(resuelta a mano: El peso-canasta sirve de unidad de cuenta. Los costos sanitarios se miden aparte y no cambian su composición.)_
+  - `99cae1e7` PLANSUS — «ANCE»: PLANEDU es el dueño de la ANCE; PLANSUS la atribuye a PLANREP _(resuelta a mano: PLANSUS atribuye la ANCE a PLANEDU.)_
+  - `62ba4547` PLANSUS — «Casas JUS»: PLANJUS define las Casas JUS como puntos de presencia física donde se hacen audiencias y mediaciones, y los casos se resuelven por paneles con plazos de 15, 45 o 90 días; PLANSUS les atribuye mediación obligatoria en 30 días y resolución vinculante en 60 _(resuelta a mano: PLANSUS mantiene la vía ordinaria y admite PLANJUS sólo con competencia, consentimiento y plazo del nivel habilitado.)_
+  - `1838056a` PLANSUS — «Fondo Soberano Ciudadano»: PLANTER define los ingresos del FSC como regalías extractivas, cánones y multas; PLANSUS dice que el FSC absorbe la recaudación fiscal de sustancias legalizadas _(resuelta a mano: PLANSUS no transfiere recaudación al Fondo Soberano Ciudadano en los tres tramos.)_
+  - `d5d90442` PLANVIV — «ANEB»: PLANEB elige a los auditores de cada Bastarda por sorteo y certificación profesional; PLANVIV dice que los designa la ANEB _(resuelta a mano: PLANVIV prevé sorteo rotativo entre profesionales certificados para auditar la Bastarda.)_
+  - `c8a36be4` PLANVIV — «ANMON»: «PLANMON dice que la ANMON no puede fijar tasas y que la tasa de referencia la publica la Bastarda Financiera; PLANVIV fija la tasa del crédito hipotecario como tasa de referencia ANMON más 1-2%» _(resuelta a mano: La Bastarda Financiera publica la referencia futura. El piloto identifica la referencia del banco adherido y la ANMON no fija tasas.)_
+  - `87e26882` PLANVIV — «Red Nacional de Centros de Vitalidad»: PLANSAL fija un Centro de Vitalidad por barrio urbano; PLANVIV lo pone en el asentamiento solo si tiene más de 500 familias y, si es menor, una sala de primeros auxilios _(resuelta a mano: Cada barrio cuenta con un Centro de Vitalidad de referencia. Las salas de primeros auxilios complementan esa cobertura.)_
+  - `387f5925` PLANVIV — «Tres Niveles JUS»: PLANJUS ubica los conflictos inquilino/propietario en JUS-2 (45 días); PLANVIV manda el desalojo a un panel JUS-1 con resolución en 15 días _(resuelta a mano: Los desalojos corresponden a JUS-2 al habilitarse la materia. Rigen el máximo de 45 días y la alternativa habitacional obligatoria.)_
+  - `9606140c` PLANVIV — «Empresa Bastarda»: PLANEB define a la Empresa Bastarda como un fideicomiso bajo el CCyC, vigente sin ley nueva; PLANVIV dice que la Bastarda Inmobiliaria opera como fideicomiso y recién se convierte en Empresa Bastarda cuando PLANEB se sancione _(resuelta a mano: La figura fiduciaria de PLANVIV se distingue de las obligaciones adicionales de una eventual ley de alcance general.)_
+  - `8b4b2638` PLANPUERTA — Dice que necesita a PLAN24CN, y PLAN24CN no dice que le aporta _(dejó de aparecer)_
+  - `743439d6` PLANPUERTA — Dice que necesita a PLANREP, y PLANREP no dice que le aporta _(dejó de aparecer)_
+  - `89b19c0a` PLANPUERTA — Dice que necesita a PLANEDU, y PLANEDU no dice que le aporta _(dejó de aparecer)_
+  - `e27aeaba` PLANPUERTA — Dice que necesita a PLANSAL, y PLANSAL no dice que le aporta _(dejó de aparecer)_
+  - `e4363c50` PLANPUERTA — Dice que necesita a PLANEB, y PLANEB no dice que le aporta _(dejó de aparecer)_
+  - `fb718ae3` PLANPUERTA — Dice que necesita a PLANVIV, y PLANVIV no dice que le aporta _(dejó de aparecer)_
+  - `2417969e` PLANPUERTA — Dice que necesita a PLANAGUA, y PLANAGUA no dice que le aporta _(dejó de aparecer)_
+  - `442f2218` PLANPUERTA — Dice que necesita a PLANMESA, y PLANMESA no dice que le aporta _(dejó de aparecer)_
+  - `f3f9d40e` PLANPUERTA — Dice que necesita a PLANCUIDADO, y PLANCUIDADO no dice que le aporta _(dejó de aparecer)_
+  - `9a7eeb7d` PLANPUERTA — Dice que necesita a PLANMEMORIA, y PLANMEMORIA no dice que le aporta _(dejó de aparecer)_
+  - `07e5de11` PLANPUERTA — Dice que necesita a PLANDIG, y PLANDIG no dice que le aporta _(dejó de aparecer)_
+  - `b7ae53fa` PLANPUERTA — Dice que le aporta a PLAN24CN, y PLAN24CN no dice que lo recibe _(dejó de aparecer)_
+  - `a767692f` PLANPUERTA — Dice que le aporta a PLANREP, y PLANREP no dice que lo recibe _(dejó de aparecer)_
+  - `00e84e5c` PLANPUERTA — Dice que le aporta a PLANGEO, y PLANGEO no dice que lo recibe _(dejó de aparecer)_
+  - `91f6c5d2` PLANPUERTA — Dice que le aporta a PLANJUS, y PLANJUS no dice que lo recibe _(dejó de aparecer)_
+  - `55bb2522` PLANPUERTA — Dice que le aporta a PLANMEMORIA, y PLANMEMORIA no dice que lo recibe _(dejó de aparecer)_
+  - `88ad1259` PLAN24CN — «Dieciséis mandatos» como conteo vigente; el canon son 27 más PLANRUTA _(resuelta a mano: El preámbulo de PLAN24CN identifica 27 planes temáticos y PLANRUTA.)_
+  - `e6274c12` PLAN24CN — Ciudad Viento está en Chubut en la matriz y en Río Negro como piloto _(resuelta a mano: El proyecto de Río Negro se llama Ciudad Valle. La matriz conserva el proyecto eólico en Chubut.)_
+  - `c25cc293` PLAN24CN — Ciudad Raíz está en Trenque Lauquen/Pehuajó en su ficha y en Junín/Pergamino en §12.1 _(resuelta a mano: Ciudad Raíz usa la misma zona de estudio del interior bonaerense en la ficha y en la lista.)_
+  - `a3687b96` PLAN24CN — La valorización es USD 20.000–210.000M en una tabla y USD 20.000–100.000M en la otra _(resuelta a mano: La valorización bruta del suelo a quince años coincide en USD 20.880–212.400M. El stock se separa de la recaudación.)_
+  - `2fb384a9` PLAN24CN — Remite los criterios de localización a «Sección 6»; están en §4.1. Además la numeración salta de §15 a §17 _(resuelta a mano: PLAN24CN remite los criterios de localización a 4.1. Atracción Global de Talento ocupa la sección 16.)_
+  - `ef2419a2` PLANAGUA — «Noveno mandato», «otros quince mandatos» y «dieciséis mandatos» como conteos vigentes _(resuelta a mano: PLANAGUA identifica 27 planes temáticos y PLANRUTA sin usar el ordinal histórico.)_
+  - `6a452b75` PLANAGUA — El «buffer» es de 2–5 km en un lugar y de 5 km mínimo en otros dos _(resuelta a mano: La sección 5.10 rige las tres zonas. El límite de 2 a 5 km y el mínimo alternativo de 5 km requieren delimitación técnica por cuenca y aprobación legislativa.)_
+  - `ae3de8f9` PLANAGUA — Prisión por daño a glaciares: 2–8 años en un lugar y 3–10 en otro _(resuelta a mano: Las dos escalas de prisión por daño irreversible se conservan solo como alternativas en revisión jurídica. Ninguna queda adoptada.)_
+  - `c795d47e` PLANAGUA — Superficie glaciar: 8.484 km² en el cuerpo y ~5.700 km² en el indicador 15 de la Tabla 17A _(resuelta a mano: El indicador 15 no publica superficie de base hasta cotejar alcance, fecha y edición del inventario. Los 8.484 y 5.700 km² quedan sin confirmar.)_
+  - `395c2f44` PLANAGUA — La Alarma Ciudadana pide 3.000 firmas en un lugar y 5.000 en otro _(resuelta a mano: ANAGUA requiere 3.000 firmas para revisar la conducta de un director. Las 5.000 corresponden a ANEB.)_
+  - `a212f14a` PLANAGUA — La Fase 3 cuenta 3 plantas desalinizadoras incluida Mendoza, que no figura en la Tabla 5.6, y 80.000 nodos IoT contra ~55.000 en 5.2 _(resuelta a mano: Se seleccionarán tres emplazamientos de la Tabla 5.6. Mendoza queda como alternativa sin confirmar. El piloto se incluye en los 55.000 nodos de cinco años. Los 80.000 totales requieren expansión aprobada.)_
+  - `8a9ebff5` PLANARCO — El cociente del gate es 1,47–1,88x y la falla se describe como «tres centésimas»: eso vale para 1,47 contra 1,5, no para 1,88 _(resuelta a mano: El acta identifica el extremo inferior del intervalo como el que falla por tres centésimas.)_
+  - `4cfa0d60` PLANARCO — «Los veintidós PLANes» para el ecosistema entero; el canon son 27 más PLANRUTA _(resuelta a mano: La comparación identifica el universo del relevamiento histórico de 2026.)_
+  - `7dda5264` PLANARCO — La numeración salta de la Sección 13 a la 15 _(resuelta a mano: La sección 14 precisa el alcance del control público sin mover los indicadores del tablero.)_
+  - `57fdf443` PLANCUIDADO — «Los otros diecinueve»: conteo viejo _(resuelta a mano: PLANCUIDADO ocupa el lugar 19 y reconoce los otros 26 planes temáticos.)_
+  - `7292ae38` PLANCUIDADO — La tabla 7.1 no cierra: las partidas suman unos 5.495–7.483M con la reserva y el total declarado es 4.800–7.200 _(resuelta a mano: El total de régimen incluye la reserva y asciende a USD 5.497–7.360M anuales.)_
+  - `722b29c3` PLANCUIDADO — La numeración salta la Sección 8 y la 15 _(resuelta a mano: La integración de PLANCUIDADO ocupa la sección 8 y las medidas correctivas del tablero la 15.)_
+  - `126185cc` PLANCUIDADO — La tabla pone la Ley ANCV en la Fase 0; la hoja de ruta difiere la ANCV autárquica a 2040 _(resuelta a mano: El piloto se apoya en un programa interministerial. La autarquía se evalúa en la visión 2040.)_
+  - `2f54b912` PLANCUIDADO — Dice que la articulación con PLANTER está «pendiente de redacción»; PLANTER existe _(resuelta a mano: La articulación se remite a los mecanismos de PLANTER.)_
+  - `684a00a2` PLANCUL — La cabecera cita la revisión del 2026-04-28 y la portada dice «Marzo 2026 | Versión 4.0»; las fechas no se reconcilian _(resuelta a mano: La portada distingue la edición de marzo de la revisión de abril.)_
+  - `53bd5ae8` PLANCUL — El título «Integración con los 18 Mandatos» fija un conteo viejo; el canon son 27 más PLANRUTA _(resuelta a mano: El encabezado 5.1 identifica el universo de 27 mandatos y la tabla describe una selección.)_
+  - `ae03b620` PLANCUL — PLANJUB se cita como PLAN vigente; no tiene documento ni ordinal. La sucesión a PLANARCO solo aparece en la nota del final _(resuelta a mano: La fila, los pasajes y el glosario identifican a PLANARCO como sucesor. Se conserva la fórmula histórica citada en la auditoría.)_
+  - `0ae45ce2` PLANCUL — PLANTRA figura en la tabla 5.1 y no es un PLAN del registro; el propio texto lo deja sin resolver _(resuelta a mano: La conexión con estaciones queda documentada en PLANMOV y PLANCUL, sujeta a autorización local.)_
+  - `59bfd51b` PLANCUL — «Pre-Año 0 (ahora)» choca con el Año 0 anclado a 2028 (entrada a tranche-2) _(resuelta a mano: El período previo a 2028 corresponde a preparación comunitaria voluntaria.)_
+  - `b78cbb60` PLANDIG — Costo operativo del estadio A: USD 0,4B/año en dos lugares y 1,2B/año en otro _(resuelta a mano: El estadio A cuesta USD 400M anuales de operación y USD 1.200M de inversión en dos años. El registro y el detalle coinciden.)_
+  - `9905f9f5` PLANDIG — IDS se define como «Identidad Digital Soberana» y la tabla de integración lo usa como la infraestructura que provee nodos _(resuelta a mano: IDS significa Identidad Digital Soberana. La infraestructura de PLANDIG aloja los servicios y las claves acreditan identidad.)_
+  - `419b6cf2` PLANDIG — SAPI es «Sistema Argentino de Pagos Instantáneos» en un lugar y «Sistema Abierto de Pagos e Identidad» en otro _(resuelta a mano: SAPI se desarrolla como Sistema Argentino de Pagos Instantáneos en la definición y en el diseño de la interfaz.)_
+  - `5bdea93f` PLANDIG — Se repiten los números de TABLA 20, 21 y 22. No hay Sección 18 _(resuelta a mano: Las tablas cognitivas se distinguen como 15A, 15B y 15C. La integración ocupa la sección 18.)_
+  - `2511cefe` PLANDIG — El TOTAL de financiamiento dice 3.700–10.000 y las filas suman 3.200–8.500 _(resuelta a mano: La tabla de financiamiento suma USD 3.200–8.500M potenciales.)_
+  - `8a8f3769` PLANDIG — «Décimo de los dieciséis mandatos»: conteo viejo _(resuelta a mano: La identificación vigente de PLANDIG usa el canon de 27 planes.)_
+  - `16d5a046` PLANEB — ANEB recibe 0,1% del PBI en el cuerpo y 0,1B/año en el presupuesto canónico de la cabecera _(resuelta a mano: El presupuesto de arranque se distingue del piso original sustituido por PLANPACTO.)_
+  - `f074d7ba` PLANEB — El capital inicial es USD 8–15M en un lugar y 8–17M en otro; el retorno, 3:1 a 10:1 contra 6:1 a 20:1; los usuarios a 2040, 300.000+ contra 500.000+ _(resuelta a mano: El capital semilla de la aseguradora se unifica en USD 8–17M. El retorno del conjunto de la red se informa por separado.)_
+  - `5efb9d41` PLANEB — «PLANED» no es un PLAN; debería decir PLANEDU _(resuelta a mano: Se corrigió el código a PLANEDU en la línea 618.)_
+  - `315c1427` PLANEB — El parche del final dice «Provee a: PLANCUL, PLANCUIDADO, PLANTALLER», que no coincide con la tabla de integración _(resuelta a mano: La lista final distingue aportes operativos y adopción opcional del modelo.)_
+  - `ce13b387` PLANEB — Remite la cascada a la «Sección 7» y a la «Sección 14»; la cascada es la Sección 11 y el bloque de integración no tiene número _(resuelta a mano: La cascada remite a la sección 11 y la integración se cita por título.)_
+  - `5e067aa8` PLANEB — «Octavo mandato», «otros quince mandatos» y «dieciséis mandatos» como conteos vigentes _(resuelta a mano: El cierre identifica a PLANEB como uno de los 27 planes temáticos.)_
+  - `11873ea9` PLANEDU — La cabecera fija 0,6B/año; el cuerpo, USD 3.000–10.000M/año _(resuelta a mano: La fase de alfabetización usa USD 600M anuales de operación. Las proyecciones de ampliación tienen su propio costeo.)_
+  - `b344fde8` PLANEDU — La cabecera prohíbe agencias autónomas nuevas en tranche-1 y la ANCE se crea en 2027 _(resuelta a mano: En 2027 se prepara el proyecto y ejecuta el equipo ministerial. La autarquía de ANCE requiere evaluación y ley posterior a tranche-1.)_
+  - `061215f7` PLANEDU — «Dieciséis mandatos» como conteo vigente; una lista de «los PLANes» enumera solo 5 _(resuelta a mano: La presentación y la conclusión remiten a la cartera de 27 mandatos y PLANRUTA.)_
+  - `b58883e1` PLANEDU — Inglés B2 en 2036: 70% en un lugar y 50% en otro _(resuelta a mano: La meta en las Escuelas del Futuro es 50% en 2036 y 70% en 2041. El sistema completo tiene indicadores separados.)_
+  - `45299aa1` PLANEDU — Graduación 2040: 92% en un lugar y 85% en otros dos _(resuelta a mano: El tablero, la hoja de ruta y la visión coinciden en al menos 85% de graduación al cierre de 2041. La referencia de 53% implica al menos 32 puntos de mejora.)_
+  - `75624502` PLANEDU — Toma el 15% del ahorro de PLANREP en la integración y «10–15%» en el modelo económico. No hay Sección 18; las Tablas 10 a 13 aparecen dos veces _(resuelta a mano: Educación utiliza F06 sólo sobre el excedente verificado y con la distribución de PLANREP según la fase.)_
+  - `8cda7ebd` PLANEDU — Remite a «Sección 7.2 (en documento base)» y «Sección 2.2 (en documento base)»; las dos están en este mismo archivo _(resuelta a mano: Las respuestas remiten a las secciones internas 7.2, 2.2 y 2.4.)_
+  - `8434b1aa` PLANEN — El fondo receptor de las regalías es «Fondo Soberano Bastardo» en el resto del documento y «Fondo Soberano Ciudadano» en la tabla de integración _(resuelta a mano: La renta extractiva se contabiliza una vez en el fondo único de PLANTER.)_
+  - `13d74ff2` PLANEN — La tesis dice que PLANEN es el decimotercer mandato y se integra con otros quince, mientras la cabecera declara un canon de 27 PLANes más PLANRUTA _(resuelta a mano: La tesis mantiene el ordinal original de Energía y enumera las conexiones vigentes sin limitar el resto de la cartera a quince.)_
+  - `5de16100` PLANEN — El texto dice que el 75% del subsidio beneficia a empresas, pero generación, gas y distribución de la tabla 1.2 suman ~87% _(resuelta a mano: El desglose de los tres rubros da 87% y se distingue del total de referencia.)_
+  - `f557fd83` PLANEN — Un fondo de USD 85.000-120.000M para 47 millones de personas es más de cien veces menor por habitante que los USD 315.000 noruegos, no 15 veces _(resuelta a mano: El monto de capitalización independiente quedó retirado. El dividendo se calcula sobre el flujo del fondo común.)_
+  - `f2734450` PLANEN — La sección 4 se titula «los cuatro pilares» y dice que hay cuatro, pero la tesis y la sección 4B declaran cinco pilares con LANEF como pilar 5 _(resuelta a mano: La sección 4 presenta cuatro pilares y remite al quinto de la sección 4B.)_
+  - `7246cd7a` PLANEN — El subsidio de 2038 baja al 10-15% del nivel 2026 en la tabla 5.5, al 30% en los hitos de la fase 2, y la reducción es del 50-70% en la tabla 12.3 y del 70% en el escenario base _(resuelta a mano: El escenario base mantiene 10–15% del subsidio de 2026, una reducción de 85–90%. Las sensibilidades se presentan aparte.)_
+  - `fbf5f15f` PLANEN — La ANEN se desarrolla como «Agencia Nacional de Energía y Transición de Matriz» en la fase 0 y el glosario, y como «Agencia Nacional de Energía y Frontera Tecnológica» en el título de la sección 9 _(resuelta a mano: La ANEN figura como Agencia Nacional de Energía y Frontera Tecnológica en la tesis, el glosario y la ficha de la aplicación.)_
+  - `35556b93` PLANEN — El total de capacidad de litio de la tabla B.2 figura como ~227.000 t, pero las ocho filas suman 207.000 t _(resuelta a mano: La tabla de litio suma 207.000 toneladas para los ocho proyectos enumerados.)_
+  - `ed30c9ed` PLANFOCO — La línea 171 manda a la Sección 13.2 para ver que la Fase 0 mide los horarios, pero 13.2 trata la extinción y la pérdida del ecosistema; el relevamiento de horarios está en 4.5 y en la Sección 16 _(resuelta a mano: El relevamiento de horarios remite a 4.5 y a la fase inicial de la sección 16.)_
+  - `c2a2e829` PLANFOCO — El censo de cero ocurrencias se declara sobre «los veinticuatro documentos del taller», cuando el registro tiene hoy 28 documentos; el conteo puede estar desactualizado _(resuelta a mano: Los tres pasajes delimitan el censo a los veinticuatro documentos relevados en 2026.)_
+  - `8726c7b5` PLANFOCO — La misma deuda de par recíproco con PLANFOCO se cita como PLANPREGUNTA:734 en la línea 626 y como PLANPREGUNTA:732 en la 750, y en PLANPREGUNTA:732 el texto es otro que la fórmula entrecomillada _(resuelta a mano: Ambos pasajes usan la misma línea de PLANPREGUNTA para el antecedente de la relación recíproca.)_
+  - `018b8454` PLANGEO — La portada dice Versión 1.2 (bloque MECANISMOS, agosto 2026) y el cierre del documento dice Versión 1.0, marzo 2026 _(resuelta a mano: El colofón identifica la versión 1.2 de agosto de 2026.)_
+  - `d63d2e29` PLANGEO — Recuentos viejos: «Son diez» planes y «dieciséis mandatos» (la Tabla 5 enumera quince), «Décimo Mandato Popular» y «los otros nueve» en 1391, frente al canon de 27 PLANes _(resuelta a mano: Aminata lee una selección de diez documentos dentro de los 27 mandatos.)_
+  - `167e7b32` PLANGEO — La costa atlántica es de 5.117 km en la Tabla 1 y de 4.725 km de costa oceánica en 27.1 _(resuelta a mano: La tabla geográfica remite al mismo perímetro de costa oceánica de la sección 27.1.)_
+  - `5b15c9cd` PLANGEO — La nota de revisión difiere toda la estrategia de exportación a 2040+ y la declara research-only, pero la Tabla 15 programa para 2026-2027 publicación del Protocolo Bastardo, nodo en Montevideo y MoU con Senegal _(resuelta a mano: La tabla 15 recoge revisiones y cooperación acotada. Los hitos internacionales anteriores quedan como simulación y se mantiene la condición de 2040.)_
+  - `6169c989` PLANGEO — La Sección 27.6 enmienda como error vigente que la Sección 5 diga que el Tratado Antártico «vence en 2048», pero la 5.6 ya contiene esa corrección y dice lo contrario _(resuelta a mano: La nota histórica de la sección 27.6 queda distinguida de la formulación corregida de la sección 5.)_
+  - `6000b4c0` PLANGEO — La Tabla de 18.1 presupuesta un Comando de Ciberdefensa con capacidad ofensiva y la 18.2.4 la defiende, mientras 28.6 la declara falsa; la tabla 18.1 no se actualizó _(resuelta a mano: Se retiró la capacidad descartada en la sección 28.6. La cifra de cinco años figura como antecedente con nuevo costo pendiente.)_
+  - `d8814f37` PLANGEO — Se habla de «ocho mecanismos» en 26 y en el cierre, pero 26.7 dice «los seis mecanismos anteriores» sin punto de cesión humano _(resuelta a mano: La sección 26.7 no introduce un segundo recuento de los mecanismos.)_
+  - `47cd82e5` PLANGEO — El parche declara «Depende de: PLANRUTA», pero la sección de integración dice que PLANGEO necesita de PLANDIG, PLANSUS, PLANMON y PLANEB _(resuelta a mano: PLANGEO reconoce la decisión popular previa de PLANMESA para el Compromiso de Horizonte.)_
+  - `239560f1` PLANISV — Retenciones afectadas con tres valores: 1% de soja = USD 300–500M/año; 0,5–1% = USD 25–80M/año; 2–3%. El presupuesto canónico de cabecera es 50M/año o 1,0% del PBI _(resuelta a mano: El piloto se costea en USD 250M a dos años. Las retenciones se evalúan con PLANPACTO y requieren asignación efectiva.)_
+  - `2b133053` PLANISV — «Dieciséis mandatos», con 16 listados, contra el canon de 27 de su propia cabecera _(resuelta a mano: La presentación de suelo usa el recuento actual.)_
+  - `2f0e31e1` PLANISV — Las 6 agro-regiones se definen distinto en el texto y en la Tabla 7 _(resuelta a mano: La lista y la tabla emplean las mismas seis regiones.)_
+  - `b41db7a7` PLANISV — Remisiones internas erróneas: manda el Fondo a la Sección 12 (es la 9), el Tablero a la 10 (es la 14) y el carbono a 12.4 _(resuelta a mano: Las funciones de la agencia remiten a las secciones del fondo, los dispositivos, el tablero y la articulación territorial.)_
+  - `bf88beb7` PLANISV — Celda de tabla corrupta: «2 en 2028 (tranche-1),5» _(resuelta a mano: La renovación de los cuatro representantes nacionales se escalona en dos asientos cada 2,5 años desde la constitución legal del ENSV.)_
+  - `4accd79a` PLANJUS — «Quinto pilar» y «los otros cuatro mandatos»: conteo de un corpus de cinco _(resuelta a mano: El cierre y el preámbulo de justicia dejan de contar sólo cinco mandatos.)_
+  - `c17ea1eb` PLANJUS — El costo anual es USD 800–2.500M en la tesis y USD 300–600M en el modelo económico y la Tabla 10 _(resuelta a mano: La tesis y el marco remiten a la tabla de implementación de USD 3.310–5.650M a diez años.)_
+  - `ea257a23` PLANJUS — El piso de ANJUS es «no menos de USD 800M/año», pero la Tabla 18 gasta USD 283M en 2031 _(resuelta a mano: El antiguo mínimo independiente fue sustituido por el escalón 6. Los egresos anuales son proyecciones sujetas a disponibilidad.)_
+  - `2af762ac` PLANJUS — La Tabla 10 totaliza USD 3.310–5.650M a diez años; el texto dice 3.300–5.700M y 4.500M para el caso base _(resuelta a mano: Los tres períodos suman USD 3.310–5.650M y el caso base es USD 4.500M dentro de ese rango.)_
+  - `50aa419a` PLANJUS — Casos resueltos en 2035: 5.000.000 en un lugar y 4.000.000 en otro _(resuelta a mano: El escenario base de 2035 coincide en cuatro millones de casos.)_
+  - `fa4c03e9` PLANJUS — La lista de dependencias del cierre (PLANSEG, PLANDIG, PLANRUTA) no coincide con las tablas de integración. Además se repiten los números de TABLA 13, 14, 15, 18, 19, 20 y 21, y no hay Sección 20 _(resuelta a mano: El cierre distingue las dependencias de entrada de las integraciones posibles durante la expansión.)_
+  - `f089ad03` PLANMEMORIA — El régimen pleno totaliza USD 792–1.184M en la tabla y USD 680–920M en la tesis y el diseño institucional _(resuelta a mano: El costo anual en régimen es USD 792–1.184M en la tabla, la descripción institucional y el consolidado.)_
+  - `0acf3463` PLANMEMORIA — Afirma que la ANM tiene «presupuesto constitucional protegido» y en otros dos lugares lo difiere a tranche-3+ _(resuelta a mano: La ANM comparte el escalón 7 con PLANMESA. La asignación de cada organismo se aprueba por separado.)_
+  - `96bebc0c` PLANMEMORIA — Errata: «reduciéendose». Además no hay SECCIÓN 7 ni SECCIÓN 13 _(resuelta a mano: Se corrigió la errata y se numeraron la integración en la sección 7 y las medidas correctivas en la 13.)_
+  - `e03b57b5` PLANMEMORIA — El cierre dice que depende solo de PLANDIG y PLANRUTA; la tabla de integración lista cinco fuentes más _(resuelta a mano: El cierre separa el arranque técnico de los enlaces sectoriales posteriores.)_
+  - `0aaac6a9` PLANMEMORIA — Cita una «Fase 0» que la hoja de ruta nunca define _(resuelta a mano: La participación de las escuelas se refiere al piloto y no a una fase sin definir.)_
+  - `d48e86b1` PLANMESA — Quedan marcadores sin completar en la cabecera: «Presupuesto canónico: (tranche-2)» e «Instrumento legal: (tranche-2…)». La numeración salta la 7 y la 13 _(resuelta a mano: La cabecera precisa fuente y marco del piloto. La integración y las medidas correctivas se numeran en 7 y 13.)_
+  - `f0ffd32b` PLANMESA — Régimen pleno: USD 420–680M en la introducción y USD 420–630M en la tabla 8.2 _(resuelta a mano: El resumen y el modelo de régimen indican USD 420–630M anuales.)_
+  - `ac01b78f` PLANMESA — Cita «PLANCÍRCULOS», que no es un PLAN _(resuelta a mano: La asignación del taller remite al catálogo de PLANTALLER.)_
+  - `dc6bd1dd` PLANMESA — El Protocolo de Emergencia dura 21 días y remite a «Sección 12»; más abajo dura 24 días, y la emergencia está en 6.5 _(resuelta a mano: La excepción de 24 días remite al protocolo de la sección 6.5.)_
+  - `08151c0d` PLANMESA — El presupuesto de la AMCC es 0,05% del PBI en 4.2 y 0,07% en 8.3 y 16.1 _(resuelta a mano: Los costos de la AMCC se expresan en importes de operación y se separan del escalón común para deliberación y memoria.)_
+  - `89875082` PLANMON — «USD 250.000–400.000 mil millones» está mal escalado; las otras dos menciones dicen 250–400 mil millones _(resuelta a mano: PLANMON estima USD 250.000–400.000 millones, con USD 25.000–40.000 millones al 10%.)_
+  - `f35c820b` PLANMON — Regalías energéticas: USD 2.000–5.000M/año en el cuerpo y USD 800–3.500M+/año en la integración _(resuelta a mano: Los aportes se concilian con la tabla de PLANTER. Las estimaciones de PLANEN son sensibilidades y no flujos adicionales.)_
+  - `2f10dfb7` PLANMON — El gasto de emergencia tiene «Triple cerradura» (3) en un lugar y «5 candados» en otro _(resuelta a mano: La reserva de emergencia requiere recursos propios verificados. El FSC no garantiza la intervención monetaria.)_
+  - `dc6d7ce0` PLANMON — Comercio intra-Mercosur: USD ~50–60B en un lugar y 40–60B en otro _(resuelta a mano: El comercio intrarregional usa la misma referencia de USD 50–60 mil millones anuales.)_
+  - `e633f551` PLANMON — El glosario dice que el Panel tiene 15 ciudadanos; el cuerpo nunca da el número _(resuelta a mano: La composición del panel coincide en quince ciudadanos por sorteo.)_
+  - `0d5958a1` PLANMON — «Undécimo mandato»: ordinal de un conteo viejo _(resuelta a mano: La nota de secuencia identifica el estado de investigación, sin ordinal obsoleto.)_
+  - `331ec929` PLANMON — La integración llama al fondo «Fondo Soberano Ciudadano» (el FSC de PLANTER); el cuerpo lo llama «Fondo Soberano Bastardo» _(resuelta a mano: La integración distingue el fondo común de PLANTER y los ejercicios monetarios sustituidos.)_
+  - `66c648c8` PLANMOV — Se llama «22° plan temático», «Vigésimo Tercer Mandato» y «vigésimo segundo» según el lugar _(resuelta a mano: PLANMOV figura como plan temático 22 en portada, tesis y cierre. El conjunto tiene 27 y PLANRUTA.)_
+  - `0c0ffac1` PLANMOV — El personaje Julia vive en Villa Devoto, Liniers, Palermo y Mar del Plata según la escena; Héctor es de Laguna Paiva y de Alta Córdoba _(resuelta a mano: Julia es bibliotecaria municipal de Villa Devoto y Héctor ferroviario jubilado de Laguna Paiva. La historia y el ejemplo coinciden en los vehículos, empleos y plazos. 30 km × 5 días × 52 semanas son 7.800 CK.)_
+  - `9639ae1b` PLANMOV — La Tabla 11.1 da 47.300 para la Fase 3 y 22.700 para la Fase 4; la tesis dice 47.000 y 23.000 _(resuelta a mano: PLANMOV usa 9.000, 25.000, 47.300 y 22.700 millones por fase. La suma de las tres capas y de las fases da USD 104.000M.)_
+  - `3990cf3b` PLANMOV — Manda el Protocolo de Falla a la «Sección 15»; es la 23. No hay Sección 10 _(resuelta a mano: La falla remite a la sección 23 y la integración ocupa la 10.)_
+  - `e1a2a519` PLANMOV — Siglas con dos expansiones: CAR («Costo Anual de Reconversión» / «Coeficiente de Automatización por Ruta») y PCAV («Protocolo de Conformidad de Activos de Movilidad» / «Permiso de Conducción Autónoma de Vehículo») _(resuelta a mano: PCAV es Protocolo de Certificación de Autonomía Vehicular y CAR es Costo Anual de Reconversión por hora, de actualización anual por IPC-INDEC.)_
+  - `eb7d6af6` PLANMOV — Directorio de ANMov: 11 (luego 13) miembros con mandato de 5 años en un lugar; 13 miembros con 6 años y otra composición en otro _(resuelta a mano: El directorio inicial de once se amplía a trece. La implementación remite a la composición de la sección 4.2.)_
+  - `839c9ae8` PLANMOV — Cita «ANEN», una agencia que ningún PLAN define _(resuelta a mano: PLANEN define la Agencia Nacional de Energía y Frontera Tecnológica (ANEN), que empieza como equipo ejecutor. PLANMOV lo explicita.)_
+  - `c8d7c8bb` PLANPACTO — El PLAN cuenta «22 PLANes» (diecisiete con piso y cinco sin él) y 23 documentos previos (154), pero la cabecera declara 27 temáticos más PLANRUTA _(resuelta a mano: Los recuentos de la tabla de pisos corresponden al relevamiento de julio de 2026.)_
+  - `02a5d6af` PLANPACTO — Ingresos Brutos se da como 4,0–4,5% del PBI (138) y luego como «cuatro puntos y medio» (523) o «cuatro a cuatro y medio» (527): el extremo bajo cambia _(resuelta a mano: Ambas explicaciones indican un intervalo de cuatro a cuatro puntos y medio del producto.)_
+  - `0fe957e0` PLANPACTO — Dice que AFIP y ATN se cuentan en «46.234 líneas de los veintitrés documentos anteriores», cifra que ya no describe el corpus de 27 PLANes _(resuelta a mano: El censo identifica los documentos revisados al redactar el plan en julio de 2026.)_
+  - `d8b68a9b` PLANPACTO — El gasto consolidado de 42,8% del PBI se presenta como el nivel argentino real de 2015–2023, pero el escenario central del mismo PLAN fija G en 34,9% del PBI _(resuelta a mano: Se distingue el denominador hipotético del diseño descartado de la referencia central de 34,9% del PBI y el gasto primario de 32%.)_
+  - `4decfe53` PLANPACTO — Dice que veinticinco votos con doce provincias afines son mayoría, pero doce de veinticinco no alcanzan la mayoría simple de trece _(resuelta a mano: La mayoría simple exige trece votos que se alcanzan con el de la Nación y doce jurisdicciones afines.)_
+  - `9d0208a2` PLANPACTO — La integración dice que PLANARCO «aún no existe», mientras la nota final de 2026-08-02 informa que PLANARCO ya está escrito (ordinal 24) _(resuelta a mano: La integración identifica el texto que precedió a PLANARCO y reconoce la relación vigente.)_
+  - `c866dcdf` PLANPACTO — La numeración de secciones salta de la SECCIÓN 12 (Tablero) a la SECCIÓN 14 (Dimensión Federal): no existe la SECCIÓN 13 _(resuelta a mano: La sección 13 revisa los indicadores fiscales después del tablero.)_
+  - `e27360e7` PLANPREGUNTA — Se dice que el taller tiene veinticuatro documentos (196, 166, 668), pero la cabecera fija el canon en 27 PLANes más PLANRUTA _(resuelta a mano: El censo científico delimita los veinticuatro documentos revisados inicialmente.)_
+  - `4be0bc4b` PLANPREGUNTA — Los otros PLANes se cuentan como veinticinco (438, 724, 744, 869) y como veintiséis (444, 903); con el canon en 27, el resto es 26 _(resuelta a mano: Se usan los otros veintiséis planes temáticos para el universo de evaluación.)_
+  - `3c011996` PLANPREGUNTA — El Seguro es el 10% del presupuesto y se describe como varias decenas de millones por año, pero 10% de la banda de régimen de 1.500–2.300M son 150–230M, cientos de millones _(resuelta a mano: El 10% de USD 1.500–2.300M equivale a USD 150–230M al año.)_
+  - `a9301422` PLANPREGUNTA — Dice que quince de las veintidós agencias del corpus siguen el patrón AN+sufijo; el canon actual tiene 27 PLANes y la cuenta de agencias está desactualizada _(resuelta a mano: La descripción de ANCON identifica el patrón de siglas sin mantener un recuento obsoleto.)_
+  - `1014b9a0` PLANPREGUNTA — La reserva anti-colapso del Fondo Intergeneracional se cita en PLANTER:710 y :839 en la sección 13.3, y en PLANTER:722 y :839 en el mapa de perdedores _(resuelta a mano: Las dos referencias a la reserva anticíclica remiten a la línea 722 de PLANTER.)_
+  - `75c22b8f` PLANPREGUNTA — La numeración de secciones salta de la 17 a la 19: no existe la Sección 18 _(resuelta a mano: La publicación de series y actas ocupa la sección 18.)_
+  - `ffb4fa2e` PLANPREGUNTA — La visión habla de doce años corridos de la Serie Centenaria para 2041, pero la Fase 1 dice que empieza a medirse en 2031-2032, o sea unos diez _(resuelta a mano: La visión de 2041 contempla unos diez años de medición si la serie comienza en 2031.)_
+  - `681cd0bd` PLANPUERTA — La SECCIÓN 3 dice que sin Estado corren dos dispositivos (Compadrazgo y Cuerpo de Scouts en la Fase 0), pero la SECCIÓN 12 cuenta «uno solo» en los tramos 1 y 2 y después vuelve a decir «los dos dispositivos que corren sin Estado» _(resuelta a mano: Los dos dispositivos iniciales son los scouts civiles y el Compadrazgo. El empleador puede contratar por su cuenta.)_
+  - `dc5991b2` PLANPUERTA — ANAR opera cuatro dispositivos (Lista, Cuerpo, Contrato, Tablero) y la Ventana no es poder suyo, pero la SECCIÓN 12 enumera sus cuatro como Lista, Cuerpo, Ventana y Contrato, omitiendo el Tablero _(resuelta a mano: La agencia administra la Lista, sostiene a los Scouts, firma el Contrato y publica el Tablero. La Ventana se rige por su propia regla.)_
+  - `703ef75d` PLANPUERTA — La oración «Y de la serie que juzga a este PLAN va a estar afuera siempre» está truncada: falta el sujeto, probablemente Delfina _(resuelta a mano: El cierre explicita que Delfina queda fuera de la cohorte de entrada.)_
+  - `9b77c88d` PLANREP — «Tabla 7B» repite la etiqueta «Tabla 7b». La numeración salta la Sección 14 _(resuelta a mano: La asignación del excedente es la tabla 11B. La 7b conserva escenarios de vulnerabilidad. La sección 14 identifica los límites de las mitigaciones.)_
+  - `2e04c608` PLANREP — A PLANEDU le toca el 15% del ahorro neto en la integración, y «10–15%, no antes del Año 4» en el cuerpo _(resuelta a mano: Educación recibe 10% del excedente verificado en transición y 10–15% a régimen dentro de la partida del ecosistema.)_
+  - `55acad4e` PLANREP — El título dice «Cinco Redes de Contención»; el texto dice seis y lista la RED 6 _(resuelta a mano: El encabezado identifica las seis redes de contención.)_
+  - `743ad3a7` PLANREP — La ley da 100% durante la formación, luego 80% por 12 meses y 50% por 12 más; el calendario da 100% por 18 meses, luego 80%, 50% y 0% _(resuelta a mano: La propuesta y el calendario de transición comparten la secuencia de ingresos del ciclo de 36 meses.)_
+  - `b49f7471` PLANREP — El título dice 20.000 personas y el párrafo siguiente 25.000 _(resuelta a mano: El título y el párrafo del piloto identifican 25.000 personas.)_
+  - `04887846` PLANRUTA — La cabecera declara «27 thematic» y unas líneas después «22 thematic» _(resuelta a mano: La cabecera de PLANRUTA identifica 27 mandatos temáticos y un protocolo.)_
+  - `78744900` PLANRUTA — «Diecisiete/dieciséis mandatos» como conteo vigente _(resuelta a mano: El recuento anterior se conserva como contexto histórico. La descripción vigente remite a 27 planes y un protocolo.)_
+  - `5d7b2308` PLANRUTA — Fase 0: USD 10–22M en el resumen y 10,8–23,9M en el total de la tabla _(resuelta a mano: La tabla de fase 0 y el ejemplo de financiación ciudadana usan USD 10,8–23,9M con 25.000 aportantes.)_
+  - `f17c3a1d` PLANRUTA — 2,5–10% del presupuesto provincial en un lugar y ~2,5–5% en otro _(resuelta a mano: El ejemplo de USD 250–500M usa presupuestos de USD 5.000–10.000M y da 2,5–10%.)_
+  - `75cd60b9` PLANRUTA — «Depende de: PLANRUTA» (se declara dependiente de sí mismo) y queda un «Próximas secciones pendientes» sin limpiar _(resuelta a mano: PLANRUTA queda como protocolo compartido sin dependencia de sí mismo.)_
+  - `c7e01b56` PLANSAL — La cabecera fija 1,8B/año; el cuerpo USD 600M/año; y el cierre dice que el pico no supera 3.000M anuales _(resuelta a mano: El arranque de APS se separa del modelo de Vitalidad de USD 6.000M en diez años.)_
+  - `dcb1c209` PLANSAL — «Dieciséis mandatos» como conteo vigente _(resuelta a mano: El preámbulo sanitario identifica los 27 planes temáticos.)_
+  - `fb6a074a` PLANSAL — Sedentarismo 44,2% contra 64,9%; licencia de paternidad de 30 días contra 3 meses _(resuelta a mano: El tablero y la descripción adoptan la referencia de actividad física de 2018. La licencia distingue el mínimo inicial y la meta de ampliación.)_
+  - `359dbb42` PLANSAL — Remisiones internas mal numeradas: Centros de Vitalidad «(Sección 8)» está en la 9; Primeros 1.000 días «(Sección 9)» es la 4; queda un «[línea 144]» suelto _(resuelta a mano: Centros de Vitalidad remite a 9.1 y primeros mil días a la sección 4. Se eliminó la referencia suelta y la serie de denuncias espera una línea de base comprobada.)_
+  - `0310d04d` PLANSAL — Escala: 3.000 Centros y 25.000 Familias Mentoras contra 5.000 Centros y 2 millones de Familias Mentoras _(resuelta a mano: La escala propuesta diferencia los Centros de Vitalidad, las familias mentoras y los centros de APS.)_
+  - `f54f788d` PLANSAL — Retorno por peso invertido con tres valores: 5–8, 4–7 y 8–12 _(resuelta a mano: El ahorro bruto en tratamiento se expresa como hipótesis de 5–8 pesos a cinco años y 12–20 a diez por peso invertido. Los beneficios de productividad a quince años se separan y quedan sin validar.)_
+  - `f7e3be94` PLANSAL — Ahorro: USD 7.200M en un lugar y USD 7.800M en otro (30% de 26.000M es 7.800M) _(resuelta a mano: El escenario aplica 30% a USD 26.000M y obtiene USD 7.800M.)_
+  - `7846e4da` PLANSAL — 10 Centros piloto en un lugar y 5.000 centros piloto en otros dos _(resuelta a mano: Los diez Centros de Vitalidad piloto se distinguen de la meta de 5.000 centros de APS.)_
+  - `a5d1a59b` PLANSEG — La tesis fija la inversión en USD 3.000–6.000M a 15 años, pero el marco presupuestario la totaliza en USD 21.100-35.750M, y el piso de 1,5% del PBI para ANSEG se financia con solo USD 15.000-25.000M en 15 años _(resuelta a mano: La tesis y la tabla de seguridad suman USD 21.100–35.750M en quince años.)_
+  - `a1a97f09` PLANSEG — Cuenta de mandatos obsoleta: se llama decimocuarto mandato dentro de un ecosistema de dieciséis (o catorce en el índice), cuando el canon es de 27 PLANes más PLANRUTA _(resuelta a mano: La presentación y el cierre separan el ordinal del plan y el tamaño de la cartera vigente.)_
+  - `55311591` PLANSEG — Las EB acumuladas no coinciden: las tablas trimestrales dan 250 en el Año 1 y 750 en el Año 2, mientras la hoja de ruta 9.3 da 500 y 1.000 _(resuelta a mano: El cronograma de la sección 9 fija 500 y 1.000 estaciones. Las tablas del ejercicio comercial remiten a la cobertura efectiva.)_
+  - `3f98aa68` PLANSEG — La referencia a la Sección 6.2 para los 5.000-10.000 efectivos de ciberseguridad apunta a un apartado equivocado; esa cifra está en 6.3 _(resuelta a mano: La remisión de formación se dirige a la sección 6.3 y se separa de la dotación base.)_
+  - `dab80af2` PLANSEG — ANSEG se describe como ente autárquico con presupuesto constitucional protegido, pero la revisión posterior y el encabezado dicen que en tranche-2 es una execution cell sin autonomía constitucional ni nuevas agencias autónomas _(resuelta a mano: La célula de ejecución y la autarquía futura son etapas distintas. La financiación sigue la regla común.)_
+  - `46491abf` PLANSEG — Se exige tener 250+ EB operativas 12 meses antes de la legalización, pero la pre-fase solo prevé 50 EB piloto y las 250 se alcanzan en el primer trimestre del Año 1 _(resuelta a mano: El escenario comercial no tiene fecha y sólo podría reconsiderarse tras doce meses con al menos 250 estaciones y una nueva habilitación.)_
+  - `dd8a22d3` PLANSEG — Numeración de secciones rota: falta la Sección 10, y los subapartados de las Secciones 13, 14 y 16 se numeran 12.x, 13.1 y 15.x _(resuelta a mano: La integración se identifica como sección 10. Se ajustaron los subapartados de las secciones 13, 14 y 16.)_
+  - `8a4c5fdd` PLANSEG — Se proyectan 50.000 oficiales comunitarios, pero 5.000 EB con 4-6 oficiales cada una suman 20.000-30.000 _(resuelta a mano: Las 50.000 personas formadas incluyen reemplazos durante la expansión y se distinguen de los puestos simultáneos.)_
+  - `fbd80228` PLANSUS — La tesis da un costo de USD 500–1.500M; la Tabla 13.1 da USD 800M–2,2B _(resuelta a mano: La tabla 13.1 suma USD 865–2.060M en cinco años para un ejercicio diferido.)_
+  - `9965bef3` PLANSUS — Ingresos 2031: USD 2.000–8.000M en la tesis y USD 2,2–4,4B en la Tabla 13.2 _(resuelta a mano: La tabla de flujos brutos usa años relativos. El quinto año hipotético suma USD 2.150–4.400M.)_
+  - `59f3c2ae` PLANSUS — Estados de EE.UU. con cannabis legal: 37 en un lugar, 24 en otros dos _(resuelta a mano: Se quitó el conteo de jurisdicciones que no distinguía usos medicinales de recreativos.)_
+  - `d3694472` PLANSUS — Llama «constitucional» al piso de ANSUS y a la afectación del Puente Sanitario, y en otro lugar dice que no hace falta reforma constitucional _(resuelta a mano: Se retira el piso independiente. El puente requiere partida sanitaria y una afectación eventual no puede exceder el costo ni los 36 meses.)_
+  - `c1cf2d29` PLANSUS — «PLANSALUD» no existe; el PLAN de salud es PLANSAL _(resuelta a mano: La coordinación sanitaria se atribuye a PLANSAL.)_
+  - `3805b387` PLANSUS — Remite a «Sección 7, marco cultural»; la Sección 7 es la de presos y no tiene marco cultural _(resuelta a mano: El marco ceremonial remite a la sección 5.1.)_
+  - `ecc9a8e5` PLANSUS — «Las otras 21 secciones»; el documento tiene 31 _(resuelta a mano: La cláusula de revisión no presupone una cantidad fija de secciones.)_
+  - `73ab8622` PLANTALLER — «Tallers» / «TALLERS» donde el resto del documento escribe «Talleres» _(resuelta a mano: Se unificó la grafía Talleres en el texto, los títulos y la ficha.)_
+  - `efaa0d2d` PLANTALLER — Inversión inicial por Taller: «USD 120–180K» en la tesis y USD 180K en el resto _(resuelta a mano: La tesis distingue la banda de inversión y el ejemplo de un taller equipado.)_
+  - `68f263b2` PLANTALLER — Remite la modalidad de aprendiz a la «Sección 6.2», que trata de ingresos del practicante; la figura está en 3.3 _(resuelta a mano: La referencia del aprendiz se dirige a la sección 3.3.)_
+  - `c253f14c` PLANTALLER — Habla del presupuesto constitucional de la ANT como vigente y la hoja de ruta lo difiere a 2040 _(resuelta a mano: El piso propio se identifica como antecedente sustituido y la ejecución requiere partida.)_
+  - `37cea97e` PLANTALLER — No existen SECCIÓN 7 ni SECCIÓN 12; la INTEGRACIÓN queda sin número _(resuelta a mano: La integración ocupa la sección 7 y las medidas correctivas la 12.)_
+  - `dd965cb3` PLANTER — «Vigésimo Segundo Mandato» en la portada, «vigésimo quinto PLAN» en el cuerpo y «27 thematic» en la cabecera _(resuelta a mano: PLANTER es el plan temático 21. El ordinal 25 identifica a PLANPREGUNTA y 27 es el total temático.)_
+  - `f62110c7` PLANTER — ANTSPO administra el FSC como agencia, y la hoja de ruta ubica la L1 en una comisión o programa interministerial «sin agencia autárquica» _(resuelta a mano: La autarquía se considera en la visión 2040. Los equipos interministeriales operan las líneas del tercer tramo.)_
+  - `4693237e` PLANTER — El mismo flujo del 20% se llama «Fondo de Territorio Afectado» en un lugar y «Compensación a Territorios Afectados» en otro _(resuelta a mano: El 20% se denomina Compensación a Territorios Afectados en el resumen y en el reparto.)_
+  - `b48a5f51` PLANVIV — La cabecera fija 2,5B/año + 8,0B de inversión en 24 meses; el cuerpo, USD 80.000–120.000M en 15 años _(resuelta a mano: Se distinguen el presupuesto de arranque y el costo de quince años. El puente se concilia sin duplicar fuentes.)_
+  - `56b2d689` PLANVIV — Se llama «Decimoquinto Mandato» y cuenta «dieciséis mandatos» y «14 planes sectoriales» _(resuelta a mano: El ordinal de Vivienda se conserva y las referencias al tamaño de la cartera se actualizan.)_
+  - `c868fef1` PLANVIV — La matriz de riesgos sigue contando a los trabajadores regionales (5–10K) como fuente de mano de obra; esa fuente fue derogada el 2026-08-02 por PLANPUERTA _(resuelta a mano: Se excluye la contratación externa del cálculo. Con 70.400 puestos equivalentes la brecha es de 2.400–20.400 personas.)_
+  - `d8ef76e0` PLANVIV — Dice «7 leyes»; §16.1 lista 8 instrumentos _(resuelta a mano: El cuadro remite a la legislación y los acuerdos por etapa sin presentar siete leyes como total.)_
+  - `b8ed4c9e` PLANVIV — El indicador 14 cita un cuestionario en «§14.2»; no hay sección 14 numerada _(resuelta a mano: El indicador de dependencias publica las consultas pendientes en el tablero sin remitir al cuestionario inexistente.)_
+  - `ca68c14e` PLANAGUA — Dice tomar «Fondo Bastardo» de PLANEB, y PLANEB no lo nombra _(dejó de aparecer)_
+  - `0772495e` PLANCUIDADO — Dice tomar «Archivo de Memoria» de PLANMEMORIA, y PLANMEMORIA no lo nombra _(dejó de aparecer)_
+  - `0554ff75` PLANDIG — Dice tomar «Dendritas Culturales» de PLANCUL, y PLANCUL no lo nombra _(dejó de aparecer)_
+  - `dddbb91c` PLANEDU — Dice tomar «Red Digital Nacional» de PLAN24CN, y PLAN24CN no lo nombra _(dejó de aparecer)_
+  - `f1aaa7bd` PLANEDU — Dice tomar «Nodos de Actividad» de PLANREP, y PLANREP no lo nombra _(dejó de aparecer)_
+  - `c3615a43` PLANEN — Dice tomar «Hub Logístico Austral» de PLANGEO, y PLANGEO no lo nombra _(dejó de aparecer)_
+  - `029efae7` PLANGEO — Dice tomar «Tribunales Ciudadanos por Sorteo» de PLANJUS, y PLANJUS no lo nombra _(dejó de aparecer)_
+  - `d33a2b72` PLANMESA — Dice tomar «Archivo PLANMEMORIA» de PLANMEMORIA, y PLANMEMORIA no lo nombra _(dejó de aparecer)_
+  - `cad3eabb` PLANMON — Dice tomar «Unidad de Cuenta» de PLANEB, y PLANEB no lo nombra _(dejó de aparecer)_
+  - `95e4e237` PLANMOV — Dice tomar «Mesa Civil de Corredor» de PLANMESA, y PLANMESA no lo nombra _(dejó de aparecer)_
+  - `2848d598` PLANMOV — Dice tomar «Credencial de Materia Movilidad» de PLANMESA, y PLANMESA no lo nombra _(dejó de aparecer)_
+  - `228a769e` PLANMOV — Dice tomar «Síndicos de Archivo» de PLANDIG, y PLANDIG no lo nombra _(dejó de aparecer)_
+  - `67e93f89` PLANMOV — Dice tomar «Personalidad Jurídica del río Paraná» de PLANTER, y PLANTER no lo nombra _(dejó de aparecer)_
+  - `a954df42` PLANPACTO — Dice tomar «Sorteo canónico de paneles» de PLANJUS, y PLANJUS no lo nombra _(dejó de aparecer)_
+  - `cd1f9117` PLANPUERTA — Dice tomar «Tablero de Reconversión» de PLANREP, y PLANREP no lo nombra _(dejó de aparecer)_
+  - `28407eb4` PLANREP — Dice tomar «Paneles Ciudadanos de PLANJUS» de PLANJUS, y PLANJUS no lo nombra _(dejó de aparecer)_
+  - `3405cc17` PLANRUTA — Dice tomar «Tableros Nacionales» de PLANDIG, y PLANDIG no lo nombra _(dejó de aparecer)_
+  - `49d764ad` PLANRUTA — Dice tomar «Ley de Transparencia de Costos» de PLANEB, y PLANEB no lo nombra _(dejó de aparecer)_
+  - `2c03cbe9` PLANRUTA — Dice tomar «Ley de Presupuesto Abierto» de PLANDIG, y PLANDIG no lo nombra _(dejó de aparecer)_
+  - `b1989aa6` PLANSEG — Dice tomar «Sistema JUS» de PLANJUS, y PLANJUS no lo nombra _(dejó de aparecer)_
+  - `487173de` PLANSEG — Dice tomar «Centro de Operaciones de Ciberseguridad» de PLANDIG, y PLANDIG no lo nombra _(dejó de aparecer)_
+  - `13d4d191` PLANSUS — Dice tomar «Criterio de arraigo» de PLANPUERTA, y PLANPUERTA no lo nombra _(dejó de aparecer)_
+  - `5c6a48c6` PLANTALLER — Dice tomar «Infraestructura de estadio A de PLANDIG» de PLANDIG, y PLANDIG no lo nombra _(dejó de aparecer)_
+  - `5783d077` PLANTER — Dice tomar «Mesa Civil de Territorio» de PLANMESA, y PLANMESA no lo nombra _(dejó de aparecer)_
+  - `a8c4f922` PLANTER — Dice tomar «Pactos de Cuidado Intercultural» de PLANCUIDADO, y PLANCUIDADO no lo nombra _(dejó de aparecer)_
+  - `c5bbef47` PLANTER — Dice tomar «Credencial de Materia en Tierra» de PLANMESA, y PLANMESA no lo nombra _(dejó de aparecer)_
+  - `ff15a46e` PLANTER — Dice tomar «Bastardas Pesqueras» de PLANEB, y PLANEB no lo nombra _(dejó de aparecer)_
+  - `3294c16b` PLANVIV — Dice tomar «panel JUS-1» de PLANJUS, y PLANJUS no lo nombra _(dejó de aparecer)_
+  - `a0efd779` PLANAGUA — Remite a su propia §18.6, que no existe _(dejó de aparecer)_
+  - `ef62ef0d` PLANVIV — Remite a su propia §14.2, que no existe _(dejó de aparecer)_
+  - `9acf2e67` PLANSEG — Dos títulos llevan el número 12.1 _(dejó de aparecer)_
+  - `4d094dca` PLANSEG — Dos títulos llevan el número 12.2 _(dejó de aparecer)_
+  - `8209ba48` PLANJUS — Las tablas dicen que PLANJUS recibe de PLANPUERTA, y arquitecto-data.ts no tiene arista entre los dos _(dejó de aparecer)_
+  - `91cf2b5d` PLANMEMORIA — Las tablas dicen que PLANMEMORIA recibe de PLANPUERTA, y arquitecto-data.ts no tiene arista entre los dos _(dejó de aparecer)_
+  - `3dc7c27b` PLANPUERTA — Las tablas dicen que PLANPUERTA recibe de PLANSAL, y arquitecto-data.ts no tiene arista entre los dos _(dejó de aparecer)_
+  - `37f48c4d` PLANPUERTA — Las tablas dicen que PLANPUERTA recibe de PLANEB, y arquitecto-data.ts no tiene arista entre los dos _(dejó de aparecer)_
+  - `3e8ce2c2` PLANPUERTA — Las tablas dicen que PLANPUERTA recibe de PLANVIV, y arquitecto-data.ts no tiene arista entre los dos _(dejó de aparecer)_
+  - `4001c9ee` PLANPUERTA — Las tablas dicen que PLANPUERTA recibe de PLANAGUA, y arquitecto-data.ts no tiene arista entre los dos _(dejó de aparecer)_
+  - `c4499cf9` PLANPUERTA — Las tablas dicen que PLANPUERTA recibe de PLANCUIDADO, y arquitecto-data.ts no tiene arista entre los dos _(dejó de aparecer)_
+  - `8197336f` PLANPUERTA — Las tablas dicen que PLANPUERTA recibe de PLANMEMORIA, y arquitecto-data.ts no tiene arista entre los dos _(dejó de aparecer)_
+  - `437a4062` PLAN24CN — Sus tablas ponen a 1 PLAN a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `f2e0a8ac` PLANAGUA — Sus tablas ponen a 2 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `51408e65` PLANCUIDADO — Sus tablas ponen a 2 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `2bb9895c` PLANDIG — Sus tablas ponen a 17 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `8507da30` PLANEB — Sus tablas ponen a 5 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `3918a4dd` PLANEDU — Sus tablas ponen a 4 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `b55a9daf` PLANEN — Sus tablas ponen a 3 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `7f008ef6` PLANISV — Sus tablas ponen a 1 PLAN a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `782e6c2e` PLANJUS — Sus tablas ponen a 8 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `ea1270da` PLANMEMORIA — Sus tablas ponen a 3 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `117b88f8` PLANMESA — Sus tablas ponen a 1 PLAN a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `3274115b` PLANMON — Sus tablas ponen a 4 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `84a85ff4` PLANREP — Sus tablas ponen a 7 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `50ace641` PLANSAL — Sus tablas ponen a 1 PLAN a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `a8d00b75` PLANSEG — Sus tablas ponen a 3 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `b9657e86` PLANSUS — Sus tablas ponen a 2 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `ee90b9e1` PLANTALLER — Sus tablas ponen a 1 PLAN a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `c76b3a86` PLANTER — Sus tablas ponen a 3 PLANes a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `b79c6569` PLANVIV — Sus tablas ponen a 1 PLAN a la vez en «aporta» y en «necesita»; la app dibuja una sola dirección _(dejó de aparecer)_
+  - `57a80d5f` PLAN24CN — PLANPUERTA dice aportarle a PLAN24CN, y PLAN24CN no nombra a PLANPUERTA ni una vez _(dejó de aparecer)_
+  - `a47e0b5f` PLANAGUA — PLANPACTO dice aportarle a PLANAGUA, y PLANAGUA no nombra a PLANPACTO ni una vez _(dejó de aparecer)_
+  - `463d267a` PLANCUIDADO — PLANPACTO dice aportarle a PLANCUIDADO, y PLANCUIDADO no nombra a PLANPACTO ni una vez _(dejó de aparecer)_
+  - `a902d3dc` PLANEDU — PLANPACTO dice aportarle a PLANEDU, y PLANEDU no nombra a PLANPACTO ni una vez _(dejó de aparecer)_
+  - `48ddc308` PLANEN — PLANPREGUNTA dice aportarle a PLANEN, y PLANEN no nombra a PLANPREGUNTA ni una vez _(dejó de aparecer)_
+  - `91e97a32` PLANISV — PLANPACTO dice aportarle a PLANISV, y PLANISV no nombra a PLANPACTO ni una vez _(dejó de aparecer)_
+  - `7e2f8dee` PLANISV — PLANPREGUNTA dice aportarle a PLANISV, y PLANISV no nombra a PLANPREGUNTA ni una vez _(dejó de aparecer)_
+  - `fc8dd8b7` PLANJUS — PLANPUERTA dice aportarle a PLANJUS, y PLANJUS no nombra a PLANPUERTA ni una vez _(dejó de aparecer)_
+  - `679be694` PLANMEMORIA — PLANPREGUNTA dice aportarle a PLANMEMORIA, y PLANMEMORIA no nombra a PLANPREGUNTA ni una vez _(dejó de aparecer)_
+  - `a847c76f` PLANMEMORIA — PLANPUERTA dice aportarle a PLANMEMORIA, y PLANMEMORIA no nombra a PLANPUERTA ni una vez _(dejó de aparecer)_
+  - `119a6b07` PLANPREGUNTA — PLANSUS dice aportarle a PLANPREGUNTA, y PLANPREGUNTA no nombra a PLANSUS ni una vez _(dejó de aparecer)_
+  - `185fc94f` PLANPREGUNTA — PLANPUERTA dice aportarle a PLANPREGUNTA, y PLANPREGUNTA no nombra a PLANPUERTA ni una vez _(dejó de aparecer)_
+  - `0c836aa4` PLANREP — PLANPUERTA dice aportarle a PLANREP, y PLANREP no nombra a PLANPUERTA ni una vez _(dejó de aparecer)_
+  - `0e272ea6` PLANVIV — PLANPACTO dice aportarle a PLANVIV, y PLANVIV no nombra a PLANPACTO ni una vez _(dejó de aparecer)_
+  - `cb37d2a4` PLANCUL — Nombra a PLANTRA, que no es un PLAN del registro _(dejó de aparecer)_
+  - `b448c82c` PLAN24CN — La numeración de secciones salta: falta 16 _(dejó de aparecer)_
+  - `0d339545` PLANAGUA — La numeración de secciones salta: falta 18 _(dejó de aparecer)_
+  - `31cd653b` PLANARCO — La numeración de secciones salta: falta 14 _(dejó de aparecer)_
+  - `e3d18ddc` PLANCUIDADO — La numeración de secciones salta: faltan 8, 15 _(dejó de aparecer)_
+  - `6ba0a09b` PLANDIG — La numeración de secciones salta: falta 18 _(dejó de aparecer)_
+  - `4f67dc82` PLANEB — La numeración de secciones salta: falta 14 _(dejó de aparecer)_
+  - `f367a313` PLANEDU — La numeración de secciones salta: falta 18 _(dejó de aparecer)_
+  - `eb8e193d` PLANEN — La numeración de secciones salta: falta 10 _(dejó de aparecer)_
+  - `9c31833a` PLANFOCO — La numeración de secciones salta: falta 18 _(dejó de aparecer)_
+  - `e8845b4a` PLANISV — La numeración de secciones salta: falta 21 _(dejó de aparecer)_
+  - `220e45ff` PLANJUS — La numeración de secciones salta: falta 20 _(dejó de aparecer)_
+  - `1bb0dd9a` PLANMEMORIA — La numeración de secciones salta: faltan 7, 13 _(dejó de aparecer)_
+  - `3591ad57` PLANMESA — La numeración de secciones salta: faltan 7, 13 _(dejó de aparecer)_
+  - `f55dbb79` PLANMOV — La numeración de secciones salta: falta 10 _(dejó de aparecer)_
+  - `4aca24e7` PLANPACTO — La numeración de secciones salta: falta 13 _(dejó de aparecer)_
+  - `02344701` PLANPREGUNTA — La numeración de secciones salta: falta 18 _(dejó de aparecer)_
+  - `6a1530a9` PLANREP — La numeración de secciones salta: falta 14 _(dejó de aparecer)_
+  - `ee7c1c30` PLANSEG — La numeración de secciones salta: falta 10 _(dejó de aparecer)_
+  - `1692d660` PLANTALLER — La numeración de secciones salta: faltan 7, 12 _(dejó de aparecer)_
+  - `eaea4a88` PLANTER — La numeración de secciones salta: faltan 10, 15 _(dejó de aparecer)_
+  - `e5e93d26` PLANVIV — La numeración de secciones salta: falta 14 _(dejó de aparecer)_
+  - `bdb870bd` PLANAGUA — PLANAGUA y PLANEB se nombran 13 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `cf53314c` PLANARCO — PLAN24CN y PLANARCO se nombran 12 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `ed2b6799` PLANARCO — PLANARCO y PLANCUL se nombran 38 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `6734cdea` PLANARCO — PLANARCO y PLANEB se nombran 15 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `4b95865f` PLANARCO — PLANARCO y PLANMEMORIA se nombran 24 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `ce7a4e1f` PLANDIG — PLANDIG y PLANISV se nombran 13 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `a9db071c` PLANDIG — PLANDIG y PLANREP se nombran 31 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `69fe7707` PLANEB — PLANEB y PLANREP se nombran 15 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `75b4f2da` PLANEDU — PLAN24CN y PLANEDU se nombran 17 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `9a23e7b5` PLANEDU — PLANEDU y PLANISV se nombran 19 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `ea52c69a` PLANEN — PLANEN y PLANGEO se nombran 14 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `20cc45f4` PLANGEO — PLAN24CN y PLANGEO se nombran 14 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `68e77325` PLANGEO — PLANGEO y PLANISV se nombran 14 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `7d6d34b3` PLANGEO — PLANGEO y PLANREP se nombran 19 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `2e41a351` PLANGEO — PLANGEO y PLANSAL se nombran 16 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `c2614315` PLANISV — PLANISV y PLANREP se nombran 32 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `8b4e1b1c` PLANJUS — PLANEDU y PLANJUS se nombran 12 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `2e7346c7` PLANMON — PLAN24CN y PLANMON se nombran 19 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `6b640152` PLANMON — PLANMON y PLANREP se nombran 20 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `a4798f69` PLANPREGUNTA — PLANARCO y PLANPREGUNTA se nombran 12 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `9966adb7` PLANREP — PLAN24CN y PLANREP se nombran 25 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `912002ba` PLANSAL — PLAN24CN y PLANSAL se nombran 20 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `cc1273fc` PLANSAL — PLANJUS y PLANSAL se nombran 12 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `fb01d7dd` PLANSAL — PLANREP y PLANSAL se nombran 13 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `d6e9cb44` PLANSUS — PLANEDU y PLANSUS se nombran 12 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `93d6fe54` PLANSUS — PLANREP y PLANSUS se nombran 17 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+  - `c9dfc1c9` PLANVIV — PLANEN y PLANVIV se nombran 18 veces y ninguna capa declara un vínculo _(dejó de aparecer)_
+
 ## 0 · 2026-11-10 — Línea de base: el corpus tal como estaba cuando se publicó el atlas
 
 Quedan abiertas 8 rotas, 331 para revisar y 81 notas. (sobre `d2791bea`)

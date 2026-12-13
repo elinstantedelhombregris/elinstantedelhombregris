@@ -2,11 +2,11 @@
   "code": "PLANREP",
   "nombre": "Plan Nacional de Reconversión del Empleo Público hacia la Economía Privada Productiva",
   "version": "4.0 — Marzo 2026",
-  "tesis": "Entre 1,2 y 1,8 millones de empleados públicos en puestos sin valor verificable no se despiden: se reconvierten, de forma voluntaria y con ingreso garantizado por 36 meses, hacia una Economía de la Vida y una Economía de la Inteligencia.",
+  "tesis": "PLANREP propone reconversión voluntaria para 1,2 a 1,8 millones de empleados públicos hacia la Economía de la Vida y la Economía de la Inteligencia, con acompañamiento por 36 meses y salario público decreciente hasta el mes 30.",
   "problema": "Según el documento, el Estado emplea unos 3,5 millones de personas y entre 1,2 y 1,8 millones ocupan puestos sin resultado medible. Ese sobreempleo cuesta USD 15.000–25.000M anuales, sostiene una presión fiscal de 29–32% del PBI y desalienta el emprendimiento. Los intentos previos fallaron por dar salida sin destino.",
-  "resumen": "Un Ente Autónomo creado por ley ofrece a empleados públicos en puestos prescindibles un ciclo de inmersión, formación y lanzamiento en 120 Centros de la Vida y 50 Centros de Inteligencia, más 50 unidades móviles. Mantiene salario decreciente durante 36 meses, seis redes de contención y un protocolo de fracaso. Crea el destino con compra pública del 5%, marketplace, cooperativas y bonos de impacto social. La sección 15 agrega fideicomisos, licencia de automatización y un dividendo nacional para horizontes posteriores.",
-  "horizonte": "Cinco fases: diagnóstico (meses 0–12), piloto (12–24), escala (24–60), transformación (años 5–10) y consolidación (años 10–20). Tres horizontes: el 1 es 2026–2035; fideicomisos y dividendo se activan en 2033–2043+. Cada participante recorre un calendario de 36 meses.",
-  "financiamiento": "Costo máximo de unos USD 3.500M por año, con déficit neto de USD 2.750M en el año 1. Lo cubren presupuesto, Bonos de Impacto Social, apadrinamiento corporativo, Alumni Funds y comisión del Marketplace. Desde el año 4 el balance es positivo.",
+  "resumen": "Un Ente Autónomo creado por ley ofrece a empleados públicos en puestos prescindibles un ciclo de inmersión, formación y lanzamiento en 120 Centros de la Vida y 50 Centros de Inteligencia, más 50 unidades móviles. Mantiene salario decreciente durante 30 meses y acompañamiento durante 36 meses, seis redes de contención y un protocolo de fracaso. Crea el destino con compra pública del 5%, marketplace, cooperativas y bonos de impacto social. La sección 15 agrega fideicomisos, licencia de automatización y un dividendo nacional para horizontes posteriores.",
+  "horizonte": "El piloto voluntario corresponde a la segunda etapa de la cartera. Cada participante recorre un ciclo de 36 meses. Los escenarios fiscales abarcan 2028–2030, 2030–2032, 2032–2036 y la visión 2040+.",
+  "financiamiento": "Costos anuales de USD 3.700M, 5.150M, 3.650M y 1.600M en cuatro etapas. Los primeros dos saldos son deficitarios. El primer excedente previsto en 2032–2036 requiere verificación y autorización antes de cualquier transferencia a PLANEDU.",
   "temas": [
     "trabajo-produccion",
     "estado-instituciones",
@@ -198,16 +198,15 @@
       "cita": "El Tablero Nacional de Reconversión muestra la ola en tiempo real"
     },
     {
-      "nombre": "Fideicomisos de Propósito Perpetuo",
+      "nombre": "Fideicomiso de Propósito Perpetuo para infraestructura",
       "alias": [
-        "Fideicomisos de Propósito Perpetuo",
-        "Fideicomiso de Propósito Perpetuo"
+        "Fideicomiso de Propósito Perpetuo para infraestructura"
       ],
       "tipo": "institucion",
       "que_es": "Cinco entidades autónomas (energía renovable, suelo vivo, infraestructura digital, vial provincial, vivienda social) que poseen activos productivos permanentes y co-invierten en automatizarlos.",
       "seccion": "15.1",
       "linea": 2198,
-      "cita": "Un Fideicomiso de Propósito Perpetuo es una entidad jurídica autónoma"
+      "cita": "un Fideicomiso de Propósito Perpetuo para infraestructura es una entidad jurídica autónoma"
     },
     {
       "nombre": "Licencia Social de Automatización",
@@ -236,8 +235,7 @@
       "nombre": "Economía de la Contribución",
       "alias": [
         "Economía de la Contribución",
-        "Índice de Contribución",
-        "Portfolio Ciudadano Único"
+        "Índice de Contribución"
       ],
       "tipo": "mecanismo",
       "que_es": "Sistema paralelo al mercado que reconoce y remunera actividades sin precio (cuidado, cultura, regeneración, mentoría). Usa validadores comunitarios y un Índice de Contribución que amplifica el DNP.",
@@ -258,20 +256,20 @@
       "cita": "Mecanismo de deliberación colectiva, inspirado directamente en los Paneles Ciudadanos de PLANJUS"
     },
     {
-      "nombre": "Panel de Adversarios",
+      "nombre": "Panel de Adversarios de PLANREP",
       "alias": [
-        "Panel de Adversarios"
+        "Panel de Adversarios de PLANREP"
       ],
       "tipo": "mecanismo",
       "que_es": "Panel trienal de 15–25 opositores al modelo que publica un informe de ataque. Toda crítica sin respuesta convincente obliga a revisar el diseño.",
       "seccion": "15.5",
       "linea": 2324,
-      "cita": "se convoca a un Panel de Adversarios: 15-25 personas que se OPONEN al modelo"
+      "cita": "se convoca a un Panel de Adversarios de PLANREP: 15-25 personas que se OPONEN al modelo"
     }
   ],
   "usa": [
     {
-      "nombre": "Autoridad Nacional de Cuentas y Evaluación (ANCE)",
+      "nombre": "Agencia Nacional de Calidad Educativa (ANCE)",
       "alias": [
         "ANCE"
       ],
@@ -307,14 +305,14 @@
         "Fondo de Convergencia Educativa"
       ],
       "origen": "PLANEDU",
-      "para_que": "Destino de parte del ahorro fiscal neto de PLANREP, incluido en la asignación consolidada a PLANEDU.",
+      "para_que": "El Fondo se incluye en la asignación educativa sobre el excedente neto y verificado de PLANREP.",
       "linea": 1004,
-      "cita": "10% asignado al ecosistema ¡BASTA! (PLANEDU, Fondo de Convergencia Educativa)"
+      "cita": "10% va a educación, incluido el Fondo de Convergencia Educativa"
     },
     {
       "nombre": "Paneles Ciudadanos de PLANJUS",
       "alias": [
-        "Paneles Ciudadanos de PLANJUS"
+        "Paneles Ciudadanos"
       ],
       "origen": "PLANJUS",
       "para_que": "Precedente directo del diseño de los Paneles Ciudadanos de Futuro Económico, tomados como prueba de que ciudadanos sorteados deliberan con legitimidad.",
@@ -332,14 +330,14 @@
       "cita": "Reconversión de cuidadoras domiciliarias a Referentes Territoriales formales"
     },
     {
-      "nombre": "Tallers",
+      "nombre": "Talleres Federales",
       "alias": [
-        "Tallers"
+        "Talleres"
       ],
       "origen": "PLANTALLER",
       "para_que": "Destino del empleo público reconvertido en coordinación, mentoría técnica y gestión operativa de los Tallers federales.",
       "linea": 2423,
-      "cita": "Reconversión del empleo público hacia coordinación y mentoría de Tallers"
+      "cita": "Reconversión del empleo público hacia coordinación y mentoría de Talleres"
     },
     {
       "nombre": "Reconversión Móvil",
@@ -350,6 +348,16 @@
       "para_que": "Ruta que absorbe 500.000 transportistas desplazados por automatización, financiada por el fondo de PLANMOV.",
       "linea": 2425,
       "cita": "Ruta \"Reconversión Móvil\" que absorbe 500.000 transportistas desplazados por automatización"
+    },
+    {
+      "nombre": "Portfolio Ciudadano Único",
+      "alias": [
+        "Portfolio Ciudadano Único"
+      ],
+      "origen": "PLANEDU",
+      "para_que": "Registrar aprendizajes, experiencia laboral y contribuciones durante la vida.",
+      "linea": 2273,
+      "cita": "**Portfolio Ciudadano Único.**"
     }
   ],
   "cifras": [
@@ -368,18 +376,18 @@
       "cita": "**1.2 y 1.8 millones de puestos públicos** no generan valor verificable"
     },
     {
-      "concepto": "Costo total del programa por período",
-      "valor": "~USD 3.500M/año; ~USD 4.950M/año; ~USD 3.500M/año; ~USD 1.450M/año",
+      "concepto": "Costo anual por etapa",
+      "valor": "USD 3.700M, 5.150M, 3.650M y 1.600M",
       "tipo": "presupuesto",
       "linea": 981,
-      "cita": "**Costo total** | **~USD 3.500M/año** | **~USD 4.950M/año**"
+      "cita": "**Costo total** | **USD 3.700M/año** | **USD 5.150M/año** | **USD 3.650M/año** | **USD 1.600M/año**"
     },
     {
-      "concepto": "Balance neto del programa por período",
-      "valor": "-USD 2.750M; -USD 150M; +USD 12.200M/año; +USD 26.150M/año",
+      "concepto": "Balance neto anual proyectado en las cuatro etapas",
+      "valor": "−USD 2.950M, −USD 350M, +USD 12.050M y +USD 26.000M",
       "tipo": "presupuesto",
       "linea": 989,
-      "cita": "**BALANCE NETO** | **-USD 2.750M** | **-USD 150M** | **+USD 12.200M/año**"
+      "cita": "**BALANCE NETO** | **-USD 2.950M/año** | **-USD 350M/año** | **+USD 12.050M/año** | **+USD 26.000M/año**"
     },
     {
       "concepto": "Inversión total en 120 Centros de la Vida",
@@ -403,11 +411,11 @@
       "cita": "5% = USD 1.000–1.250M/año en demanda garantizada para egresados de la Economía de la Vida"
     },
     {
-      "concepto": "Asignación del ahorro neto de PLANREP a PLANEDU",
-      "valor": "10-15% del ahorro neto; USD 1.500-3.500M/año a régimen; desde el Año 4",
+      "concepto": "Asignación de PLANREP para expansión educativa",
+      "valor": "10% del excedente verificado en transición y 10–15% en régimen. Primera ventana en 2032–2036.",
       "tipo": "fuente",
-      "linea": 1008,
-      "cita": "La asignación consolidada es del 10-15% del ahorro neto de PLANREP"
+      "linea": 2418,
+      "cita": "**PLANEDU** | IMPORTANT | FINANCIAL | Para la expansión, 10% del excedente verificado en transición y 10–15% a régimen, incluido el Fondo de Convergencia. Primer saldo positivo previsto en"
     },
     {
       "concepto": "Comisión del Marketplace PLANREP",
@@ -431,11 +439,11 @@
       "cita": "Egresados exitosos contribuyen con el **2% de sus ingresos durante 5 años**"
     },
     {
-      "concepto": "Duración de la transición con ingreso garantizado",
-      "valor": "36 meses",
+      "concepto": "Duración de la transición",
+      "valor": "36 meses de acompañamiento con salario público hasta el mes 30",
       "tipo": "plazo",
-      "linea": 1613,
-      "cita": "La transición dura 36 meses. Tres años."
+      "linea": 2084,
+      "cita": "3. **Ingreso de transición:** se mantiene el 100% del salario público durante 18 meses, el 80% durante los seis siguientes y el 50% durante otros seis. En los últimos seis meses del ciclo de 36"
     },
     {
       "concepto": "Salario público durante la formación",
@@ -469,15 +477,15 @@
   "acoples": [
     {
       "con": "PLANEDU",
-      "que": "Recibe parte del ahorro fiscal neto de PLANREP a partir del año 4; sus graduados se vuelven Maestros de Oficio. PLANREP toma de PLANEDU la ANCE y la Escuela del Futuro.",
+      "que": "Educación participa en el excedente verificado para expansión desde 2032–2036 como primera ventana posible. El Fondo de Convergencia está incluido.",
       "linea": 2418,
-      "cita": "15% del ahorro neto de PLANREP financia educación"
+      "cita": "**PLANEDU** | IMPORTANT | FINANCIAL | Para la expansión, 10% del excedente verificado en transición y 10–15% a régimen, incluido el Fondo de Convergencia. Primer saldo positivo previsto en"
     },
     {
       "con": "PLAN24CN",
-      "que": "Los egresados de El Refugio son mano de obra para las 24 ciudades nuevas; el Fideicomiso de Vivienda Social opera en ellas.",
+      "que": "El Refugio cubre demanda de PLANVIV en ciudades existentes mientras PLAN24CN continúa en diseño.",
       "linea": 337,
-      "cita": "Pipeline laboral directo para PLAN24CN"
+      "cita": "Demanda de PLANVIV en ciudades existentes. PLAN24CN sigue en diseño"
     },
     {
       "con": "PLANISV",
@@ -487,9 +495,9 @@
     },
     {
       "con": "PLANVIV",
-      "que": "Mano de obra: artesanos del Refugio construyen y retrofitean viviendas.",
+      "que": "El Refugio proyecta 35.000 egresados activos en 2032. La oferta por localidad, fecha y oficio requiere confirmación para cada obra.",
       "linea": 2419,
-      "cita": "Artesanos del Refugio construyen y retrofitean viviendas"
+      "cita": "**PLANVIV** | IMPORTANT | LABOR | El Refugio proyecta 35.000 egresados activos en el país en 2032. La disponibilidad para cada obra se verifica por localidad, oficio y fecha. Los 800–1.000 de"
     },
     {
       "con": "PLANSEG",
@@ -507,7 +515,7 @@
       "con": "PLANTALLER",
       "que": "Personal: empleo público reconvertido se redirige a coordinar y mentorear los Tallers federales.",
       "linea": 2423,
-      "cita": "Reconversión del empleo público hacia coordinación y mentoría de Tallers"
+      "cita": "Reconversión del empleo público hacia coordinación y mentoría de Talleres"
     },
     {
       "con": "PLANCUIDADO",
@@ -540,32 +548,7 @@
       "cita": "Depende de: PLANRUTA, PLANEDU."
     }
   ],
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "El ingreso de transición difiere: el calendario paga 100% durante 18 meses y luego baja a 80%, 50% y 0%; la ley propuesta paga 100% en formación, 80% por 12 meses y 50% por 12 meses más.",
-      "linea": 2084,
-      "cita": "El participante cobra el 100% de su salario público durante la formación y el 80% durante los primeros 12 meses de actividad independiente"
-    },
-    {
-      "con": "interno",
-      "que": "El título de la sección dice cinco redes de contención, pero el texto enumera seis (la Red Comunitaria es la sexta) y otras secciones hablan de seis.",
-      "linea": 1639,
-      "cita": "### 8.2 Las Cinco Redes de Contención"
-    },
-    {
-      "con": "PLANEDU",
-      "que": "La sección de integración fija 15% del ahorro neto y financia el lanzamiento de PLANEDU; la sección fiscal fija 10-15% y dice que PLANEDU no cuenta con fondos de PLANREP antes del año 4.",
-      "linea": 2431,
-      "cita": "15% del ahorro neto fiscal de la reconversión financia el lanzamiento de PLANEDU"
-    },
-    {
-      "con": "interno",
-      "que": "El título de la fase piloto anuncia 20.000 personas y el texto de la misma fase habla de 25.000.",
-      "linea": 1853,
-      "cita": "Las primeras 25.000 personas ingresan al programa en la segunda fase"
-    }
-  ],
+  "tensiones": [],
   "sin_resolver": [
     {
       "que": "La forma exacta de los horizontes 2 y 3 no la fija el documento: la define la sociedad por deliberación colectiva.",

@@ -1,15 +1,15 @@
 {
  "018b8454": [
   "Marzo 2026 | Versión 1.2 (bloque MECANISMOS, agosto 2026)",
-  "**Versión:** 1.0"
+  "**Versión:** 1.2"
  ],
  "02a5d6af": [
   "**El dato:** entre 75 y 80% de la recaudación propia provincial; entre 4,0 y 4,5% del PBI, unos USD 20.000 a 22.500 millones por año. Esta es la falla que la sección de recaudación de este documento tiene que contestar con un sustituto escrito, y no con otra p",
-  "La falla 5 dejó planteadas dos verdades simultáneas que no se resuelven por separado, y de ahí sale todo lo que sigue. Un sustituto que se limite a bajar el impuesto no es un sustituto: es la resta que la Sección 3 ya descartó, con mejor prensa. Son cuatro pun"
+  "La falla 5 dejó planteadas dos verdades simultáneas que no se resuelven por separado, y de ahí sale todo lo que sigue. Un sustituto que se limite a bajar el impuesto no es un sustituto: es la resta que la Sección 3 ya descartó, con mejor prensa. Son entre cuat"
  ],
  "0310d04d": [
   "| 3.000 Centros de Vitalidad — construcción/adaptación | ~USD 1.500M [est.] | ~USD 500.000 por Centro (adaptación de espacios existentes) |",
-  "Esto no es teoría. Cada Centro de Vitalidad que funciona es un punto de reducción de consumo farmacéutico. A escala — 5.000 Centros, 2 millones de Familias Mentoras, 30 millones de personas impactadas — el efecto sobre el mercado es devastador para la industri",
+  "El escenario de expansión prevé más de 3.000 Centros de Vitalidad y más de 25.000 Familias Mentoras. Se mide por separado la atención primaria en 5.000 centros de salud del piloto de 24 meses.",
   "- **3.000+ Centros de Vitalidad:** Cobertura del 80% de los barrios del país. El Centro de Vitalidad es tan normal como la escuela o la salita — parte del paisaje urbano y rural."
  ],
  "04887846": [
@@ -18,51 +18,51 @@
   "> **CANONICAL_ARCHITECTURE:** 27 thematic + PLANRUTA protocol — este PLAN sigue siendo **uno** de los 27 (o el protocolo, si es PLANRUTA). **Sin splits.**"
  ],
  "061215f7": [
-  "PLANEDU forma parte de lo que llamamos el **proyecto ¡BASTA!** — dieciséis mandatos estratégicos interconectados que abordan las crisis estructurales que la Argentina arrastra como cadenas: PLAN24CN (ciudades nuevas), PLANREP (reconversión del empleo público),",
+  "El **proyecto ¡BASTA!** reúne 27 planes temáticos y el protocolo PLANRUTA. Este recorrido por las primeras dieciséis propuestas incluye PLAN24CN (ciudades nuevas), PLANREP (reconversión del empleo público), PLANISV (infraestructura biológica del suelo), PLANED",
   "PLANEDU incorpora las cinco constantes. La ANCE es la institución autónoma. Los Maestros Creadores son el docente primero. El Pacto de la Dignidad es el co-diseño con los sindicatos. El portfolio es la medición de lo que importa. Y el proyecto ¡BASTA! es el co",
-  "**PLANEDU es uno de los dieciséis mandatos del proyecto ¡BASTA!.**",
+  "**PLANEDU es uno de los 27 planes temáticos del proyecto ¡BASTA!.**",
   "| **PLAN24CN** | Colapso urbano y concentración territorial | 24 ciudades nuevas diseñadas para el bienestar humano — donde cada calle, cada parque, cada edificio está pensado para que la vida sea buena |"
  ],
  "08151c0d": [
-  "**Presupuesto constitucional protegido:** 0.05% del PBI (aproximadamente USD 300-400M anuales en régimen), no modificable por decreto, con mecanismos de indexación a inflación.",
-  "**Fase 3 (Años 6+):** presupuesto constitucional protegido al 0.07% del PBI, indexado.",
-  "- Define su presupuesto constitucional protegido (0.07% del PBI)."
+  "**Presupuesto:** PLANPACTO asigna al escalón 7 un equivalente conjunto de 0,15% del PBI para deliberación y memoria. El reparto con PLANMEMORIA queda sujeto al presupuesto aprobado, sin piso constitucional propio para la AMCC.",
+  "**Fase 3 (Años 6+):** dentro del escalón 7 compartido, cualquier gasto por encima del reparto aprobado requiere financiamiento adicional sin protección automática.",
+  "- Exige publicar los créditos aprobados y el reparto del escalón 7 de PLANPACTO con PLANMEMORIA."
  ],
  "0aaac6a9": [
-  "| **PLANEDU** | CRITICAL | INSTITUTIONAL | A partir de Fase 1: Bastón Memorial a los 12 años como rito cívico en la escuela (Fase 0 de PLANMEMORIA es arranque del archivo federado de 7 nodos) |"
+  "| **PLANEDU** | CRITICAL | INSTITUTIONAL | Las escuelas apoyan el Bastón Memorial desde el piloto M1, con dos nodos iniciales. Los siete nodos se completan en M2. |"
  ],
  "0acf3463": [
-  "> **REVISIÓN 2026-04-28:** la \"Agencia Nacional de Memoria autárquica con presupuesto protegido\" se difiere a tranche-3 con activación tras 24m de prueba. En tranche-3 inicial opera como **execution cell** (Comisión asesora interministerial; ver `TABLA_AGENCIA",
-  "**Forma jurídica:** Ente autárquico con presupuesto constitucional protegido.",
-  "**Régimen pleno (post-2037, condicional a 24m de prueba):** Presupuesto constitucional protegido **(diferida a evaluación al cierre de tranche-3+; reforma constitucional fuera del horizonte de la remediación 2026-04-26)**."
+  "> **Tranche-3:** la Comisión Asesora Interministerial de Memoria inicia la red de nodos federados. La eventual autarquía de la ANM se evalúa después de 2037 y exige al menos 24 meses de prueba, resultados publicados y ley.",
+  "**Forma jurídica:** comisión asesora interministerial al inicio. La autarquía de la ANM requiere evaluación posterior a 2037 y ley.",
+  "**Régimen pleno (post-2037, condicional a 24 meses de prueba):** con un PBI de referencia de USD 640.000M, el escalón 7 equivale a USD 960M anuales. Los costos conjuntos de PLANMESA y PLANMEMORIA suman USD 1.212–1.814M. La diferencia de USD 252–854M requiere p"
  ],
  "0ae45ce2": [
-  "| **PLANTRA** | Estaciones como Nodos: bibliotecas en andenes, Granaderos acompañantes, Cultura Ambiente en tránsito |",
-  "**Qué no cambia, para que nadie lo suponga.** Esta nota no le crea presupuesto ni agencia a PLANCUL, que por decisión propia y declarada opera sin organismo estatal y sin partida dedicada. No modifica ningún dispositivo, ninguna meta ni ninguna fase de este do"
+  "| **PLANMOV** | Estaciones como nodos culturales. Bibliotecas en andenes, Granaderos acompañantes y Cultura Ambiente en tránsito, por acuerdo local |",
+  "**Alcance.** PLANCUL sigue sin organismo estatal ni partida dedicada. La fila de movilidad en 5.1 remite a PLANMOV para el posible uso cultural de estaciones. La actividad requiere acuerdo local y no se presume un aporte financiero."
  ],
  "0c0ffac1": [
-  "Trescientos kilómetros al este de Pergamino, en Villa Devoto, CABA, Julia Iannelli tiene cincuenta y dos años y es bibliotecaria municipal en una biblioteca barrial del barrio. Trabaja ahí desde los treinta y cuatro, después de una década como docente suplente",
-  "Julia del Preámbulo — bibliotecaria jubilada en Mar del Plata, con un Ford Fiesta 2018 parado 22 horas por día en la puerta de su casa — es la cara cotidiana de esta falla. No es pereza ni falta de voluntad: no existe la institución que le permita aportar ese ",
-  "El aportante recibe un Crédito Kilómetro (CK) por cada kilómetro que su activo es usado por un tercero en la red BAMD. Un CK equivale a un kilómetro del MKC+ o a su valor en pesos al tipo de cambio oficial del Tablero Nacional. Caso Julia, bibliotecaria de Lin",
-  "**Propietario de auto ocioso (Julia en Palermo).** Tu auto puede trabajar para vos cuando no lo usás. La Bastarda de Activos Móviles Disponibles es plataforma pública donde cedés kilómetros a cambio de Créditos de Kilómetros, que después canjeás por viajes pro"
+  "Trescientos kilómetros al este de Pergamino, en Villa Devoto, CABA, Julia Iannelli tiene cincuenta y dos años y es bibliotecaria municipal en una biblioteca barrial. Trabaja ahí desde los treinta y cuatro, después de una década como docente suplente de primari",
+  "Julia del Preámbulo — bibliotecaria municipal de Villa Devoto, con un Ford Fiesta 2018 que sale de la cochera seis horas por semana — es la cara cotidiana de esta falla. No es pereza ni falta de voluntad: no existe la institución que le permita aportar ese aut",
+  "El aportante recibe un Crédito Kilómetro (CK) por cada kilómetro que un tercero recorre con su vehículo en la red BAMD. Un CK equivale a un kilómetro del MKC+ o a su valor en pesos según el Tablero Nacional de Movilidad. Julia Iannelli, la bibliotecaria munici",
+  "**Propietario de auto ocioso (Julia en Villa Devoto).** Tu auto puede trabajar para vos cuando no lo usás. La Bastarda de Activos Móviles Disponibles es plataforma pública donde cedés kilómetros a cambio de Créditos de Kilómetros, que después canjeás por viaje"
  ],
  "0d5958a1": [
-  "**Nota de secuenciación:** PLANMON es el undécimo mandato en secuencia de lanzamiento. Las leyes y agencias de PLANJUS y PLANREP se establecen primero (Año 0, Q1-Q2), seguidos por PLANDIG y PLANEB (Año 0, Q3-Q4), y los mandatos subsiguientes. PLANMON lanza su "
+  "**Nota de secuenciación.** PLANMON mantiene carácter de investigación durante los tres tramos. Los años de la simulación se cuentan dentro del ensayo y no fijan una fecha de lanzamiento, sustitución monetaria ni giro fiscal."
  ],
  "0fe957e0": [
-  "**El dato:** ningún PLAN del proyecto lo diseñó, lo criticó ni lo reemplazó. «ATN» y «Aportes del Tesoro Nacional» tienen cero menciones en las 46.234 líneas de los veintitrés documentos anteriores a este. El único instrumento del federalismo fiscal argentino "
+  "**El dato:** ningún PLAN del proyecto lo diseñó, lo criticó ni lo reemplazó. «ATN» y «Aportes del Tesoro Nacional» tienen cero menciones en las 46.234 líneas de los veintitrés documentos revisados al redactar este PLAN en julio de 2026. El único instrumento de"
  ],
  "1014b9a0": [
-  "**Y ahora la concesión, que va escrita y no escondida.** Los dos mandatos previos de esa línea son ambos de no distribuir: preservación de capital (`PLANTER:163`) y reserva contra el derrumbe del dividendo si caen los commodities (`:710`, `:839`). **Bajarla de",
-  "**`PLANTER` pierde ocho puntos de su protocolo y la mitad de la reserva de su propio dividendo.** Es el perdedor grande de este PLAN, es un PLAN aliado, y no se maquilla. El Fondo Intergeneracional baja de 15 a 7 puntos del flujo del Fondo Soberano Ciudadano —"
+  "**Y ahora la concesión, que va escrita y no escondida.** Los dos mandatos previos de esa línea son ambos de no distribuir: preservación de capital (`PLANTER:163`) y reserva contra el derrumbe del dividendo si caen los commodities (`PLANTER:722`, `:851`). **Baj",
+  "**`PLANTER` pierde ocho puntos de su protocolo y más de la mitad del aporte ordinario a la reserva de su dividendo.** Es el perdedor grande de este PLAN, es un PLAN aliado, y no se maquilla. El Fondo Intergeneracional baja de 15 a 7 puntos del flujo del Fondo "
  ],
  "11873ea9": [
-  "> **Presupuesto canónico:** 0.6B/año + 0.8B inv 24m (línea PLANEDU del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** F01, F10.",
+  "> **Presupuesto canónico:** 0.6B/año + 0.8B inv 24m (línea PLANEDU del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** F01 solo por el monto anual que Economía reasigne a educación tras la certificación de Energía, y F10 por convenios provinciales efectivos. Cada g",
   "**Tesis Central:** El sistema educativo argentino no necesita una reforma más. Necesita una refundación basada en un propósito nuevo: formar seres humanos capaces de crear experiencias humanas extraordinarias — para sí mismos, para su comunidad y para el mundo",
-  "| **TOTAL INCREMENTAL** | **~3.400** | **~5.680** | **~6.780** | **~10.280** | **Sobre el gasto actual de ~30.000M/año** |"
+  "| **TOTAL INCREMENTAL** | **2.050** | **4.130** | **6.230** | **10.280** | Promedios anuales de diseño sobre el gasto existente, sujetos a habilitación y financiamiento. |"
  ],
  "126185cc": [
-  "| **PLANSAL** | CRITICAL | INSTITUTIONAL | A partir de Fase 1: APS territorial integra Pactos como dato clínico; articula con Referentes (Fase 0 de PLANCUIDADO es Ley ANCV + piloto registral) |",
+  "| **PLANSAL** | CRITICAL | INSTITUTIONAL | La APS territorial articula con Referentes. El piloto registral parte del programa interministerial con PIA aprobado. La incorporación de datos de los Pactos requiere autorización. |",
   "> **REVISIÓN 2026-04-28:** PLANCUIDADO es **tranche-2** (entrada 24-30m, ventana 2028-2030). El cronograma original \"Año 1-5\" se reescribe como etapas dentro de tranche-2 + tranche-3. **PIA aprobado** es gate obligatorio antes de cualquier piloto (datos de sal"
  ],
  "13d74ff2": [
@@ -70,271 +70,271 @@
   "> **CANONICAL_ARCHITECTURE:** 27 thematic + PLANRUTA protocol — este PLAN sigue siendo **uno** de los 27, sin split."
  ],
  "167e7b32": [
-  "| Posición geográfica | Cono Sur, biocéanica, puerta antártica | 5.117 km de costa atlántica, paso bioceánico | Nodo logístico entre Atlántico, Pacífico y Antártida |",
+  "| Posición geográfica | Cono Sur, biocéanica, puerta antártica | Costa oceánica según la referencia de PLANTER en 27.1, paso bioceánico | Nodo logístico entre Atlántico, Pacífico y Antártida |",
   "El diagnóstico está en PLANTER y es el siguiente. Argentina tiene 4.725 km de costa oceánica y una zona económica exclusiva de aproximadamente 1.500.000 km². La Prefectura Naval opera menos de quince buques con capacidad de patrullaje continuo. Entre 300 y 500"
  ],
  "16d5a046": [
-  "> **Presupuesto canónico:** 0.1B/año + 0.5B inv 24m (línea PLANEB del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** F07 (capital cooperativo).",
-  "**Presupuesto protegido:** 0.1% del PBI como piso constitucional. En 2026, eso equivale a aproximadamente USD 500-600 millones — suficiente para mantener la infraestructura del Protocolo, el equipo técnico, y el Fondo de Solidaridad. A medida que la Red crece,"
+  "> **Presupuesto canónico:** 0.1B/año + 0.5B inv 24m (línea PLANEB del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** F07 (capital cooperativo confirmado para el piloto). Los USD 700M de costo a 24 meses requieren cobertura documentada antes de comprometer cada tra",
+  "**Presupuesto:** el piloto usa la partida de PLANEB, sin piso constitucional propio. Cualquier asignación protegida sigue el marco de PLANPACTO, por hasta ocho años y renovable por ley. Los aportes de la Red podrán cubrir costos de la ANEB a medida que se reca"
  ],
  "239560f1": [
-  "> **Presupuesto canónico:** 50M/año + 150M inv 24m (línea PLANISV del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** F02 parcial, INTA convenio.",
-  "> **Presupuesto canónico:** 1.0% PBI / cap 50-300 pilotos — fuentes: F02 (BID parcial), INTA. **Future returns prohibidos como fuente activa de tranche-1.**",
-  "| **Reestructuración de retenciones** | Redirigir una fracción de los derechos de exportación agropecuarios del ingreso general a inversión en infraestructura de suelo. Una afectación del 1% sobre las retenciones de soja sola generaría USD 300–500 millones/año",
-  "- **Porcentaje fijo:** Entre el 0,5% y el 1% de la recaudación total por derechos de exportación agropecuarios se destina automáticamente al Fondo Nacional de Suelo Vivo. A valores actuales de recaudación (USD 8.000-12.000 millones/año por retenciones totales,"
+  "> **Presupuesto canónico:** USD 50M/año de operación y USD 150M de inversión en 24 meses (USD 250M con dos años completos). **Fuentes:** convenio con INTA y solo la porción de F02 expresamente autorizada para suelo y descontada de la disponibilidad de PLANAGUA",
+  "> **Presupuesto canónico:** USD 50M/año de operación + USD 150M de inversión en 24 meses para 50–300 pilotos. Se habilitan con convenio INTA, LMV-07 y fondos confirmados en el libro mayor. F02 requiere asignación parcial autorizada. No se adelantan ingresos fu",
+  "| **Reestructuración de retenciones** | Entre el 0,5% y el 1% de la recaudación por derechos de exportación agropecuarios, según la Sección 18.4. PLANPACTO distribuye los fondos una vez autorizada la afectación. | Aproximadamente USD 25–80M anuales a régimen |",
+  "- **Porcentaje fijo propuesto.** Entre el 0,5% y el 1% de los derechos de exportación agropecuarios. Con USD 8.000–12.000M anuales de retenciones totales y participación agropecuaria del 60–70%, la base sería USD 4.800–8.400M. Los extremos dan USD 24–84M, apro"
  ],
  "2511cefe": [
-  "| **TOTAL** | **3.700–10.000** | |"
+  "> **Nota de frontera con PLANPREGUNTA (2026-08-01).** La fila de reasignación del presupuesto de ciencia y tecnología es de PLANDIG y sigue siéndolo. `PLANPREGUNTA` —vigésimo quinto PLAN— **no reclama el incremento hasta el 0,39% legal** y lo declara por escri"
  ],
  "2af762ac": [
-  "| **TOTAL ANUAL PROMEDIO** | **USD 300–600M/año** | **USD 450–700M/año** | **USD 400–600M/año** | — |",
-  "| Costo total de PLANJUS (10 años) | USD 3.300–5.700M |",
-  "| Costo total (10 años) | USD 6.500M (+50% sobrecosto) | USD 4.500M | USD 3.300M (eficiencia por escala) |"
+  "| **PROMEDIO ANUAL** | **USD 283,3–566,7M** | **USD 327,5–542,5M** | **USD 383,3–593,3M** | **USD 331–565M** |",
+  "| Costo total de PLANJUS (10 años) | USD 3.310–5.650M |",
+  "| Costo total (10 años) | USD 6.500M (+44,4% sobre el caso base) | USD 4.500M | USD 3.300M (eficiencia por escala) |"
  ],
  "2b133053": [
-  "PLANISV forma parte de lo que llamamos el **proyecto ¡BASTA!** — dieciséis mandatos estratégicos interconectados que abordan, en conjunto, las crisis estructurales que la Argentina arrastra como cadenas: PLAN24CN (ciudades nuevas), PLANREP (reconversión del em"
+  "El **proyecto ¡BASTA!** reúne 27 planes temáticos y el protocolo PLANRUTA. Este recorrido por las primeras dieciséis propuestas incluye PLAN24CN (ciudades nuevas), PLANREP (reconversión del empleo público), PLANISV (infraestructura biológica del suelo), PLANED"
  ],
  "2e04c608": [
-  "| **Régimen** | Año 5+ | Superávit creciente (+USD 12.200M a +USD 26.150M) | 70% destinado a reducción de impuestos al sector privado. 15% asignado al ecosistema ¡BASTA! (PLANEDU recibe 10-15% del ahorro neto; Fondo de Convergencia Educativa incluido en esa as",
-  "- **PLANEDU** puede contar con financiamiento proveniente de PLANREP **a partir del Año 4**, no antes. La asignación consolidada es del 10-15% del ahorro neto de PLANREP, que incluye tanto el piso constitucional educativo como el Fondo de Convergencia Educativ",
-  "| **PLANEDU** | CRITICAL | FINANCIAL | 15% del ahorro neto de PLANREP financia educación |",
-  "| **PLANEDU** | CRITICAL | FINANCIAL | 15% del ahorro neto fiscal de la reconversión financia el lanzamiento de PLANEDU; además los graduados del Camino se convierten en Maestros de Oficio docentes |"
+  "| **Régimen** | Tras verificar continuidad del excedente | Hasta +USD 26.000M/año en la visión 2040+ | 70% para reducción de impuestos, 15% para el ecosistema ¡BASTA! (educación recibe del 10 al 15% del saldo neto dentro de esa partida), 10% para estabilizació",
+  "- **PLANEDU** financia el arranque por sus propias vías. Para la expansión estima USD 1.500–3.500M/año a régimen, con el Fondo de Convergencia incluido. Cada ejercicio se liquida sobre el excedente efectivamente verificado y dentro del porcentaje de la Tabla 1",
+  "| **PLANEDU** | IMPORTANT | FINANCIAL | Para la expansión, 10% del excedente verificado en transición y 10–15% a régimen, incluido el Fondo de Convergencia. Primer saldo positivo previsto en 2032–2036. |",
+  "| **PLANEDU** | IMPORTANT | LABOR | Estándares de formación y registros de cohortes para acreditar egresos sin contar dos veces a la misma persona. |"
  ],
  "2f0e31e1": [
   "**TABLA 7: Las Seis Agro-Regiones de PLANISV**",
-  "La Argentina tiene 23 provincias y la Ciudad Autónoma de Buenos Aires. PLANISV organiza el territorio en 6 agro-regiones (Pampeana, NEA, NOA, Cuyo, Patagonia, Buenos Aires periurbano). Dos asientos rotan entre las 6 regiones: cada región designa un representan"
+  "Las provincias y la Ciudad Autónoma de Buenos Aires se agrupan a efectos de representación en seis áreas administrativas (Pampeana, NEA, NOA, Cuyo, Patagonia y Buenos Aires periurbano). La Tabla 7 usa zonas agroclimáticas para medir riesgos. Por eso distingue "
  ],
  "2f10dfb7": [
   "**Triple cerradura anticorrupción** (modelo ANEB de PLANEB):",
-  "**Punto 2: El Fondo Soberano elimina la necesidad de tomar deuda para shocks.** El Fondo Soberano Bastardo funciona como amortiguador anticíclico. En vez de ir al FMI cada vez que hay una crisis, Argentina usa las reservas del Fondo — cuyo gasto de emergencia "
+  "**Punto 2. Reserva anticíclica.** Toda intervención monetaria requeriría reservas propias y una fuente de reposición verificada. El FSC de PLANTER no puede garantizar la deuda ni sustituir por sí solo el crédito de emergencia."
  ],
  "2f54b912": [
-  "Comunidades originarias tienen protocolos propios de cuidado que merecen reconocimiento jurídico específico. Articulación con PLANTER (Plan de Tierra y Pueblos Originarios) pendiente de redacción."
+  "Las comunidades originarias tienen protocolos propios de cuidado. PLANTER aporta los mecanismos de consulta y PLANCUIDADO formaliza los Pactos Interculturales con las comunidades que adhieran."
  ],
  "2fb384a9": [
-  "**a) Aporte de tierra fiscal.** La provincia identifica y transfiere en comodato o cesión parcelas de tierra fiscal aptas para el desarrollo urbano. No se trata de cualquier tierra: debe cumplir con los criterios de localización definidos en la Sección 6 (cone"
+  "**a) Aporte de tierra fiscal.** La provincia identifica y transfiere en comodato o cesión parcelas de tierra fiscal aptas para el desarrollo urbano. No se trata de cualquier tierra: debe cumplir con los criterios de localización definidos en la Sección 4.1 (co"
  ],
  "315c1427": [
   "| Plan destinatario | Naturaleza | Tipo | Qué aporta |",
-  "- Provee a: PLANCUL, PLANCUIDADO, PLANTALLER."
+  "- Aportes operativos a PLANMON, PLAN24CN, PLANVIV, PLANGEO, PLANTALLER, PLANMOV, PLANDIG y PLANJUS. PLANCUL y PLANCUIDADO pueden utilizar el modelo si lo adoptan."
  ],
  "331ec929": [
-  "| **PLANEN** | CRITICAL | FINANCIAL | Regalías energéticas (USD 800M-3500M+/año) por hidrocarburos, minería y renovables capitalizan el Fondo Soberano Ciudadano |",
-  "| **PLANEN** | CRITICAL | FINANCIAL | Regalías energéticas (USD 800M-3500M+/año) capitalizan Fondo Soberano |"
+  "| **PLANEN** | IMPORTANT | DATA | Escenarios de ponderación energética para investigación, sin condicionar la operación. |",
+  "| **PLANEN** | CRITICAL | FINANCIAL | Datos de producción y precios para contrastar las regalías registradas en el FSC de PLANTER. |"
  ],
  "35556b93": [
-  "| **Total operativo + en desarrollo** | | | | **~227.000** | |",
+  "| **Total operativo + en desarrollo** | | | | **207.000** | |",
   "| Olaroz | Jujuy | Allkem/Livent JV | Operativo (expansión) | 42.500 | Salar |",
   "| Pastos Grandes | Salta | Millennial Lithium / LIVENT | En desarrollo | 24.000 | Salar |"
  ],
  "359dbb42": [
   "En la Sección 2.3 recorrimos las doce raíces enfermas de la Argentina. Vimos cómo cada dimensión de la vida — el cuerpo, la alimentación, los vínculos, la familia, los amigos, el trabajo, el dinero, el crecimiento, el sentido, el juego, el entorno, la comunida",
-  "2. **Espacios de movimiento libre.** Cada Centro de Vitalidad (Sección 8) incluye un espacio abierto de movimiento: no un gimnasio con máquinas — un lugar para caminar, bailar, hacer yoga, jugar al fútbol, trabajar la tierra de la huerta, estirarse al sol. Sin",
-  "**Encuadre:** No es un beneficio laboral — es una inversión en salud pública. Los primeros 1.000 días (ver Sección 9) definen la salud de toda una vida. Un bebé que recibe lactancia exclusiva 6 meses, contacto piel a piel permanente, y padres presentes y no de",
-  "| Denuncias de violencia doméstica | En aumento [línea 144] | Aumento de denuncias + reducción de reincidencia |"
+  "2. **Espacios de movimiento libre.** Cada Centro de Vitalidad (Sección 9.1) incluye un espacio abierto de movimiento: no un gimnasio con máquinas — un lugar para caminar, bailar, hacer yoga, jugar al fútbol, trabajar la tierra de la huerta, estirarse al sol. S",
+  "**Encuadre:** No es un beneficio laboral — es una inversión en salud pública. Los primeros 1.000 días (ver Sección 4) definen la salud de toda una vida. Un bebé que recibe lactancia exclusiva 6 meses, contacto piel a piel permanente, y padres presentes y no de",
+  "| Denuncias de violencia doméstica | Línea de base pendiente de verificación | Medir por separado la evolución de las denuncias y la reducción de la reincidencia |"
  ],
  "37cea97e": [
-  "## INTEGRACIÓN CON EL MARCO ¡BASTA!",
+  "## SECCIÓN 7: INTEGRACIÓN CON EL MARCO ¡BASTA!",
   "## SECCIÓN 8: MODELO FINANCIERO NACIONAL",
   "## SECCIÓN 13: DIMENSIÓN FEDERAL"
  ],
  "3805b387": [
-  "**NOA (Salta / Jujuy).** Puerta de entrada de cocaína boliviana. La Gendarmería conoce los pasos, los narcos conocen a la Gendarmería. Acá hay una complejidad cultural adicional: la hoja de coca tiene uso ancestral legítimo que PLANSUS debe respetar (Sección 7"
+  "**NOA (Salta / Jujuy).** Puerta de entrada de cocaína boliviana. La Gendarmería conoce los pasos, los narcos conocen a la Gendarmería. Acá hay una complejidad cultural adicional: la hoja de coca tiene uso ancestral legítimo que PLANSUS debe respetar (Sección 5"
  ],
  "395c2f44": [
   "Cualquier grupo de 3.000 ciudadanos (menor umbral que ANEB — 5.000 — porque el agua afecta a todos) puede activar una revisión pública de la conducta de cualquier miembro del Directorio. Panel ad-hoc de 9 ciudadanos por sorteo, con asistencia del/la Director/a",
-  "- **Auditoría ciudadana permanente:** la Alarma Ciudadana (5.000 firmas verificadas) dispara revisión obligatoria de cualquier decisión de ANAGUA. No hace falta esperar al período electoral para pedir cuentas — se pueden pedir en cualquier momento."
+  "- **Auditoría ciudadana permanente.** La Alarma Ciudadana de ANAGUA requiere 3.000 firmas verificadas para revisar la conducta de un integrante del Directorio conforme a la sección 10. El umbral de 5.000 corresponde a la ANEB de PLANEB."
  ],
  "3990cf3b": [
-  "**Tablero.** Indicador de accesibilidad real por modo (tren, subte, colectivo, BAMD, hidrovía, vuelo doméstico regulado) y por ciudad, reportado al Tablero Nacional de Movilidad con actualización semestral. El Protocolo de Falla (Sección 15) se activa cuando u"
+  "**Tablero.** Indicador de accesibilidad real por modo (tren, subte, colectivo, BAMD, hidrovía, vuelo doméstico regulado) y por ciudad, reportado al Tablero Nacional de Movilidad con actualización semestral. El Protocolo de Falla (Sección 23) se activa cuando u"
  ],
  "3c011996": [
   "**Un último punto, sobre el diez por ciento y no sobre el sorteo.** Ese número tampoco es una medición: es la proporción que este documento eligió, y el criterio con el que la eligió queda escrito para que se pueda discutir. Tenía que ser **suficientemente chi",
   "**La banda anual de régimen queda entonces en USD 1.500–2.300M/año**, y no en 1.400–2.400. Es una corrección de aritmética y no de ambición: el piso sube cien millones porque una rampa de siete años obliga a que el régimen sea más alto para llegar al mismo tot"
  ],
  "3f98aa68": [
-  "PLANSEG aborda el ciberdelito a través de la reconversión de efectivos de enforcement de drogas hacia ciberseguridad (Sección 6.2: 5.000-10.000 efectivos). Estos efectivos ya tienen habilidades de investigación criminal — lo que necesitan es formación técnica ",
+  "La formación en investigación digital se coordina con PLANREP y PLANDIG dentro de las partidas de personal autorizadas. La eventual reconversión de la Sección 6.3 queda fuera de la dotación base. El Centro de Operaciones de Ciberseguridad (SOC) es una referenc",
   "### 6.3 Destinos de Reconversión",
   "| **Policía Comunitaria (EB)** | 15.000-25.000 | Programa completo de Oficial Comunitario (1.120 horas — Sección 4.1.2). Solo para efectivos que pasen evaluación psicológica, ética, y comunitaria | PLANSEG |"
  ],
  "419b6cf2": [
   "Argentina construye su sistema de pagos instantáneos soberano — inspirado en el PIX brasileño, adaptado a la realidad argentina. El **Sistema Argentino de Pagos Instantáneos (SAPI)** tiene las siguientes características:",
-  "4. **Diseño de API SAPI**: Especificación técnica completa del Sistema Abierto de Pagos e Identidad, publicada como estándar abierto para que PLANMON, PLANEB, y PLANJUS puedan desarrollar sus integraciones en paralelo."
+  "4. **Diseño de API SAPI**: Especificación técnica completa del Sistema Argentino de Pagos Instantáneos, publicada como estándar abierto para que PLANMON, PLANEB, y PLANJUS puedan desarrollar sus integraciones en paralelo."
  ],
  "45299aa1": [
   "| Tasa de graduación secundaria | Registro administrativo | 60% (+7 pp) | 75% (+22 pp) | 85%+ | Ministerios provinciales |",
-  "| Tasa de graduación secundaria >85% | Medida por INDEC + ANCE | 2041 (Visión 2040+) | Si <75% → | Intensificar programas de retención: becas, comedores, transporte, acompañamiento psicosocial en zonas de mayor deserción |",
-  "| Tasa de graduación secundaria | ~50% | 92% | +42 puntos |"
+  "| Tasa de graduación secundaria ≥85% | Medida por INDEC + ANCE | 2041 (Visión 2040+) | Si <75% → | Intensificar programas de retención: becas, comedores, transporte, acompañamiento psicosocial en zonas de mayor deserción |",
+  "| Tasa de graduación secundaria | ~53% de referencia (sección 1) | Al menos 85% al cierre de 2041, según el Tablero Nacional | Al menos +32 puntos porcentuales |"
  ],
  "46491abf": [
   "| **PLANSUS** | CRITICAL | TEMPORAL | PLANSEG debe tener 250+ EB operativas 12 meses ANTES de legalización |",
   "| **250 EB operativas** | 50 piloto + 200 nuevas. Cobertura: zonas rojas completas + inicio de zonas amarillas |",
-  "| Q1 | Despliegue de 200 EB adicionales (total: 250). Monitoreo intensivo de zonas rojas. Protocolo de liberación de presos coordinado con PLANJUS: cada persona liberada tiene plan de reinserción individual | 100% de liberados con plan de reinserción. Cero inc",
+  "| Q1 | Se toma la cobertura ya acreditada de Estaciones Barriales y se documentan las derivaciones por la vía judicial competente | Cobertura efectiva y seguimiento verificado | Sin constancias se suspende la evaluación |",
   "| -9 a -6 | **Despliegue de EB piloto en zonas rojas.** 50 Estaciones Barriales piloto en los 50 barrios de mayor riesgo (Rosario, conurbano, NOA). Los oficiales comunitarios empiezan a construir relaciones con la comunidad ANTES de que la legalización empiece"
  ],
  "4693237e": [
-  "**Cómo PLANTER lo resuelve:** Fondo Soberano Ciudadano que captura totalidad de regalías en primera instancia, con distribución protocolizada: 40% Dividendo Ciudadano Universal, 20% Fondo de Territorio Afectado (compensación directa a comunidades), 7% Fondo In",
+  "**Cómo PLANTER lo resuelve:** Fondo Soberano Ciudadano que captura totalidad de regalías en primera instancia, con distribución protocolizada: 40% Dividendo Ciudadano Mensual, 20% Compensación a Territorios Afectados (transferencia directa a comunidades), 7% F",
   "- 20% Compensación a Territorios Afectados."
  ],
  "47cd82e5": [
   "### Lo que PLANGEO necesita de otros",
-  "- Depende de: PLANRUTA."
+  "- Depende de PLANRUTA y, para la decisión popular previa al Compromiso de Horizonte, de PLANMESA."
  ],
  "4accd79a": [
-  "PLANJUS es el quinto pilar de ¡BASTA!. Y es, de todos, el que hace posibles los otros. PLANEDU puede diseñar la mejor educación del mundo, pero si el sistema judicial permite que un funcionario desvíe los fondos sin consecuencias, PLANEDU muere. PLANISV puede ",
+  "PLANJUS es un pilar de ¡BASTA!. Y es, de todos, el que hace posibles los otros. PLANEDU puede diseñar la mejor educación del mundo, pero si el sistema judicial permite que un funcionario desvíe los fondos sin consecuencias, PLANEDU muere. PLANISV puede reconst",
   "Y PLANJUS es más que un sistema de justicia. Es la prueba viviente de que otra forma de gobernarse es posible. Que el pueblo puede diseñar las reglas, vigilar el cumplimiento, y resolver sus conflictos — sin necesitar que una élite le diga cómo, cuándo, y cuán",
-  "Y cuando la Argentina complete la transición que los otros cuatro mandatos de ¡BASTA! están construyendo — de una economía del empleo a una economía de la contribución — PLANJUS seguirá ahí. Porque donde hay personas, hay conflictos. Y donde hay conflictos, ha"
+  "Y cuando la Argentina complete la transición que los demás mandatos de ¡BASTA! están construyendo — de una economía del empleo a una economía de la contribución — PLANJUS seguirá ahí. Porque donde hay personas, hay conflictos. Y donde hay conflictos, hace falt"
  ],
  "4be0bc4b": [
   "El motivo de la renuncia es de simetría y no de modestia. La Sección 3 acaba de prohibirle a quien escribe una Pregunta dirigir el equipo que la contesta, porque un aparato que se elige sus propias preguntas termina contestando lo que ya sabía. **Un PLAN que s",
   "**Y los seis que la agencia preferiría no mostrar:** devoluciones del Censo fuera del plazo de ciento veinte días; Preguntas vencidas sin cierre y sin informe; Preguntas declaradas no contestables por falta de máquina; cupos de Cátedra declarados desiertos, co"
  ],
  "4cfa0d60": [
-  "**Y ahora la comparación incómoda, hecha acá para que no la haga un adversario primero.** El régimen pleno del ecosistema ¡BASTA! entero —las veintiuna agencias, los veintidós PLANes, todo— cuesta entre USD 51.260M y USD 65.430M anuales (`PRESUPUESTO_CONSOLIDA"
+  "**Y ahora la comparación incómoda, hecha acá para que no la haga un adversario primero.** El presupuesto histórico del ecosistema en 2026 —las veintiuna agencias, los veintidós PLANes de aquel corte— estimaba entre USD 51.260M y USD 65.430M anuales (`PRESUPUES"
  ],
  "4decfe53": [
   "**Composición.** Veinticinco integrantes: uno por cada una de las veinticuatro jurisdicciones y uno por la Nación, un voto cada uno. La Nación no puede tener mayoría propia porque tiene un voto de veinticinco, y eso resuelve la mitad fácil del problema. La mit"
  ],
  "50aa419a": [
-  "| Casos resueltos/año (2035 (tranche-2)) | 2.000.000 | 5.000.000 | 8.000.000 |",
+  "| Casos resueltos/año (2035) | 2.000.000 | 4.000.000 | 8.000.000 |",
   "| **Casos resueltos** | 500.000 | 2.000.000 | 4.000.000 | 6.000.000 | 8.000.000 |"
  ],
  "53bd5ae8": [
-  "## 5.1 Integración con los 18 Mandatos"
+  "## 5.1 Integraciones culturales dentro de los 27 mandatos temáticos"
  ],
  "55311591": [
-  "| Q1 | Despliegue de 200 EB adicionales (total: 250). Monitoreo intensivo de zonas rojas. Protocolo de liberación de presos coordinado con PLANJUS: cada persona liberada tiene plan de reinserción individual | 100% de liberados con plan de reinserción. Cero inc",
-  "| Año 2 Q2-Q4 | **Despliegue masivo de EB.** 500 EB adicionales (total: 750). Prioridad: zonas donde el mercado negro se resiste. Cada EB en zona roja opera en modo AMARILLO permanente | Cobertura EB en 100% de zonas rojas y 50% de zonas amarillas | Si violenc",
-  "| 1 | 500 EB. Primer Puente activo. Liberación de presos por drogas. Body cams al 50% | Cannabis legal. Despenalización total de uso personal | 500 |",
-  "| 2 | 1.000 EB. Amnistía inteligente segunda ventana. Inteligencia focalizada contra organizaciones recalcitrantes | Psicodélicos legales (si Puerta 2 VERDE) | 1.000 |"
+  "| Q1 | Se toma la cobertura ya acreditada de Estaciones Barriales y se documentan las derivaciones por la vía judicial competente | Cobertura efectiva y seguimiento verificado | Sin constancias se suspende la evaluación |",
+  "| Año 2 Q2-Q4 | Revisión de la cobertura efectiva según el calendario propio de PLANSEG | Evaluación pública de las estaciones en servicio | Revisar la escala sin anticipar ingresos de PLANSUS |",
+  "| 1 | 500 EB y primera evaluación pública | Derivaciones a salud y a justicia ordinaria | 500 |",
+  "| 2 | 1.000 EB y revisión de la estabilización | El Gate 2 firmado permite evaluar la entrada de PLANJUS | 1.000 |"
  ],
  "55acad4e": [
   "PLANREP elimina el vacío. No con promesas abstractas ni con discursos motivacionales, sino con un sistema de transición diseñado mes a mes, con seis redes de contención superpuestas que garantizan que ninguna persona que entre al programa quede en una situació",
-  "### 8.2 Las Cinco Redes de Contención",
+  "### 8.2 Las Seis Redes de Contención",
   "**RED 6: RED COMUNITARIA — El barrio también sostiene**"
  ],
  "56b2d689": [
   "## Decimoquinto Mandato del Proyecto ¡BASTA!",
-  "Con PLANVIV, el ecosistema ¡BASTA! alcanza su forma completa: dieciséis mandatos que cubren cada dimensión de la vida argentina. Trabajo (PLANREP), educación (PLANEDU), salud (PLANSAL), justicia (PLANJUS), seguridad (PLANSEG), energía (PLANEN), conectividad di",
+  "PLANVIV se integra a los 27 planes temáticos de ¡BASTA! y al protocolo PLANRUTA. Trabaja en las ciudades existentes con educación, salud, trabajo, agua, energía, suelo y justicia. El pueblo manda, el gobierno ejecuta.",
   "3. **Integración con un ecosistema de 14 planes sectoriales.** La vivienda en Viena es política de vivienda. En PLANVIV, la vivienda es parte de un sistema que incluye agua, energía, trabajo, salud, educación, justicia, seguridad, moneda, digitalización, y más",
-  "| **PLANVIV completo** | USD 80-120B | 3M unidades (de 3,5M a <500K) | 7 leyes + ecosistema 16 planes | Complejidad de ejecución |"
+  "| **PLANVIV completo** | USD 71.500-112.000M | 3M unidades (de 3,5M a <500K) | Legislación y acuerdos por etapa | Complejidad de ejecución |"
  ],
  "57fdf443": [
   "El cuidado es la infraestructura invisible sobre la cual opera cualquier sistema económico, político y social — y Argentina, como toda sociedad moderna capturada por la lógica del mercado laboral asalariado, lo trató durante un siglo entero como externalidad p"
  ],
  "59bfd51b": [
   "> **REVISIÓN 2026-04-28:** PLANCUL es **tranche-2** (entrada 24-30m, ventana absoluta 2028-2030). Los \"Año X\" en la tabla siguiente representan **arcos generacionales conceptuales** (la metáfora original del PLAN: \"un nene nacido en el Año 0 será Granadero en ",
-  "**Pre-Año 0 (ahora):** PLANCUL puede empezar HOY. 50 Mesas Largas en 15 provincias — **deliberadamente distribuidas, no concentradas en Buenos Aires.** Si nace porteño, muere porteño. 100 Dendritas auto-identificadas. 30 Nodos existentes conectados en Platafor"
+  "**Antes del año 0 de 2028.** La preparación comunitaria voluntaria puede iniciarse sin partida ni despliegue estatal. 50 Mesas Largas en 15 provincias — **deliberadamente distribuidas, no concentradas en Buenos Aires.** Si nace porteño, muere porteño. 100 Dend"
  ],
  "59f3c2ae": [
-  "| Sanciones comerciales de EE.UU. | Media-baja (37 estados ya legalizaron cannabis internamente) | Señalar la contradicción: EE.UU. no puede sancionar por algo que sus propios estados hacen. Invocar soberanía bajo Art. 2 Carta ONU |",
+  "| Sanciones comerciales de EE.UU. | Media-baja en el escenario de la sección 15 | Distinguir regímenes medicinales y recreativos antes de comparar jurisdicciones. Revisar el supuesto en cada evaluación diplomática |",
   "**Sanciones internacionales.** Es el riesgo que más se agita como espantapájaros. Pero la realidad geopolítica de 2026 es que 24 estados de EE.UU. tienen cannabis legal, Canadá legalizó hace ocho años, Alemania despenalizó, y la presión por una nueva convenció",
   "¿Aislamiento de quién? ¿De Estados Unidos, donde 24 estados tienen cannabis legal y el negocio mueve USD 30B anuales? ¿De Canadá, que legalizó hace ocho años? ¿De Alemania, que despenalizó? ¿De los Países Bajos, que tienen coffee shops desde los 70? Argentina "
  ],
  "5b15c9cd": [
   "> **REVISIÓN 2026-04-28:** TODOS los componentes del \"Stack exportable\" listados abajo son **capacidades del estadio B de PLANDIG** (ArgenCloud, IA Nacional con cómputo de frontera, Sistema de Identidad Digital Soberana plena, Sistema de Pagos Soberano protoco",
-  "| **2026** | PLANEB lanza primera Bastarda (seguros). PLANDIG inicia ArgenCloud. | CNEG se constituye. Caja Negra Abierta operativa. | Protocolo Bastardo publicado en GitHub. | Acuerdo con Uruguay para piloto Stack Gobernanza. | Primer código ¡BASTA! open-sour"
+  "| 2026 | Preparación de servicios de PLANDIG en estadio A | Intercambio de métodos de evaluación | No se comprometen nodos de ArgenCloud |"
  ],
  "5bdea93f": [
-  "**TABLA 21: Los Cuatro Derechos Cognitivos de PLANDIG 2.0**",
-  "**TABLA 22: Régimen de Auditoría Algorítmica — Escala y Obligatoriedad**",
-  "**TABLA 20: PLANDIG — Inversión Acumulada a 10 Años (Estimación)**",
-  "**TABLA 21: Fuentes de Financiamiento**"
+  "**TABLA 15A: Los Cuatro Derechos Cognitivos de PLANDIG 2.0**",
+  "**TABLA 15B: Régimen de Auditoría Algorítmica — Escala y Obligatoriedad**",
+  "**TABLA 20: PLANDIG — Inversión Acumulada a 10 Años (Estimación)**. Escenario integral de diseño. El presupuesto de arranque cubre solo el estadio A y se imputa una vez. Las cifras de infraestructura soberana requieren una nueva evaluación por componente al ha",
+  "**TABLA 21: Fuentes de Financiamiento**. Escenario de diez años, sujeto a desembolsos y reasignaciones efectivas. No se anticipan ahorros ni ingresos del estadio B para financiar el estadio A."
  ],
  "5d7b2308": [
-  "| 0 | La Semilla | 18-36 meses | Cero (civil) | Primera Bastarda + plataforma | Bastarda operativa, 25K ciudadanos, plataforma OS | Organizar un barrio | USD 10-22M (ciudadano) | Muy Baja (1/10) | PLANEB (parcial), PLANCUL (Dendritas) |",
+  "| 0 | La Semilla | 18-36 meses | Cero (civil) | Primera Bastarda + plataforma | Bastarda operativa, 25K ciudadanos, plataforma OS | Organizar un barrio | USD 10,8–23,9M (ciudadano) | Muy Baja (1/10) | PLANEB (parcial), PLANCUL (Dendritas) |",
   "| **TOTAL FASE 0** | **10.800.000 – 23.900.000** | **100% ciudadano** | **Cero pesos del Estado. Cero inversores con derecho a propiedad.** |"
  ],
  "5de16100": [
-  "El dato clave: **el 75% del subsidio beneficia a empresas generadoras y distribuidoras, no directamente al consumidor.** El consumidor recibe una tarifa baja — pero la tarifa baja no es un beneficio, es un precio distorsionado que inhibe la inversión, perpetúa",
+  "La generación eléctrica, el gas natural y la distribución eléctrica concentran alrededor del 87% del gasto estimado (45% + 30% + 12%). Los extremos de los cinco rubros suman USD 10.000-15.800M. El rango agregado de USD 10.000-15.000M usa escenarios en los que ",
   "| Subsidio a generación eléctrica (CAMMESA) | 5.000-7.000 | ~45% | Empresas generadoras térmicas que reciben el precio del gas + su margen |",
   "| Subsidio a gas natural (Plan Gas / precio doméstico) | 3.000-5.000 | ~30% | Productores de gas que venden al mercado interno a precio subsidiado |",
   "| Subsidio a distribución eléctrica (Edenor, Edesur, provinciales) | 1.000-2.000 | ~12% | Distribuidoras con tarifas debajo del costo de operación |"
  ],
  "5e067aa8": [
-  "*PLANEB es el octavo mandato del proyecto ¡BASTA!. Se integra con los otros quince mandatos: PLANREP (reconversión laboral), PLANJUS (justicia popular), PLANSUS (soberanía sobre sustancias), PLANEDU (refundación educativa), PLAN24CN (ciudades nuevas), PLANISV "
+  "*PLANEB es uno de los 27 planes temáticos del proyecto ¡BASTA!. Entre sus vínculos figuran: PLANREP (reconversión laboral), PLANJUS (justicia popular), PLANSUS (soberanía sobre sustancias), PLANEDU (refundación educativa), PLAN24CN (ciudades nuevas), PLANISV ("
  ],
  "5efb9d41": [
   "Las Bastardas complementan donde **los mercados** fallan — no donde el Estado falla. Hospitales públicos, escuelas públicas, fuerzas de seguridad, justicia, infraestructura vial, política exterior: todo eso es función estatal y queda fuera del alcance de la Re"
  ],
  "6000b4c0": [
-  "| Ciberdefensa | Crear Comando de Ciberdefensa con capacidad defensiva y ofensiva | USD 200-400M (5 años) |",
+  "| Resiliencia digital | Referencia histórica sustituida por la sección 28.6. Sólo se considera continuidad y recuperación de servicios. El costo revisado queda por determinar | USD 200-400M (5 años) del escenario retirado |",
   "4. **Resiliencia como disuasión — la doctrina del erizo.** Argentina no gana una escalada cibernética ofensiva contra ningún actor con capacidad e interés real de atacarla, y prometer esa capacidad no disuade a nadie: informa al adversario de que este document",
   "**Es falso, y sostenerlo debilita al resto de la Sección 18.** Argentina no gana una escalada cibernética ofensiva contra ningún actor con capacidad e interés real de atacarla. No la gana con USD 200-400 millones ni con diez veces eso. Prometer una capacidad q"
  ],
  "6169c989": [
   "El instrumento revisable es el **Protocolo al Tratado Antártico sobre Protección del Medio Ambiente** —el Protocolo de Madrid, firmado el 4 de octubre de 1991 y en vigor desde el 14 de enero de 1998—, cuyo artículo 25.2 habilita a cualquier Parte Consultiva a ",
-  "**Una corrección de hecho que este documento arrastra y que acá se enmienda.** La Sección 5 afirma que \"el Tratado Antártico vence en 2048\". Es doblemente inexacto:"
+  "**Aclaración sobre el horizonte de 2048.** La versión original confundía revisión y vencimiento. Este pasaje y la Sección 5 utilizan el mismo criterio."
  ],
  "66c648c8": [
   "> **CANONICAL_ARCHITECTURE:** 27 thematic + PLANRUTA protocol — este PLAN sigue siendo **uno** de los 27, sin split.",
-  "## Vigésimo Tercer Mandato del Proyecto ¡BASTA!",
+  "## Vigésimo segundo plan temático del Proyecto ¡BASTA!",
   "La Argentina contemporánea es, en términos de movilidad y logística, un país estructuralmente más chico de lo que aparece en el mapa: tiene 2,8 millones de kilómetros cuadrados y cuatro mil setecientos kilómetros de costa — dimensiones que le permitirían una m",
-  "*Documento técnico del vigésimo segundo mandato del Proyecto ¡BASTA! — Abril 2026*"
+  "*Documento técnico del vigésimo segundo plan temático del Proyecto ¡BASTA! — Abril 2026*"
  ],
  "681cd0bd": [
   "Los tramos 3, 4 y 5 son retención. Sin Estado no corre un tramo entero: corren dos dispositivos, el Compadrazgo de Llegada y el Cuerpo de Scouts mientras dura la Fase 0.",
-  "**Leída de cerca, la tabla dice menos de lo que parece.** De los seis dispositivos que la SECCIÓN 3 pone en los tramos 1 y 2, uno solo corre sin Estado. Cuatro pasan por ANAR, que administra la Lista, sostiene el Cuerpo, publica la Ventana y firma el Contrato;"
+  "**Dos dispositivos empiezan sin Estado en la Fase 0.** Los scouts civiles de la diáspora buscan candidatos y el Compadrazgo acompaña la llegada. Las Empresas Bastardas pueden contratar directamente. Una vez sancionado el Marco, ANAR sostiene el Cuerpo de Scout"
  ],
  "684a00a2": [
   "> **REVISION_PROFUNDA:** completed 2026-04-28 per PLAYBOOK_REVISION_PROFUNDA.md",
-  "Marzo 2026 | Versión 4.0 (Estructura Espiral — la práctica primero, la teoría después)"
+  "Marzo 2026 | Versión 4.0 (Estructura Espiral — la práctica primero, la teoría después) · Edición original. Revisión de cartera del 28 de abril de 2026."
  ],
  "68f263b2": [
-  "**Riesgo residual:** no todo el mundo tiene oficio consolidado. Los jóvenes sin primer empleo estructurado son un caso distinto. Mitigación: Tallers con modalidad de aprendiz (Sección 6.2)."
+  "**Riesgo residual:** no todo el mundo tiene oficio consolidado. Los jóvenes sin primer empleo estructurado son un caso distinto. Mitigación: Talleres con modalidad de aprendiz (Sección 3.3)."
  ],
  "6a452b75": [
-  "| **Zona Buffer** | Área circundante (2–5 km) | Minería a cielo abierto, vertido de efluentes, depósito de residuos | Infraestructura de monitoreo, senderos, ganadería trashumante tradicional, actividades que no alteren el régimen hídrico ni térmico |",
-  "| **Industria minera** | Oposición fuerte — Ley de Criosfera amenaza operaciones en altura | Muy alto (lobby, empleo en provincias mineras) | Acceso a agua para procesos, operación en zonas de criosfera, certidumbre regulatoria | Coexistencia con salvaguardas ",
-  "La Ley de Criosfera establece zonas de protección alrededor de formaciones criosféricas (glaciares, glaciares de escombros, permafrost, humedales altoandinos). Dentro de la formación: actividad extractiva prohibida. En zona buffer (5 km): actividad extractiva "
+  "| **Zona Buffer** | Desde el límite del núcleo hasta un límite exterior propuesto de 2 a 5 km, siempre mayor que el del núcleo. La alternativa de exigir un mínimo de 5 km queda sin aprobar. | Minería a cielo abierto, vertido de efluentes, depósito de residuos ",
+  "| **Industria minera** | Oposición prevista a las restricciones en altura | Muy alto | Acceso al agua y certidumbre regulatoria | Aplicar las tres zonas propuestas en la sección 5.10 | Prohibición de extracción en el núcleo y de minería a cielo abierto en la z",
+  "La propuesta de la sección 5.10 prohíbe la extracción dentro del núcleo y la minería a cielo abierto en la zona buffer. El límite exterior de esa franja queda sujeto a evaluación por cuenca y decisión legislativa. En la zona de transición se exige evaluación d"
  ],
  "703ef75d": [
-  "Y de la serie que juzga a este PLAN va a estar afuera siempre. La permanencia se cuenta por cohortes de entrada, y Delfina no entró: nació. La cohorte que la incluya no existe, y no se va a escribir. En el Tablero sí va a figurar, y en dos filas por diseño: el"
+  "Delfina quedará siempre fuera de la serie que evalúa este plan. La permanencia se cuenta por cohortes de entrada, y Delfina no entró: nació. La cohorte que la incluya no existe, y no se va a escribir. En el Tablero sí va a figurar, y en dos filas por diseño: e"
  ],
  "722b29c3": [
-  "## INTEGRACIÓN CON EL MARCO ¡BASTA!",
+  "## SECCIÓN 8: INTEGRACIÓN CON EL MARCO ¡BASTA!",
   "## SECCIÓN 9: LA DIMENSIÓN DE GÉNERO",
   "## SECCIÓN 16: DIMENSIÓN FEDERAL"
  ],
  "7246cd7a": [
   "| 2038 (tranche-3 maduración) | 1.000-2.000 | 10-15% | Solo subsidio residual para zonas aún no alcanzadas por la transición |",
-  "- Subsidios energéticos reducidos al 30% del nivel 2026 (la energía es más barata de producir).",
-  "| Ahorro en subsidios energéticos | 5.000-10.000 | Reducción del 50-70% del subsidio actual |",
-  "| Subsidios | Reducidos 70% |"
+  "- Subsidios energéticos reducidos al 10-15% del nivel de 2026, unos USD 1.000-2.000M anuales.",
+  "| Reducción estimada de subsidios | 9.000-13.000 | Diferencia entre extremos correspondientes de 2026 y 2038 en la Sección 5.5, sin imputación automática a F01 |",
+  "| Subsidios | Reducidos 85-90% frente a 2026. Queda el 10-15% de la sección 5.5 |"
  ],
  "7292ae38": [
-  "| **TOTAL ANUAL RÉGIMEN** | **4.800-7.200** |"
+  "| **TOTAL ANUAL RÉGIMEN** | **5.497–7.360** |"
  ],
  "73ab8622": [
-  "Red Federal de Tallers · Conexión Bastarda · Match con Mesa Civil",
-  "## SECCIÓN 11: TABLERO NACIONAL DE TALLERS"
+  "Red Federal de Talleres · Conexión Bastarda · Match con Mesa Civil",
+  "## SECCIÓN 11: TABLERO NACIONAL DE TALLERES"
  ],
  "743ad3a7": [
   "| 3–15 | **Formación intensiva** | 100% del salario público | Formación técnica full-time en el oficio elegido (Economía de la Vida) o en el track elegido (Economía de la Inteligencia); práctica diaria; proyectos acumulativos de complejidad creciente; exámenes",
-  "3. **Ingreso de transición garantizado:** El participante cobra el 100% de su salario público durante la formación y el 80% durante los primeros 12 meses de actividad independiente. Luego baja al 50% durante 12 meses más. Total: 3 años de red de contención."
+  "3. **Ingreso de transición:** se mantiene el 100% del salario público durante 18 meses, el 80% durante los seis siguientes y el 50% durante otros seis. En los últimos seis meses del ciclo de 36 meses se perciben solo ingresos propios, con acompañamiento, según"
  ],
  "75624502": [
-  "| **Ahorro fiscal de PLANREP (asignación consolidada)** | 1.500–3.500 | 2030+ (tranche-2) | Disponible a partir del 2030 (tranche-2), cuando PLANREP alcanza superávit fiscal (Años 1-3 opera en déficit — los costos de reconversión superan los ahorros). Asignaci",
-  "| **PLANREP** | CRITICAL | FINANCIAL | 15% del ahorro neto fiscal de la reconversión financia el lanzamiento de PLANEDU; además los graduados del Camino se convierten en Maestros de Oficio docentes |"
+  "| **Ahorro fiscal de PLANREP (asignación consolidada)** | 1.500–3.500 a régimen | Primer giro posible en 2032–2036 | F06 solo tras superávit sostenido, verificado y distribuido. El 10% del saldo ilustrativo de USD 12.050M daría USD 1.205M en transición. A régi",
+  "| **PLANREP** | IMPORTANT | LABOR | Estándares de formación y registros de cohortes para acreditar egresos sin contar dos veces a la misma persona. |"
  ],
  "75c22b8f": [
   "## SECCIÓN 17: TABLERO NACIONAL DE LA PREGUNTA",
   "## SECCIÓN 19: DIMENSIÓN FEDERAL"
  ],
  "75cd60b9": [
-  "- Depende de: PLANRUTA.",
+  "- El PEO arranca con el acto de creación del protocolo (LMV-08). No requiere otro PLAN operativo.",
   "*Próximas secciones pendientes: Sección 6 (Fase 1 completa — gobierno municipal), Sección 8 (Fase 2 completa — gobierno provincial), Sección 12 (Análisis adversarial integrado), Sección 13 (Recursos y presupuesto por fase).*"
  ],
  "7846e4da": [
   "- **10 Centros de Vitalidad operativos:** Uno por barrio piloto. Infraestructura según Sección 9: cocinas comunitarias, espacios de movimiento, huertas, salas de acompañamiento, tecnología de medición. Gobernanza comunitaria desde el día uno — no centros del E",
   "**En tranche-1 (estadio A de PLANDIG):** HCE básica para los 5.000 centros piloto, sin ArgenCloud; telemedicina sólo donde haya conectividad probada; datos cifrados en reposo y tránsito con stack open source; sin IA poblacional. La plataforma de autodiagnóstic",
-  "> \"En 24 meses, cinco mil centros de salud van a estar funcionando con stock garantizado y atención materno-infantil viva.\""
+  "> \"Al mes 24 del programa común, cinco mil centros de salud van a estar funcionando con stock garantizado y atención materno-infantil. El 100% de los chicos elegibles de las escuelas piloto tendrá acceso efectivo a atención nutricional.\""
  ],
  "78744900": [
-  "Con PLANRUTA, el ecosistema ¡BASTA! cierra su arquitectura: diecisiete mandatos que cubren cada dimensión de la vida argentina y — por primera vez — la secuencia para hacerlos realidad. Trabajo (PLANREP), educación (PLANEDU), salud (PLANSAL), justicia (PLANJUS",
+  "PLANRUTA coordina los 27 mandatos temáticos. El relato original que sigue reconstruye la secuencia propuesta cuando sólo había dieciséis. La composición y los requisitos vigentes se consultan en PLAN_REGISTRY.yml y KILL_SCALE_GATES.md.",
   "El ciclo de crisis argentino no es una anomalía — es una constante estructural. Nueve defaults soberanos (1827, 1890, 1951, 1956, 1982, 1989, 2001, 2014, 2020). Dos hiperinflaciones (1989, 1990). Colapso institucional cada doce a quince años. El sistema no est",
-  "### 16.8 PLANRUTA → Los 16 Mandatos",
-  "*PLANRUTA es el decimoséptimo mandato del proyecto ¡BASTA!. Cierra la arquitectura del ecosistema: PLANREP (reconversión laboral), PLANEDU (refundación educativa), PLANSAL (salud pública), PLANJUS (justicia popular), PLANSEG (seguridad ciudadana), PLANEN (sobe"
+  "### 16.8 PLANRUTA y los mandatos del diseño original",
+  "*PLANRUTA coordina los 27 mandatos temáticos del proyecto ¡BASTA! y registra los requisitos compartidos de ejecución.*"
  ],
  "7dda5264": [
   "## SECCIÓN 15: DIMENSIÓN FEDERAL"
@@ -345,34 +345,34 @@
  ],
  "8434b1aa": [
   "PLANEN es el plan para convertir esos recursos en soberanía. No con una varita mágica — con una transición de 15 años que industrializa el gas en vez de exportarlo crudo, que convierte litio en baterías en vez de carbonato, que instala renovables donde el recu",
-  "| **PLANMON** | CRITICAL | FINANCIAL | Regalías energéticas (USD 800M-3500M+/año) por hidrocarburos, minería y renovables capitalizan el Fondo Soberano Ciudadano |"
+  "| **PLANMON** | IMPORTANT | DATA | Escenarios de ponderación energética para investigación, sin condicionar la operación. |"
  ],
  "8726c7b5": [
   "`PLANPREGUNTA:734` dejó escrito, del lado de aquel documento, que el Desmontaje de PLANFOCO y su propio **Censo de Ignorancia** *«son la misma capacidad cívica a dos escalas: la de una persona frente a un mensaje y la de un país frente a lo que no sabe»*. Y de",
-  "**El par recíproco FOCO ↔ PREGUNTA queda completo, y ésta es la primera deuda de par que el corpus cobra en el tramo siguiente al que la declaró.** `PLANPREGUNTA:732` lo dejó escrito con la fórmula que `PLANPACTO:721` había usado para PLANARCO: *«PLANFOCO es e"
+  "**El par recíproco FOCO ↔ PREGUNTA queda completo, y ésta es la primera deuda de par que el corpus cobra en el tramo siguiente al que la declaró.** `PLANPREGUNTA:734` lo dejó escrito con la fórmula que `PLANPACTO:721` había usado para PLANARCO: *«PLANFOCO es e"
  ],
  "88ad1259": [
-  "Este plan no es un ejercicio de urbanismo. Es la instanciación física del **proyecto ¡BASTA!** — dieciséis mandatos estratégicos interconectados: PLAN24CN (ciudades nuevas), PLANREP (reconversión del empleo público), PLANISV (infraestructura biológica del suel",
-  "Hay una filosofía que atraviesa los dieciséis mandatos del proyecto ¡BASTA!. La llamamos *El Instante del Hombre Gris*. La premisa: vivimos en una sociedad que apaga a las personas — que les roba la capacidad de crear, de sentir su potencia, de transformar el "
+  "Este plan estudia cómo llevar a la ciudad el **proyecto ¡BASTA!**, que reúne 27 planes temáticos y el protocolo PLANRUTA. Entre los planes que intervienen se cuentan PLAN24CN (ciudades nuevas), PLANREP (reconversión del empleo público), PLANISV (infraestructur",
+  "Hay una filosofía que atraviesa los 27 mandatos temáticos del proyecto ¡BASTA!. La llamamos *El Instante del Hombre Gris*. La premisa: vivimos en una sociedad que apaga a las personas — que les roba la capacidad de crear, de sentir su potencia, de transformar "
  ],
  "89875082": [
-  "Se estima que los argentinos tienen entre USD 250.000 y USD 400.000 millones fuera del sistema financiero doméstico — en cuentas en el exterior, en cajas de seguridad, debajo de colchones, en cuevas, en billeteras digitales offshore. Es un PBI entero. Es, posi",
+  "Se estima que los argentinos tienen USD 250.000–400.000 millones fuera del sistema financiero doméstico — en cuentas en el exterior, en cajas de seguridad, debajo de colchones, en cuevas, en billeteras digitales offshore. Es, posiblemente, el fondo soberano in",
   "Carlos no es un oligarca. Es un empresario PyME que hace lo que cualquier persona racional haría con las reglas de juego argentinas. Y como Carlos hay cientos de miles — profesionales, comerciantes, productores agropecuarios, jubilados con herencias — que tien",
-  "Si vuelve el 10%, son USD 25-40 mil millones. Más que cualquier préstamo del FMI. Más que cualquier acuerdo con el Club de París. Es capital argentino, generado por argentinos, que podría estar financiando la economía argentina — pero no lo hace porque el sist"
+  "Si vuelve el 10%, son USD 25.000–40.000 millones de capital privado. Más que cualquier préstamo del FMI. Más que cualquier acuerdo con el Club de París. Es capital argentino, generado por argentinos, que podría estar financiando la economía argentina — pero no"
  ],
  "8a4c5fdd": [
   "| Reconversión de fuerzas (formación + incentivos) | USD 800-1.500M | 50.000-80.000 efectivos, 2-3 años por persona |",
-  "| Oficiales comunitarios | 0 | 50.000+ |",
+  "| Oficiales comunitarios formados en todo el período, incluidos reemplazos | 0 | 50.000+ acumulados, distintos de los puestos simultáneos |",
   "| Personal | 4-6 oficiales comunitarios por EB (turnos rotativos, presencia 18hs/día mínimo) |",
   "| Meta nacional | 5.000 EB para cubrir zonas urbanas críticas en 10 años |"
  ],
  "8a8f3769": [
-  "**PLANDIG es el décimo de los dieciséis mandatos de ¡BASTA!. No el último — porque ¡BASTA! nunca deja de construir. Pero sí el que conecta a todos los demás. Porque un país con educación pero sin datos propios educa para otros. Un país con justicia pero sin in"
+  "**PLANDIG es uno de los 27 planes temáticos de ¡BASTA!. No el último — porque ¡BASTA! nunca deja de construir. Pero sí el que conecta a todos los demás. Porque un país con educación pero sin datos propios educa para otros. Un país con justicia pero sin infraes"
  ],
  "8a9ebff5": [
   "> **REVISION_PROFUNDA:** pendiente — documento nuevo del 2026-07-31",
   "> **ACTA DE HABILITACIÓN:** `ACTA_LEVANTAMIENTO_FREEZE_2026-07-26.md` — este PLAN existe porque esa acta levantó el freeze de PLANes nuevos, y la habilitación se escribe entera: PLANARCO no superó el gate de spin-off de la regla 3. Da 1,77–2,13x contra PLANCUI",
-  "Todo lo que PLANARCO propone es la *primera mejor alternativa* basada en la mejor evidencia disponible en 2026. No es un plan perfecto — es un plan honesto, y le cuesta cara desde la portada: **este PLAN no superó el gate que habilita a los PLANes nuevos**. Fa"
+  "Todo lo que PLANARCO propone es la *primera mejor alternativa* basada en la mejor evidencia disponible en 2026. No es un plan perfecto — es un plan honesto, y le cuesta cara desde la portada: **este PLAN no superó el gate que habilita a los PLANes nuevos**. El"
  ],
  "8cda7ebd": [
   "| 10 | **\"¿Y las universidades?\"** | Académicos, rectores, comunidad universitaria | PLANEDU no reforma universidades — la autonomía universitaria tiene rango constitucional y PLANEDU la respeta. Lo que sí hace: reforma la formación docente (ISFDs + certificac",
@@ -383,126 +383,126 @@
   "| **Total** | **9.000** | **25.000** | **47.300** | **22.700** | **104.000** |"
  ],
  "96bebc0c": [
-  "- **ANALIZAR:** evaluación cada 2 años. ¿Está reduciéendose la reversión? ¿Están consultándose los precedentes? ¿Hay patrones de captura detectados?"
+  "- **ANALIZAR:** evaluación cada 2 años. ¿Está reduciéndose la reversión? ¿Están consultándose los precedentes? ¿Hay patrones de captura detectados?"
  ],
  "9905f9f5": [
   "Cada argentino recibe al nacer (o al registrarse como residente) una **Identidad Digital Soberana (IDS)** — una credencial criptográfica que le permite:",
-  "| **PLANMON** | CRITICAL | TECHNICAL | IDS provee los nodos soberanos sobre los cuales corren los rieles SAPI y el registro del Pulso monetario |",
-  "| **PLANSAL** | CRITICAL | TECHNICAL | IDS aloja la Historia Clínica Unificada, telemedicina rural y el Registro de Salud Integral con criptografía y consentimiento explícito del paciente |"
+  "| **PLANMON** | IMPORTANT | TECHNICAL | Supuestos de prueba del Pulso. La IDS acredita identidad y la infraestructura de PLANDIG aloja los servicios habilitados. |",
+  "| **PLANSAL** | IMPORTANT | TECHNICAL | Requisitos de consentimiento y acceso a los registros de salud. La IDS acredita identidad y no almacena historias clínicas. |"
  ],
  "9965bef3": [
-  "**Tesis Central:** La prohibición de sustancias en la Argentina es un fracaso absoluto por cualquier métrica: no redujo el consumo, no redujo la oferta, no protegió a los menores, no detuvo al narcotráfico — y le regaló al crimen organizado un mercado de USD 3",
-  "| **TOTAL** | **USD 500M-1.1B** | **USD 900M-2B** | **USD 2.2-4.4B** | **USD 4.2-8.4B** |"
+  "**Tesis Central:** El plan cuestiona la eficacia de la prohibición y propone estudiar alternativas de regulación. Durante los tres tranches sólo se habilitan investigación académica y acciones sanitarias coordinadas con PLANSAL. Las cuatro vías de licenciamien",
+  "| **TOTAL BRUTO** | **USD 500M-1.1B** | **USD 900M-2B** | **USD 2.15-4.4B** | **USD 4.2-8.4B** |"
  ],
  "9b77c88d": [
   "**TABLA 7b: Escenarios de Vulnerabilidad Futura de las Ocho Ramas**",
-  "**TABLA 7B: Asignación del Ahorro Fiscal Neto de PLANREP por Fase**"
+  "**TABLA 11B: Asignación del Ahorro Fiscal Neto de PLANREP por Fase**"
  ],
  "9d0208a2": [
-  "**PLANMESA** delibera sobre la Escalera y publica dictamen no vinculante; el que el Congreso no siga se publica junto al voto nominal de cada legislador. **PLANJUS** aporta la forma canónica de su sorteo a los dos paneles. **PLANARCO** es el par recíproco más ",
-  "> **La otra mitad del par recíproco ya está escrita (2026-08-02).** La sección de INTEGRACIÓN de este documento dice que **PLANARCO** *«aún no existe»* y que remite a la Regla de Arco de la Sección 4.7 en vez de escribir la propia. **Ese documento ya existe:**"
+  "**PLANMESA** delibera sobre la Escalera y publica dictamen no vinculante; el que el Congreso no siga se publica junto al voto nominal de cada legislador. **PLANJUS** aporta la forma canónica de su sorteo a los dos paneles. En la redacción inicial de julio de 2",
+  "> **La otra mitad del par recíproco ya está escrita (2026-08-02).** La versión de julio de 2026 de la sección de INTEGRACIÓN decía que **PLANARCO** *«aún no existe»* y que remite a la Regla de Arco de la Sección 4.7 en vez de escribir la propia. **Ese document"
  ],
  "a1a97f09": [
   "**Tesis Central:** La arquitectura de seguridad de la Argentina está diseñada para fracasar. 340.000 efectivos de fuerzas de seguridad federales y provinciales, un gasto de seguridad que supera el 2% del PBI — USD 8.000–12.000 millones anuales entre Nación, pr",
   "**Decimocuarto Mandato del Proyecto ¡BASTA!**",
-  "*Este plan fue preparado como parte del proyecto ¡BASTA! — un ecosistema de dieciséis mandatos que propone una arquitectura integral de transformación nacional para la República Argentina. PLANSEG es inseparable del ecosistema: su diseño, su cronograma, su pre",
+  "*PLANSEG integra los 27 mandatos temáticos coordinados por PLANRUTA. Su estabilización precede al piloto de PLANJUS y debe sostenerse sin ingresos de una eventual comercialización bajo PLANSUS.*",
   "10. Integración con el Ecosistema ¡BASTA! — Catorce Mandatos, Una Arquitectura"
  ],
  "a212f14a": [
-  "| Desalinización operativa en 3 ubicaciones | Mes 60-84 | 500-800 | ANAGUA + PLANEN | 3 plantas (Patagonia atlántica, Buenos Aires sur, Mendoza) |",
-  "| Red IoT: 80.000+ nodos | Mes 60-96 | 300-400 | ANAGUA | Cobertura del 90% del territorio con servicios de agua |"
+  "| Desalinización operativa en 3 ubicaciones | Mes 60-84 | 500-800 | ANAGUA + PLANEN | Meta de tres emplazamientos de la Tabla 5.6, sujetos a evaluación y presupuesto. Mendoza queda como alternativa sin estudio ni asignación en esa tabla. |",
+  "| Ampliación condicional de la Red IoT | Mes 60-96 | 300-400 | ANAGUA | La sección 5.2 proyecta unos 55.000 sensores y estaciones al quinto año. Alcanzar 80.000 nodos totales en la fase 3 depende de resultados, cobertura y fondos adicionales aprobados. |"
  ],
  "a3687b96": [
-  "| × 24 ciudades (escalonado, 15 años) | — | — | USD 20.000M–210.000M |",
-  "| Valorización de tierra pública | Multiplicación del valor del suelo fiscal invertido | USD 20.000–100.000M |"
+  "| × 24 ciudades (escenario a 15 años) | — | — | USD 20.880M–212.400M |",
+  "| Valorización bruta de tierra pública | Escenario de la Tabla 13, sin sumarlo a lo recaudado por ventas o concesiones | USD 20.880–212.400M |"
  ],
  "a5d1a59b": [
   "**Tesis Central:** La arquitectura de seguridad de la Argentina está diseñada para fracasar. 340.000 efectivos de fuerzas de seguridad federales y provinciales, un gasto de seguridad que supera el 2% del PBI — USD 8.000–12.000 millones anuales entre Nación, pr",
   "| **TOTAL (15 años)** | **USD 21.100-35.750M** | **Promedio: USD 1.400-2.380M/año** |",
-  "Piso constitucional: 1,5% del PBI nacional para ANSEG. Ningún gobierno puede recortar por debajo de ese piso. El presupuesto de ANSEG no compite con educación ni con salud — se financia, en parte, con el ahorro generado por:",
-  "| Presupuesto nacional (piso 1,5% PBI) | USD 15.000-25.000M | Constitucional — ANSEG |"
+  "El piso original de 1,5% del PBI nacional para ANSEG incluía gasto existente. PLANPACTO lo sustituye por el escalón 8, equivalente al 0,10% del PBI en el escenario central. El piloto requiere una partida anual aprobada. Para evaluar el costo neto, separamos tr",
+  "| Presupuesto nacional a verificar | USD 15.000-25.000M | Hipótesis a quince años, sujeta a partidas anuales. El antiguo piso de 1,5% del PBI fue sustituido por PLANPACTO |"
  ],
  "a9301422": [
-  "La **Agencia Nacional del Conocimiento (ANCON)** es un ente autárquico creado por ley, con presupuesto propio proveniente del Fondo de la Sección 13, y con la función de administrar el circuito de las Preguntas Nacionales. La sigla sigue el patrón AN+sufijo qu"
+  "La **Agencia Nacional del Conocimiento (ANCON)** es un ente autárquico creado por ley, con presupuesto propio proveniente del Fondo de la Sección 13, y con la función de administrar el circuito de las Preguntas Nacionales. La sigla sigue el patrón AN+sufijo de"
  ],
  "ac01b78f": [
-  "- **Taller y Círculo ejecutor asignado:** del catálogo de PLANTALLER + PLANCÍRCULOS, qué estructura existente ejecutará el piloto;"
+  "- **Taller ejecutor asignado:** la Mesa identifica en el catálogo de PLANTALLER la estructura que ejecutará el piloto."
  ],
  "ae03b620": [
-  "| **PLANJUB** | **La integración más profunda.** Ver 5.2. **[PLANJUB → PLANARCO: ver NOTA DE SUCESIÓN]** |",
+  "| **PLANARCO** | El Piso Vital Universal y la Rampa de Salida sostienen la transición de las personas mayores. Ver 5.2. **[PLANJUB → PLANARCO: referencia histórica, ver NOTA DE SUCESIÓN]** |",
   "La sinapsis más poderosa de ¡BASTA!. Los Granaderos tienen todo: tiempo, saberes, paciencia, credibilidad, libertad, necesidad de propósito, presencia. Un Granadero-Dendrita enseña a amasar (Creación+Vínculo), cuenta historias (Memoria), cuida el bosque (Tierr",
-  "| **Granadero/a** | Adulto mayor de PLANJUB. Dendrita natural. **[PLANJUB → PLANARCO: ver NOTA DE SUCESIÓN]** |"
+  "| **Granadero/a** | Persona mayor que transmite su oficio o memoria en la comunidad. Dendrita natural. **[PLANJUB → PLANARCO: referencia histórica, ver NOTA DE SUCESIÓN]** |"
  ],
  "ae3de8f9": [
-  "| **Daño irreversible a cualquier zona** | **Multa máxima + remediación a la máxima extensión posible + responsabilidad penal con pena de prisión efectiva (2–8 años) + inhabilitación perpetua** |",
+  "| **Daño irreversible a cualquier zona** | Se proponen multa, remediación e inhabilitación. Las escalas penales de 2 a 8 años y de 3 a 10 años de prisión son alternativas en revisión. La propuesta aún no adopta ninguna. |",
   "| **Consulta indígena** | No contempla | CLPI obligatorio para toda actividad en zona de criosfera con presencia indígena (kolla, diaguita, mapuche, huarpe) |"
  ],
  "b344fde8": [
   "> **Principios aplicados (no negociables):** sin splits del PLAN; sin future returns en tranche-1; sin nuevas agencias autónomas en tranche-1; sin reformas constitucionales en tranche-1; sin capacidades del estadio B de PLANDIG en tranche-1; visión 2040 preser",
-  "| Ley de Refundación Educativa | CRÍTICA | 2027 (tranche-1) | Muy alta | Docentes innovadores + padres + provincias progresistas + academia | Resistencia sindical si no hay Pacto de la Dignidad previo |"
+  "| Proyecto de Ley de Refundación Educativa | CRÍTICA | Preparación en 2027. Autarquía de la ANCE sujeta a evaluación del piloto y ley posterior a tranche-1. | Muy alta | Docentes, familias, provincias y academia | Resistencia sindical si falta el Pacto de la D"
  ],
  "b41db7a7": [
-  "- **Administrar el Fondo Nacional de Suelo Vivo** (ver Sección 12) con autonomía presupuestaria y auditoría externa obligatoria.",
+  "- **Administrar el Fondo Nacional de Suelo Vivo** (ver Sección 9) con autonomía presupuestaria y auditoría externa obligatoria.",
   "- **Ejecutar los cuatro niveles de despliegue** (Demostrar, Desplegar, Escalar, Democratizar) en coordinación con INTA, provincias y productores.",
   "- **Operar el Tablero Nacional de Salud del Suelo** (ver Sección 10) como plataforma pública de datos.",
   "- **Administrar el Mercado Argentino de Carbono Agroecológico** (ver Sección 12.4)."
  ],
  "b48a5f51": [
   "> **Presupuesto canónico:** 2.5B/año + 8.0B inv 24m (línea PLANVIV del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** F04 (FONAVI/RENABAP), F03 (bonos largos).",
-  "**Estimación central: USD 80.000-120.000 millones en 15 años.** Equivale a USD 5.300-8.000 millones por año, o entre el 1,0% y el 1,5% del PBI anual."
+  "**Estimación central: USD 71.500-112.000 millones en 15 años.** El promedio anual es de unos USD 4.767-7.467M. El costo bruto incluye la cartera de créditos y difiere del aporte fiscal neto."
  ],
  "b49f7471": [
-  "### 9.2 Fase 2 — PILOTO (Meses 12–24): 20 Centros, 20.000 Personas",
+  "### 9.2 Fase 2 — PILOTO (Meses 12–24): 20 Centros de la Vida, 10 Centros de Inteligencia y 25.000 personas",
   "Las primeras 25.000 personas ingresan al programa en la segunda fase:"
  ],
  "b58883e1": [
-  "Inmersión desde los 4 años (30% del tiempo en inglés). AI como entrenador de idiomas 24/7. Contenido real en inglés integrado con las Capacidades. Tercer idioma opcional: quechua, guaraní, mapuzugun, portugués. Objetivo: 70% de los alumnos de 16 años en nivel ",
+  "Inmersión desde los 4 años (30% del tiempo en inglés). AI como entrenador de idiomas 24/7. Contenido real en inglés integrado con las Capacidades. Tercer idioma opcional: quechua, guaraní, mapuzugun, portugués. La meta de nivel B2 de inglés a los 16 años es 50",
   "| Bilingüismo (B2 inglés a los 16) | Examen estandarizado | 30% en EdF | 50% en EdF, 20% sistema | 70% en EdF, 40% sistema | ANCE |"
  ],
  "b78cbb60": [
   "> **REVISIÓN 2026-04-26 (aplicada 2026-04-28) — marco editorial:** este PLAN fue editado en profundidad para alinear su prosa con la arquitectura de **estadios internos A/B** insertada al final del archivo (`PLANDIG_ESTADIOS_INTERNOS.md`), el libro mayor de fu",
-  "**Presupuesto canónico:** USD 0.4B operativo/año + USD 1.2B inversión 24m — fuentes F01 (reasignación) + F03 (bonos largos). **Future returns (F11) prohibidos como fuente activa de tranche-1.**",
-  "**Costo estadio A:** USD 1.2B operativo anual + USD 1.2B inversión 24m (línea PLANDIG del libro mayor)."
+  "**Presupuesto canónico:** USD 0.4B operativo/año + USD 1.2B inversión 24m. F01 se limita a la porción reasignada por Economía tras certificación de Energía. F03 solo cuenta tras colocación y asignación. F11 queda fuera del primer tranche.",
+  "**Costo estadio A:** USD 400M anuales de operación (USD 800M en dos años completos) + USD 1.200M de inversión en 24 meses = USD 2.000M en total, según el libro mayor."
  ],
  "b8ed4c9e": [
-  "14. **Dependencias inter-plan** — si alguna Agencia hermana (ANAGUA, ANREP, ANDIG) no responde al cuestionario estandarizado de §14.2 en 90 días, se publica \"respuesta pendiente\" en el Tablero con impacto estimado."
+  "14. **Dependencias entre planes.** Ante una consulta escrita sin respuesta de ANAGUA, ANREP o PLANDIG en 90 días, el Tablero publica el pedido, la fecha y el impacto estimado."
  ],
  "bf88beb7": [
-  "| 1-4 | Gobierno Nacional (SAGyP, Ambiente, CyT, COFEMA) | PEN con acuerdo del Senado | Gestión pública + conocimiento sectorial | 5 años | Escalonada: 2 en 2026 (tranche-1 inicial), 2 en 2028 (tranche-1),5 |"
+  "| 1-4 | Gobierno Nacional (SAGyP, Ambiente, CyT, COFEMA) | PEN con acuerdo del Senado | Gestión pública + conocimiento sectorial | 5 años | Dos asientos cada 2,5 años a partir de la constitución legal del ENSV |"
  ],
  "c17ea1eb": [
   "**Tesis Central:** El sistema judicial argentino no necesita una reforma más — necesita una alternativa que lo reemplace por excelencia. PLANJUS propone un sistema de justicia popular basado en **tres niveles de resolución** (JUS-1 para conflictos simples en 1",
-  "PLANJUS propone invertir USD 300–600M/año en su primera fase — menos del 5% de lo que la Argentina ya gasta en un sistema que no funciona. La pregunta no es si podemos pagarlo. La pregunta es si podemos seguir pagando lo que no funciona.",
-  "| **TOTAL ANUAL PROMEDIO** | **USD 300–600M/año** | **USD 450–700M/año** | **USD 400–600M/año** | — |"
+  "La primera fase del escenario de expansión promedia USD 283,3–566,7M por año. Antes del piloto se requiere un presupuesto específico por jurisdicción.",
+  "| **PROMEDIO ANUAL** | **USD 283,3–566,7M** | **USD 327,5–542,5M** | **USD 383,3–593,3M** | **USD 331–565M** |"
  ],
  "c1cf2d29": [
-  "| Resultados negativos de salud pública | Baja | Alto | Tablero Nacional con monitoreo en tiempo real + disparadores automáticos + PLANSALUD |",
-  "## SECCIÓN 24: PUENTE SANITARIO — LA SALUD NO ESPERA A PLANSALUD",
-  "En Argentina, el panorama es peor que el portugués de 2001. SEDRONAR está siendo desmantelado en sus funciones punitivas — bien, eso es lo que corresponde. Pero sus funciones asistenciales llevan décadas desfinanciadas. Los hospitales públicos ya están colapsa"
+  "| Resultados negativos de salud pública | Baja | Alto | Tablero Nacional con monitoreo en tiempo real + disparadores automáticos + PLANSAL |",
+  "## SECCIÓN 24: PUENTE SANITARIO — REDUCCIÓN DE DAÑOS CON PLANSAL",
+  "Antes de abrir el Puente, PLANSAL releva por jurisdicción la capacidad disponible, los turnos, el personal y la cobertura de los servicios de atención."
  ],
  "c253f14c": [
-  "**Forma jurídica:** Ente autárquico con presupuesto constitucional protegido.",
-  "- Presupuesto constitucional de ANT (0.10% del PBI).",
-  "> **REVISIÓN 2026-04-28:** PLANTALLER es **tranche-2** (entrada 24-30m, ventana absoluta 2028-2030). El cronograma original \"Año 1-7\" se reescribe como etapas dentro de tranche-2 + tranche-3. **\"Presupuesto constitucional consolidado\" diferido a horizonte 2040",
-  "- Presupuesto constitucional consolidado (diferido)."
+  "**Forma jurídica propuesta:** ente autárquico sujeto a ley y presupuesto aprobado.",
+  "- Presupuesto de ANT sin piso independiente. La referencia original del 0,10% del PBI cede ante PLANPACTO. Cualquier afectación temporal requiere ley, por hasta ocho años renovables.",
+  "> **REVISIÓN 2026-04-28:** PLANTALLER es **tranche-2** (entrada 24-30m, ventana absoluta 2028-2030). El cronograma original \"Año 1-7\" se reescribe como etapas dentro de tranche-2 + tranche-3. **PLANPACTO sustituye el piso individual, incluso en el escenario de",
+  "- Evaluación de continuidad de la partida según PLANPACTO."
  ],
  "c25cc293": [
   "- Tierras fiscales provinciales en el interior bonaerense, particularmente en partidos del centro-oeste (zona Trenque Lauquen, Pehuajó, General Villegas) donde existen predios fiscales de 5.000–15.000 hectáreas vinculados a estancias expropiadas nunca lotifica",
-  "- **Ciudad Raíz** — Interior de Buenos Aires (zona de Junín/Pergamino). Pampa húmeda. Vocación: agroindustria avanzada, biotecnología agrícola, centro logístico. Clima templado. Conectividad con Buenos Aires por ruta y ferrocarril existente. Tierra fiscal disp"
+  "- **Ciudad Raíz** — Interior de Buenos Aires (zona de Trenque Lauquen, Pehuajó y General Villegas). Pampa húmeda. Vocación: agroindustria avanzada, biotecnología agrícola, centro logístico. Clima templado. Conectividad con Buenos Aires por ruta y ferrocarril e"
  ],
  "c2a2e829": [
-  "**El dato:** **no hay dato del corpus, y ésta es la falla más desnuda de las siete.** Un censo sobre los veinticuatro documentos del taller da **cero ocurrencias** de «medios públicos», «Radio Nacional», «Televisión Pública», «RTA» y «Contenidos Públicos». El ",
-  "**Declaración de procedencia, y va antes que el dispositivo.** Todo lo que esta sección afirma sobre los medios públicos argentinos es **aserción propia de este documento sin fuente en el corpus**. El censo sobre los veinticuatro documentos del taller da **cer",
-  "**Declaración de estreno:** «Beca del Desierto» tiene **cero ocurrencias** en los veinticuatro documentos del taller. Es un nombre nuevo de este documento y el dispositivo es una **decisión de diseño de este PLAN**, sin precedente interno al que remitirse."
+  "**El dato:** **no hay dato del corpus, y ésta es la falla más desnuda de las siete.** Un censo sobre los veinticuatro documentos del taller relevados en 2026 da **cero ocurrencias** de «medios públicos», «Radio Nacional», «Televisión Pública», «RTA» y «Conteni",
+  "**Declaración de procedencia, y va antes que el dispositivo.** Todo lo que esta sección afirma sobre los medios públicos argentinos es **aserción propia de este documento sin fuente en el corpus**. El censo sobre los veinticuatro documentos del taller relevado",
+  "**Declaración de estreno:** «Beca del Desierto» tiene **cero ocurrencias** en los veinticuatro documentos del taller relevados en 2026. Es un nombre nuevo de este documento y el dispositivo es una **decisión de diseño de este PLAN**, sin precedente interno al "
  ],
  "c795d47e": [
   "### 8.1 El Inventario del Hielo Que Desaparece",
-  "| 15 | Superficie glaciar total (km²) | Criosfera | Teledetección satelital + medición in situ | Anual | Reducir tasa de pérdida en 30% vs. tendencia | ~5.700 km² (pérdida ~1-2% anual) |"
+  "| 15 | Superficie glaciar total (km²) | Criosfera | Inventario Nacional de Glaciares, teledetección y medición in situ | Anual | Reducir la tasa de pérdida un 30% respecto de la tendencia comparable | Línea de base pendiente de verificación de la sección 8.1 |"
  ],
  "c7e01b56": [
-  "> **Presupuesto canónico:** 1.8B/año + 2.0B inv 24m (línea PLANSAL del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** F09 (Banco Mundial salud), F01.",
+  "> **Presupuesto canónico:** 1.8B/año + 2.0B inv 24m (línea PLANSAL del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** F09 (Banco Mundial, salud) según desembolso. F01 solo como respaldo por la porción reasignada por Economía tras certificación de Energía y sin sup",
   "| **Total inversión 10 años** | **~USD 6.000M [est.]** | — |",
-  "El cálculo acumulado a 15 años es conservador: entre ahorro fiscal directo, reducción de gasto farmacéutico, productividad ganada y descompresión hospitalaria, PLANSAL genera un retorno estimado de **USD 150.000-200.000 millones** sobre la inversión total del "
+  "La estimación preliminar de USD 150.000–200.000M a quince años combina beneficios sanitarios y económicos. Antes de usarla se deben separar los ahorros de tratamiento y farmacia, evitar duplicaciones con internaciones y valorar por separado la productividad. Q"
  ],
  "c866dcdf": [
   "## SECCIÓN 12: TABLERO NACIONAL FISCAL",
@@ -510,36 +510,36 @@
  ],
  "c868fef1": [
   "| ~~**Trabajadores de la construcción regionales**~~ | **—** | **Derogada el 2026-08-02 por PLANPUERTA.** La línea preveía formalizar 5.000-10.000 trabajadores de Bolivia, Paraguay y Perú con visas vinculadas a proyectos. Se deroga bajo la Regla de Subsidiarie",
-  "| **Falta de mano de obra calificada** | Media-Alta | **Alto** | **Modelo de fuerza laboral multi-fuente (§12.1b):** UOCRA existentes (30-40K), certificación rápida en Hubs (15-20K), PLANREP El Refugio (5-8K), trabajadores regionales formalizados (5-10K). La i"
+  "| **Falta de mano de obra calificada** | Media-Alta | **Alto** | Las tres vías locales de 12.1b proyectan 50.000-68.000 personas. Con Hubs faltan 2.400-20.400 equivalentes. Revisar fechas de egreso y medir horas por unidad antes de contratar. |"
  ],
  "c8d7c8bb": [
   "Argentina discutió cuarenta años cuánto gastar y no discutió nunca quién paga ni cómo se reparte. Las dos preguntas que quedaron sin hacer son las únicas dos que fundan un sistema fiscal —de quién sale cada peso y con qué regla llega a cada jurisdicción— y su ",
-  "**La falla:** cada PLAN del proyecto reclama para su materia un piso presupuestario constitucionalmente protegido — plata que no se toca. Diecisiete de los veintidós PLANes lo piden por escrito en su propio documento, cada uno con su argumento y cada uno defen",
-  "Los otros cinco de los veintidós no reclaman piso: **PLANREP**, **PLANMON**, **PLAN24CN**, **PLANGEO** y **PLANCUL**. Los cuatro primeros por arquitectura — se financian con presupuesto directo, con recursos propios o con instrumentos que no requieren afectaci",
+  "**La falla:** en el relevamiento histórico inicial de julio de 2026, diecisiete de los veintidós PLANes temáticos reclamaban para su materia un piso presupuestario constitucionalmente protegido, cada uno con su argumento y cada uno defendible por separado. Nad",
+  "Los otros cinco de los veintidós del relevamiento de julio de 2026 no reclamaban piso: **PLANREP**, **PLANMON**, **PLAN24CN**, **PLANGEO** y **PLANCUL**. Los cuatro primeros por arquitectura — se financian con presupuesto directo, con recursos propios o con in",
   "**PLANVIV** y **PLANCUIDADO** entregan la exclusividad de sus pisos —2,00% y 0,45% del PBI, declarados en sus propios documentos— y reciben orden: dejan de ser reclamos que compiten sin árbitro y pasan a ser los escalones 4 y 5. Pierden blindaje propio; ganan "
  ],
  "ce13b387": [
-  "La tabla revela un patrón claro: los sectores más fáciles para la primera ola de Bastardas — seguros, banca, telecomunicaciones — son los que tienen regulación nacional uniforme. Los sectores más complejos — energía, alimentación, transporte, vivienda — requie",
-  "Las ciudades PLAN24CN nacen **Bastarda-nativas**: seguros al costo, banca al costo, telecomunicaciones al costo, energía al costo, salud al costo. Desde el día uno. No hay incumbentes de los que desplazar. No hay concesiones que renegociar. No hay lobby que re"
+  "La regulación nacional uniforme facilita la comparación entre prestadores de seguros, banca y telecomunicaciones. Otros sectores requieren negociación por provincia. La cascada de lanzamiento de la sección 11 parte del piloto de bajo riesgo. La aseguradora es ",
+  "En las ciudades que habilite PLAN24CN se podrán evaluar ofertas de seguros, banca, telecomunicaciones, energía y salud al costo. Cada servicio requiere demanda verificada, contrato y autorización sectorial, como indica el bloque «Integración con el marco ¡BAST"
  ],
  "d3694472": [
-  "**Presupuesto blindado:** piso constitucional de 0.1% del PBI + 10% de la recaudación fiscal de PLANSUS. Esto garantiza financiamiento creciente a medida que la Economía Blanca crece — y lo desacopla completamente de la voluntad presupuestaria de turno.",
+  "**Presupuesto de diseño.** PLANPACTO sustituye el antiguo piso de PLANSUS. Una eventual afectación temporal requeriría ley, recaudación efectiva y revisión dentro del techo común. La agencia propuesta carece de crédito operativo en los tres tranches.",
   "PLANSUS no necesita reforma constitucional. Todo lo que propone cabe dentro de la Constitución vigente:",
-  "**USD 50–120 millones en 3 años**, financiados por una afectación específica del 5% sobre TODA la recaudación tributaria PLANSUS desde el 2027 (tranche-1). La afectación es constitucional y automática — no depende de negociaciones presupuestarias anuales, no p"
+  "**USD 50–120 millones en 36 meses**, sujetos a aprobación y registro en PLANSAL. No se anticipa recaudación comercial. Si en el futuro coincidieran ambos programas, la propuesta de afectar el 5% de los impuestos efectivos requeriría ley temporal bajo PLANPACTO"
  ],
  "d48e86b1": [
-  "> **Presupuesto canónico:** (tranche-2) (línea PLANMESA del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** (tranche-2).",
-  "> **Instrumento legal:** (tranche-2: marco deliberativo piloto)."
+  "> **Presupuesto canónico:** piloto de tranche-2 sujeto a reasignaciones identificadas y aprobadas. El modelo anual de régimen de USD 420–630M comparte el escalón 7 de PLANPACTO con PLANMEMORIA.",
+  "> **Instrumento legal:** marco deliberativo del piloto y adhesiones de las jurisdicciones participantes. La ley de la AMCC se evalúa por separado según la sección 16.1."
  ],
  "d63d2e29": [
-  "Aminata pasa las siguientes 72 horas leyendo todo lo que encuentra. Descubre que no es un plan aislado. Son diez. Interconectados. Uno para el sistema de salud. Uno para la infraestructura digital soberana. Uno para la gestión del agua. Uno para ciudades nueva",
-  "Hay una filosofía que atraviesa los dieciséis mandatos del proyecto ¡BASTA!. La llamamos *El Instante del Hombre Gris*. La premisa: vivimos en una sociedad que apaga a las personas — que les roba la capacidad de crear, de sentir su potencia, de transformar el ",
-  "¡BASTA! produce dieciséis mandatos populares (PLANEB, PLANDIG, PLANSUS, PLANSAL, PLANREP, PLANEDU, PLAN24CN, PLANAGUA, PLANISV, PLANJUS, PLANMON, PLANEN, PLANSEG, PLANVIV, PLANCUL). PLANGEO los agrupa en siete Stacks de Soberanía exportables:",
+  "Aminata pasa las siguientes 72 horas leyendo todo lo que encuentra. Descubre que no es un plan aislado. Lee diez de los 27 mandatos temáticos y sigue sus conexiones. Uno para el sistema de salud. Uno para la infraestructura digital soberana. Uno para la gestió",
+  "Hay una filosofía que atraviesa los 27 mandatos temáticos del proyecto ¡BASTA!. La llamamos *El Instante del Hombre Gris*. La premisa: vivimos en una sociedad que apaga a las personas — que les roba la capacidad de crear, de sentir su potencia, de transformar ",
+  "¡BASTA! reúne 27 mandatos temáticos y PLANRUTA. La tabla siguiente presenta una selección de las interfaces externas previstas en el diseño original.",
   "**Integración:** Plataforma ¡BASTA! — Décimo Mandato Popular"
  ],
  "d8814f37": [
   "**Un país que no puede pagar el cumplimiento tiene que diseñar reglas que no lo necesiten.** Los ocho mecanismos de este bloque comparten una sola forma: el adversario, actuando en su propio interés, ejecuta la defensa argentina. No hay funcionario al que se p",
-  "Los seis mecanismos anteriores no tienen punto de cesión humano. Les queda, sin embargo, un punto de cesión **político**: el gobierno que viene.",
+  "Los mecanismos anteriores no tienen punto de cesión humano. Les queda, sin embargo, un punto de cesión **político**: el gobierno que viene.",
   "**Cierre del bloque.** Los ocho mecanismos de las Secciones 26, 27 y 28 comparten una forma y conviene dejarla enunciada:"
  ],
  "d8b68a9b": [
@@ -547,75 +547,75 @@
   "| **Central** | **23,15** | **34,9** | **66,3%** |"
  ],
  "d8ef76e0": [
-  "| **PLANVIV completo** | USD 80-120B | 3M unidades (de 3,5M a <500K) | 7 leyes + ecosistema 16 planes | Complejidad de ejecución |"
+  "| **PLANVIV completo** | USD 71.500-112.000M | 3M unidades (de 3,5M a <500K) | Legislación y acuerdos por etapa | Complejidad de ejecución |"
  ],
  "dab80af2": [
-  "ANSEG es un ente autárquico con presupuesto constitucional protegido. Mismo modelo que ANSUS, ANJUS, ANAGUA, y todas las agencias ¡BASTA!: blindado contra el ciclo electoral, gobernado por mecanismos de democracia directa, con transparencia radical.",
-  "Piso constitucional: 1,5% del PBI nacional para ANSEG. Ningún gobierno puede recortar por debajo de ese piso. El presupuesto de ANSEG no compite con educación ni con salud — se financia, en parte, con el ahorro generado por:",
+  "En el segundo tramo ANSEG funciona como célula de ejecución con control civil y auditoría externa. El directorio y la autarquía que se describen a continuación pertenecen a la visión de largo plazo, sujetos a ley y sin garantía presupuestaria independiente. AN",
+  "El piso original de 1,5% del PBI nacional para ANSEG incluía gasto existente. PLANPACTO lo sustituye por el escalón 8, equivalente al 0,10% del PBI en el escenario central. El piloto requiere una partida anual aprobada. Para evaluar el costo neto, separamos tr",
   "> **REVISIÓN 2026-04-28:** PLANSEG es **tranche-2** (entrada 24-30m, ventana 2028-2030). En tranche-2, ANSEG opera como **execution cell con auditoría externa permanente + canal denuncia OEA** (no agencia autárquica con autonomía constitucional). **Autonomía c",
-  "> **Correcciones específicas aplicadas (Tarea 13.B):** Tranche-2 reentrada — no tranche-1 launch operativo. Fuerza federal de intervención rápida → eliminada de tranche-1. Auditoría externa permanente como gate de entrada a tranche-2. PLANSUS no avanza mientra"
+  "> **Correcciones específicas aplicadas (Tarea 13.B):** Tranche-2 reentrada — no tranche-1 launch operativo. Fuerza federal de intervención rápida → eliminada de tranche-1. Auditoría externa permanente como gate de entrada a tranche-2. El piloto operativo de PL"
  ],
  "dc5991b2": [
   "La **Agencia Nacional de Arraigo (ANAR)** tampoco es un dispositivo: es la mano que opera cuatro de ellos. Administra la Lista de Faltantes que no escribe, sostiene el Cuerpo de Scouts, firma y revoca Contratos de Puerta, y publica el Tablero de Arraigo. Sus p",
   "No hay una quinta: **la Ventana de Pases no es un poder de ANAR.** Publica el calendario y no elige lo que va adentro: sale toda fila con el veto levantado, el cupo lo corta la fórmula del freno, y el Techo de Origen lo declara el PLAN que escribe la fila (SEC",
-  "**Leída de cerca, la tabla dice menos de lo que parece.** De los seis dispositivos que la SECCIÓN 3 pone en los tramos 1 y 2, uno solo corre sin Estado. Cuatro pasan por ANAR, que administra la Lista, sostiene el Cuerpo, publica la Ventana y firma el Contrato;"
+  "**Dos dispositivos empiezan sin Estado en la Fase 0.** Los scouts civiles de la diáspora buscan candidatos y el Compadrazgo acompaña la llegada. Las Empresas Bastardas pueden contratar directamente. Una vez sancionado el Marco, ANAR sostiene el Cuerpo de Scout"
  ],
  "dc6bd1dd": [
-  "Existe una excepción acotada, el **Protocolo de Emergencia** (Sección 12), que habilita un ciclo LDEA comprimido en casos documentados de catástrofe. La compresión es de plazo, no de fases — las cuatro operaciones se ejecutan, pero en 21 días en lugar de 150. ",
+  "Existe una excepción acotada, el **Protocolo de Emergencia** (Sección 6.5), que habilita un ciclo LDEA comprimido en casos documentados de catástrofe. La compresión es de plazo, no de fases — las cuatro operaciones se ejecutan, pero en 24 días en lugar de 150.",
   "**Procedimiento de Emergencia.** Habilita un ciclo LDEA comprimido cuando concurren tres condiciones: (a) catástrofe declarada (sanitaria, climática, seguridad), (b) plazo crítico documentado, (c) resolución insustituible por medios ordinarios. Compresión típi"
  ],
  "dc6d7ce0": [
   "2. **Cámara de Compensación Multilateral.** En vez de que cada par de países liquide bilateralmente (Argentina paga a Brasil en dólares, Brasil paga a Argentina en dólares, ambos pierden comprando dólares para pagarse mutuamente), el Bancor funciona como cámar",
-  "El comercio intra-Mercosur ronda los USD 40-60 mil millones anuales. Hoy se liquida en dólares — cada transacción entre Argentina y Brasil pasa por el sistema bancario estadounidense, paga comisiones, y depende de la política monetaria de la Fed. Un peso-canas"
+  "El comercio intra-Mercosur ronda los USD 50-60 mil millones anuales. Hoy se liquida en dólares — cada transacción entre Argentina y Brasil pasa por el sistema bancario estadounidense, paga comisiones, y depende de la política monetaria de la Fed. Un peso-canas"
  ],
  "dcb1c209": [
-  "Hay una filosofía que atraviesa los dieciséis mandatos del proyecto ¡BASTA!. La llamamos *El Instante del Hombre Gris*. La premisa: vivimos en una sociedad que apaga a las personas — que les roba la capacidad de crear, de sentir su potencia, de transformar el ",
-  "PLANSAL no existe en el vacío. Es el plan que revela en el cuerpo lo que los otros planes construyen en el territorio, en la tierra, en las aulas, en el trabajo y en los tribunales. Si ¡BASTA! es una arquitectura de dieciséis mandatos para que el pueblo gobier"
+  "Hay una filosofía que atraviesa los 27 planes temáticos del proyecto ¡BASTA!. La llamamos *El Instante del Hombre Gris*. La premisa: vivimos en una sociedad que apaga a las personas — que les roba la capacidad de crear, de sentir su potencia, de transformar el",
+  "PLANSAL no existe en el vacío. Es el plan que revela en el cuerpo lo que los otros planes construyen en el territorio, en la tierra, en las aulas, en el trabajo y en los tribunales. Si ¡BASTA! es una arquitectura de 27 planes temáticos y el protocolo PLANRUTA "
  ],
  "dd8a22d3": [
   "## SECCIÓN 11: MARCO PRESUPUESTARIO Y ROI",
-  "### 12.1 Lo Que Se Crea",
-  "### 13.1 El Riesgo Más Grande: El Backlash \"Mano Dura\"",
-  "### 15.1 Los Números"
+  "### 13.1 Lo Que Se Crea",
+  "### 14.1 El Riesgo Más Grande: El Backlash \"Mano Dura\"",
+  "### 16.1 Los Números"
  ],
  "dd965cb3": [
   "> **CANONICAL_ARCHITECTURE:** 27 thematic + PLANRUTA protocol — este PLAN sigue siendo **uno** de los 27, sin split.",
-  "## Vigésimo Segundo Mandato del Proyecto ¡BASTA!",
-  "**Reapertura del protocolo (2026-08-01).** El reparto de arriba tenía cinco líneas y el Fondo Intergeneracional llevaba 15 puntos. `PLANPREGUNTA` —vigésimo quinto PLAN, el conocimiento nuevo— pidió por escrito la reapertura y se llevó **ocho puntos, todos de e"
+  "## Vigésimo primer plan temático del Proyecto ¡BASTA!",
+  "**Reapertura del protocolo (2026-08-01).** El reparto de arriba tenía cinco líneas y el Fondo Intergeneracional llevaba 15 puntos. `PLANPREGUNTA` —el plan temático 25, dedicado al conocimiento nuevo— pidió por escrito la reapertura y se llevó **ocho puntos, to"
  ],
  "e03b57b5": [
   "| Plan fuente | Naturaleza | Tipo | Qué recibe |",
-  "- Depende de: PLANDIG, PLANRUTA."
+  "- Dependencias del arranque técnico: PLANDIG y PLANRUTA. La integración sectorial incorpora PLANEDU, PLANJUS, PLANMESA, PLANTER y PLANMOV en sus etapas respectivas."
  ],
  "e1a2a519": [
   "### 3.11 Fondo de Reconversión Móvil (FRM) + Canon de Automatización Logística",
-  "Establece régimen tributario del Canon AV sobre vehículos y operaciones logísticas con nivel SAE 3+ y horas efectivas de desplazamiento automatizado. Fórmula HEDA (Horas Efectivas de Desplazamiento Automatizado) × CAR (Coeficiente de Automatización por Ruta) i",
+  "Establece régimen tributario del Canon AV sobre vehículos y operaciones logísticas con nivel SAE 3+ y horas efectivas de desplazamiento automatizado. Fórmula HEDA (horas equivalentes de trabajo humano desplazadas al año) × CAR (Costo Anual de Reconversión por ",
   "Operador ficticio-realista con 12.000 unidades motrices distribuidas entre AMBA, NEA y Patagonia, dispatching integrado en Samsara, ruteo en Google Distance Matrix, pagos cross-border vía Stripe. Ventana de migración: dieciocho meses. **Mes 1-3:** diagnóstico ",
   "Todo incidente de flota autónoma activa una cascada de respuesta prescripta, sin espacio para improvisación. Primer paso: detección automática por sensores del vehículo —colisión, desviación no nominal, falla de sistema crítico— o reporte humano presencial o r"
  ],
  "e27360e7": [
   "Eso obliga a decir de entrada lo que esta sección **no** trae. Existen afuera programas nacionales organizados por misión o por desafío en vez de por disciplina, y son el antecedente internacional directo de lo que este PLAN propone. Ninguno está citado acá, y",
   "**El dato:** el gesto de siglo que el corpus tiene es un ritual, no una medición. `PLANCUL:232` propone la **Carta al Futuro**: cada comunidad planta un árbol y escribe una carta a quien se siente bajo su sombra dentro de cien años. Es hermoso y es lo correcto",
-  "**El corpus no tiene doctrina sobre esto y este PLAN la estrena, y corresponde declararlo antes de escribir una sola regla.** Buscado en los veinticuatro documentos del taller: **«doble uso» y «biobanco» tienen cero ocurrencias**, y **«bioseguridad» tiene una "
+  "**El corpus no tiene doctrina sobre esto y este PLAN la estrena, y corresponde declararlo antes de escribir una sola regla.** Buscado en los veinticuatro documentos del taller relevados en 2026: **«doble uso» y «biobanco» tienen cero ocurrencias**, y **«bioseg"
  ],
  "e6274c12": [
   "| 5 | Chubut | 620K | Dependencia petrolera; meseta desertificada | Ciudad-Eólica | Hidrógeno verde; manufactura eólica; pesca sustentable | Costa patagónica; estepa; fauna marina | 35.000 | Ciudad Viento |",
-  "- **Ciudad Viento** — Patagonia norte (zona de General Roca/Cipolletti, Río Negro). Vocación: energía eólica, producción frutícola de alto valor, tech hub patagónico. Clima frío-seco. Proximidad a polos existentes (Neuquén, Vaca Muerta)."
+  "- **Ciudad Valle** — Alto Valle o Valle Medio del río Negro. El proyecto combina producción frutícola, vitivinicultura y tecnología satelital. Se estudia la disponibilidad de agua para riego."
  ],
  "e633f551": [
   "| **Panel Ciudadano Monetario** | Grupo de 15 ciudadanos elegidos por sorteo democrático que supervisa y aprueba cambios al protocolo monetario. |"
  ],
  "ea257a23": [
-  "- **Autarquía presupuestaria:** Financiamiento constitucionalmente protegido (piso del 1% del presupuesto nacional, no inferior a USD 800M/año). El gobierno no puede recortar el presupuesto de ANJUS por debajo del piso.",
+  "- **Presupuesto:** el antiguo piso del 1% del presupuesto nacional fue sustituido. El escalón 6 de PLANPACTO equivale a 0,20% del PBI en el escenario central, sujeto a aprobación. La apertura exige partida efectiva.",
   "| **TOTAL EGRESOS** | **USD 283M** | **USD 550M** | **USD 810M** | **USD 1.020M** | **USD 1.250M** |"
  ],
  "eb7d6af6": [
   "### 4.2 Directorio",
   "**Ampliación v2.0 — Directorio de 13 miembros.** Con la incorporación de la Capa III el Directorio suma dos sillas técnicas nuevas para no dejar la soberanía cognitiva y la reconversión subordinadas a la Dirección Ejecutiva:",
-  "Crea la Agencia Nacional de Movilidad como ente autárquico con presupuesto constitucional protegido del 0,50% del PBI, blindado contra recortes por Ley de Presupuesto ordinaria. Establece directorio de 13 miembros (6 Ejecutivo, 4 provincias rotativas, 2 sindic"
+  "En las líneas L1 a L3 del tercer tramo opera un equipo de ejecución. Una ley posterior podría constituir la Agencia Nacional de Movilidad con el directorio de 13 miembros de la Sección 4.2 y los mandatos allí definidos. La financiación sigue la Escalera de PLA"
  ],
  "ecc9a8e5": [
-  "**CLÁUSULA DE OCASO.** El aparato de seguridad de la transición no es permanente. 2027-2028 (tranche-1): despliegue máximo. 2029-2030 (tranche-2): reducción gradual a medida que el mercado legal se consolida y la violencia desciende. 2031 (tranche-2) en adelan"
+  "**CLÁUSULA DE OCASO.** En el escenario diferido, el dispositivo de transición se revisa anualmente. Al año 5 se evalúa su cierre o la justificación pública de una prórroga. Ninguna estructura se crea por el mero transcurso del tiempo."
  ],
  "ed30c9ed": [
   "**El dato:** **es aserción propia de este documento y se declara como tal.** El corpus ¡BASTA! no mide horarios de espacios cívicos ni tiene una sola línea sobre franjas de apertura. Lo que sí aporta es el denominador: `PLANCUL:259` cuenta *«2.000+ bibliotecas",
@@ -623,22 +623,22 @@
  ],
  "ef2419a2": [
   "**Tesis Central:** La Argentina tiene más agua dulce per cápita que casi cualquier país del mundo — y siete millones de argentinos no pueden abrir la canilla y tomar lo que sale. No tenemos una crisis de escasez. Tenemos una crisis de gestión, de infraestructu",
-  "*PLANAGUA es el noveno mandato del proyecto ¡BASTA!. Se integra con PLANISV (soberanía del suelo), PLAN24CN (ciudades nuevas), PLANSAL (salud pública), PLANEB (empresas bastardas), PLANJUS (justicia popular), PLANEDU (refundación educativa), PLANREP (reconvers"
+  "*PLANAGUA es uno de los 27 planes temáticos del proyecto ¡BASTA!. Se integra con PLANISV (soberanía del suelo), PLAN24CN (ciudades nuevas), PLANSAL (salud pública), PLANEB (empresas bastardas), PLANJUS (justicia popular), PLANEDU (refundación educativa), PLANR"
  ],
  "efaa0d2d": [
   "La economía argentina tiene un problema estructural de distribución de infraestructura productiva que ningún plan de empleo, ningún subsidio, ninguna capacitación, ninguna promoción industrial resuelve porque todos operan sobre la pregunta equivocada. La pregu",
   "**Cómo PLANTALLER lo resuelve:** el Taller Federal capitaliza herramental compartido. Con USD 180K de inversión inicial, un Taller puede tener torno CNC, impresora 3D, pasteurizador, máquinas de coser industriales, estación de soldadura, banco de reparación de",
-  "Con inversión promedio USD 180K por Taller y 4.000 Tallers, total USD 720M. Argentina gastó más que eso en dos años de Potenciar Trabajo sin infraestructura persistente. El herramental queda."
+  "Con inversión promedio USD 180K por Taller y 4.000 Talleres, total USD 720M. Argentina gastó más que eso en dos años de Potenciar Trabajo sin infraestructura persistente. El herramental queda."
  ],
  "f074d7ba": [
   "**Tesis Central:** Los mercados argentinos de servicios esenciales — seguros, banca, telecomunicaciones, energía, salud prepaga — operan sobre una asimetría de información estructural: el ciudadano no puede saber cuánto cuesta realmente proveer el servicio que",
   "| **TOTAL** | **USD 8.000.000 – 17.000.000** | **25.000 fundadores × USD 320-680 cada uno** |",
-  "- **PLANEB: inversión ciudadana de USD 8-17M → ahorro de USD 90-180M/año en año 5 = ROI social 6:1 a 20:1**",
-  "**500.000+ ciudadanos** en la Red Bastarda, usando servicios al costo en 5-10 sectores."
+  "- **PLANEB:** la proyección de referencia para 300.000 usuarios de la Red es de USD 90-180M de ahorro anual. La aseguradora se modela por separado. Su capital inicial no permite calcular el retorno agregado de la Red.",
+  "En el escenario ampliado a 2040, **500.000+ ciudadanos** en la Red Bastarda, usando servicios al costo en 5-10 sectores."
  ],
  "f089ad03": [
   "El ciclo argentino de destrucción institucional repetida no se sostiene por incompetencia, corrupción, falta de ideas ni mala suerte — se sostiene por **ausencia de infraestructura memorial operativa**. Argentina olvida con precisión técnica lo que intentó, lo",
-  "**Presupuesto:** 0.10-0.14% del PBI (USD 680-920M anuales en régimen pleno).",
+  "**Presupuesto:** costo anual en régimen de USD 792-1.184M. El escalón 7 de PLANPACTO reserva el equivalente de 0,15% del PBI para deliberación y memoria en conjunto. El reparto con PLANMESA requiere aprobación y la ANM carece de piso constitucional propio.",
   "| **TOTAL ANUAL RÉGIMEN** | **792-1.184** |"
  ],
  "f0ffd32b": [
@@ -647,58 +647,58 @@
  ],
  "f17c3a1d": [
   "| **Como % del presupuesto** | **2.5-10%** |",
-  "- **Adición PLANRUTA-específica**: USD 250-500M/año (~2.5-5% del presupuesto provincial)"
+  "- **Adición específica de PLANRUTA** de USD 250–500M/año. En el ejemplo de la sección 8.4 equivale a 2,5–10% de presupuestos de USD 5.000–10.000M. Se recalcula para cada jurisdicción."
  ],
  "f2734450": [
-  "## SECCIÓN 4: ARQUITECTURA DE LA TRANSICIÓN ENERGÉTICA — LOS CUATRO PILARES",
+  "## SECCIÓN 4: ARQUITECTURA DE LA TRANSICIÓN ENERGÉTICA — CUATRO PILARES Y UN QUINTO EN 4B",
   "**Tesis Central:** La Argentina tiene el segundo yacimiento de shale gas del mundo (Vaca Muerta, 308 TCF de reservas recuperables), el tercer recurso de litio del planeta (19,3 millones de toneladas identificadas), vientos clase 6-7 en la Patagonia con factore",
   "## SECCIÓN 4B: PILAR 5 — LA FRONTERA TECNOLÓGICA: LANEF"
  ],
  "f35c820b": [
-  "| Regalías de commodities (litio, gas, petróleo) | 2.000-5.000 | PLANEN* | Renegociación de contratos mineros y energéticos. Porcentaje mínimo de regalías al Fondo (no al gasto corriente) |",
-  "| **PLANEN** | CRITICAL | FINANCIAL | Regalías energéticas (USD 800M-3500M+/año) por hidrocarburos, minería y renovables capitalizan el Fondo Soberano Ciudadano |"
+  "| Regalías extractivas | 13.300–23.700 | PLANTER y PLANEN | Suma de litio, hidrocarburos y minería metálica de la tabla 11.1 de PLANTER. Los escenarios de PLANEN se contrastan contra esa base, sin sumarlos. |",
+  "| **PLANEN** | IMPORTANT | DATA | Escenarios de ponderación energética para investigación, sin condicionar la operación. |"
  ],
  "f54f788d": [
-  "Cada peso invertido en un Centro de Vitalidad que evita diez diagnósticos de diabetes ahorra cien pesos en tratamiento crónico durante treinta años. La proyección conservadora de retorno de inversión: **cada peso invertido en prevención integral ahorra entre 5",
-  "| Falta de financiamiento sostenido | **Media** | **Alto** | Argumento económico irrefutable: cada peso invertido ahorra entre 4 y 7 en tratamiento. Diversificar fuentes: presupuesto nacional + obras sociales + cooperación internacional | Cambio de gobierno co",
-  "A la oposición política no le hablamos de vitalidad ni de comunidad — le hablamos de plata. USD 26.000 millones por año en enfermedad prevenible. USD 600 millones por año de inversión en PLANSAL. Retorno de 4 a 7 por cada peso invertido. Si un legislador quier",
-  "Dicho de otro modo: cada peso invertido en prevención integral devuelve entre ocho y doce pesos en ahorro sanitario, productividad y calidad de vida. La ecuación no es opinable. Es aritmética. Prevenir cuesta 1x. Tratar cuesta 10x. Mantener enfermos crónicos d"
+  "La hipótesis de trabajo estima un ahorro bruto acumulado en tratamientos de 5 a 8 pesos a cinco años y de 12 a 20 pesos a diez años por cada peso invertido en prevención. Son escenarios pendientes de validación. Para contrastarlos se publicarán la cohorte, el ",
+  "| Falta de financiamiento sostenido | **Media** | **Alto** | Confirmar partidas y convenios antes de gastar. Contrastar el ahorro observado con los escenarios a cinco y diez años de la sección 11.3. | Cambio de gobierno con prioridades distintas |",
+  "Para discutir el presupuesto se presentarán por separado los USD 26.000M anuales de gasto prevenible estimado y los USD 600M de costo anual medio del escenario de Vitalidad. La sección 11.3 propone evaluar el ahorro bruto en tratamiento por peso invertido a ci",
+  "El retorno por peso destinado a prevención se evalúa con los horizontes de cinco y diez años de la sección 11.3. El escenario agregado a quince años incluye otros beneficios y carece de una serie de costos comparable para calcular ese cociente."
  ],
  "f557fd83": [
   "| Rendimiento anualizado (1998-2024) | 6,3% nominal / 4,3% real |",
-  "**El Fondo:** El Fondo Soberano Bastardo acumula USD 85.000-120.000 millones — solo por regalías energéticas, sin contar las otras fuentes de PLANMON. Con la regla del 3%, genera USD 2.500-3.600 millones anuales para estabilización, inversión, y dividendo ciud"
+  "**El Fondo.** La renta energética figura en el balance del Fondo Soberano Ciudadano. PLANTER publica el ingreso de cada recurso, el reparto y la reserva acumulada. El dividendo dependerá de ese balance y de la población elegible. La conciliación de PLANARCO re"
  ],
  "f62110c7": [
   "Argentina entregó, en las últimas cinco décadas, control estratégico sobre su tierra y su subsuelo a una combinación de corporaciones extranjeras y aparatos extractivos privados que no tienen ni obligación fiduciaria hacia los argentinos vivos, ni hacia los ar",
-  "**Forma jurídica:** Ente autárquico de máxima autonomía.",
+  "**Forma jurídica.** La ANTSPO autárquica pertenece a la visión 2040 y requiere ley. Durante el tercer tramo operan los equipos interministeriales de las líneas L1 a L3.",
   "- Marco legal de Comisión Asesora interministerial PLANTER (decreto + ley ordinaria; sin agencia autárquica con presupuesto constitucional).",
   "- **Owner:** programa interministerial Min Ambiente + Min Producción (execution cell)."
  ],
  "f7e3be94": [
-  "**La Argentina gasta USD 26.000 millones por año fabricando enfermos. PLANSAL propone gastar USD 600 millones por año fabricando salud. Si en diez años la inversión en vitalidad reduce el gasto en enfermedad prevenible en un 30% — una meta conservadora dado el",
-  "Si PLANSAL logra reducir la carga de enfermedad crónica prevenible en un 30% — un objetivo conservador considerando que la OMS dice que el 80% es prevenible — el ahorro anual sería de USD 7.800 millones. La inversión se paga sola en el primer año de resultados"
+  "**Escenario a diez años.** Sobre un gasto anual de USD 26.000M, una reducción del 30% representaría USD 7.800M brutos al año. Tras descontar una vez el costo anual medio de USD 600M, el ahorro neto sería de USD 7.200M al año. La cifra es una proyección y queda",
+  "Una reducción del 30% sobre USD 26.000M equivale a USD 7.800M de ahorro anual bruto. Descontando los USD 600M anuales medios de inversión, el escenario proyecta USD 7.200M netos al año."
  ],
  "fa4c03e9": [
-  "- Depende de: PLANSEG, PLANDIG, PLANRUTA.",
+  "- Depende de PLANSEG (Gate 2 firmado), PLANDIG y PLANRUTA. Hasta entonces se documentan las derivaciones a la justicia ordinaria.",
   "| Plan destinatario | Naturaleza | Tipo | Qué aporta |"
  ],
  "fb6a074a": [
   "El 44,2% de los argentinos adultos tiene un nivel de actividad física bajo según la última Encuesta Nacional de Factores de Riesgo (ENFR 2018); en 2013 era el 54,7%. No es pereza — es arquitectura. Es un país diseñado para que no te muevas: barrios sin veredas",
-  "**Cómo enferma.** El sedentarismo es la pandemia silenciosa que nadie declara. El cuerpo humano — diseñado por 300.000 años de evolución para caminar 15 kilómetros diarios, trepar, cargar, escapar, explorar — pasa en la Argentina promedio entre 8 y 12 horas se",
-  "**Licencia parental extendida como inversión en salud pública.** Extensión progresiva de la licencia de maternidad a seis meses y de la licencia de paternidad a un mínimo de treinta días, con meta de equiparación gradual. Fundamentación: cada día de licencia p",
-  "**Propuesta:** 6 meses para persona gestante (hoy son 90 días), 3 meses para co-progenitor (hoy son 2 días — sí, dos días). Extensible a 9 meses en casos de prematurez, nacimiento múltiple o complicaciones."
+  "**Cómo se mide.** Para comparar la situación inicial con la meta del programa se usa la misma definición de actividad física insuficiente de la sección 1 y del tablero. La referencia del plan es 44,2% de los adultos (ENFR 2018). Las cifras con definiciones o a",
+  "**Licencia parental extendida como inversión en salud pública.** Extensión progresiva de la licencia de maternidad a seis meses y de la licencia del co-progenitor a un mínimo inicial de 30 días y una meta de tres meses según la sección 15.5. Fundamentación: ca",
+  "**Propuesta:** 6 meses para la persona gestante y un mínimo inicial de 30 días para el co-progenitor, con meta de 3 meses al habilitarse el financiamiento tripartito. Extensión a 9 meses en casos de prematurez, nacimiento múltiple o complicaciones."
  ],
  "fbd80228": [
-  "**Tesis Central:** La prohibición de sustancias en la Argentina es un fracaso absoluto por cualquier métrica: no redujo el consumo, no redujo la oferta, no protegió a los menores, no detuvo al narcotráfico — y le regaló al crimen organizado un mercado de USD 3",
-  "| **TOTAL REVISADO** | **USD 800M-2.2B** |"
+  "**Tesis Central:** El plan cuestiona la eficacia de la prohibición y propone estudiar alternativas de regulación. Durante los tres tranches sólo se habilitan investigación académica y acciones sanitarias coordinadas con PLANSAL. Las cuatro vías de licenciamien",
+  "| **TOTAL DEL ESCENARIO** | **USD 865–2.060M** |"
  ],
  "fbf5f15f": [
-  "1. **Creación de la ANEN** (Agencia Nacional de Energía y Transición de Matriz). Ente autárquico. Selección de Directorio por concurso técnico (3) + sorteo ciudadano (2) + representación de comunidades originarias en zonas de extracción (2). Mandatos de 8 años",
+  "1. **Constitución del equipo ejecutor de la ANEN** en la estructura existente. En el primer tramo operativo coordina los datos abiertos y los nodos de resiliencia. El diseño de agencia de la Sección 9 se evalúa más adelante.",
   "## SECCIÓN 9: LA ANEN — AGENCIA NACIONAL DE ENERGÍA Y FRONTERA TECNOLÓGICA",
-  "| **ANEN** | Agencia Nacional de Energía y Transición de Matriz. Ente autárquico que coordina la implementación de PLANEN |"
+  "| **ANEN** | Agencia Nacional de Energía y Frontera Tecnológica. Comienza como equipo ejecutor de PLANEN. |"
  ],
  "ffb4fa2e": [
-  "**Y siete a doce series de medición con doce años corridos**, sin nada que mostrar todavía y con la promesa de que van a seguir. Es la parte de esta visión que no le habla a quien la lea en 2041.",
+  "**Y siete a doce series de medición con unos diez años corridos si arrancaron en 2031**, sin nada que mostrar todavía y con la promesa de que van a seguir. Es la parte de esta visión que no le habla a quien la lea en 2041.",
   "**Fase 1 — las primeras cien Preguntas (2031-2032).** Ley de la ANCON, del Fondo de la Pregunta y de la reapertura del protocolo del Fondo Soberano Ciudadano. Se abren las nueve verticales con sus dueños. Se elige la lista de la Serie Centenaria y **empieza a "
  ]
 }

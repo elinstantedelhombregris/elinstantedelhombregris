@@ -3,10 +3,10 @@
 > **STATUS:** current
 > **CANONICAL_ARCHITECTURE:** 27 thematic + PLANRUTA protocol (interno; público ve 5 misiones)
 > **REGISTRY:** ver `PLAN_REGISTRY.yml`
-> **PRINCIPIO:** la calle no necesita 22 PLANes. Necesita 5 promesas comprobables.
+> **PRINCIPIO:** cinco promesas comprobables para los 27 PLANes temáticos y el protocolo.
 > **REEMPLAZA:** `ARQUITECTURA_PLATAFORMA_CIVICA_Y_NARRATIVA_ES.md` (mantener como histórico).
 > **VOZ:** rioplatense, concreta, verificable. Aplica `GUIA_DE_VOZ_HOMBRE_GRIS_APLICADA_A_RECONSTRUCCION_ES.md`.
-> **LAST_AUDIT:** 2026-04-26
+> **LAST_AUDIT:** 2026-12-13
 
 ## Las 5 misiones
 
@@ -19,7 +19,7 @@ Toda Argentina con agua segura, atención primaria viva, y comida garantizada pa
 **Promesa medible 24m:**
 - Un millón de personas más con agua segura medida.
 - Cinco mil centros de salud funcionando con stock garantizado.
-- Cero desnutrición infantil bajo línea en escuelas piloto.
+- Todos los chicos bajo la línea de pobreza en las escuelas piloto reciben atención nutricional. Medimos por separado cuántos sufren desnutrición y cómo cambia esa cifra.
 
 ### 2. La ciudad que existe, primero
 
@@ -28,7 +28,7 @@ Casas que nos contengan, calles que sirvan, alquileres protegidos. No ciudades n
 **PLANes asociados (interno):** PLANVIV, PLANTALLER (tranche-2), PLANEN (tranche-2), PLANCUIDADO (tranche-2).
 
 **Promesa medible 24m:**
-- Ochenta mil viviendas mejoradas en seis ciudades piloto.
+- Ochenta mil viviendas con mejoras térmicas terminadas y verificadas en seis ciudades piloto.
 - Doscientas mil familias en programa de alquiler protegido.
 
 ### 3. Volver a aprender, volver a producir
@@ -45,12 +45,12 @@ Alfabetización plena, asistencia escolar, oficios, empresas comunes con cuentas
 
 Un Estado que rinde cuentas con datos abiertos, identidad simple, decisiones documentadas. Nada de plataformas que nos vigilan.
 
-**PLANes asociados (interno):** PLANDIG (estadio A), PLANMESA (tranche-2), PLANRUTA, PLANREP voluntario (tranche-2).
+**PLANes asociados (interno):** PLANDIG (estadio A), PLANMESA (tranche-2), PLANRUTA, PLANPACTO (Fase 0), PLANREP voluntario (tranche-2).
 
 **Promesa medible 24m:**
 - Diez millones de personas con identidad-lite simple.
 - Dashboards públicos por ministerio actualizados mensualmente.
-- Cero PLAN nuevo creado durante el freeze.
+- El Libro Mayor y la parte nacional del Recibo están publicados. Cada PLAN nuevo tiene su acta de habilitación.
 
 ### 5. Justicia y seguridad sin militarización
 
@@ -58,7 +58,7 @@ Que la policía proteja, que la justicia destrabe, que el delito no pague — si
 
 **PLANes asociados (interno):** PLANSEG estabilización (tranche-2), PLANJUS piloto (tranche-3), PLANCUIDADO (denuncia, tranche-2), PLANMEMORIA (políticas públicas, tranche-3).
 
-**Promesa medible 24m:**
+**Metas de PLANSEG durante sus primeros 24 meses de operación, con inicio en el segundo tramo:**
 - Auditoría externa permanente de fuerzas con reportes trimestrales públicos.
 - Cero incidentes de captura policial sin sanción visible.
 

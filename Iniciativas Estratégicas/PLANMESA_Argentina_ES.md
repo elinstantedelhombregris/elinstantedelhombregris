@@ -9,9 +9,9 @@
 >
 > **Alcance entregable:** piloto deliberativo de portfolio (no agencia autónoma).
 >
-> **Presupuesto canónico:** (tranche-2) (línea PLANMESA del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** (tranche-2).
+> **Presupuesto canónico:** piloto de tranche-2 sujeto a reasignaciones identificadas y aprobadas. El modelo anual de régimen de USD 420–630M comparte el escalón 7 de PLANPACTO con PLANMEMORIA.
 >
-> **Instrumento legal:** (tranche-2: marco deliberativo piloto).
+> **Instrumento legal:** marco deliberativo del piloto y adhesiones de las jurisdicciones participantes. La ley de la AMCC se evalúa por separado según la sección 16.1.
 >
 > **Correcciones específicas aplicadas (Tarea 13.B):** Tranche-2 como piloto de revisión de portfolio. Agencia PLANMESA → execution cell en PEO + Jefatura. Sortición rotativa + remuneración (combatir fatiga participativa). PLANMESA NO sustituye al Congreso ni al PEO. Mesa = consulta, no decisión vinculante en tranche-2. Captura partidaria: rotación + reglas de incompatibilidad + auditoría externa. Constitucionalización de PLANMESA → diferida.
 >
@@ -85,7 +85,7 @@ Todo lo que PLANMESA propone es la *primera mejor alternativa* basada en la mejo
 
 ## TESIS CENTRAL
 
-La legitimidad política en democracia moderna se construye sobre dos mecanismos: elección (el pueblo vota representantes) y designación (los representantes nombran funcionarios que deciden). Ambos mecanismos producen, sistemáticamente, tres patologías que explican por qué la calidad del gobierno es estructuralmente inferior a la capacidad real de la sociedad: primero, **la brecha entre elegibles y capaces** — la política profesional se autoselecciona por rasgos que tienen poca correlación con competencia en dominios específicos (carisma, red partidaria, capacidad de recaudar campañas); segundo, **la imposibilidad de deliberación técnica seria** — la agenda electoral obliga a prometer resultados en lugar de aprender, y la rotación de gabinete impide que alguien acumule profundidad operativa; tercero, **la invisibilización del saber cívico** — miles de personas en cada territorio que ya tienen competencia demostrable en una materia son excluidas del proceso decisional porque no se postularon al cargo electo correspondiente o no tienen padrinazgo político. La consecuencia es una república que no aprende: toma decisiones sobre temas que no estudia, no experimenta sus intervenciones antes de escalarlas, no mide sus resultados con rigor, y no inscribe sus aprendizajes de manera que la próxima generación no repita los errores. La Mesa Civil del decimoctavo mandato es la respuesta estructural: un órgano de deliberación y decisión vinculante donde la silla se gana por **mérito demostrado en la materia y en el territorio**, y donde la decisión no es un acto aislado sino un **ciclo de cuatro fases** — Aprender, Diseñar, Experimentar, Analizar (LDEA) — que somete toda intervención pública a la disciplina de la ciencia aplicada. El mérito no es credencialismo (títulos, pedigree, años de servicio en el Estado). Tampoco es populismo (quien más likes tiene, quien más votos saca, quien más comparte en redes). El mérito es **track record ciudadano auditable** sobre la materia específica: cursos de formación completados, señales declaradas en El Mapa, servicios prestados en Mesas previas, horas producidas en Tallers sobre el tema, vínculos de cuidado activos cuando la materia los requiere. Ese track record se registra en la plataforma ¡BASTA! como **Credencial de Materia** — un documento vivo, específico por dominio (agua, vivienda, salud, energía, cuidado, memoria, justicia, producción, etc.), auditable públicamente, revocable por manipulación detectada, decaible por inactividad sostenida. La Credencial se gana cumpliendo cinco capas: estudio, declaración, decisión, producción, vínculo. Las cinco o nada — un académico que leyó todo pero nunca contribuyó no tiene Credencial, un militante que contribuyó mucho pero nunca estudió tampoco, un opinador que declaró mucho en El Mapa pero nunca experimentó tampoco. Las cinco capas integran los otros órganos del ¡BASTA! (PLANTALLER para producción, PLANCUIDADO para vínculo, PLANMEMORIA para archivo) en una arquitectura única: no se puede ser ciudadano pleno en una materia sin haber engagement real en todas las dimensiones de esa materia. Cuando el **Mandato Vivo** detecta tensión territorial sobre una materia (densidad de señales en El Mapa, discordancia, ausencia de ciclo LDEA reciente), se abre automáticamente un **Caso de Mesa** con jurisdicción específica por escala (barrial, municipal, provincial, federal) y materia. Los ciudadanos con Credencial en la materia y el territorio se **auto-postulan** en una ventana pública de quince días. La composición se equilibra por roles exigidos — practicantes, afectados, estudiosos, ejecutores — evitando captura monolítica. La Mesa entra en **Fase APRENDER** con Consulta Ancestral automática del Archivo de Memoria: qué se intentó antes sobre este problema, qué resultó, qué capturas documentadas hubo, qué depósitos ciudadanos relevantes existen. Sin Consulta Ancestral firmada, la Mesa no avanza. Pasa a **Fase DISEÑAR** produciendo 2 o 3 propuestas rivales — no consensuadas forzadamente — con teoría de cambio explícita, escala piloto, métricas de éxito y falla, presupuesto y Taller ejecutor asignado. Pasa a **Fase EXPERIMENTAR**: cada propuesta va a un Taller del PLANTALLER para piloto acotado de 60-180 días, con los autores de la propuesta obligatoriamente participando del piloto (piel en el juego real, no diseño desde escritorio). Pasa a **Fase ANALIZAR**: la Mesa revisa evidencia y resuelve con voto firmado — qué propuesta escala, qué se mantiene experimental, qué se descarta y se registra como "ya se intentó, no funciona, motivo X". La Resolución se inyecta automáticamente al Arquitecto (activa iniciativa con cronograma) y se inscribe en PLANMEMORIA con lineage completo. La **Cédula Civil** del ciudadano — panel público de su perfil — acumula su servicio en Mesas, sus ciclos cerrados, sus resoluciones firmadas, su track record biográfico de participación. No es ranking ni puntaje — es biografía cívica legible. PLANMESA se apoya en la **Agencia de Mesa y Cédula Civil (AMCC)** — ente autárquico con presupuesto constitucional protegido, gobernado por sorteo estratificado entre Síndicos de Archivo y paneles técnicos, que administra el Protocolo de Mesa, valida Credenciales, audita composición y sortea dietas de servicio. La AMCC no decide dentro de las Mesas — custodia la infraestructura que hace posible que las Mesas decidan bien. Los ciudadanos sirven entre dos y seis años por década en Mesas de distintas materias (sin obligatoriedad absoluta, con incentivo de dietas justas y reconocimiento público), acumulando biografía cívica multi-dominio que rompe el monopolio de la clase política profesional sin reemplazarla por otra oligarquía. La inversión anual estimada para régimen pleno (año 7+) es de USD 420-680M — 0.07% del PBI, menor que la asignación actual a presupuestos de publicidad oficial consolidada. El retorno no es fiscal directo: es **calidad decisional**. Estudios internacionales sobre deliberación ciudadana con expertise (OECD, 2020) muestran reducciones de 25-40% en reversión de políticas públicas por cambio de gobierno, reducciones de 30-50% en adjudicaciones con conflicto de interés, y reducción cercana a 60% en litigiosidad post-decisión. En un país que reabsorbió más de USD 180.000M en reversiones de política pública entre 2000 y 2024, esos puntos porcentuales se traducen en magnitudes macroeconómicas. PLANMESA se integra con el resto del ecosistema ¡BASTA!: con PLANTALLER (ejecuta la Fase 3 de cada ciclo LDEA), con PLANCUIDADO (aporta Capa de Vínculo a la Credencial y sustrato relacional que sostiene al servidor de Mesa durante ciclos largos), con PLANMEMORIA (provee precedentes a la Fase 1 y registra resoluciones en la Fase 4), con PLANDIG (infraestructura técnica de la plataforma), con PLANEDU (formación continua por materia como Capa de Estudio), con PLANJUS (Mesas especializadas en resolución de conflictos replican la arquitectura), con PLANSEG (Mesas de materia de seguridad de proximidad), con PLANAGUA, PLANVIV, PLANSAL, PLANEN, PLANEB, PLANSUS, PLANMON, PLAN24CN, PLANGEO, PLANCUL, PLANREP e PLANISV en cada materia que requiere decisión territorial con evidencia. No es un mandato más — es la **capa de ejecución decisional** que todos los mandatos necesitan. Sin PLANMESA, los demás PLANes quedan a merced de la clase política profesional para su implementación real. Con PLANMESA, los demás PLANes adquieren un mecanismo de activación, adaptación y escalamiento que responde a mérito cívico demostrado y a evidencia experimental, no a ciclo electoral ni a captura corporativa. La república deja de ser una institución donde la decisión es privilegio. Se vuelve una institución donde la decisión es práctica compartida con rigor.
+La legitimidad política en democracia moderna se construye sobre dos mecanismos: elección (el pueblo vota representantes) y designación (los representantes nombran funcionarios que deciden). Ambos mecanismos producen, sistemáticamente, tres patologías que explican por qué la calidad del gobierno es estructuralmente inferior a la capacidad real de la sociedad: primero, **la brecha entre elegibles y capaces** — la política profesional se autoselecciona por rasgos que tienen poca correlación con competencia en dominios específicos (carisma, red partidaria, capacidad de recaudar campañas); segundo, **la imposibilidad de deliberación técnica seria** — la agenda electoral obliga a prometer resultados en lugar de aprender, y la rotación de gabinete impide que alguien acumule profundidad operativa; tercero, **la invisibilización del saber cívico** — miles de personas en cada territorio que ya tienen competencia demostrable en una materia son excluidas del proceso decisional porque no se postularon al cargo electo correspondiente o no tienen padrinazgo político. La consecuencia es una república que no aprende: toma decisiones sobre temas que no estudia, no experimenta sus intervenciones antes de escalarlas, no mide sus resultados con rigor, y no inscribe sus aprendizajes de manera que la próxima generación no repita los errores. La Mesa Civil del decimoctavo mandato es la respuesta estructural: un órgano de deliberación con dictamen consultivo en la segunda etapa y facultades vinculantes solo bajo habilitación legal posterior donde la silla se gana por **mérito demostrado en la materia y en el territorio**, y donde la decisión no es un acto aislado sino un **ciclo de cuatro fases** — Aprender, Diseñar, Experimentar, Analizar (LDEA) — que somete toda intervención pública a la disciplina de la ciencia aplicada. El mérito no es credencialismo (títulos, pedigree, años de servicio en el Estado). Tampoco es populismo (quien más likes tiene, quien más votos saca, quien más comparte en redes). El mérito es **track record ciudadano auditable** sobre la materia específica: cursos de formación completados, señales declaradas en El Mapa, servicios prestados en Mesas previas, horas producidas en Tallers sobre el tema, vínculos de cuidado activos cuando la materia los requiere. Ese track record se registra en la plataforma ¡BASTA! como **Credencial de Materia** — un documento vivo, específico por dominio (agua, vivienda, salud, energía, cuidado, memoria, justicia, producción, etc.), auditable públicamente, revocable por manipulación detectada, decaible por inactividad sostenida. La Credencial se gana cumpliendo cinco capas: estudio, declaración, decisión, producción, vínculo. Las cinco o nada — un académico que leyó todo pero nunca contribuyó no tiene Credencial, un militante que contribuyó mucho pero nunca estudió tampoco, un opinador que declaró mucho en El Mapa pero nunca experimentó tampoco. Las cinco capas integran los otros órganos del ¡BASTA! (PLANTALLER para producción, PLANCUIDADO para vínculo, PLANMEMORIA para archivo) en una arquitectura única: no se puede ser ciudadano pleno en una materia sin haber engagement real en todas las dimensiones de esa materia. Cuando el **Mandato Vivo** detecta tensión territorial sobre una materia (densidad de señales en El Mapa, discordancia, ausencia de ciclo LDEA reciente), se abre automáticamente un **Caso de Mesa** con jurisdicción específica por escala (barrial, municipal, provincial, federal) y materia. Los ciudadanos con Credencial en la materia y el territorio se **auto-postulan** en una ventana pública de quince días. La composición se equilibra por roles exigidos — practicantes, afectados, estudiosos, ejecutores — evitando captura monolítica. La Mesa entra en **Fase APRENDER** con Consulta Ancestral firmada, manual hasta la integración con el Archivo de Memoria en 2032–2033: qué se intentó antes sobre este problema, qué resultó, qué capturas documentadas hubo, qué depósitos ciudadanos relevantes existen. Sin Consulta Ancestral firmada, la Mesa no avanza. Pasa a **Fase DISEÑAR** produciendo 2 o 3 propuestas rivales — no consensuadas forzadamente — con teoría de cambio explícita, escala piloto, métricas de éxito y falla, presupuesto y Taller ejecutor asignado. Pasa a **Fase EXPERIMENTAR**: cada propuesta va a un Taller del PLANTALLER para piloto acotado de 60-180 días, con los autores de la propuesta obligatoriamente participando del piloto (piel en el juego real, no diseño desde escritorio). Pasa a **Fase ANALIZAR**: la Mesa revisa evidencia y resuelve con voto firmado — qué propuesta escala, qué se mantiene experimental, qué se descarta y se registra como "ya se intentó, no funciona, motivo X". El dictamen se remite al Arquitecto para evaluación y se conserva con sus antecedentes para registrarlo en PLANMEMORIA cuando el Archivo esté operativo. La **Cédula Civil** del ciudadano — panel público de su perfil — acumula su servicio en Mesas, sus ciclos cerrados, sus resoluciones firmadas, su track record biográfico de participación. No es ranking ni puntaje — es biografía cívica legible. PLANMESA se apoya en la **Agencia de Mesa y Cédula Civil (AMCC)** — unidad ejecutora en el PEO y Jefatura durante el piloto, con eventual autarquía sujeta a ley y gobernada por sorteo estratificado entre Síndicos de Archivo y paneles técnicos, que administra el Protocolo de Mesa, valida Credenciales, audita composición y sortea dietas de servicio. La AMCC no decide dentro de las Mesas — custodia la infraestructura que hace posible que las Mesas decidan bien. Los ciudadanos sirven entre dos y seis años por década en Mesas de distintas materias (sin obligatoriedad absoluta, con incentivo de dietas justas y reconocimiento público), acumulando biografía cívica multi-dominio que rompe el monopolio de la clase política profesional sin reemplazarla por otra oligarquía. La inversión anual estimada para régimen pleno (año 7+) es de USD 420-630M, con cobertura sujeta al reparto del escalón 7 de PLANPACTO y al presupuesto aprobado. El retorno no es fiscal directo: es **calidad decisional**. Estudios internacionales sobre deliberación ciudadana con expertise (OECD, 2020) muestran reducciones de 25-40% en reversión de políticas públicas por cambio de gobierno, reducciones de 30-50% en adjudicaciones con conflicto de interés, y reducción cercana a 60% en litigiosidad post-decisión. En un país que reabsorbió más de USD 180.000M en reversiones de política pública entre 2000 y 2024, esos puntos porcentuales se traducen en magnitudes macroeconómicas. PLANMESA se integra con el resto del ecosistema ¡BASTA!: con PLANTALLER (ejecuta la Fase 3 de cada ciclo LDEA), con PLANCUIDADO (aporta Capa de Vínculo a la Credencial y sustrato relacional que sostiene al servidor de Mesa durante ciclos largos), con PLANMEMORIA (provee precedentes a la Fase 1 y registra resoluciones en la Fase 4), con PLANDIG (infraestructura técnica de la plataforma), con PLANEDU (formación continua por materia como Capa de Estudio), con PLANJUS (Mesas especializadas en resolución de conflictos replican la arquitectura), con PLANSEG (Mesas de materia de seguridad de proximidad), con PLANAGUA, PLANVIV, PLANSAL, PLANEN, PLANEB, PLANSUS, PLANMON, PLAN24CN, PLANGEO, PLANCUL, PLANREP e PLANISV en cada materia que requiere decisión territorial con evidencia. No es un mandato más — es la **capa de ejecución decisional** que todos los mandatos necesitan. Sin PLANMESA, los demás PLANes quedan a merced de la clase política profesional para su implementación real. Con PLANMESA, los demás PLANes adquieren un mecanismo de activación, adaptación y escalamiento que responde a mérito cívico demostrado y a evidencia experimental, no a ciclo electoral ni a captura corporativa. La república deja de ser una institución donde la decisión es privilegio. Se vuelve una institución donde la decisión es práctica compartida con rigor.
 
 *"Mesas no es deliberación. Es la disciplina republicana del aprender haciendo."*
 
@@ -135,7 +135,7 @@ Esta sección nombra las ocho fallas estructurales que invalidan los intentos pr
 
 **Cómo PLANMESA lo resuelve:** **mandato por ciclo LDEA** — el miembro de Mesa entra al inicio del ciclo (Fase APRENDER) y sale al final (Fase ANALIZAR, Resolución firmada). Duración natural: 7 a 14 meses según materia. Puede reincorporarse a una próxima Mesa de la misma materia (acumulando profundidad), pero con tope: no más de tres ciclos consecutivos en la misma materia. Puede servir simultáneamente en Mesas de distintas materias (distintas Credenciales), pero con tope: no más de dos Mesas activas por vez. El diseño equilibra profundidad y pluralidad.
 
-**Riesgo residual:** topes pueden expulsar a practicantes excepcionalmente comprometidos. Mitigación: rol de **Síndico de Archivo** (ver PLANMEMORIA) disponible para ex-miembros de Mesa con Credencial Consolidada — continúan aportando memoria sin decidir.
+**Riesgo residual:** los topes pueden apartar a practicantes experimentados. Los exmiembros pueden postularse al rol de **Síndico de Archivo** si cuentan con Credencial Consolidada en Memoria, consulta verificable y experiencia curatorial según PLANMEMORIA.
 
 ### 0.5 La Falla del Voto Individual sin Evidencia
 
@@ -165,7 +165,7 @@ Esta sección nombra las ocho fallas estructurales que invalidan los intentos pr
 
 **Cómo PLANMESA lo resuelve:** la Mesa **sobrevive al ciclo electoral**. Un ciclo LDEA se inicia bajo un gobierno y se cierra bajo el siguiente si es necesario. La Resolución firmada inyectada al Arquitecto no se puede revertir por decreto — la Mesa que la emitió tiene que convocar un nuevo ciclo LDEA con evidencia, y la evidencia de reversión tiene que ser más robusta que la evidencia original. Esto crea **path dependency cívica** que la rotación de gobiernos no puede romper fácilmente.
 
-**Riesgo residual:** un gobierno decidido a destruir el sistema puede intentar vaciar a la AMCC presupuestariamente. Mitigación: presupuesto constitucional protegido y distribuido en la red de Mesas (ver Sección 4.4).
+**Riesgo residual:** un recorte puede limitar el funcionamiento de la AMCC. La mitigación consiste en publicar el reparto del escalón 7 de PLANPACTO, los créditos aprobados y su ejecución por Mesa.
 
 ### 0.8 La Falla del Aprendizaje Ausente
 
@@ -173,7 +173,7 @@ Esta sección nombra las ocho fallas estructurales que invalidan los intentos pr
 
 **Por qué es una amenaza real:** el Plan Federal de Vivienda fracasó con patrones idénticos en 1995, 2005, 2012 y 2019. Nadie tenía acceso operativo a las autopsias previas. El Plan de Reconversión de Trenes de Carga fracasó tres veces con las mismas razones. La política de empalme público-privado en salud colapsó cuatro veces con las mismas fisuras.
 
-**Cómo PLANMESA lo resuelve:** la **Consulta Ancestral** es paso obligatorio de la Fase APRENDER. Ninguna Mesa avanza sin revisar y firmar los precedentes del Archivo PLANMEMORIA. La experiencia acumulada se convierte en input activo de la deliberación, no en libro que nadie lee.
+**Cómo PLANMESA lo resuelve:** la **Consulta Ancestral** es obligatoria en APRENDER. Antes de pasar a DISEÑAR, cada Mesa firma la revisión de precedentes. Los pilotos de 2028–2030 hacen la búsqueda manual hasta la integración con PLANMEMORIA en 2032–2033.
 
 **Riesgo residual:** el archivo puede crecer hasta el punto de hacer difícil la consulta. Mitigación: curaduría activa por Síndicos de Archivo; síntesis automáticas por materia; Consulta Ancestral asistida por el sistema (trae lo relevante sin exigir búsqueda manual).
 
@@ -326,7 +326,7 @@ Lo que PLANMESA combina — y que no existe como sistema integrado en ningún pa
 
 1. **Deliberación por sorteo estratificado** (como las asambleas ciudadanas modernas) ponderado por **Credencial de Materia demostrada** (no sorteo puro);
 2. **Ciclo de decisión de cuatro fases** (como la ciencia aplicada y la ingeniería de producto) con entregables firmados por fase;
-3. **Consulta Ancestral obligatoria** del archivo de decisiones previas (PLANMEMORIA);
+3. **Consulta Ancestral obligatoria** con acta firmada, manual hasta la integración con PLANMEMORIA.
 4. **Pilotos experimentales con autores del diseño en la ejecución** (skin in the game, diferente de consultoría externa);
 5. **Resolución vinculante inyectada al Arquitecto** (path dependency cívica sobre ciclo electoral);
 6. **Biografía cívica pública** (Cédula Civil) que acumula servicio sin convertirse en pedigree heredable.
@@ -379,9 +379,9 @@ El corazón de PLANMESA es el ciclo LDEA. Ningún acto decisional significativo 
 
 La Mesa, ya compuesta, ejecuta cinco operaciones:
 
-1. **Revisión de señal agregada.** Consulta en El Mapa todas las señales relevantes a la materia y el territorio en los últimos 24 meses: sueños declarados, necesidades, bastas, recursos ofrecidos, capacidades disponibles, hipótesis productivas abiertas, cuidados necesarios y disponibles.
+1. **Revisión de señal agregada.** La Mesa consulta los últimos 24 meses de declaraciones cívicas por materia y territorio. El Mapa separa sueños, valores, necesidades, bastas, recursos, capacidades, hipótesis productivas y cuidados de los registros ambientales. Hasta que se habilite la plataforma completa, la Mesa consulta el registro local con el mismo criterio de agregación y resguardo de datos personales.
 
-2. **Consulta Ancestral.** El sistema trae automáticamente del Archivo PLANMEMORIA: resoluciones previas sobre la misma materia y su destino (cumplidas, vaciadas, revertidas), capturas documentadas con actor y fecha, depósitos ciudadanos temáticamente relevantes. La Mesa estudia el dossier y firma el documento "Precedentes Considerados".
+2. **Consulta Ancestral.** Hasta la integración de 2032–2033, o si el Archivo está fuera de servicio, la Mesa revisa manualmente actas, resoluciones y registros públicos de la materia y el territorio. Consigna en «Precedentes Considerados» la fecha, las fuentes, los resultados y las capturas documentadas. Si no encuentra precedentes, deja constancia de la búsqueda. Con la integración, PLANMEMORIA reúne los antecedentes automáticamente e incorpora las actas previas. En ambos casos la Mesa firma el documento antes de pasar a DISEÑAR.
 
 3. **Revisión de iniciativas vinculadas.** Cruza con el Arquitecto: qué iniciativas activas o pendientes se conectan con la materia, qué dependencias existen, qué presupuesto está asignado, qué cronograma se viene cumpliendo o no.
 
@@ -400,7 +400,7 @@ La Mesa genera **entre dos y tres propuestas de intervención rivales**. Explíc
 - **Métricas de éxito:** qué indicadores cuantitativos cambiarán y en qué magnitud;
 - **Criterios de falla:** qué evidencia haría que la propuesta se pare antes del plazo;
 - **Presupuesto:** desagregado por rubro, con fuente de financiamiento identificada;
-- **Taller y Círculo ejecutor asignado:** del catálogo de PLANTALLER + PLANCÍRCULOS, qué estructura existente ejecutará el piloto;
+- **Taller ejecutor asignado:** la Mesa identifica en el catálogo de PLANTALLER la estructura que ejecutará el piloto.
 - **Plazo del piloto:** 60 a 180 días según materia;
 - **Responsables nominados:** quiénes de la Mesa acompañan el piloto en terreno.
 
@@ -442,7 +442,7 @@ La Resolución se firma por cada miembro de la Mesa, se publica, se inyecta al A
 
 Ningún actor — ni el gobierno, ni el Consejo de Continuidad Nacional, ni la AMCC, ni un juez, ni la mayoría simple de la Mesa — puede saltar una fase. La Mesa bloquea su propio avance si la fase previa no entregó. El sistema está diseñado para que **sea más fácil cumplir que evadir**.
 
-Existe una excepción acotada, el **Protocolo de Emergencia** (Sección 12), que habilita un ciclo LDEA comprimido en casos documentados de catástrofe. La compresión es de plazo, no de fases — las cuatro operaciones se ejecutan, pero en 21 días en lugar de 150. Y el Protocolo queda inscrito como excepción con justificación auditada.
+Existe una excepción acotada, el **Protocolo de Emergencia** (Sección 6.5), que habilita un ciclo LDEA comprimido en casos documentados de catástrofe. La compresión es de plazo, no de fases — las cuatro operaciones se ejecutan, pero en 24 días en lugar de 150. Y el Protocolo queda inscrito como excepción con justificación auditada.
 
 ### 3.5 ¿Por Qué Cuatro Fases y No Otras Tantas?
 
@@ -473,7 +473,7 @@ Modelos con más fases (Design Thinking de cinco etapas, Lean Startup de siete p
 
 ### 4.2 La Agencia de Mesa y Cédula Civil (AMCC)
 
-La AMCC es el ente autárquico que administra la infraestructura de las Mesas — no decide dentro de ellas. Sus funciones:
+En el piloto, la unidad ejecutora del PEO y Jefatura administra la infraestructura de las Mesas. La eventual autarquía de la AMCC requiere ley. Sus funciones son las siguientes.
 
 - **Custodia del Protocolo de Mesa:** actualiza, corrige, versiona.
 - **Validación de Credenciales:** audita las capas de cada Credencial, detecta manipulación, suspende o revoca.
@@ -494,7 +494,7 @@ La AMCC es el ente autárquico que administra la infraestructura de las Mesas �
 
 Mandato de cada miembro: 4 años no renovables consecutivamente. Dietas acotadas (equivalente a Juez de Cámara). Auditoría anual por Defensoría de Integridad.
 
-**Presupuesto constitucional protegido:** 0.05% del PBI (aproximadamente USD 300-400M anuales en régimen), no modificable por decreto, con mecanismos de indexación a inflación.
+**Presupuesto:** PLANPACTO asigna al escalón 7 un equivalente conjunto de 0,15% del PBI para deliberación y memoria. El reparto con PLANMEMORIA queda sujeto al presupuesto aprobado, sin piso constitucional propio para la AMCC.
 
 ### 4.3 Sala de Deliberación — el Escenario de la Mesa
 
@@ -521,7 +521,7 @@ PLANMESA prevé diez mecanismos anti-captura específicos:
 7. **Transparencia radical** de deliberación con delay acotado;
 8. **Sala de Comentario Público** vinculada pero no vinculante — voz ciudadana constante;
 9. **Inscripción de captura** en PLANMEMORIA con efecto sobre Credencial del actor;
-10. **Presupuesto constitucional protegido** para que el gobierno de turno no pueda vaciar la AMCC.
+10. **Rendición pública** de los fondos asignados a la AMCC dentro del escalón 7 de PLANPACTO.
 
 La captura nunca es cero. El diseño hace que sea visible y costosa.
 
@@ -577,7 +577,7 @@ Se gana por engagement verificable con material de conocimiento sobre la materia
 
 - **Cursos completados** en la red de formación pública de ¡BASTA! (materiales desarrollados por PLANEDU con trazabilidad individual por usuario);
 - **Iniciativas del Arquitecto leídas** con registro de tiempo de lectura y test de comprensión básico;
-- **Precedentes de PLANMEMORIA consultados** con documentación firmada de consulta;
+- **Precedentes consultados** con acta firmada y constancia de búsqueda manual o automática por PLANMEMORIA.
 - **Publicaciones académicas o técnicas originadas por el usuario** (con peer review comunitario cuando aplica);
 - **Participación en Círculos de Estudio** (tipo especializado de Círculo).
 
@@ -585,7 +585,7 @@ Indicador de progreso: 40 horas acumuladas verificables de engagement para umbra
 
 #### Capa 2 — Declaración
 
-Se gana por señales declaradas en El Mapa sobre la materia específica. Tipos:
+La Capa de Declaración reconoce señales cívicas sobre la materia específica, registradas en El Mapa o en el registro local del piloto. Se distinguen las siguientes categorías.
 
 - Sueños (qué querés que cambie)
 - Valores (qué no negociás)
@@ -629,7 +629,7 @@ Combinando las cinco capas, la Credencial asume uno de cuatro niveles:
 
 **Nivel 2 — Completa.** 5 capas con umbral inicial mínimo. Habilita auto-postulación a Mesa, voto en resoluciones, rol de autor en propuestas de Fase DISEÑAR.
 
-**Nivel 3 — Consolidada.** 5 capas con umbral consolidado y 3+ años de actividad continua. Habilita rol de Síndico de Archivo, coordinación de Mesa, mentor de Credenciales en construcción, representación de la materia en Mesas de Síntesis Intermateria.
+**Nivel 3 — Consolidada.** Cinco capas con umbral consolidado y tres o más años de actividad continua. Habilita coordinación de Mesa, mentoría y representación de la materia. Para postularse como Síndico de Archivo se exige Credencial Consolidada en Memoria y cumplir los requisitos adicionales de PLANMEMORIA.
 
 ### 5.4 Reglas de Adquisición y Decaimiento
 
@@ -656,7 +656,7 @@ La Cédula Civil es el perfil público del usuario en la plataforma ¡BASTA!, qu
 
 No es ranking. No hay puntaje agregado. Cada capa es legible por sí sola. La comparación entre ciudadanos es posible pero no ordenada — dos Credenciales Consolidadas son Consolidadas, punto.
 
-La Cédula Civil es **siempre pública** para los componentes que registran acción pública (servicio en Mesa, contribución en Taller, declaración en Mapa). Es **privada por defecto** para componentes personales (Pactos de Cuidado, depósitos sensibles de Memoria) con opción de publicar.
+La Cédula Civil es **siempre pública** para los componentes que registran acción pública (servicio en Mesa, contribución en Taller, declaración en Mapa). Es **privada por defecto** para componentes personales (Pactos de Cuidado, depósitos sensibles de Memoria) con opción de publicar. El informe mensual de actividad digital de PLANDIG es privado y no integra la Cédula Civil.
 
 ---
 
@@ -698,7 +698,7 @@ La Mesa queda constituida. La composición se publica. Se inicia Fase APRENDER.
 
 Durante el ciclo, la Mesa interactúa continuamente con el ecosistema:
 
-- **Con El Mapa:** consulta señales; sus pedidos de datos son visibles en el Tablero público.
+- **Con El Mapa:** consulta las declaraciones cívicas agregadas y publica los pedidos de información en el Tablero. En el piloto se admite el registro local mientras se habilita la plataforma.
 - **Con el Mandato Vivo:** recibe síntesis semanales del territorio y materia.
 - **Con el Arquitecto:** revisa iniciativas vinculadas y propuestas de activación.
 - **Con los Tallers:** los Tallers asignados en Fase 3 reportan datos continuos.
@@ -727,7 +727,7 @@ Una Resolución ejecutada no es "fin de historia". La Mesa queda en estado *segu
 Los reportes de seguimiento son públicos y se inscriben en Memoria. Si la Mesa detecta desviaciones graves, convoca Mesa de Corrección. Si detecta ejecución exitosa, contribuye a la Capa de Decisión de sus miembros como logro de impacto.
 
 ---
-## INTEGRACIÓN CON EL MARCO ¡BASTA!
+## SECCIÓN 7: INTEGRACIÓN CON EL MARCO ¡BASTA!
 
 Esta sección documenta cómo PLANMESA se acopla al resto del ecosistema de mandatos. Todo vínculo declarado acá tiene su contraparte espejo en el plan referenciado: si acá aparece *"aporta a PLANXXX"*, en PLANXXX aparecerá *"recibe de PLANMESA"*.
 
@@ -736,24 +736,24 @@ Esta sección documenta cómo PLANMESA se acopla al resto del ecosistema de mand
 | Plan destinatario | Naturaleza | Tipo | Qué aporta |
 |---|---|---|---|
 | **PLANMOV** | IMPORTANT | INSTITUTIONAL | Mesas Civiles de Corredor deciden priorización de reactivación ferroviaria |
-| **PLANDIG** | CRITICAL | TECHNICAL | IDS aloja la plataforma de auto-postulación, la Credencial de Materia y la Cédula Civil sobre nodos federados soberanos |
-| **PLANEDU** | CRITICAL | INSTITUTIONAL | A partir de Fase 1: PLANEDU construye la Capa de Estudio de la Credencial de Materia — currículum obligatorio y evaluación continua de servidores de Mesa |
-| **PLANMEMORIA** | CRITICAL | INSTITUTIONAL | PLANMEMORIA opera la Consulta Ancestral obligatoria en Fase APRENDER: el archivo federado responde en cada ciclo LDEA |
-| **PLANTALLER** | CRITICAL | INSTITUTIONAL | Tallers son los ejecutores operativos de Fase EXPERIMENTAR: prototipan, miden y retornan hallazgos a Mesa |
-| **PLANCUIDADO** | IMPORTANT | INSTITUTIONAL | Red de Cuidado provee la Capa de Vínculo de la Credencial y el sostén relacional de quienes sirven en Mesa |
-| **PLANJUS** | IMPORTANT | INSTITUTIONAL | JUS aporta control legal de las Resoluciones de Mesa y arbitra disputas sobre auto-postulación o Credenciales revocadas |
-
+| **PLANDIG** | IMPORTANT | TECHNICAL | Reglas para la Credencial de Materia y la Cédula Civil. La IDS autentica al usuario sin otorgar credenciales cívicas. |
+| **PLANEDU** | IMPORTANT | INSTITUTIONAL | Criterios de estudio y acreditación de la Credencial de Materia para orientar los módulos de aprendizaje. |
+| **PLANMEMORIA** | IMPORTANT | INSTITUTIONAL | Actas firmadas y constancias de consulta de antecedentes para el Archivo. Las Mesas conservan copias locales hasta la integración. |
+| **PLANTALLER** | IMPORTANT | INSTITUTIONAL | Experimentos aprobados y condiciones de evaluación para los Talleres que acepten ejecutar un piloto. |
+| **PLANCUIDADO** | IMPORTANT | INSTITUTIONAL | Reglas para acreditar la Capa de Vínculo de la Credencial a partir de actividad verificable de la Red de Cuidado. |
+| **PLANJUS** | IMPORTANT | INSTITUTIONAL | Las Resoluciones de Mesa y sus antecedentes sirven para evaluar el control de legalidad en materias habilitadas. |
+| **PLANPUERTA** | IMPORTANT | INSTITUTIONAL | Credencial, representación y auditoría de los casos de arraigo |
 ### Lo que PLANMESA necesita de otros
 
 | Plan fuente | Naturaleza | Tipo | Qué recibe |
 |---|---|---|---|
 | **PLANDIG** | CRITICAL | TECHNICAL | Plataforma técnica para auto-postulación, Credencial de Materia y Cédula Civil |
 | **PLANEDU** | CRITICAL | INSTITUTIONAL | A partir de Fase 1: Capa de Estudio de la Credencial se construye en PLANEDU (Fase 0 de PLANMESA es arranque técnico autónomo) |
-| **PLANMEMORIA** | CRITICAL | INSTITUTIONAL | Consulta Ancestral obligatoria en Fase APRENDER de cada ciclo LDEA |
+| **PLANMEMORIA** | CRITICAL | INSTITUTIONAL | El Archivo aporta los precedentes de APRENDER automáticamente desde la integración de 2032–2033. Hasta entonces rige la consulta manual firmada. |
 | **PLANTALLER** | CRITICAL | INSTITUTIONAL | Tallers son ejecutores de Fase EXPERIMENTAR del ciclo LDEA |
 | **PLANCUIDADO** | IMPORTANT | INSTITUTIONAL | Capa de Vínculo de Credencial; sostén relacional del servidor de Mesa |
 | **PLANJUS** | IMPORTANT | INSTITUTIONAL | Control legal de Resoluciones y disputas sobre auto-postulación |
-| **PLANMOV** | IMPORTANT | INSTITUTIONAL | Mesas Civiles de Corredor son los cuerpos deliberativos que priorizan la reactivación ferroviaria kilómetro por kilómetro |
+| **PLANMOV** | IMPORTANT | INSTITUTIONAL | Propuestas de prioridades y necesidades de accesibilidad para deliberación en las Mesas Civiles de Corredor. |
 
 ## SECCIÓN 8: MODELO ECONÓMICO Y FISCAL
 
@@ -782,23 +782,23 @@ El sistema PLANMESA tiene cuatro componentes de costo:
 | Operación AMCC | 180-240 personas | USD 40-60M |
 | Auditorías + Síndicos | Red distribuida | USD 25-40M |
 | Comunicación + formación | Inducción continua | USD 25-40M |
-| Reserva de contingencia | 15% del total | USD 60-90M |
+| Reserva de contingencia | ≈14% del total | USD 60-90M |
 | **TOTAL ANUAL RÉGIMEN** | | **USD 420-630M** |
 
-Esto es aproximadamente 0.07% del PBI argentino (~USD 640.000M). Comparación: el presupuesto de publicidad oficial consolidada del Estado argentino en 2023 fue superior a USD 450M. **Nota del 2026-08-01: esa comparación pasa a ser histórica.** `PLANFOCO` (ordinal 26) extingue la publicidad oficial nacional en quintos entre 2027 y 2031, así que a partir de ese año la vara es cero y el dato de 2023 queda como referencia de época. El argumento de esta sección no cambia —el presupuesto de PLANMESA es modesto— pero se sostiene contra el gasto que había, no contra el que va a haber.
+El costo equivale al 0,066–0,098% del PBI de referencia (USD 640.000M). Comparación: el presupuesto de publicidad oficial consolidada del Estado argentino en 2023 fue superior a USD 450M. **Nota del 2026-08-01: esa comparación pasa a ser histórica.** `PLANFOCO` (ordinal 26) extingue la publicidad oficial nacional en quintos entre 2027 y 2031, así que a partir de ese año la vara es cero y el dato de 2023 queda como referencia de época. El argumento de esta sección no cambia —el presupuesto de PLANMESA es modesto— pero se sostiene contra el gasto que había, no contra el que va a haber.
 
 ### 8.3 Fuente de Financiamiento
 
-**Fase 1 (Años 1-2):** capitalización inicial vía reasignación de presupuestos existentes:
+**Fase 1 (Años 1-2):** mezcla indicativa de reasignaciones, sujeta a aprobación y disponibilidad efectiva. Se ajusta el alcance del piloto a los fondos confirmados.
 
 - 30% desde reducción de consultorías externas (el Estado argentino gasta ~USD 320M/año en consultorías que PLANMESA hace obsoletas en buena parte);
 - 25% desde reducción de estructuras de participación ciudadana redundantes (audiencias sin efecto, consejos consultivos inactivos);
-- 20% desde ahorro por reducción de reversiones de política pública (conservador estimado);
+- 20% desde ahorros por menor reversión de políticas, solo una vez verificados y reasignados. Hasta entonces queda sin cubrir.
 - 25% desde reasignación de presupuestos de agencias que PLANMESA simplifica o absorbe.
 
-**Fase 2 (Años 3-5):** consolidación presupuestaria constitucional.
+**Fase 2 (Años 3-5):** publicación del reparto con PLANMEMORIA y de los fondos efectivamente asignados.
 
-**Fase 3 (Años 6+):** presupuesto constitucional protegido al 0.07% del PBI, indexado.
+**Fase 3 (Años 6+):** dentro del escalón 7 compartido, cualquier gasto por encima del reparto aprobado requiere financiamiento adicional sin protección automática.
 
 ### 8.4 Retorno — No Fiscal Directo, Sí Macroeconómico
 
@@ -875,7 +875,7 @@ ROI estimado: entre 10:1 y 25:1 en horizonte 15 años sobre la inversión de ré
 
 | # | Riesgo | Probabilidad | Impacto | Mitigación principal | Riesgo residual |
 |---|---|---|---|---|---|
-| R1 | Captura política de la AMCC | Media | Alto | Presupuesto constitucional, composición rotativa, auditoría permanente | Medio |
+| R1 | Captura política de la AMCC | Media | Alto | Ejecución presupuestaria pública, composición rotativa, auditoría permanente | Medio |
 | R2 | Gamificación de Credenciales (puntos sin sustancia) | Media-alta | Medio | Diseño sin ranking agregado, auditorías anti-manipulación | Bajo-medio |
 | R3 | Brecha digital que excluye sectores | Alta | Alto | Puntos de acceso asistidos, versión simplificada, apoyo humano | Medio |
 | R4 | Burocratización del ciclo LDEA | Media | Alto | Auditoría sustantiva de entregables, sampling de Mesas con revisión | Medio |
@@ -924,13 +924,13 @@ Múltiples filtros concurrentes: composición plural obligatoria, rotación entr
 
 ### 11.1 Cronograma Maestro
 
-> **REVISIÓN 2026-04-28:** PLANMESA es **tranche-2** (entrada 24-30m, ventana absoluta 2028-2030). El cronograma original "Año 1-6+" se reescribe como etapas dentro de tranche-2 + tranche-3. **PLANMESA no sustituye al Congreso ni al PEO** — es consulta, no decisión vinculante. **Presupuesto constitucional + régimen pleno con 2.000+ Mesas → diferidos a horizonte 2040 (Visión, no compromiso operativo de remediación 2026-04-26).**
+> **REVISIÓN 2026-04-28:** PLANMESA es **tranche-2** (entrada 24-30m, ventana absoluta 2028-2030). El cronograma original "Año 1-6+" se reescribe como etapas dentro de tranche-2 + tranche-3. **PLANMESA no sustituye al Congreso ni al PEO** — es consulta, no decisión vinculante. **Autarquía eventual + régimen pleno con 2.000+ Mesas → diferidos a horizonte 2040 (Visión, no compromiso operativo de remediación 2026-04-26).**
 
 **Tranche-2 inicial — Fase de Fundamentos (2028-2030):**
 - Decreto + ley ordinaria de marco AMCC piloto (sin agencia autárquica). Protocolo v1.0. Plataforma base sobre estadio A de PLANDIG.
 - Credencial de Materia, Cédula Civil en plataforma. Formación de directorio AMCC (execution cell).
 - Pilotos de Credencial en 3 materias seleccionadas.
-- Primeras 6 Mesas Piloto Territoriales. Primer ciclo LDEA completado.
+- Primeras 6 Mesas Piloto Territoriales. Primer ciclo LDEA completado con revisión manual y acta firmada de precedentes antes de DISEÑAR. Se conservan las actas para su incorporación posterior al Archivo.
 
 **Tranche-2 consolidación — Fase de Escalamiento Inicial (2030-2032):**
 - 40 Mesas activas en 8 provincias piloto.
@@ -953,7 +953,7 @@ Múltiples filtros concurrentes: composición plural obligatoria, rotación entr
 **Horizonte 2040 (Visión, NO compromiso operativo de remediación):**
 - 2.000-2.500 Mesas activas a escala nacional.
 - Tercera ola de materias activada.
-- Presupuesto constitucional consolidado (diferido).
+- Evaluación de la cobertura del régimen pleno dentro del escalón 7 compartido.
 - Sistema auto-revisante con Mesa de Arquitectura operando continuo.
 
 ### 11.2 Lo Que No Sabemos Todavía
@@ -996,7 +996,7 @@ Cada uno de estos puntos se monitorea y ajusta.
 - Tasa de decaimiento.
 - Tasa de revocación por manipulación detectada.
 
-### 12.4 Triggers Correctivos
+## SECCIÓN 13: MEDIDAS CORRECTIVAS
 
 - Mesa con plazo excedido >30% del estimado: revisión técnica.
 - Más de 3 Mesas consecutivas con impasse: revisión del protocolo de composición.
@@ -1084,7 +1084,7 @@ PLANMESA requiere tres piezas legales:
 Ley nacional que:
 
 - Crea la Agencia de Mesa y Cédula Civil como ente autárquico.
-- Define su presupuesto constitucional protegido (0.07% del PBI).
+- Exige publicar los créditos aprobados y el reparto del escalón 7 de PLANPACTO con PLANMEMORIA.
 - Establece su gobernanza (directorio de 11 miembros con composición mixta).
 - Regula las Mesas Civiles como figura jurídica nueva.
 - Define la Resolución de Mesa como acto administrativo complejo con efectos vinculantes acotados.
@@ -1156,7 +1156,7 @@ Lo intangible: ciudadanos que saben lo que decidieron y por qué. Territorios qu
 
 ### 19.1 Matriz de Escenarios de Falla
 
-**F1 — Vaciamiento presupuestario.** Si un gobierno hostil recorta la AMCC por debajo del 50% del presupuesto constitucional, se activa modo mínimo: Mesas activas existentes continúan, nuevas Mesas se priorizan por escala federal, formación pública se reduce a voluntariado, Cédula Civil se mantiene operativa por plataforma sin actualizaciones técnicas.
+**F1 — Vaciamiento presupuestario.** Si un gobierno hostil recorta la AMCC por debajo del 50% del crédito inicial aprobado para el año, se activa modo mínimo: Mesas activas existentes continúan, nuevas Mesas se priorizan por escala federal, formación pública se reduce a voluntariado, Cédula Civil se mantiene operativa por plataforma sin actualizaciones técnicas.
 
 **F2 — Ataque técnico a la plataforma.** Si la plataforma ¡BASTA! sufre compromiso crítico, backup distribuido en nodos provinciales sostiene operación, Mesas activas pueden completar ciclo en modalidad híbrida presencial-documento, la Credencial se audita desde archivo firmado.
 
@@ -1216,7 +1216,7 @@ Ver `READINESS_GATES_ADVERSARIAL.md` sección `PLANMESA`. Cada attack path con m
 
 ### 6. Dependencias canónicas
 Ver `DEPENDENCY_GRAPH.yml` sección `PLANMESA`. Esta prosa cede ante el grafo en caso de conflicto.
-- Depende de: PLANDIG, PLANRUTA.
+- Dependencias de arranque técnico: PLANDIG y PLANRUTA. Para el ciclo deliberativo se articulan también PLANEDU, PLANTALLER, PLANCUIDADO, PLANMEMORIA y PLANJUS según la sección de integración.
 - Provee a: todos.
 
 ### 7. Privacy Impact Assessment

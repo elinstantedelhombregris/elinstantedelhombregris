@@ -6,13 +6,20 @@
   "problema": "Los PLANes sectoriales dependen unos de otros, nadie define el orden ni quién arranca sin poder estatal, y los planes argentinos suelen terminar archivados. El documento nombra diez modos de falla: paradoja del bootstrap, espiral de interdependencias, fatiga participativa, aritmética fiscal y brecha entre documento e implementación.",
   "resumen": "El protocolo vinculante de tranche-1 se reduce a una célula temporal, el PEO, que mantiene el registro de PLANes, el libro mayor de fuentes de fondos y el grafo de dependencias, y firma promociones mediante tres gates con cláusula de disolución. El resto del documento conserva como visión histórica cinco fases (Semilla, Prueba, Circunscripción, Cabecera de Puente, Ejecución), un kit de despliegue de crisis para las primeras 72 horas, un bootstrap fiscal por fase, un mapa adversarial y un cronograma indicativo.",
   "horizonte": "PEO de 36 meses con tres gates (0–3, 12–24 y 36 meses o más). La narrativa histórica de cinco fases suma 12–16 años en el escenario base, 5–8 en el acelerado por crisis y 18–24 en el retardado.",
-  "financiamiento": "Tranche-1 no tiene presupuesto sectorial propio. La narrativa de fases se autofinancia: Fase 0 con USD 10,8–23,9 millones de capital ciudadano, Fase 1 con USD 3–8 millones anuales reasignados, Fase 2 con USD 250–500 millones anuales; Fase 4 remite al presupuesto consolidado.",
-  "temas": ["transicion-implementacion", "estado-instituciones", "democracia-participacion", "fiscal-presupuesto"],
-
+  "financiamiento": "El PEO coordina la cartera. El subtotal de ocho planes costeados es USD 29.540M brutos a 24 meses. PLANPACTO requiere costeo adicional. En el modelo civil histórico, la fase inicial requiere USD 10,8–23,9M.",
+  "temas": [
+    "transicion-implementacion",
+    "estado-instituciones",
+    "democracia-participacion",
+    "fiscal-presupuesto"
+  ],
   "conceptos": [
     {
       "nombre": "Portfolio Execution Office (PEO)",
-      "alias": ["PEO", "Portfolio Execution Office"],
+      "alias": [
+        "PEO",
+        "Portfolio Execution Office"
+      ],
       "tipo": "institucion",
       "que_es": "Célula temporal de ejecución, no agencia autónoma, vinculada al primer tranche. Máximo 25 personas y 36 meses; reporta a la Mesa de Coordinación de Gobierno y opera el protocolo.",
       "seccion": null,
@@ -21,7 +28,11 @@
     },
     {
       "nombre": "Gates vinculantes del PEO",
-      "alias": ["Gate 1", "Gate 2", "Gate 3"],
+      "alias": [
+        "Gate 1",
+        "Gate 2",
+        "Gate 3"
+      ],
       "tipo": "mecanismo",
       "que_es": "Tres compuertas de tranche-1 (0–3 meses, 12–24 meses, 36 meses o más) con condición de KILL propia; el PEO no firma promoción entre tranches sin gate cerrado.",
       "seccion": null,
@@ -30,7 +41,10 @@
     },
     {
       "nombre": "Sunset clause",
-      "alias": ["Sunset clause", "sunset clause"],
+      "alias": [
+        "Sunset clause",
+        "sunset clause"
+      ],
       "tipo": "norma",
       "que_es": "Si tranche-1 cumple menos del 50% de las métricas del Gate 2, PLANRUTA vuelve a freeze, el PEO se disuelve y se convoca auditor externo; no hay reintento automático.",
       "seccion": null,
@@ -39,7 +53,9 @@
     },
     {
       "nombre": "Promesa pública medible",
-      "alias": ["Promesa pública medible"],
+      "alias": [
+        "Promesa pública medible"
+      ],
       "tipo": "metrica",
       "que_es": "Frase verificable a 24 meses: ningún PLAN operó fuera del registro, del libro mayor o de los gates. Si falla, se activa la sunset clause.",
       "seccion": null,
@@ -48,7 +64,9 @@
     },
     {
       "nombre": "PLAN_REGISTRY.yml",
-      "alias": ["PLAN_REGISTRY.yml"],
+      "alias": [
+        "PLAN_REGISTRY.yml"
+      ],
       "tipo": "mecanismo",
       "que_es": "Registro de PLANes que PLANRUTA mantiene como única fuente de verdad sobre el portfolio y el conteo canónico.",
       "seccion": null,
@@ -57,7 +75,9 @@
     },
     {
       "nombre": "SOURCE_OF_FUNDS_LEDGER",
-      "alias": ["SOURCE_OF_FUNDS_LEDGER"],
+      "alias": [
+        "SOURCE_OF_FUNDS_LEDGER"
+      ],
       "tipo": "mecanismo",
       "que_es": "Libro mayor único de fuentes de fondos del portfolio, operado por PLANRUTA; si una fuente cae a confianza baja se activan stress tests.",
       "seccion": null,
@@ -66,7 +86,9 @@
     },
     {
       "nombre": "DEPENDENCY_GRAPH",
-      "alias": ["DEPENDENCY_GRAPH"],
+      "alias": [
+        "DEPENDENCY_GRAPH"
+      ],
       "tipo": "mecanismo",
       "que_es": "Grafo de dependencias entre PLANes que PLANRUTA custodia; ante conflicto cruzado la prosa cede ante el grafo.",
       "seccion": null,
@@ -75,7 +97,9 @@
     },
     {
       "nombre": "Top-3 attack paths",
-      "alias": ["Top-3 attack paths"],
+      "alias": [
+        "Top-3 attack paths"
+      ],
       "tipo": "mecanismo",
       "que_es": "Los tres caminos de ataque de PLANRUTA con mitigación, owner y presupuesto de contingencia: captura interna del PEO, parálisis por consenso y dilución de gates.",
       "seccion": null,
@@ -84,7 +108,9 @@
     },
     {
       "nombre": "Regla de Oro",
-      "alias": ["Regla de Oro"],
+      "alias": [
+        "Regla de Oro"
+      ],
       "tipo": "termino",
       "que_es": "Cada fase crea solamente lo que la siguiente necesita; ninguna toma prestado de una fase posterior, de modo que no hay dependencias circulares.",
       "seccion": "3.2",
@@ -93,7 +119,9 @@
     },
     {
       "nombre": "Regla de la Ventana",
-      "alias": ["Regla de la Ventana"],
+      "alias": [
+        "Regla de la Ventana"
+      ],
       "tipo": "termino",
       "que_es": "Si se abre la ventana de crisis en cualquier fase, se despliega lo que haya construido hasta ese momento.",
       "seccion": "3.3",
@@ -102,7 +130,9 @@
     },
     {
       "nombre": "Fase 0 — La Semilla",
-      "alias": ["La Semilla"],
+      "alias": [
+        "La Semilla"
+      ],
       "tipo": "programa",
       "que_es": "Fase civil de 18–36 meses, sin poder estatal: primera Bastarda aseguradora, plataforma open-source, formación cívica y protocolo de crisis. Se cierra con la primera póliza emitida.",
       "seccion": "4",
@@ -111,7 +141,9 @@
     },
     {
       "nombre": "Fase 2 — La Circunscripción",
-      "alias": ["La Circunscripción"],
+      "alias": [
+        "La Circunscripción"
+      ],
       "tipo": "programa",
       "que_es": "Fase de gobierno provincial, de 4–8 años: stack provincial en dos años, Red Bastarda de 300.000–500.000 miembros y defensa federalista.",
       "seccion": "8",
@@ -120,7 +152,10 @@
     },
     {
       "nombre": "Fase 3 — La Cabecera de Puente",
-      "alias": ["La Cabecera de Puente", "Cabecera de Puente"],
+      "alias": [
+        "La Cabecera de Puente",
+        "Cabecera de Puente"
+      ],
       "tipo": "programa",
       "que_es": "Fase de presencia legislativa nacional: 3–5 leyes de baja confrontación y alta popularidad, campaña nacional, cero financiamiento corporativo, sindical o extranjero.",
       "seccion": "10",
@@ -129,7 +164,11 @@
     },
     {
       "nombre": "Kit de Despliegue de Crisis",
-      "alias": ["Kit de Despliegue de Crisis", "Kit de Despliegue", "Kit de Crisis"],
+      "alias": [
+        "Kit de Despliegue de Crisis",
+        "Kit de Despliegue",
+        "Kit de Crisis"
+      ],
       "tipo": "mecanismo",
       "que_es": "Manual de activación válido en cualquier fase: primeras 72 horas, primera semana, primer mes con versiones comprimidas de los PLANes, respuestas por escenario de ruptura y comunicación.",
       "seccion": "12",
@@ -138,7 +177,10 @@
     },
     {
       "nombre": "Protocolo de las 72 horas",
-      "alias": ["Primeras 72 Horas", "PROTOCOLO 72 HORAS"],
+      "alias": [
+        "Primeras 72 Horas",
+        "PROTOCOLO 72 HORAS"
+      ],
       "tipo": "mecanismo",
       "que_es": "Secuencia de activación en crisis por tramos (0–6, 6–24, 24–72 horas): push a miembros, dashboard público, asambleas barriales, censo de necesidades, comedores y consultorios.",
       "seccion": "12.1",
@@ -147,7 +189,10 @@
     },
     {
       "nombre": "Puntos de No Retorno",
-      "alias": ["Puntos de No Retorno", "HITOS DE IRREVERSIBILIDAD"],
+      "alias": [
+        "Puntos de No Retorno",
+        "HITOS DE IRREVERSIBILIDAD"
+      ],
       "tipo": "metrica",
       "que_es": "Hitos tras los cuales el proyecto se vuelve muy costoso de destruir: código abierto publicado, 100.000 y 500.000 miembros, municipio y provincia gobernados, un millón de miembros.",
       "seccion": "14.3",
@@ -156,7 +201,9 @@
     },
     {
       "nombre": "Gradiente de Confrontación",
-      "alias": ["Gradiente de Confrontación"],
+      "alias": [
+        "Gradiente de Confrontación"
+      ],
       "tipo": "metrica",
       "que_es": "Escala de intensidad adversarial por fase (1/10 en Fase 0 hasta 10/10 en Fase 4), emparejada con la defensa disponible en cada una.",
       "seccion": "14.2",
@@ -165,7 +212,10 @@
     },
     {
       "nombre": "Los diez modos de falla",
-      "alias": ["Modo de Falla #", "Diez Modos de Falla"],
+      "alias": [
+        "Modo de Falla #",
+        "Diez Modos de Falla"
+      ],
       "tipo": "termino",
       "que_es": "Diez fallas del ecosistema, desde la paradoja del bootstrap hasta la brecha tecno-utópica; la Sección 0 las plantea y la Sección 15 da la resolución y el riesgo residual de cada una.",
       "seccion": "15",
@@ -174,7 +224,9 @@
     },
     {
       "nombre": "Preparación, no paciencia",
-      "alias": ["Preparación, No Paciencia"],
+      "alias": [
+        "Preparación, No Paciencia"
+      ],
       "tipo": "termino",
       "que_es": "Doctrina de la secuencia: cada fase fabrica las condiciones de la siguiente; se construye como si la crisis llegara mañana y se planifica como si llegara en quince años.",
       "seccion": "3",
@@ -183,7 +235,9 @@
     },
     {
       "nombre": "Plataforma tecnológica open-source",
-      "alias": ["Plataforma Tecnológica (Open Source)"],
+      "alias": [
+        "Plataforma Tecnológica (Open Source)"
+      ],
       "tipo": "mecanismo",
       "que_es": "Infraestructura cívica digital de la Fase 0: identidad, contabilidad transparente, gobernanza, comunicación y tableros; repositorio público desde el primer commit.",
       "seccion": "4.3",
@@ -191,11 +245,13 @@
       "cita": "La Plataforma Tecnológica (Open Source)"
     }
   ],
-
   "usa": [
     {
       "nombre": "Empresa Bastarda / Red Bastarda",
-      "alias": ["Empresa Bastarda", "Red Bastarda"],
+      "alias": [
+        "Empresa Bastarda",
+        "Red Bastarda"
+      ],
       "origen": "PLANEB",
       "para_que": "La primera Bastarda aseguradora es la semilla civil de la Fase 0 y la Red Bastarda es la base social y de ingresos de todas las fases.",
       "linea": 770,
@@ -203,7 +259,9 @@
     },
     {
       "nombre": "ANEB",
-      "alias": ["ANEB"],
+      "alias": [
+        "ANEB"
+      ],
       "origen": "PLANEB",
       "para_que": "Agencia de la Red Bastarda que formaliza la red a escala nacional en la Fase 4.",
       "linea": 134,
@@ -211,7 +269,10 @@
     },
     {
       "nombre": "Mesas Largas y Dendritas",
-      "alias": ["Mesas Largas", "Dendritas"],
+      "alias": [
+        "Mesas Largas",
+        "Dendritas"
+      ],
       "origen": "PLANCUL",
       "para_que": "Reuniones barriales presenciales que dan tejido social a los fundadores y funcionan como nodos operativos en crisis.",
       "linea": 947,
@@ -219,23 +280,30 @@
     },
     {
       "nombre": "Centros de Vitalidad",
-      "alias": ["Centro de Vitalidad", "Centros de Vitalidad"],
+      "alias": [
+        "Centro de Vitalidad",
+        "Centros de Vitalidad"
+      ],
       "origen": "PLANSAL",
       "para_que": "Modelo de atención primaria que Fase 1 y Fase 2 despliegan y el kit de crisis adapta a infraestructura cero.",
       "linea": 2021,
       "cita": "PLANSAL Sección 3 — Centros de Vitalidad adaptados a infraestructura cero"
     },
     {
-      "nombre": "Tableros Nacionales",
-      "alias": ["Tableros Nacionales"],
+      "nombre": "Tablero Nacional Digital",
+      "alias": [
+        "Tablero Nacional Digital"
+      ],
       "origen": "PLANDIG",
       "para_que": "El tablero de transparencia municipal y provincial se presenta como embrión de los Tableros Nacionales.",
       "linea": 918,
-      "cita": "el embrión de lo que PLANDIG describe como Tableros Nacionales"
+      "cita": "prototipo del Tablero Nacional Digital de PLANDIG"
     },
     {
       "nombre": "Casas JUS",
-      "alias": ["Casas JUS"],
+      "alias": [
+        "Casas JUS"
+      ],
       "origen": "PLANJUS",
       "para_que": "Mediación comunitaria desplegada en la Fase 2 y respaldo de la ley de mediación propuesta en la Fase 3.",
       "linea": 1790,
@@ -243,38 +311,45 @@
     },
     {
       "nombre": "Ley de Entidades de Propósito Perpetuo",
-      "alias": ["Entidades de Propósito Perpetuo"],
+      "alias": [
+        "Entidades de Propósito Perpetuo"
+      ],
       "origen": "PLANEB",
       "para_que": "Primera ley que la Fase 3 introduce para dar marco legal nacional a las Bastardas.",
       "linea": 1788,
       "cita": "| Ley de Entidades de Propósito Perpetuo | PLANEB | Baja | Alta |"
     },
     {
-      "nombre": "Ley de Presupuesto Abierto",
-      "alias": ["Ley de Presupuesto Abierto"],
+      "nombre": "Presupuesto y datos abiertos",
+      "alias": [
+        "datos abiertos"
+      ],
       "origen": "PLANDIG",
-      "para_que": "Ley de baja confrontación de la Fase 3: tablero público del gasto nacional en tiempo real.",
+      "para_que": "Proyecto de publicación de datos presupuestarios usando servicios existentes.",
       "linea": 1789,
-      "cita": "| Ley de Presupuesto Abierto | PLANDIG | Muy Baja | Muy Alta |"
+      "cita": "Propuesta de presupuesto abierto con datos abiertos"
     },
     {
-      "nombre": "Ley de Transparencia de Costos",
-      "alias": ["Ley de Transparencia de Costos"],
+      "nombre": "Transparencia de costos",
+      "alias": [
+        "Protocolo Bastardo"
+      ],
       "origen": "PLANEB",
-      "para_que": "Ley de baja confrontación que obliga a publicar los costos de las empresas.",
+      "para_que": "Aplicar el principio de transparencia del protocolo a una propuesta legislativa de la hoja de ruta.",
       "linea": 1787,
-      "cita": "| Ley de Transparencia de Costos | PLANEB | Baja | Muy Alta |"
+      "cita": "transparencia de costos bajo el Protocolo Bastardo"
     },
     {
       "nombre": "SAPI",
-      "alias": ["SAPI"],
+      "alias": [
+        "SAPI"
+      ],
       "origen": "PLANDIG",
       "para_que": "Infraestructura de pagos de la que depende PLANMON; el kit de crisis la declara ausente en el despliegue comprimido.",
       "linea": 2061,
       "cita": "Sin ArgenCloud, sin SAPI, sin infraestructura propia"
     }
   ],
-
   "cifras": [
     {
       "concepto": "Tamaño y duración del PEO",
@@ -292,10 +367,10 @@
     },
     {
       "concepto": "Condición de fracaso del tranche-1",
-      "valor": "cumplir < 50% de las métricas de Gate 2",
+      "valor": "Menos del 50% de metas comunes al mes 24 o incumplimiento de registro y control",
       "tipo": "parametro",
       "linea": 54,
-      "cita": "cumplir < 50% de las métricas de Gate 2"
+      "cita": "cumplir < 50% de las metas comunes al mes 24"
     },
     {
       "concepto": "Plazo de la promesa pública",
@@ -313,17 +388,17 @@
     },
     {
       "concepto": "Fase 0: ingreso total declarado en la tabla maestra",
-      "valor": "USD 10-22M (ciudadano)",
+      "valor": "USD 10,8–23,9M (ciudadano)",
       "tipo": "presupuesto",
       "linea": 660,
-      "cita": "USD 10-22M (ciudadano)"
+      "cita": "USD 10,8–23,9M (ciudadano)"
     },
     {
       "concepto": "Crowdfunding fundacional de la Bastarda",
-      "valor": "25,000 ciudadanos × USD 400-880 = USD 10-22M",
+      "valor": "25,000 ciudadanos × USD 432–956 = USD 10,8–23,9M",
       "tipo": "fuente",
       "linea": 2196,
-      "cita": "25,000 ciudadanos × USD 400-880 promedio = USD 10-22M"
+      "cita": "25,000 ciudadanos × USD 432–956 promedio = USD 10,8–23,9M"
     },
     {
       "concepto": "Duración de la Fase 0",
@@ -389,7 +464,6 @@
       "cita": "**Total desde el lunes hasta Fase 4**: 12-16 años"
     }
   ],
-
   "acoples": [
     {
       "con": "PLANEB",
@@ -401,7 +475,7 @@
       "con": "PLANDIG",
       "que": "Provee el modelo de tablero de transparencia que PLANRUTA arranca en la Fase 0 y escala por fases hasta el nacional.",
       "linea": 918,
-      "cita": "el embrión de lo que PLANDIG describe como Tableros Nacionales"
+      "cita": "prototipo del Tablero Nacional Digital de PLANDIG"
     },
     {
       "con": "PLANCUL",
@@ -465,9 +539,9 @@
     },
     {
       "con": "PLANSUS",
-      "que": "Su recaudación por el mercado legal de drogas figura como autofinanciamiento sectorial de la Fase 4; el debate se difiere a la Fase 3.",
+      "que": "La cartera excluye recaudación por ventas de sustancias.",
       "linea": 2244,
-      "cita": "PLANSUS genera recaudación vía impuestos al mercado legal de drogas"
+      "cita": "PLANSUS sólo cuenta con convenios de investigación y atención presupuestada por PLANSAL"
     },
     {
       "con": "PLANMESA",
@@ -476,40 +550,7 @@
       "cita": "(cuando exista) PLANMESA piloto"
     }
   ],
-
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "El encabezado declara 27 PLANes temáticos más PLANRUTA, pero la revisión de abril y el texto que sigue hablan de 22 temáticos y de diecisiete y dieciséis mandatos.",
-      "linea": 11,
-      "cita": "**22 thematic + PLANRUTA protocol**"
-    },
-    {
-      "con": "interno",
-      "que": "El preámbulo histórico sigue contando diecisiete mandatos, mientras la revisión reencuadra PLANRUTA como protocolo y no como mandato sectorial.",
-      "linea": 172,
-      "cita": "diecisiete mandatos que cubren cada dimensión de la vida argentina"
-    },
-    {
-      "con": "interno",
-      "que": "La tabla maestra da la Fase 0 en USD 10-22M, pero el presupuesto detallado de la Fase 0 suma USD 10,8–23,9 millones.",
-      "linea": 660,
-      "cita": "USD 10-22M (ciudadano)"
-    },
-    {
-      "con": "interno",
-      "que": "El aporte de la Fase 2 se calcula como 2,5–10% del presupuesto provincial típico en 8.4 y como 2,5–5% en 13.4.",
-      "linea": 2221,
-      "cita": "(~2.5-5% del presupuesto provincial)"
-    },
-    {
-      "con": "interno",
-      "que": "La sección de dependencias declara que PLANRUTA depende de sí mismo y que provee a todos.",
-      "linea": 2731,
-      "cita": "- Depende de: PLANRUTA."
-    }
-  ],
-
+  "tensiones": [],
   "sin_resolver": [
     {
       "que": "El documento reconoce que no puede garantizar que 25.000 personas inviertan en una Bastarda ni que un municipio se gane.",

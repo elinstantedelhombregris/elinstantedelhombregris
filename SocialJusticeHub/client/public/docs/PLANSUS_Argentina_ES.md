@@ -19,25 +19,25 @@
 >
 > **Top-3 attack paths con mitigación, owner, fallback budget e indicador:** ver `READINESS_GATES_ADVERSARIAL.md` sección PLANSUS. Vinculante para promoción de tranche.
 >
-> **Kill/Scale gates:** ver `KILL_SCALE_GATES.md` sección PLANSUS. Tres gates con 5 criterios cada uno y condición de KILL automática.
+> **Kill/Scale gates:** ver `KILL_SCALE_GATES.md` sección PLANSUS. Cinco criterios por gate aplicable y condición de suspensión. Los gates sin aplicación no habilitan un piloto operativo.
 >
 > **PIA gate:** ver `PIA/PLANSUS.md` si existe; este PLAN no avanza a piloto sin PIA aprobado donde aplica.
 >
 > **Opinión legal:** ver `LEGAL_OPINIONS/PLANSUS.md` si existe.
 >
-> **MARCO TEMPORAL CANÓNICO (REVISIÓN 2026-04-28):** este PLAN es **research-only** con entrada operativa en 2026-Q2. Todas las referencias "Año X" en el cuerpo del documento (cronogramas, tablas de inversión, metas de cobertura, planes de escalamiento, financial gap, fases) se anchorean según esta tabla:
+> **MARCO TEMPORAL CANÓNICO.** Desde 2026-Q2 se admite investigación académica por convenio. El acompañamiento sanitario depende de PLANSAL. Los casos ilustrativos, la agencia y el mercado de las secciones siguientes describen un escenario condicional sin fecha de inicio.
 >
-> | Texto original | Ventana absoluta | Tranche |
+> | Actividad | Inicio posible | Alcance |
 > |----------------|------------------|---------|
-> | Año 0 | 2026 | tranche-1 inicial |
-> | Año 1 | 2027 | tranche-1 |
-> | Año 2 | 2028 | tranche-1 → tranche-2 |
-> | Año 3 | 2029 | tranche-2 |
-> | Año 4 | 2030 | tranche-2 |
-> | Año 5 | 2031 | tranche-2 cierre |
-> | Año 7 | 2033 | tranche-3 |
-> | Año 10 | 2036 | tranche-3 maduración |
-> | Año 15+ | 2041+ | Horizonte 2040 (Visión, no compromiso operativo) |
+> | Investigación | Desde 2026-Q2 | Convenio y autorizaciones pertinentes |
+> | Salud mental y adicciones | Tranches 1 y 2 | Prestaciones disponibles de PLANSAL |
+> | Reducción de daños | Tranches 2 y 3 | Programa sanitario sujeto a partida y habilitación |
+> | Puente Sanitario | Desde su habilitación sanitaria | 36 meses, con presupuesto propio identificado dentro de PLANSAL |
+> | Pre-Fase comercial | Sin fecha | Fuera de los tres tranches, requiere nueva decisión y auditoría |
+> | Año 0 comercial | Sin fecha | Sólo tras habilitación legal, institucional y presupuestaria |
+> | Años 1–5 | Relativos al año 0 | Simulación de implementación |
+> | Año 10 | Relativo al año 0 | Simulación de régimen |
+> | Año 15+ | Relativo al año 0 | Visión de largo plazo |
 >
 > **Reglas de tranche aplicadas:** "Research-only / diferido en tranche-1/2/3; legalización plena eliminada de cualquier ventana; sin comercialización; reducción de daños bajo PLANSAL"
 >
@@ -125,7 +125,7 @@ En la Argentina donde vamos, el Hombre Gris despertó. Y cuando despertó, descu
 
 ---
 
-**Tesis Central:** La prohibición de sustancias en la Argentina es un fracaso absoluto por cualquier métrica: no redujo el consumo, no redujo la oferta, no protegió a los menores, no detuvo al narcotráfico — y le regaló al crimen organizado un mercado de USD 3.000–8.000 millones anuales que no paga impuestos, no controla calidad, no protege trabajadores, y mata gente. PLANSUS propone la ruptura soberana con las convenciones de la ONU sobre drogas (siguiendo el precedente de Bolivia 2011) y la implementación de un sistema de **regulación integral en cascada**: cannabis legal en el 2027 (tranche-1), psicodélicos terapéuticos y ceremoniales en el 2029 (tranche-2 entrada), regulación completa de todas las sustancias en el 2031 (tranche-2). El sistema opera a través de **cuatro vías de licenciamiento** — Ceremonial (protección de tradiciones ancestrales), Terapéutica (investigación y tratamiento clínico), Recreativa (uso adulto regulado), e Industrial (cáñamo, farmacéutica, cosmética) — administradas por la **ANSUS** (Agencia Nacional de Soberanía sobre Sustancias), ente autárquico blindado contra el ciclo electoral. La **Amnistía Graduada "El Puente"** ofrece a los operadores actuales del mercado negro una transición hacia la legalidad — porque la única forma de destruir el narcotráfico es quitarle el mercado, no dispararle a sus soldados. El sistema incluye **penalidades máximas para venta a menores** (las más duras del continente), **control de calidad obligatorio** (ANMAT), **fiscalidad progresiva**, y un **Hub de Investigación y Desarrollo** que posiciona a la Argentina como líder mundial en neurociencia aplicada y medicina psicodélica. Los ingresos proyectados son de USD 2.000–8.000 millones/año al 2031 (tranche-2) (impuestos + licencias + exportación + turismo terapéutico + ahorro en enforcement). El costo de implementación es de USD 500M–1.500M en 5 años. El ROI estimado es de 5:1 a 15:1 en 10 años. La protección de menores se refuerza — no se debilita — porque un mercado regulado con controles de edad funciona mejor que un mercado negro donde nadie pide documento. PLANSUS se integra con los otros quince mandatos de ¡BASTA!: con PLAN24CN (infraestructura de dispensarios y clínicas en las nuevas ciudades), con PLANREP (reconversión de trabajadores del enforcement hacia el mercado legal), con PLANISV (cannabis y cáñamo como cultivos regenerativos), con PLANEDU (educación sobre sustancias basada en evidencia, no en propaganda), y con PLANJUS (resolución rápida de conflictos del nuevo mercado regulado).
+**Tesis Central:** El plan cuestiona la eficacia de la prohibición y propone estudiar alternativas de regulación. Durante los tres tranches sólo se habilitan investigación académica y acciones sanitarias coordinadas con PLANSAL. Las cuatro vías de licenciamiento, la creación de ANSUS y los cambios de régimen se estudian como hipótesis fuera del programa operativo. No hay fecha de venta ni ingresos comerciales disponibles para otros planes.
 
 ---
 
@@ -163,7 +163,7 @@ Holanda lo demostró durante cincuenta años con su política de coffeeshops: to
 
 **Carolina, 45 años, Córdoba.** Su hijo Matías tenía 23 años. Fue a una fiesta electrónica. Compró lo que le dijeron que era MDMA. Era MDMA cortada con metanfetamina y fentanilo. Matías murió en la ambulancia. Carolina no pudo enterrar a su hijo sin que los medios titularan "Joven muere por sobredosis" — como si la culpa fuera de Matías y no de un sistema que le hizo imposible saber qué estaba consumiendo. En un mercado regulado, Matías habría comprado MDMA testeada, con dosis estandarizada, con información de reducción de daños en el envase. Estaría vivo. PLANSUS no elimina el riesgo — elimina el riesgo *evitable*. El que existe solamente porque la prohibición impide el control de calidad.
 
-**Dra. Gabriela, 38 años, CONICET Buenos Aires.** Neurocientífica. Publicó en *Nature Neuroscience*. Tiene un protocolo de investigación para tratar depresión resistente al tratamiento con psilocibina — la sustancia activa de los hongos psilocybe. Johns Hopkins y el Imperial College de Londres publican resultados extraordinarios: remisión del 67% en depresión resistente, comparado con el 25% de los antidepresivos convencionales. Gabriela quiere hacer lo mismo en Argentina. No puede. Porque la psilocibina es Schedule I — "sin uso médico reconocido y alto potencial de abuso." Una clasificación que la ciencia desmintió hace una década pero que la burocracia prohibicionista mantiene como dogma. Bajo PLANSUS, Gabriela tiene una licencia de Vía Terapéutica en el 2029 (tranche-2 entrada). Su laboratorio recibe financiamiento del Hub de I+D. Argentina se convierte en el primer país de América Latina en ofrecer terapia asistida con psilocibina para depresión. Los pacientes que hoy toman su quinto antidepresivo sin resultado tienen una alternativa que funciona.
+**Dra. Gabriela, 38 años, CONICET Buenos Aires.** Neurocientífica. Publicó en *Nature Neuroscience*. Tiene un protocolo de investigación para tratar depresión resistente al tratamiento con psilocibina — la sustancia activa de los hongos psilocybe. Johns Hopkins y el Imperial College de Londres publican resultados extraordinarios: remisión del 67% en depresión resistente, comparado con el 25% de los antidepresivos convencionales. Gabriela quiere hacer lo mismo en Argentina. No puede. Porque la psilocibina es Schedule I — "sin uso médico reconocido y alto potencial de abuso." Una clasificación que la ciencia desmintió hace una década pero que la burocracia prohibicionista mantiene como dogma. Bajo PLANSUS, Gabriela tiene una licencia de Vía Terapéutica en el año 3. Su laboratorio recibe financiamiento del Hub de I+D. Argentina se convierte en el primer país de América Latina en ofrecer terapia asistida con psilocibina para depresión. Los pacientes que hoy toman su quinto antidepresivo sin resultado tienen una alternativa que funciona.
 
 **Barrio Las Flores, Rosario.** Cuarenta manzanas donde el Estado se fue y el narco se quedó. Los pibes no se preguntan si van a terminar la secundaria — se preguntan para cuál banda van a trabajar. Las madres caminan agachadas por la calle porque las balas no distinguen. En los últimos tres años, diecisiete personas murieron en disputas territoriales entre bandas que se pelean esquinas — esquinas donde se vende pasta base con un margen del 2.000%. Esa violencia no existe porque las drogas son malas. Existe porque las drogas son **ilegales** — y cuando un mercado es ilegal, los conflictos comerciales no se resuelven en un juzgado. Se resuelven con un tiro. Bajo PLANSUS, no hay esquinas que defender porque no hay mercado negro que proteger. Las sustancias se compran en dispensarios regulados. Los ex-dealers tienen acceso a la Amnistía "El Puente". Y los pibes de Las Flores tienen la opción que hoy no tienen: un trabajo legal que pague mejor que ser soldadito.
 
@@ -391,19 +391,19 @@ Toda esta ciencia se hizo **a pesar de** la prohibición, no gracias a ella. Cad
 
 **ANTES:** Laura tiene 41 años. Es neurocientífica investigadora del CONICET en Buenos Aires. Su laboratorio estudia los mecanismos neurológicos de la depresión. Publicó quince papers en revistas de impacto. Sabe — porque lee todo lo que se publica en Johns Hopkins, en Imperial College, en la Universidad de Zúrich — que la psilocibina produce neuroplasticidad, que genera conexiones sinápticas nuevas, que en ensayos clínicos tiene una tasa de remisión de depresión resistente al tratamiento del 67%. Laura tiene el equipo, tiene el conocimiento, tiene los pacientes que la buscan desesperados después de probar tres, cuatro, cinco antidepresivos sin resultado. Lo que no tiene es permiso. La psilocibina es Schedule I. El trámite para obtener una licencia de investigación es un laberinto burocrático que puede tardar años y que ninguna institución quiere firmar por miedo a la exposición mediática. Laura se frustra. Sus colegas en Londres y Baltimore publican resultados que cambian paradigmas. Ella completa formularios.
 
-**DESPUÉS:** PLANSUS crea el Hub de Investigación y Desarrollo en el 2028 (tranche-1). Laura obtiene una licencia de Vía Terapéutica para investigación clínica. CONICET cofinancia su laboratorio. Las trabas burocráticas desaparecen porque ANSUS centraliza los permisos en un proceso de 90 días. Los grants internacionales — que antes evitaban a Argentina por el marco prohibitivo — empiezan a fluir. Laura publica el primer ensayo clínico de psilocibina para depresión resistente en América Latina. Los resultados confirman lo que Johns Hopkins encontró: remisión en dos tercios de los pacientes. Los medios internacionales cubren la noticia. Argentina se posiciona como el hub de neurociencia psicodélica de América Latina. Y los pacientes de Laura — personas que llevaban años sin sentir alegría, sin dormir, sin querer levantarse — empiezan a vivir de nuevo.
+**DESPUÉS:** PLANSUS crea el Hub de Investigación y Desarrollo en el año 2. Laura obtiene una licencia de Vía Terapéutica para investigación clínica. CONICET cofinancia su laboratorio. Las trabas burocráticas desaparecen porque ANSUS centraliza los permisos en un proceso de 90 días. Los grants internacionales — que antes evitaban a Argentina por el marco prohibitivo — empiezan a fluir. Laura publica el primer ensayo clínico de psilocibina para depresión resistente en América Latina. Los resultados confirman lo que Johns Hopkins encontró: remisión en dos tercios de los pacientes. Los medios internacionales cubren la noticia. Argentina se posiciona como el hub de neurociencia psicodélica de América Latina. Y los pacientes de Laura — personas que llevaban años sin sentir alegría, sin dormir, sin querer levantarse — empiezan a vivir de nuevo.
 
 ### 3.4 Don Ernesto — De Invisible a Reconocido
 
 **ANTES:** Ernesto tiene 68 años. Es referente espiritual de una comunidad kolla en Jujuy. Su familia trabaja con el San Pedro — el cactus huachuma — desde antes de que existiera la República Argentina. Don Ernesto conduce ceremonias de sanación que combinan el cactus con cantos, con oraciones, con un conocimiento de la planta que se transmite de generación en generación desde hace siglos. Legalmente, lo que Ernesto hace es un delito — la mescalina, el principio activo del San Pedro, está prohibida por la ley argentina. Nadie lo persigue activamente, pero la amenaza está siempre ahí. Los turistas que vienen a participar de sus ceremonias lo hacen en un limbo legal. Ernesto no puede formalizar su actividad, no puede cobrar de forma transparente, no puede proteger su tradición con ningún marco legal.
 
-**DESPUÉS:** PLANSUS establece la Vía Ceremonial en el 2028 (tranche-1). Ernesto y su comunidad registran su práctica bajo el amparo del artículo 75 inciso 17 de la Constitución. La Vía Ceremonial no regula la ceremonia — Ernesto sigue conduciendo como siempre, con las reglas de su tradición, sin interferencia estatal. Lo que la Vía Ceremonial hace es *proteger*: protege legalmente a Ernesto, protege a los participantes, protege a la comunidad contra cualquier persecución. Y abre una puerta: turismo ceremonial regulado. Visitantes de todo el mundo que quieren participar de ceremonias ancestrales en un marco seguro y legal. La comunidad de Ernesto recibe ingresos que invierte en educación bilingüe, en infraestructura comunitaria, en la preservación de su lengua y su cultura. El San Pedro no es una droga. Es patrimonio cultural inmaterial. PLANSUS lo trata como tal.
+**DESPUÉS:** PLANSUS establece la Vía Ceremonial en el año 2. Ernesto y su comunidad registran su práctica bajo el amparo del artículo 75 inciso 17 de la Constitución. La Vía Ceremonial no regula la ceremonia — Ernesto sigue conduciendo como siempre, con las reglas de su tradición, sin interferencia estatal. Lo que la Vía Ceremonial hace es *proteger*: protege legalmente a Ernesto, protege a los participantes, protege a la comunidad contra cualquier persecución. Y abre una puerta: turismo ceremonial regulado. Visitantes de todo el mundo que quieren participar de ceremonias ancestrales en un marco seguro y legal. La comunidad de Ernesto recibe ingresos que invierte en educación bilingüe, en infraestructura comunitaria, en la preservación de su lengua y su cultura. El San Pedro no es una droga. Es patrimonio cultural inmaterial. PLANSUS lo trata como tal.
 
 ### 3.5 Sofía — De la Ruleta Rusa a la Información
 
 **ANTES:** Sofía tiene 26 años. Trabaja en marketing digital en Buenos Aires. Sale los sábados. A veces toma MDMA con sus amigos. Lo compra a un dealer que le pasa una pastilla cuyo contenido desconoce completamente. ¿Es MDMA? ¿Es metanfetamina? ¿Tiene fentanilo? ¿Cuántos miligramos? Sofía no lo sabe. Nadie lo sabe. Toma la pastilla y espera. Es una ruleta rusa bioquímica que los jóvenes argentinos juegan cada fin de semana — no porque sean irresponsables, sino porque el sistema les quitó toda herramienta de responsabilidad. No hay testing. No hay información de dosificación. No hay control de pureza. Sofía sabe que lo que hace tiene riesgo. Lo que no sabe es cuánto riesgo — porque la prohibición le quitó hasta eso.
 
-**DESPUÉS:** PLANSUS legaliza el MDMA recreativo en el 2031 (tranche-2) (después de tres años de vía terapéutica). Sofía va a un dispensario autorizado. La pastilla tiene un sello que indica: MDMA puro, 120mg, producido en laboratorio certificado por ANMAT, lote verificable por código QR. El dispensario le entrega una tarjeta con información de reducción de daños: no mezclar con alcohol, hidratarse, no consumir más de una dosis por noche, no conducir, y un número de emergencia 24hs. Sofía sabe exactamente qué toma, cuánto toma, y qué hacer si algo sale mal. La ruleta rusa se convirtió en una decisión informada de un adulto responsable. Que es exactamente lo que el artículo 19 de la Constitución siempre protegió.
+**DESPUÉS:** PLANSUS legaliza el MDMA recreativo en el año 5 (después de tres años de vía terapéutica). Sofía va a un dispensario autorizado. La pastilla tiene un sello que indica: MDMA puro, 120mg, producido en laboratorio certificado por ANMAT, lote verificable por código QR. El dispensario le entrega una tarjeta con información de reducción de daños: no mezclar con alcohol, hidratarse, no consumir más de una dosis por noche, no conducir, y un número de emergencia 24hs. Sofía sabe exactamente qué toma, cuánto toma, y qué hacer si algo sale mal. La ruleta rusa se convirtió en una decisión informada de un adulto responsable. Que es exactamente lo que el artículo 19 de la Constitución siempre protegió.
 
 ---
 
@@ -818,7 +818,7 @@ Seamos honestos. Estados Unidos va a presionar. La Unión Europea va a fruncir e
 
 | Riesgo | Probabilidad | Mitigación PLANSUS |
 |---|---|---|
-| Sanciones comerciales de EE.UU. | Media-baja (37 estados ya legalizaron cannabis internamente) | Señalar la contradicción: EE.UU. no puede sancionar por algo que sus propios estados hacen. Invocar soberanía bajo Art. 2 Carta ONU |
+| Sanciones comerciales de EE.UU. | Media-baja en el escenario de la sección 15 | Distinguir regímenes medicinales y recreativos antes de comparar jurisdicciones. Revisar el supuesto en cada evaluación diplomática |
 | Amenaza de lista gris GAFI | Media | PLANSUS implementa controles AML/CFT **más estrictos** que el mercado negro actual (que tiene CERO controles). Trazabilidad blockchain de cada transacción. Invitar auditoría GAFI del sistema |
 | Presión diplomática UE | Baja (Alemania, Países Bajos, Malta, Luxemburgo ya reformaron) | Coalición con socios europeos reformistas. La UE no tiene posición unificada |
 | Exclusión de acuerdos comerciales | Muy baja | Ningún tratado comercial vigente incluye cláusulas sobre política de sustancias |
@@ -842,7 +842,7 @@ Integración con **PLANISV**: el cáñamo industrial entra en rotaciones de cult
 
 **TABLA 9A: Cannabis Agrícola — Productos, Mercado, Empleo**
 
-| Categoría | Productos | Mercado Estimado (2031 (tranche-2)) | Empleos Directos |
+| Categoría | Productos | Mercado Estimado (año 5) | Empleos Directos |
 |---|---|---|---|
 | Flor premium (exportación) | Variedades INTA certificadas, denominación de origen | USD 800M-1.5B | 15,000-30,000 |
 | CBD / extractos | Aceites, tinturas, cápsulas, cremas | USD 300M-600M | 8,000-15,000 |
@@ -897,7 +897,7 @@ La planta más versátil del planeta fue prohibida no por peligrosa sino por com
 - **Hempcrete** (concreto de cáñamo): material de construcción que secuestra carbono. Integración directa con **PLAN24CN** — las 24 nuevas ciudades pueden usar hempcrete en vivienda social, reduciendo huella ambiental y costos
 - **Textiles**: fibra de cáñamo para la rama artesanal de **PLANREP**
 - **Bioplásticos y biocombustibles**: sustitución de derivados del petróleo. Integración con **PLANISV** — reducción de deforestación al reemplazar pulpa de madera con pulpa de cáñamo
-- Potencial: **USD 1-3B/año para el 2036 (tranche-3 maduración)**
+- Potencial: **USD 1-3B/año para el año 10**
 
 ### 9.6 Impacto Económico Total
 
@@ -905,10 +905,10 @@ La planta más versátil del planeta fue prohibida no por peligrosa sino por com
 
 | Horizonte | Ingresos Estimados | Empleos Directos | Empleos Indirectos | Recaudación Fiscal |
 |---|---|---|---|---|
-| 2027 (tranche-1) | USD 500M-1B | 20,000-40,000 | 40,000-80,000 | USD 100-200M |
-| 2029 (tranche-2 entrada) | USD 1.5-3B | 50,000-100,000 | 100,000-200,000 | USD 300-600M |
-| 2031 (tranche-2) | USD 2-8B | 100,000-200,000 | 150,000-350,000 | USD 500M-1.5B |
-| 2036 (tranche-3 maduración) | USD 5-15B | 150,000-300,000 | 250,000-500,000 | USD 1-3B |
+| año 1 | USD 500M-1B | 20,000-40,000 | 40,000-80,000 | USD 100-200M |
+| año 3 | USD 1.5-3B | 50,000-100,000 | 100,000-200,000 | USD 300-600M |
+| año 5 | USD 2-8B | 100,000-200,000 | 150,000-350,000 | USD 500M-1.5B |
+| año 10 | USD 5-15B | 150,000-300,000 | 250,000-500,000 | USD 1-3B |
 
 Para contexto: la cadena sojera — el motor agro-exportador argentino — genera aproximadamente USD 20B/año. PLANSUS tiene el potencial de crear una segunda cadena de valor de magnitud comparable. No reemplaza a la soja. **Se le suma.**
 
@@ -920,7 +920,7 @@ Para contexto: la cadena sojera — el motor agro-exportador argentino — gener
 
 ### 10.1 ANSUS — Agencia Nacional de Soberanía sobre Sustancias
 
-Forma jurídica: **ente autárquico creado por ley del Congreso Nacional** — no por decreto. Los decretos duran lo que dura el presidente que los firma. Las leyes requieren mayorías parlamentarias para derogarse. ANSUS sigue el modelo institucional de ANJUS (PLANJUS), ANCE (PLANREP) y del BCRA: autonomía operativa, patrimonio propio, mandatos que trascienden ciclos electorales.
+Forma jurídica propuesta para el escenario diferido: **ente autárquico creado por ley del Congreso Nacional** — no por decreto. Los decretos duran lo que dura el presidente que los firma. Las leyes requieren mayorías parlamentarias para derogarse. ANSUS sigue el modelo institucional de ANJUS (PLANJUS), ANCE (PLANEDU) y del BCRA: autonomía operativa, patrimonio propio, mandatos que trascienden ciclos electorales.
 
 **Director/a Ejecutivo/a:** mandato de 5 años, no renovable. Designado/a por el Directorio con acuerdo del Senado. Removible únicamente por **supermayoría de 2/3 del Directorio** (6 de 9 votos). No es un funcionario político — es un/a ejecutor/a técnico/a con experiencia en salud pública, regulación o ciencia. Lo que NO se requiere: militancia partidaria, rosca política, ni LinkedIn con foto de traje.
 
@@ -937,7 +937,7 @@ Forma jurídica: **ente autárquico creado por ley del Congreso Nacional** — n
 
 **Escalonamiento:** un tercio del Directorio se renueva cada 18 meses. Ningún gobierno puede nombrar mayoría en un solo mandato. La captura política se vuelve matemáticamente imposible.
 
-**Presupuesto blindado:** piso constitucional de 0.1% del PBI + 10% de la recaudación fiscal de PLANSUS. Esto garantiza financiamiento creciente a medida que la Economía Blanca crece — y lo desacopla completamente de la voluntad presupuestaria de turno.
+**Presupuesto de diseño.** PLANPACTO sustituye el antiguo piso de PLANSUS. Una eventual afectación temporal requeriría ley, recaudación efectiva y revisión dentro del techo común. La agencia propuesta carece de crédito operativo en los tres tranches.
 
 **Transparencia radical:** cada resolución, cada licitación, cada peso ejecutado, cada licencia otorgada — público, en tiempo real, con auditoría blockchain. No por idealismo tecnológico sino porque la opacidad es el oxígeno de la corrupción.
 
@@ -964,7 +964,7 @@ Tablero público, en tiempo real, accesible desde cualquier dispositivo. Es el s
 | **Económico** | PBI sectorial, exportaciones, inversión, empleo directo e indirecto, turismo de conciencia |
 | **Enforcement** | Inspecciones a licenciatarios, sanciones, revocaciones de licencia, calidad de producto |
 
-### 10.4 Panel de Adversarios
+### 10.4 Panel de Adversarios de PLANSUS
 
 Cada 3 años. 15-25 personas que se **oponen** a PLANSUS. Economistas prohibicionistas, médicos escépticos, activistas anti-drogas, líderes religiosos, criminólogos críticos — las personas con los mejores argumentos contra lo que este documento propone.
 
@@ -986,10 +986,10 @@ No podemos esperar a construir 30 laboratorios para empezar a vender. Convenios 
 **Fase de despliegue doméstico (Meses 6-24): 5 laboratorios regionales ANSUS.**
 Un laboratorio en cada provincia prioritaria — Santa Fe, Salta/Jujuy, Mendoza, Buenos Aires, Córdoba — equipado con cromatografía (HPLC/GC-MS), espectrometría de masas, y capacidad microbiológica completa. Cada laboratorio acreditado ISO 17025 antes de operar. Personal: mínimo 15 analistas por laboratorio, reclutados de CONICET, universidades nacionales y sector privado farmacéutico, con certificación adicional en análisis de sustancias controladas.
 
-**Fase de escalamiento (Años 2-5):** 15 laboratorios al 2028 (tranche-1), 30+ al 2031 (tranche-2) — cobertura federal completa. Ningún productor licenciado a más de 300 km de un laboratorio ANSUS.
+**Fase de escalamiento (Años 2-5):** 15 laboratorios al año 2, 30+ al año 5 — cobertura federal completa. Ningún productor licenciado a más de 300 km de un laboratorio ANSUS.
 
-**Pipeline de inspectores: 200 en el 2027 (tranche-1).**
-No se arrancan de cero. ANMAT tiene inspectores de alimentos. SENASA tiene inspectores fitosanitarios. Esa gente ya sabe auditar, tomar muestras, documentar cadenas de custodia, levantar actas. Se los reconvierte con módulos de certificación de 120 horas: farmacología de sustancias reguladas, protocolos de muestreo específicos, detección de adulteración, uso de kits de testeo rápido en campo. 200 inspectores operativos en 12 meses. 500 al 2029 (tranche-2 entrada). 1.000 al 2031 (tranche-2).
+**Pipeline de inspectores: 200 en el año 1.**
+No se arrancan de cero. ANMAT tiene inspectores de alimentos. SENASA tiene inspectores fitosanitarios. Esa gente ya sabe auditar, tomar muestras, documentar cadenas de custodia, levantar actas. Se los reconvierte con módulos de certificación de 120 horas: farmacología de sustancias reguladas, protocolos de muestreo específicos, detección de adulteración, uso de kits de testeo rápido en campo. 200 inspectores operativos en 12 meses. 500 al año 3. 1.000 al año 5.
 
 **Cadena de custodia: del cultivo a la góndola, cada muestra rastreada.**
 Protocolo completo: sellado y etiquetado en punto de cosecha/síntesis, transporte en condiciones controladas, recepción en laboratorio con verificación cruzada, análisis con doble ciego, resultado vinculado a lote. Cada quiebre en la cadena invalida el lote. No hay excepciones. No hay "se nos perdió la muestra." Si se perdió, el lote no sale.
@@ -1117,7 +1117,7 @@ Argentina es federal. PLANSUS lo respeta — pero con una asimetría deliberada:
 | **Buenos Aires (AMBA)** | Mayor mercado del país — donde vive el 37% de la población y donde se concentra el consumo actual | Regulación de mercado + El Puente + recaudación fiscal |
 | **Córdoba** | Universidades + infraestructura turística de sierras + base científica | Pilar 2 (I+D) + Pilar 4 (retiros terapéuticos) |
 
-La implementación no es simultánea en las 24 jurisdicciones. Es progresiva: provincias pioneras en el 2027 (tranche-1), segunda ola en el 2028-2029 (tranche-2 entrada), cobertura nacional para el 2031 (tranche-2). Las pioneras generan evidencia, las que siguen aprenden de esa evidencia. Federalismo inteligente — no uniformidad burocrática.
+La implementación no es simultánea en las 24 jurisdicciones. Es progresiva: provincias pioneras en el año 1, segunda ola en los años 2–3, cobertura nacional para el año 5. Las pioneras generan evidencia, las que siguen aprenden de esa evidencia. Federalismo inteligente — no uniformidad burocrática.
 
 ---
 
@@ -1127,9 +1127,9 @@ La implementación no es simultánea en las 24 jurisdicciones. Es progresiva: pr
 
 ### 13.1 Costo de Implementación
 
-PLANSUS no es barato. Construir una arquitectura regulatoria desde cero — una agencia autónoma, una red de licencias, programas de transición para miles de personas, diplomacia internacional, tecnología de monitoreo, campañas de comunicación — cuesta dinero. Pero acá está la verdad que ningún político prohibicionista te dice: **ya estamos gastando esa plata**. La estamos gastando en policías que persiguen consumidores, en jueces que procesan casos absurdos, en cárceles que albergan pibes que tenían diez gramos de marihuana, en fuerzas de seguridad que pierden la guerra contra el narco todos los días. La diferencia es que ese gasto actual no produce nada. PLANSUS convierte gasto muerto en inversión viva.
+La estimación de implementación corresponde a un escenario regulatorio diferido. Los gastos actuales de otras áreas no se convierten en recursos de PLANSUS por el solo hecho de que se prevean ahorros.
 
-**TABLA 13.1: Costo de Implementación PLANSUS (5 años)**
+**TABLA 13.1: Implementación hipotética a cinco años, sin autorización de gasto**
 
 | Componente | Costo estimado (5 años) |
 |---|---|
@@ -1146,18 +1146,18 @@ PLANSUS no es barato. Construir una arquitectura regulatoria desde cero — una 
 | Marco DUI: equipos + capacitación de fuerzas (Sección 23) | USD 15-30M |
 | Puente Sanitario: CAPAs + counselors + espacios de consumo supervisado (Sección 24) | USD 50-120M |
 | Pipeline de capacitación laboral (Sección 25) | USD 30-60M |
-| Contingencia (15-20%) | USD 100-350M |
-| **TOTAL REVISADO** | **USD 800M-2.2B** |
+| Contingencia (provisión estimada) | USD 100-350M |
+| **TOTAL DEL ESCENARIO** | **USD 865–2.060M** |
 
-Para ponerlo en perspectiva: Argentina gasta más de USD 3.000M anuales en políticas de seguridad vinculadas al narcotráfico. PLANSUS cuesta, en cinco años, lo que el prohibicionismo cuesta en seis meses. No es una comparación retórica. Es aritmética.
+Se incluyen USD 50–120M del Puente Sanitario una sola vez. Si PLANSAL ya cubrió la prestación, se descuenta el solapamiento al consolidar. La investigación vigente se costea por convenio.
 
 ### 13.2 Proyección de Ingresos
 
-La prohibición produce exactamente cero pesos de recaudación tributaria. Cada transacción del mercado ilegal es una transacción que el Estado no grava, no regula y no controla. PLANSUS convierte un mercado negro que mueve miles de millones en un mercado regulado que tributa, genera empleo formal y financia salud pública.
+El escenario separa recursos fiscales, facturación de servicios y recuperos por única vez. Su suma bruta no equivale a ingreso público neto. No se presupuestan ventas durante los tres tranches.
 
-**TABLA 13.2: Proyección de Ingresos PLANSUS**
+**TABLA 13.2: Flujos brutos anuales hipotéticos, en años relativos a una habilitación futura**
 
-| Fuente de ingreso | 2027 (tranche-1) | 2029 (tranche-2 entrada) | 2031 (tranche-2) | 2036 (tranche-3 maduración) |
+| Fuente de ingreso | año 1 | año 3 | año 5 | año 10 |
 |---|---|---|---|---|
 | Impuesto cannabis | USD 200-400M | USD 500M-1B | USD 1-2B | USD 2-4B |
 | Impuesto psicodélicos | - | USD 100-300M | USD 300-600M | USD 500M-1B |
@@ -1165,11 +1165,11 @@ La prohibición produce exactamente cero pesos de recaudación tributaria. Cada 
 | Licencias y tasas regulatorias | USD 50-100M | USD 100-200M | USD 150-300M | USD 200-400M |
 | Tratamiento de no residentes (Sección 29) | USD 50-100M | USD 200-500M | USD 500M-1B | USD 1-2B |
 | Decomiso Activos Tier 3 | USD 200-500M | - | - | - |
-| **TOTAL** | **USD 500M-1.1B** | **USD 900M-2B** | **USD 2.2-4.4B** | **USD 4.2-8.4B** |
+| **TOTAL BRUTO** | **USD 500M-1.1B** | **USD 900M-2B** | **USD 2.15-4.4B** | **USD 4.2-8.4B** |
 
-**Sobre la fila de tratamiento de no residentes.** Sus valores vienen de la versión anterior de este documento, cuando la fila se llamaba «turismo de conciencia» y medía otra cosa. Se conservan, pero con el mercado nombrado, porque sin nombrarlo no significan nada: la meta de USD 1.000-2.000 millones al 2036 solo es defendible medida contra el **turismo médico** —del orden de las decenas de miles de millones de dólares anuales, con proyección a unos USD 142.000 millones para 2034— y sería absurda medida contra el nicho de retiros psicodélicos, que en 2024 era de menos de mil millones en todo el planeta. La Sección 9.4 desarrolla la cuenta. Nadie recalculó estos valores contra el mercado correcto: es tarea de la Pre-Fase.
+**Sobre la fila de tratamiento de no residentes.** Sus valores vienen de la versión anterior de este documento, cuando la fila se llamaba «turismo de conciencia» y medía otra cosa. Se conservan, pero con el mercado nombrado, porque sin nombrarlo no significan nada: la meta de USD 1.000-2.000 millones al año 10 del escenario solo es defendible medida contra el **turismo médico** —del orden de las decenas de miles de millones de dólares anuales, con proyección a unos USD 142.000 millones para 2034— y sería absurda medida contra el nicho de retiros psicodélicos, que en 2024 era de menos de mil millones en todo el planeta. La Sección 9.4 desarrolla la cuenta. Nadie recalculó estos valores contra el mercado correcto: es tarea de la Pre-Fase.
 
-Las proyecciones son conservadoras. Colorado (5.8 millones de habitantes) recaudó USD 423M en impuestos al cannabis en 2023. Argentina tiene 46 millones de habitantes, un clima agrícola superior y una posición geográfica estratégica para el turismo internacional. Las cifras de 2036 (tranche-3 maduración) podrían ser significativamente mayores.
+Antes de considerar una transferencia se requiere identificar la parte efectivamente percibida por el Estado, su costo, su titular y su asignación. Los decomisos no son recurrentes.
 
 ### 13.3 Ahorro por Reducción de Costos
 
@@ -1183,9 +1183,9 @@ Lo que dejás de gastar es tan importante como lo que empezás a recaudar:
 
 ### 13.4 Retorno sobre la Inversión
 
-Sumando ingresos nuevos más ahorro por costos eliminados, el ROI de PLANSUS es de **5:1 a 15:1 en diez años**. Cada dólar invertido en la implementación devuelve entre cinco y quince dólares en recaudación, ahorro fiscal y valor económico generado.
+La relación de 5:1 a 15:1 a diez años del ejercicio original combinaba ingresos, ahorro fiscal y valor económico. Su validación requiere un flujo anual neto, sin duplicar el ahorro de PLANSEG ni sumar ventas privadas como recaudación.
 
-Para contexto: PLANJUS proyecta un ROI de 6:1 a 10:1 en quince años. PLANREP proyecta un ahorro fiscal de USD 15-25B/año. PLANSUS no solo se autofinancia desde el 2027 (tranche-1) — genera un excedente fiscal que puede alimentar a los otros mandatos ¡BASTA!. **La legalización no compite con la educación, la justicia o la reconversión laboral. Las financia.**
+El programa vigente no presupone autofinanciamiento ni excedentes para otros planes. PLANSEG debe poder financiar la estabilización con independencia de esta hipótesis.
 
 ---
 
@@ -1228,7 +1228,7 @@ Las 24 nuevas ciudades propuestas por PLAN24CN incorporan infraestructura PLANSU
 | Riesgo | Probabilidad | Impacto | Mitigación |
 |---|---|---|---|
 | Sanciones internacionales (EE.UU./UE) | Media | Alto | Marco AML/CFT robusto + coalición de 15+ naciones + ofensiva diplomática preventiva |
-| Resultados negativos de salud pública | Baja | Alto | Tablero Nacional con monitoreo en tiempo real + disparadores automáticos + PLANSALUD |
+| Resultados negativos de salud pública | Baja | Alto | Tablero Nacional con monitoreo en tiempo real + disparadores automáticos + PLANSAL |
 | Persistencia del mercado negro | Media | Medio | Precios competitivos + ventaja de calidad certificada + enforcement residual focalizado |
 | Reversión política (próximo gobierno) | Media | Alto | Autonomía constitucional de ANSUS + presupuesto protegido + blindaje institucional |
 | Backlash social / conservador | Alta | Medio | Comunicación basada en evidencia + rollout gradual + resultados verificables |
@@ -1237,8 +1237,8 @@ Las 24 nuevas ciudades propuestas por PLAN24CN incorporan infraestructura PLANSU
 | Captura regulatoria por corporaciones | Media | Medio | Protecciones Micro/Meso + obligaciones de beneficio comunitario + antimonopolio |
 | Falla bancaria sistémica | Media | Alto | Safe harbor BCRA + banca pública como primera línea + corresponsalía diversificada (Sección 21) |
 | Incidente DUI mediático | Alta | Alto | Marco legal pre-existente + DRE operativos + campaña pública (Sección 23) |
-| Saturación del sistema de salud | Media | Alto | Puente Sanitario de 36 meses + earmark fiscal automático (Sección 24) |
-| Precio legal no competitivo | Media | Alto | Excise escalonado + subsidio de testeo 2027 (tranche-1) + premiums de calidad/conveniencia (Sección 25) |
+| Saturación del sistema de salud | Media | Alto | Puente Sanitario de 36 meses (sección 24 de este plan), sujeto a habilitación y partida de PLANSAL |
+| Precio legal no competitivo | Media | Alto | Excise escalonado + subsidio de testeo año 1 + premiums de calidad/conveniencia (Sección 25) |
 | Represalia violenta de carteles | Alta | Alto | Protocolo escalonado VERDE/AMARILLO/ROJO + inteligencia focalizada + protección de cooperadores (Sección 22) |
 | Biopiratería / captura de conocimiento tradicional | Baja | Alto | Marco Nagoya + registro defensivo + consentimiento comunitario vinculante (Sección 27) |
 | Muerte de un visitante extranjero | Baja por caso, alta en impacto | Muy alto | Los cuatro controles de la Sección 29.2 — protocolo completo declarado, tamizaje remoto anticipado, supervisión con ratio, distancia acreditada a terapia intensiva — más el protocolo de evento adverso y de prensa de la Sección 29.8, escritos antes del primer incidente |
@@ -1290,7 +1290,7 @@ PLANSUS tiene un marco de conducción bajo influencia más completo que el de la
 
 **"¿De dónde sale la gente para trabajar en todo esto?"**
 
-De un pipeline de capacitación concreto (Sección 25.3): agronomía cannábica con INTA, técnicos de control de calidad con certificación ANMAT, operadores de dispensario a través de los Centros de la Vida de PLANREP, facilitadores de terapia psicodélica con programa de 200 horas modelo Oregon. 5.000 trabajadores certificados en el Mes 6, 20.000 en el 2028 (tranche-1), 80.000+ en el 2031 (tranche-2). Las curriculas se desarrollan en la Pre-Fase, meses antes de que la ley se sancione. No improvisamos.
+De un pipeline de capacitación concreto (Sección 25.3): agronomía cannábica con INTA, técnicos de control de calidad con certificación ANMAT, operadores de dispensario a través de los Centros de la Vida de PLANREP, facilitadores de terapia psicodélica con programa de 200 horas modelo Oregon. 5.000 trabajadores certificados en el Mes 6, 20.000 en el año 2, 80.000+ en el año 5. Las curriculas se desarrollan en la Pre-Fase, meses antes de que la ley se sancione. No improvisamos.
 
 **"¿Y si los bancos no cooperan?"**
 
@@ -1350,9 +1350,9 @@ Las historias de la Sección 3 — las personas reales atrapadas por la prohibic
 
 > *"No es un plan a 20 años donde nadie rinde cuentas. Son 5 años, 4 fases, hitos medibles, y puertas que no se cruzan sin evidencia. Si no cumplimos, nos echan. Si la evidencia dice que no estamos listos, frenamos. Así tiene que ser."*
 
-La versión original de esta hoja de ruta era un cronograma fijo: cannabis legal en el Mes 6, psicodélicos en el 2028 (tranche-1), legalización total en el 2031 (tranche-2). Eso era un error. No porque los plazos fueran irrealistas — pueden serlo. Sino porque un cronograma fijo es una promesa política, y las promesas políticas se cumplen por presión, no por evidencia. Un gobierno que se comprometió a vender cannabis en el Mes 6 va a vender cannabis en el Mes 6 aunque los laboratorios de testeo no estén listos, aunque los bancos no hayan abierto cuentas, aunque el marco de conducción bajo influencia no exista. Y si un lote contaminado mata a alguien en el Mes 7 porque los controles no estaban listos, la reforma entera muere con esa persona.
+Las etapas comerciales siguientes son una simulación fuera de los tres tranches. Una nueva decisión de cartera exige auditoría, autorización legal y presupuesto, el Gate 2 firmado de PLANSEG y al menos 250 Estaciones Barriales operativas durante doce meses previos. Ninguna condición habilita ventas por sí sola.
 
-**PLANSUS usa una cascada controlada: la secuencia es fija, el cronograma lo dicta la evidencia.** Cada fase avanza cuando las precondiciones están verificadas — no cuando el calendario dice. Los hitos del cronograma son *objetivos*, no *compromisos*. Si el Mes 6 llega y los laboratorios no están acreditados, no se bajan los estándares — se retrasa la venta hasta que la infraestructura esté lista. La credibilidad de la reforma es su activo más valioso. Un mes de retraso responsable vale infinitamente más que un titular de "cannabis legal mata a joven por contaminación."
+Los meses y años se cuentan desde la autorización futura del escenario, nunca desde el comienzo de la investigación. Cada puerta interna agrega requisitos. Un resultado incompleto o adverso suspende el avance.
 
 ### 18.0 Gobernanza de la Hoja de Ruta
 
@@ -1387,7 +1387,7 @@ Antes de que la ley se sancione. El año más importante — porque todo lo que 
 
 **Por qué C11 va acá y no en la Fase 1.** Es la decisión de secuencia más importante del bloque de atracción, y conviene dejar escrito el razonamiento porque la tentación de postergarlo va a ser fuerte: el Registro cuesta plata y no se ve. Pero **el dato de las primeras sesiones legales no se puede recuperar después.** Si el Registro arranca seis meses tarde, esos seis meses de tratamientos —los primeros del mundo a escala nacional, los más valiosos científicamente porque son la línea de base de todo lo que viene— quedan sin capturar para siempre. El activo nacería mutilado y nadie se daría cuenta hasta necesitarlo. Un registro que empieza tarde no se pone al día: arrastra el hueco toda su vida.
 
-### Fase 1 — 2027 (tranche-1): "El Alivio" (Cannabis + Despenalización)
+### Fase 1 hipotética — Año 1 del escenario comercial
 
 | Mes | Hito |
 |---|---|
@@ -1396,12 +1396,12 @@ Antes de que la ley se sancione. El año más importante — porque todo lo que 
 | Mes 2 | ANSUS establecida formalmente — directorio designado, presupuesto ejecutable |
 | Mes 3 | Primeras licencias Micro de cannabis otorgadas. Primeras cuentas bancarias PLANSUS abiertas (Sección 21) |
 | Mes 3-6 | El Puente Tier 1 (cannabis) operativo. Protocolo de seguridad VERDE activo (Sección 22). Centros de transición abiertos |
-| Mes 6 | **Primeras ventas legales de cannabis** — SOLO si Puerta 1A está VERDE (ver abajo) |
+| Mes 6 o posterior | Primera evaluación de ventas, sujeta a la habilitación previa y a todos los criterios de la Puerta 1A |
 | Mes 6 | Psicodélicos despenalizados para uso personal. Puente Sanitario operativo: hotline + CAPAs + equipos móviles (Sección 24) |
 | Mes 6-12 | Track Terapéutico abierto: investigación clínica con psilocibina, MDMA, ketamina |
 | Mes 12 | Tablero Nacional operativo. Primeros datos de impacto publicados |
 
-**🚪 PUERTA 1A — Requisito para primeras ventas legales de cannabis (Mes 6)**
+**🚪 PUERTA 1A — Primera revisión posible en el mes 6 del escenario diferido**
 
 | Métrica | Criterio VERDE | Criterio ROJO (bloquea) |
 |---|---|---|
@@ -1409,24 +1409,24 @@ Antes de que la ley se sancione. El año más importante — porque todo lo que 
 | Infraestructura bancaria | ≥70% de licenciatarios con cuenta bancaria activa | <50% bancarizados |
 | Sistema de trazabilidad | Plataforma operativa, ≥90% de lotes registrados en prueba | Plataforma no operativa |
 | Marco DUI | Publicado, equipos desplegados, oficiales entrenados en provincias piloto | No publicado o sin equipos |
-| Seguridad | Protocolo escalonado activo, sin incidentes ROJO en últimos 30 días | Incidente ROJO activo no resuelto |
+| Seguridad | Gate 2 de PLANSEG firmado, 250 o más estaciones operativas durante los 12 meses previos y protocolo validado | Falta cualquiera de las condiciones |
 | Zonificación | ≥50% de municipios piloto con ordenanza aprobada | <30% de municipios con ordenanza |
 
-**Si cualquier métrica está en ROJO, las ventas legales no comienzan.** Se activa remediación de 60 días y se re-evalúa.
+**Toda condición pendiente bloquea el avance.** La revisión a los 60 días no concede autorización automática.
 
 ### Fase 2 — Años 2-3: "La Expansión" (Psicodélicos + Mercado Consolidado)
 
 | Período | Hito |
 |---|---|
-| 2028 (tranche-1) Q1 | Legalización plena de psicodélicos — **SOLO si Puerta 2 está VERDE** |
-| 2028 (tranche-1) Q2 | Primeros centros terapéuticos con licencia funcionando |
-| 2028 (tranche-1) Q3 | Track Ceremonial completamente operativo — comunidades indígenas con autonomía plena |
-| 2028 (tranche-1) Q4 | El Puente Tier 2 a plena operación |
-| 2029 (tranche-2 entrada) Q1 | Hub de I+D operativo — primeras patentes argentinas en farmacología psicodélica (Sección 27.2) |
-| 2029 (tranche-2 entrada) Q2 | Primeras exportaciones de cannabis medicinal y recreativo. Denominación de origen registrada (Sección 27.1) |
-| 2029 (tranche-2 entrada) Q4 | Comisión de Revisión de Presos completa todos los casos pendientes |
+| año 2 Q1 | Legalización plena de psicodélicos — **SOLO si Puerta 2 está VERDE** |
+| año 2 Q2 | Primeros centros terapéuticos con licencia funcionando |
+| año 2 Q3 | Track Ceremonial completamente operativo — comunidades indígenas con autonomía plena |
+| año 2 Q4 | El Puente Tier 2 a plena operación |
+| año 3 Q1 | Hub de I+D operativo — primeras patentes argentinas en farmacología psicodélica (Sección 27.2) |
+| año 3 Q2 | Primeras exportaciones de cannabis medicinal y recreativo. Denominación de origen registrada (Sección 27.1) |
+| año 3 Q4 | Comisión de Revisión de Presos completa todos los casos pendientes |
 
-**🚪 PUERTA 2 — Requisito para expansión a psicodélicos (fin del 2027 (tranche-1))**
+**🚪 PUERTA 2 — Requisito para expansión a psicodélicos (fin del año 1)**
 
 | Métrica | Criterio VERDE | Criterio ROJO (bloquea) |
 |---|---|---|
@@ -1443,14 +1443,14 @@ Antes de que la ley se sancione. El año más importante — porque todo lo que 
 
 | Período | Hito |
 |---|---|
-| 2029-2030 (tranche-2) | MDMA legalizado — regulación completa con todos los tracks. **SOLO si Puerta 3 está VERDE** |
-| 2030 (tranche-2) | Cocaína legalizada — Track Adulto con controles de pureza y dosis |
-| 2030-2031 (tranche-2) | Todas las sustancias restantes incorporadas al marco regulatorio |
-| 2030-2031 (tranche-2) | El Puente Tier 3 — transición completa de operadores ilegales |
-| 2031 (tranche-2) | Mercado plenamente operativo. Primer Panel de Adversarios convocado (Sección 10.4) |
-| 2031 (tranche-2) | Evaluación integral: Tablero publica informe de 5 años. Comparación con baseline C1 |
+| años 3–4 | MDMA legalizado — regulación completa con todos los tracks. **SOLO si Puerta 3 está VERDE** |
+| año 4 | Cocaína legalizada — Track Adulto con controles de pureza y dosis |
+| años 4–5 | Todas las sustancias restantes incorporadas al marco regulatorio |
+| años 4–5 | El Puente Tier 3 — transición completa de operadores ilegales |
+| año 5 | Mercado plenamente operativo. Primer Panel de Adversarios convocado (Sección 10.4) |
+| año 5 | Evaluación integral: Tablero publica informe de 5 años. Comparación con baseline C1 |
 
-**🚪 PUERTA 3 — Requisito para legalización de sustancias de mayor riesgo (fin del 2029 (tranche-2 entrada))**
+**🚪 PUERTA 3 — Requisito para legalización de sustancias de mayor riesgo (fin del año 3)**
 
 | Métrica | Criterio VERDE | Criterio ROJO (bloquea) |
 |---|---|---|
@@ -1611,9 +1611,9 @@ Argentina tiene un problema adicional: la **cadena de corresponsalía bancaria i
 | Acuerdos de corresponsalía internacional | Mes 6-12 | Cancillería + BCRA + ANSUS | Diplomacia financiera |
 | Full digital en dispensarios (nacional) | Mes 12 | ANSUS | Piloto exitoso |
 | Cuentas en USD para exportadores | Mes 12-18 | Banco Nación + BCRA | Corresponsalía establecida |
-| Evaluación: % de transacciones digitales vs. efectivo | 2028 (tranche-1) | ANSUS (Tablero Nacional) | Datos de 12 meses |
-| Integración con SWIFT / códigos de actividad normalizados | 2028-2029 (tranche-2 entrada) | BCRA + Cancillería | Masa crítica de operadores |
-| Acceso pleno a banca privada (Galicia, Macro, BBVA, etc.) | 2029-2031 (tranche-2) | Mercado + regulación | Track record de compliance |
+| Evaluación: % de transacciones digitales vs. efectivo | año 2 | ANSUS (Tablero Nacional) | Datos de 12 meses |
+| Integración con SWIFT / códigos de actividad normalizados | años 2–3 | BCRA + Cancillería | Masa crítica de operadores |
+| Acceso pleno a banca privada (Galicia, Macro, BBVA, etc.) | años 3–5 | Mercado + regulación | Track record de compliance |
 
 ### 21.3 Marco de Seguros — Sin Seguro No Hay Industria
 
@@ -1675,11 +1675,11 @@ Acá es donde los prohibicionistas creen que te agarran. "Si legalizás, vas a g
 
 Argentina no es México ni Colombia — pero no es Suiza. El narcotráfico opera en cuatro corredores principales, cada uno con su lógica y sus actores. Entender esa geografía es condición previa para cualquier protocolo de seguridad.
 
-**Rosario / Santa Fe.** El epicentro. Los Monos fragmentados dejaron una constelación de bandas menores que se disputan el control barrial del menudeo y, más importante, el acceso al puerto de Rosario como punto de salida de cocaína hacia Europa y África. La violencia es retail: ajustes de cuentas, tiroteos entre bandas, intimidación a vecinos. La legalización les saca el negocio minorista — que es lo que financia su estructura — pero van a pelear por mantenerlo. Rosario es la zona de máximo riesgo en 2027 (tranche-1).
+**Rosario / Santa Fe.** El epicentro. Los Monos fragmentados dejaron una constelación de bandas menores que se disputan el control barrial del menudeo y, más importante, el acceso al puerto de Rosario como punto de salida de cocaína hacia Europa y África. La violencia es retail: ajustes de cuentas, tiroteos entre bandas, intimidación a vecinos. La legalización les saca el negocio minorista — que es lo que financia su estructura — pero van a pelear por mantenerlo. Rosario es la zona de máximo riesgo en año 1.
 
 **Triple Frontera (Misiones).** Corredor de tránsito, no de consumo. Las redes conectan con el PCC brasileño y Comando Vermelho para mover cocaína paraguaya y boliviana. La amenaza acá no es el ataque a dispensarios — es el sabotaje logístico a la cadena legal para mantener relevancia del circuito ilegal. Requiere inteligencia coordinada con Brasil y Paraguay más que presencia territorial.
 
-**NOA (Salta / Jujuy).** Puerta de entrada de cocaína boliviana. La Gendarmería conoce los pasos, los narcos conocen a la Gendarmería. Acá hay una complejidad cultural adicional: la hoja de coca tiene uso ancestral legítimo que PLANSUS debe respetar (Sección 7, marco cultural). La amenaza es que las redes de ingreso de cocaína boliviana busquen contaminar la cadena legal — infiltrar producción ilegal dentro del sistema regulado.
+**NOA (Salta / Jujuy).** Puerta de entrada de cocaína boliviana. La Gendarmería conoce los pasos, los narcos conocen a la Gendarmería. Acá hay una complejidad cultural adicional: la hoja de coca tiene uso ancestral legítimo que PLANSUS debe respetar (Sección 5.1, vía ceremonial). La amenaza es que las redes de ingreso de cocaína boliviana busquen contaminar la cadena legal — infiltrar producción ilegal dentro del sistema regulado.
 
 **AMBA (Gran Buenos Aires).** El mercado más grande del país. El paco en las villas y la cocaína delivery en los barrios de clase media son economías paralelas que emplean a miles de personas. La legalización amenaza esos empleos informales. El riesgo social es tan importante como el riesgo criminal: pibes que pierden su fuente de ingresos sin que el mercado legal los absorba a tiempo. Cruce obligatorio con Sección 6 (El Puente) y Sección 10 (reconversión laboral).
 
@@ -1735,7 +1735,7 @@ El resultado neto: más recursos efectivos con el mismo presupuesto. Porque dej�
 
 **Prioridades de inteligencia.** Mapear las redes ilegales residuales — las que rechazaron El Puente. Identificar a los líderes que buscan sabotear la transición. Rastrear flujos financieros que migren a otros delitos. Coordinación permanente entre la unidad de inteligencia ANSUS, policía federal, Gendarmería, y (cuando el nivel ROJO lo requiera) inteligencia militar — siempre bajo mando civil.
 
-**CLÁUSULA DE OCASO.** El aparato de seguridad de la transición no es permanente. 2027-2028 (tranche-1): despliegue máximo. 2029-2030 (tranche-2): reducción gradual a medida que el mercado legal se consolida y la violencia desciende. 2031 (tranche-2) en adelante: ANSUS Seguridad se transforma en un cuerpo de fiscalización regulatoria — inspecciones, compliance, auditorías — no una operación cuasi-militar. **Si para el 2031 (tranche-2) seguimos necesitando Protocolo ROJO, algo falló en las otras 21 secciones.** La seguridad en la transición es un medio, no un fin. El fin es un mercado tan legal, tan regulado y tan integrado a la economía formal que la violencia narco no tenga razón de existir.
+**CLÁUSULA DE OCASO.** En el escenario diferido, el dispositivo de transición se revisa anualmente. Al año 5 se evalúa su cierre o la justificación pública de una prórroga. Ninguna estructura se crea por el mero transcurso del tiempo.
 
 ---
 
@@ -1797,8 +1797,8 @@ Desarrollado por LAPD/NHTSA, usado en EE.UU., Canadá, Reino Unido. El oficial c
 Adaptación del programa DRE de NHTSA al contexto argentino, coordinada por ANSUS con el Ministerio de Seguridad:
 
 - **Mes 1-6:** 500 oficiales DRE-certificados en provincias prioritarias (Buenos Aires, Córdoba, Mendoza, Santa Fe, Tucumán)
-- **2028 (tranche-1):** 2.000 oficiales certificados, cobertura en todas las provincias
-- **2031 (tranche-2):** 5.000+ oficiales, capacidad de evaluación DRE en cada puesto de control vial del país
+- **año 2:** 2.000 oficiales certificados, cobertura en todas las provincias
+- **año 5:** 5.000+ oficiales, capacidad de evaluación DRE en cada puesto de control vial del país
 
 **Módulo de certificación — 80 horas:**
 Farmacología básica de cada clase de sustancia | Signos de reconocimiento por categoría | Operación de dispositivos de fluido oral | Administración de SFST | Protocolo DRE de 12 pasos | Preparación para testimonio judicial | Derechos del conductor durante la evaluación
@@ -1842,28 +1842,28 @@ La soberanía real no es solo el derecho a consumir. Es la infraestructura para 
 
 ---
 
-## SECCIÓN 24: PUENTE SANITARIO — LA SALUD NO ESPERA A PLANSALUD
+## SECCIÓN 24: PUENTE SANITARIO — REDUCCIÓN DE DAÑOS CON PLANSAL
 
 > *"La medida de una sociedad se encuentra en cómo trata a sus miembros más débiles y más desamparados."*
 > — Mahatma Gandhi
 
-Despenalizar sin atender es abrir la compuerta sin haber cavado el canal. El agua baja igual — lo venía haciendo siempre — pero ahora baja a la vista de todos, y si no hay cauce, ahoga exactamente a los que más necesitaban el alivio. PLANSUS despenaliza el Día 1. PLANSUS destigmatiza el Día 1. Lo que PLANSUS no puede garantizar el Día 1 es que haya un sistema de salud listo para recibir a las personas que, por primera vez en sus vidas, se animan a pedir ayuda. **Esa brecha no es un detalle operativo — es una deuda ética con los que el sistema rompió.**
+La atención a quienes piden ayuda tiene su propio calendario. PLANSAL puede atender necesidades de salud mental y adicciones aunque el régimen comercial siga diferido.
 
 ### 24.1 La Demanda Oculta
 
 Portugal despenalizó en 2001. En los dos años siguientes, las admisiones a tratamiento por sustancias subieron un 60%. No porque más gente empezara a consumir — la prevalencia se mantuvo estable — sino porque las personas que *ya consumían* dejaron de tenerle miedo al Estado. Dejaron de esconderse. Dejaron de elegir entre pedir ayuda y perder la libertad. Cuando el miedo desaparece, la demanda de tratamiento *explota*. No es una hipótesis — es evidencia empírica de veinticinco años.
 
-En Argentina, el panorama es peor que el portugués de 2001. SEDRONAR está siendo desmantelado en sus funciones punitivas — bien, eso es lo que corresponde. Pero sus funciones asistenciales llevan décadas desfinanciadas. Los hospitales públicos ya están colapsados sin sumarles una oleada de demanda nueva. Los servicios de salud mental son crónicamente insuficientes: la Ley Nacional de Salud Mental 26.657 se sancionó en 2010 y dieciséis años después sigue sin implementarse del todo. PLANSALUD — el mandato ¡BASTA! para la reforma integral del sistema sanitario — todavía no existe como infraestructura implementada. Existe como plan. Como promesa. Como horizonte.
+Antes de abrir el Puente, PLANSAL releva por jurisdicción la capacidad disponible, los turnos, el personal y la cobertura de los servicios de atención.
 
-Y entre PLANSUS Día 1 y el día en que PLANSALUD funcione, hay un vacío. Un vacío que mata. Si un pibe de Rosario se anima por primera vez en ocho años a llamar pidiendo ayuda y del otro lado no atiende nadie — si va a un centro y le dicen que no hay turno hasta dentro de tres meses — si llega a una guardia y lo miran con la misma cara de desprecio que antes — entonces le fallamos exactamente en el momento en que más dispuesto estaba a ser ayudado. Le confirmamos que el sistema nunca fue para él. Y probablemente no vuelva a intentarlo.
+Si una persona pide ayuda, la red tiene que informar dónde recibirá atención, confirmar la derivación y registrar la espera real. La demanda insatisfecha se mide desde el primer contacto.
 
 **El Puente Sanitario no es un apéndice de PLANSUS. Es una obligación moral fundante.**
 
 ### 24.2 Puente Sanitario de 36 Meses
 
-Un programa de transición de tres años, diseñado para cubrir la brecha entre la despenalización y la implementación plena de PLANSALUD. Financiado íntegramente con ingresos PLANSUS — no depende de partidas presupuestarias discrecionales.
+El Puente Sanitario propone tres años de atención desde la habilitación sanitaria. PLANSAL coordina la reducción de daños en tranche-2/3 con una partida identificada y capacidad verificada. Los años de esta sección pertenecen al programa sanitario y son independientes de cualquier escenario comercial.
 
-**500 consejeros en adicciones formados en el 2027 (tranche-1).** Certificación fast-track de 12 meses para egresados de psicología, trabajo social y enfermería. Programa diseñado por UBA, UNC, UNR y CONICET, con módulos en: trastornos por uso de sustancias, reducción de daños, entrevista motivacional, intervención en crisis, y acompañamiento comunitario. No son terapeutas de consultorio — son profesionales de trinchera, formados para ir donde está el problema.
+**500 consejeros en adicciones formados en el año 1.** Certificación fast-track de 12 meses para egresados de psicología, trabajo social y enfermería. Programa diseñado por UBA, UNC, UNR y CONICET, con módulos en: trastornos por uso de sustancias, reducción de daños, entrevista motivacional, intervención en crisis, y acompañamiento comunitario. No son terapeutas de consultorio — son profesionales de trinchera, formados para ir donde está el problema.
 
 **50 CAPAs (Centros de Atención Primaria en Adicciones) reforzados.** Los CAPAs existentes — afiliados a SEDRONAR, repartidos en todo el país — están subfuncionando por falta de presupuesto y personal. Se duplica su presupuesto operativo, se completan sus planteles profesionales, y se extiende su horario a 24/7 en las 20 zonas de mayor prevalencia. Un CAPA cerrado a las 18:00 no sirve — las crisis no respetan horarios de oficina.
 
@@ -1897,13 +1897,13 @@ El sistema de áreas de vida de PLANSAL — que mapea el bienestar personal a tr
 
 ### 24.5 Presupuesto del Puente Sanitario
 
-**USD 50–120 millones en 3 años**, financiados por una afectación específica del 5% sobre TODA la recaudación tributaria PLANSUS desde el 2027 (tranche-1). La afectación es constitucional y automática — no depende de negociaciones presupuestarias anuales, no pasa por Jefatura de Gabinete, no se puede reasignar por DNU. Si PLANSUS recauda, el Puente Sanitario se financia. Punto.
+**USD 50–120 millones en 36 meses**, sujetos a aprobación y registro en PLANSAL. No se anticipa recaudación comercial. Si en el futuro coincidieran ambos programas, la propuesta de afectar el 5% de los impuestos efectivos requeriría ley temporal bajo PLANPACTO, con límite en el costo pendiente y vencimiento al mes 36. El excedente vuelve a la masa común.
 
 **Distribución:** 30% refuerzo de CAPAs | 25% personal (consejeros + equipos móviles + pares comunitarios) | 20% programas de formación | 15% espacios de consumo supervisado | 10% línea telefónica + infraestructura tecnológica.
 
 **TABLA 24.1: Proyección de Demanda de Tratamiento y Brecha de Capacidad (Años 1–3)**
 
-| Indicador | 2027 (tranche-1) | 2028 (tranche-1) | 2029 (tranche-2 entrada) |
+| Indicador | año 1 | año 2 | año 3 |
 |---|---|---|---|
 | Personas en consumo problemático (estimado SEDRONAR) | ~400.000 | ~400.000 | ~400.000 |
 | Tasa de búsqueda de tratamiento pre-PLANSUS | 8–12% | — | — |
@@ -1937,7 +1937,7 @@ El mercado legal arrastra una carga de costos que el narco no paga: impuestos es
 
 **TABLA 25.1: Modelo de Competitividad de Precios — Cannabis Recreativo (por gramo, retail)**
 
-| Componente de costo | Mercado Negro | Mercado Legal (2027 (tranche-1)) | Mercado Legal (2029 (tranche-2 entrada)) | Mercado Legal (2031 (tranche-2)) |
+| Componente de costo | Mercado Negro | Mercado Legal (año 1) | Mercado Legal (año 3) | Mercado Legal (año 5) |
 |---|---|---|---|---|
 | Costo base de producción | $800–1.200 | $600–900 (escala + tecnología) | $400–700 | $300–500 |
 | Impuesto especial (excise) | $0 | 8% = $48–72 | 15% = $60–105 | 20% = $60–100 |
@@ -1951,7 +1951,7 @@ El mercado legal arrastra una carga de costos que el narco no paga: impuestos es
 
 Las claves de la estrategia:
 
-**Impuesto escalonado — la lección de Colorado.** La Sección 5.3 fija el excise tax de cannabis recreativo en 15-20%. Eso es la tasa objetivo. Pero el 2027 (tranche-1) no arranca ahí. Arranca en 8%, sube a 15% en el 2029 (tranche-2 entrada) y llega a 20% en el 2031 (tranche-2). Colorado empezó con 10% y subió gradualmente — el primer año es para capturar mercado, no para recaudar. Un mercado que capturás al 8% y después gravás al 20% rinde infinitamente más que un mercado que nunca capturás porque arrancaste caro.
+**Impuesto escalonado — la lección de Colorado.** La Sección 5.3 fija el excise tax de cannabis recreativo en 15-20%. Eso es la tasa objetivo. Pero el año 1 no arranca ahí. Arranca en 8%, sube a 15% en el año 3 y llega a 20% en el año 5. Colorado empezó con 10% y subió gradualmente — el primer año es para capturar mercado, no para recaudar. Un mercado que capturás al 8% y después gravás al 20% rinde infinitamente más que un mercado que nunca capturás porque arrancaste caro.
 
 **Subsidio de testing para Micro licenciatarios.** ANSUS subsidia el 50% de los costos de laboratorio para operadores Micro durante los primeros 12 meses (ref. Sección 10.5). El testeo obligatorio es innegociable — la calidad es lo que separa al mercado legal del ilegal — pero el costo no puede ser la barrera que mata al productor artesanal. El subsidio sale del 10% de ANSUS del excise tax (ref. Sección 5.3) y se elimina una vez que los laboratorios domésticos estén operativos y los costos bajen por escala.
 
@@ -1985,7 +1985,7 @@ La Sección 13 proyecta entre 50.000 y 200.000 empleos nuevos en cinco años. Es
 
 El pipeline de capacitación se estructura a través de los Centros de la Vida de PLANREP, como especialización transversal dentro de las ramas existentes (La Mesa, La Reparación, La Imaginación), con articulación universitaria vía PLANEDU:
 
-**Agronomía cannábica.** Diploma técnico de 6 meses. Convenio INTA + UNCuyo + UNL (Universidad Nacional del Litoral). Contenido: genética de cultivares, técnicas de cultivo indoor y outdoor, manejo de suelos, nutrición, control de plagas sin agroquímicos, cosecha, post-cosecha, secado, curado, certificación orgánica. Práctica obligatoria en campo experimental INTA. Capacidad: 2.000 egresados/año a partir del 2027 (tranche-1).
+**Agronomía cannábica.** Diploma técnico de 6 meses. Convenio INTA + UNCuyo + UNL (Universidad Nacional del Litoral). Contenido: genética de cultivares, técnicas de cultivo indoor y outdoor, manejo de suelos, nutrición, control de plagas sin agroquímicos, cosecha, post-cosecha, secado, curado, certificación orgánica. Práctica obligatoria en campo experimental INTA. Capacidad: 2.000 egresados/año a partir del año 1.
 
 **Técnicos de control de calidad.** Certificación ANMAT de 4 meses intensivos + 2 meses de pasantía en laboratorios ANSUS (ref. Sección 10.5). Dirigido a graduados de química, bioquímica, farmacia — y a no graduados con formación técnica secundaria que completen un módulo nivelatorio de 2 meses. Contenido: cromatografía básica (HPLC/GC-MS), protocolos de muestreo, detección de contaminantes, cadena de custodia, documentación ISO 17025. Capacidad: 500 egresados/año.
 
@@ -1999,7 +1999,7 @@ El pipeline de capacitación se estructura a través de los Centros de la Vida d
 
 **TABLA 25.2: Demanda Laboral vs. Capacidad de Formación por Fase**
 
-| Categoría | Demanda 2027 (tranche-1) | Capacidad 2027 (tranche-1) | Demanda 2029 (tranche-2 entrada) | Capacidad acumulada 2029 (tranche-2 entrada) | Demanda 2031 (tranche-2) | Capacidad acumulada 2031 (tranche-2) |
+| Categoría | Demanda año 1 | Capacidad año 1 | Demanda año 3 | Capacidad acumulada año 3 | Demanda año 5 | Capacidad acumulada año 5 |
 |---|---|---|---|---|---|---|
 | Agronomía cannábica | 3.000–5.000 | 2.000 | 15.000–25.000 | 6.000 | 40.000–60.000 | 10.000 |
 | Técnicos de calidad | 500–800 | 500 | 2.000–3.000 | 1.500 | 4.000–6.000 | 2.500 |
@@ -2009,14 +2009,14 @@ El pipeline de capacitación se estructura a través de los Centros de la Vida d
 | Compliance regulatorio | 200–400 | 300 | 800–1.200 | 900 | 2.000–3.000 | 1.500 |
 | **TOTAL** | **6.300–11.400** | **9.000** | **30.300–48.000** | **27.000** | **77.000–119.000** | **45.000** |
 
-La brecha entre demanda y capacidad de formación en 2029-2031 (tranche-2) se cierra con tres mecanismos: (1) escalamiento de cohortes en los programas existentes, (2) habilitación de instituciones privadas que cumplan estándares ANSUS para replicar las currículas, y (3) capacitación en servicio — los empleados 2027 (tranche-1) forman a los del 2028 (tranche-1) bajo supervisión certificada. Al 2031 (tranche-2), las instituciones de formación se autofinancian con matrícula de mercado — dejan de depender de subsidio estatal.
+La brecha entre demanda y capacidad de formación en años 3–5 se cierra con tres mecanismos: (1) escalamiento de cohortes en los programas existentes, (2) habilitación de instituciones privadas que cumplan estándares ANSUS para replicar las currículas, y (3) capacitación en servicio — los empleados año 1 forman a los del año 2 bajo supervisión certificada. Al año 5, las instituciones de formación se autofinancian con matrícula de mercado — dejan de depender de subsidio estatal.
 
 **Cronograma:**
 
 - **Mes -6 a 0 (pre-cascada):** Diseño curricular, convenios con INTA/UNCuyo/UNL/UBA/UNC, selección de primeras cohortes, acondicionamiento de aulas en Centros de la Vida.
 - **Mes 6:** 5.000 trabajadores certificados — agronomía cannábica y operaciones de dispensario. Listos para operar el día que abran las primeras licencias.
-- **2028 (tranche-1):** 20.000 certificados acumulados en todas las categorías. Pipeline estable.
-- **2031 (tranche-2):** 80.000+ certificados. Red de formación federal y autosustentable. Argentina exportando know-how regulatorio a la región.
+- **año 2:** 20.000 certificados acumulados en todas las categorías. Pipeline estable.
+- **año 5:** 80.000+ certificados. Red de formación federal y autosustentable. Argentina exportando know-how regulatorio a la región.
 
 ---
 
@@ -2070,7 +2070,7 @@ La otra cara del problema es ambiental. Si repetimos el error de Colorado — do
 
 **Orgánico obligatorio para producto de consumo.** Todo cannabis, hongos o preparados psicodélicos destinados al consumidor final deben cumplir con el estándar de certificación orgánica argentina (Ley 25.127 y resoluciones SENASA). **Lista de pesticidas prohibidos** alineada con el estándar EU-MRL (Maximum Residue Levels). No se permiten organofosforados, neonicotinoides ni glifosato en ninguna etapa del cultivo regulado. **IPM (Manejo Integrado de Plagas)** obligatorio: control biológico, rotación de cultivos, trampas, antes de cualquier intervención química.
 
-**Gestión de residuos.** Residuo verde (tallos, raíces, recortes): compostaje o reciclaje de biomasa para fibra/construcción — cross-ref con PLANISV para integración con cadena de cáñamo industrial. Residuos de extracción (solventes usados): protocolo de residuos peligrosos según Ley 24.051. Packaging: a partir del 2029 (tranche-2 entrada), **100% del packaging debe ser reciclable o compostable.** Los envases de plástico virgen no reciclable quedan prohibidos.
+**Gestión de residuos.** Residuo verde (tallos, raíces, recortes): compostaje o reciclaje de biomasa para fibra/construcción — cross-ref con PLANISV para integración con cadena de cáñamo industrial. Residuos de extracción (solventes usados): protocolo de residuos peligrosos según Ley 24.051. Packaging: a partir del año 3, **100% del packaging debe ser reciclable o compostable.** Los envases de plástico virgen no reciclable quedan prohibidos.
 
 **Huella de carbono para licenciatarios Macro.** Evaluación de impacto ambiental obligatoria antes de la habilitación. Informe anual de huella de carbono. Operaciones indoor de más de 1.000 m² deben presentar plan de compensación de emisiones. **Incentivo:** los licenciatarios Macro que operen con 100% energía renovable (solar, eólica, biomasa) obtienen una reducción del 5% en el impuesto especial. Argentina tiene sol para sobrar y un sector renovable que necesita demanda. Que la demanda venga de acá.
 
@@ -2085,7 +2085,7 @@ La otra cara del problema es ambiental. Si repetimos el error de Colorado — do
 | **Evaluación de impacto ambiental** | No requerida | Simplificada (declaración jurada) | EIA completa antes de habilitación |
 | **Gestión de residuos peligrosos** | Protocolo simplificado | Plan de gestión registrado | Plan + auditoría semestral + trazabilidad |
 | **Huella de carbono** | Exenta | Informe anual voluntario | Informe anual obligatorio + plan de compensación |
-| **Packaging sustentable (desde 2029 (tranche-2 entrada))** | 80% reciclable | 100% reciclable | 100% reciclable/compostable + informe de ciclo de vida |
+| **Packaging sustentable (desde año 3)** | 80% reciclable | 100% reciclable | 100% reciclable/compostable + informe de ciclo de vida |
 | **Incentivo energía renovable** | Mención en etiqueta | 3% reducción excise | 5% reducción excise |
 
 ### 26.3 Dimensión Municipal
@@ -2096,7 +2096,7 @@ La zonificación vive en el municipio. ANSUS puede escribir estándares nacional
 
 **Revenue sharing que convierte al intendente en aliado.** El municipio recibe: (a) 15% de las tasas de licencia local; (b) el 2% de beneficio-barrial de cada dispensario, administrado por la junta vecinal pero reportado al municipio; (c) una participación del 5% del impuesto especial recaudado en su jurisdicción, girado trimestralmente por ANSUS. Un municipio de 50.000 habitantes con 6 dispensarios recauda entre ARS 80 y 150 millones anuales en ingresos directos e indirectos. Eso es una escuela nueva por año. El intendente que frena eso le tiene que explicar a sus vecinos por qué.
 
-**Resolución de conflictos.** Las disputas de zonificación entre operadores y municipios no van a la justicia ordinaria — que tarda años y mata proyectos. Van a las **Casas JUS** (cross-ref PLANJUS), con mediación obligatoria en 30 días y resolución vinculante en 60. Si el municipio actúa de mala fe (rechaza sistemáticamente licencias sin fundamento técnico), ANSUS puede intervenir la jurisdicción y otorgar licencias directamente — mecanismo de última instancia, diseñado para nunca usarse pero que existe para que los intendentes sepan que bloquear no es gratis.
+**Resolución de conflictos.** Para controversias entre municipios y operadores rige la vía judicial competente. Sólo se podrá acudir a PLANJUS con competencia habilitada, consentimiento y plazos del nivel correspondiente.
 
 ---
 
@@ -2414,9 +2414,9 @@ Conviene decir la consecuencia completa: **si esas compuertas no se abren nunca,
 
 Una última cuenta, porque en la discusión presupuestaria del proyecto ¡BASTA! este plan tiene una posición que conviene no exagerar ni subestimar.
 
-PLANSUS **sí reclama un piso**, y ese piso es de **0,10% del PBI** — el más chico del conjunto, empatado con PLANEB y PLANISV, contra el 0,50-1,50% de PLANSAL o el 0,50-1,0% de PLANDIG. Y del otro lado del mostrador, la **Escalera** de PLANPACTO conserva **2,40%** del gasto primario consolidado para repartir entre todos los mandatos que reclaman piso, cuando lo que el corpus reclama por escrito suma bastante más que eso.
+El piso original de PLANSUS era **0,10% del PBI**. La **Escalera** de PLANPACTO lo sustituye por un esquema común de 7,5% del gasto primario consolidado, equivalente a **2,40%** del PBI sólo cuando ese gasto representa 32% del PBI. PLANSUS queda sin piso independiente.
 
-La formulación correcta es entonces esta, y no una más cómoda: **PLANSUS pide el piso más chico del conjunto y es el que más rápido lo devuelve.** La Sección 13.4 ya proyecta autofinanciamiento desde el primer tranche; este bloque agrega divisas por tratamiento de no residentes sin pedir un peso adicional del Techo. Decir «PLANSUS no pide piso» sería más lindo y sería falso.
+Durante los tres tranches, la investigación depende de convenios y la atención sanitaria de partidas de PLANSAL. La eventual actividad de no residentes requiere una estimación nueva. No hay excedente disponible para la cartera.
 
 ---
 
@@ -2470,23 +2470,23 @@ Esta sección documenta cómo PLANSUS se acopla al resto del ecosistema de manda
 
 | Plan destinatario | Naturaleza | Tipo | Qué aporta |
 |---|---|---|---|
-| **PLANGEO** | IMPORTANT | LEGAL | Cascada diplomática para denuncia de convenciones de drogas |
+| **PLANGEO** | IMPORTANT | LEGAL | Cascada diplomática como hipótesis de investigación sobre las convenciones, sin denuncia ni fecha comprometidas |
 | **PLANSAL** | IMPORTANT | INSTITUTIONAL | Sustancias como herramienta terapéutica; psicodélicos para salud mental |
-| **PLANJUS** | IMPORTANT | INSTITUTIONAL | Sala de Sustancias resuelve conflictos de licencias, zonificación y disputas comunitarias sobre uso de sustancias |
-| **PLANSEG** | CRITICAL | TEMPORAL | Reforma policial + 250+ EB operativas + protocolo GREEN/YELLOW/RED son precondición para la legalización escalonada: PLANSEG marca el pulso temporal de la transición narco |
-| **PLANMON** | IMPORTANT | FINANCIAL | El Fondo Soberano Ciudadano absorbe la recaudación fiscal de sustancias legalizadas como uno de sus pilares de capitalización |
+| **PLANJUS** | IMPORTANT | INSTITUTIONAL | Casos hipotéticos sobre licencias y zonificación para evaluar competencia futura, sin abrir un fuero nuevo. |
+| **PLANSEG** | IMPORTANT | INSTITUTIONAL | Seguimiento de investigación y articulación sanitaria sin condicionar la estabilización a una futura regulación comercial. |
+| **PLANMON** | IMPORTANT | DATA | Escenario de sensibilidad fiscal sin transferencia al Fondo Soberano Ciudadano. |
 | **PLANPREGUNTA** | IMPORTANT | DATA | El Registro Nacional de Resultados Terapéuticos (Sección 28) como bien público de conocimiento bajo fideicomiso argentino — evidencia que ninguna otra jurisdicción puede generar hoy |
 
 ### Lo que PLANSUS necesita de otros
 
 | Plan fuente | Naturaleza | Tipo | Qué recibe |
 |---|---|---|---|
-| **PLANJUS** | IMPORTANT | INSTITUTIONAL | Conflictos de licencias y zonificación de sustancias |
-| **PLANSEG** | CRITICAL | TEMPORAL | PLANSEG debe tener 250+ EB operativas 12 meses ANTES de legalización |
+| **PLANJUS** | IMPORTANT | INSTITUTIONAL | Vía voluntaria sólo en materias habilitadas. En su defecto se mantiene la justicia ordinaria |
+| **PLANSEG** | CRITICAL | TEMPORAL | Gate 2 firmado y al menos 250 estaciones operativas durante doce meses antes de reconsiderar la fase comercial |
 | **PLANSEG** | CRITICAL | INSTITUTIONAL | Protocolo de transición narco sincronizado GREEN/YELLOW/RED |
-| **PLANMON** | IMPORTANT | FINANCIAL | Recaudación fiscal de sustancias capitaliza Fondo Soberano |
-| **PLANGEO** | IMPORTANT | LEGAL | Cuerpo legal de salida de convenciones internacionales de drogas provisto por PLANSUS permite a PLANGEO ejecutar la cascada diplomática |
-| **PLANSAL** | IMPORTANT | INSTITUTIONAL | PLANSUS habilita el uso terapéutico de sustancias e incluidos psicodélicos; los protocolos clínicos resultantes alimentan la medicina mental de PLANSAL |
+| **PLANMON** | IMPORTANT | FINANCIAL | Marco monetario de referencia, sin financiamiento ni asignación automática al fondo |
+| **PLANGEO** | IMPORTANT | LEGAL | Análisis internacional de alternativas legales para el escenario diferido, sin activar cambios en los tratados. |
+| **PLANSAL** | IMPORTANT | INSTITUTIONAL | El Puente Sanitario requiere capacidad de atención y partida de PLANSAL. La investigación y la reducción de daños no dependen de ventas. |
 | **PLANPACTO** | IMPORTANT | FINANCIAL | Estabilidad jurídica con plazo cierto — **compuerta del tramo laboratorio** del bloque de atracción (Sección 30.5). Sin horizonte escrito no se radica investigación |
 | **PLANMON** | IMPORTANT | FINANCIAL | Repatriación de utilidades — **compuerta del tramo fábrica** (Sección 30.5). Nadie inmoviliza capital industrial donde no puede sacar lo ganado |
 | **PLANPUERTA** | IMPORTANT | INSTITUTIONAL | Régimen migratorio para la visa de investigador, la visa de paciente y el programa de retorno (Sección 31), con el arraigo como criterio rector |
@@ -2510,7 +2510,7 @@ Esta sección documenta cómo PLANSUS se acopla al resto del ecosistema de manda
 Investigación + reducción de daños bajo PLANSAL; sin comercialización.
 
 ### 3. Kill/Scale gates
-Ver `KILL_SCALE_GATES.md` sección `PLANSUS`. Tres gates con 5 criterios cada uno y condición de KILL automática. El PEO no firma promoción sin gate cerrado.
+Ver `KILL_SCALE_GATES.md` sección `PLANSUS`. Cinco criterios por gate aplicable y condición de suspensión. Los gates sin aplicación no habilitan un piloto operativo. El PEO no firma promoción sin gate cerrado.
 
 ### 4. Top-3 attack paths
 Ver `READINESS_GATES_ADVERSARIAL.md` sección `PLANSUS`. Cada attack path con mitigación nombrada, owner, fallback budget e indicador de activación. Vinculante para promoción de tranche.

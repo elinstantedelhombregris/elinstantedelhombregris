@@ -351,28 +351,34 @@ export const CIFRAS_CANONICAS: CifraCanonica[] = [
     porQue: 'la fila que este PLAN deroga: 5.000-10.000 trabajadores regionales y USD 10-20M de gestión migratoria, en PLANVIV:1566',
   },
   {
-    valor: /50\.000\s*[-–—]\s*68\.000|150\s*[-–—]\s*230M/u,
-    ancla: /PLANVIV|:\s*1567|derog|corrig/u,
-    porQue: 'el total de PLANVIV:1567 después de la derogación. La aritmética de la tabla cascadea y hay que escribirla, no dejarla vieja (V-5)',
+    valor: /50\.000\s*[-–—]\s*68\.000/u,
+    ancla: /PLANVIV\s*:\s*1567/u,
+    porQue: 'la oferta de las tres vías locales queda en 50.000-68.000 trabajadores después de la derogación',
   },
   {
-    valor: /15\.000\s*(?:de\s*)?(?:de\s*)?brecha|brecha(?:[^.;:\n]){0,30}15\.000/u,
-    ancla: /PLANVIV|:\s*1571|deuda|declarad/u,
-    porQue:
-      'la deuda declarada: derogar la fila abre 15.000 de brecha en el extremo bajo de PLANVIV:1571. ' +
-      'Se escribe como riesgo, no se disimula (spec §8.1)',
+    valor: /150\s*[-–—]\s*230M/u,
+    ancla: /PLANVIV\s*:\s*1567/u,
+    porQue: 'el costo de las tres vías locales queda en USD 150-230M tras la derogación',
   },
   {
-    valor: /26\.350\s*[-–—]\s*73\.000/u,
-    ancla: /PRESUPUESTO_CONSOLIDADO|:\s*33|PLAN24CN/u,
-    porQue:
-      'de dónde salen los lotes: PLAN24CN son USD 26.350-73.000M a 15-20 años. **El domicilio es ' +
-      'PRESUPUESTO_CONSOLIDADO_BASTA.md:33** — no confundir con :37, que es la fila de PLANVIV',
+    valor: /70\.400\s+trabajadores equivalentes/u,
+    ancla: /PLANVIV\s*:\s*1571/u,
+    porQue: 'con igual intensidad inicial, reducir 30% las horas del 40% de la obra deja 70.400 trabajadores equivalentes',
   },
   {
-    valor: /80\.000\s*[-–—]\s*120\.000/u,
-    ancla: /PRESUPUESTO_CONSOLIDADO|:\s*37|PLANVIV/u,
-    porQue: 'el contraste de escala: PLANVIV son USD 80.000-120.000M a 15 años (PRESUPUESTO_CONSOLIDADO_BASTA.md:37) y este PLAN es dos órdenes de magnitud menor',
+    valor: /brecha[^\n.]{0,30}\b2\.400\s*[-–—]\s*20\.400\b/u,
+    ancla: /PLANVIV\s*:\s*1571/u,
+    porQue: 'a la demanda ajustada de 70.400 se le restan los dos extremos de la oferta local y faltan 2.400-20.400 personas',
+  },
+  {
+    valor: /26\.250\s*[-–—]\s*75\.500M/u,
+    ancla: /PLAN24CN\s*:\s*2664/u,
+    porQue: 'la simulación a quince años de PLAN24CN suma USD 26.250-75.500M sin comprometer lotes',
+  },
+  {
+    valor: /71\.500\s*[-–—]\s*112\.000M/u,
+    ancla: /PLANVIV\s*:\s*1693/u,
+    porQue: 'la suma de las seis partidas de PLANVIV es USD 71.500-112.000M en quince años',
   },
   {
     valor: /3,5\s*millones|3\.5\s*millones/u,
@@ -612,6 +618,10 @@ export const PROHIBIDOS: Prohibido[] = [
       patron: /PLANVIV|:\s*1566|derog|se elimina|sale la l[íi]nea|ya no/iu,
       porQue: 'la oración que la deroga tiene que poder nombrarla, con su domicilio PLANVIV:1566',
     },
+  },
+  {
+    patron: /\b15\.000\s*(?:de\s*)?brecha|brecha[^\n.]{0,30}\b15\.000\b|26\.350\s*[-–—]\s*73\.000M|80\.000\s*[-–—]\s*120\.000M/u,
+    porQue: 'las estimaciones anteriores de empleo, ciudades y vivienda quedaron sustituidas por las tablas de PLANVIV y PLAN24CN',
   },
   {
     patron: /55\.000\s*[-–—]\s*78\.000|160\s*[-–—]\s*250M/u,

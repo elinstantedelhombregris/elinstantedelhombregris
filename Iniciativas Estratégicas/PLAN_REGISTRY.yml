@@ -32,7 +32,7 @@ architecture:
     - { code: PLANFOCO, ordinal: 26, escrito: 2026-08-01 }
     - { code: PLANPUERTA, ordinal: 27, escrito: 2026-08-02 }
   source_of_truth_audit: FULL_STRATEGIC_AUDIT_2026-04-26.md
-  last_updated: 2026-08-02
+  last_updated: 2026-12-13
 
 plans:
   - code: PLANAGUA
@@ -87,7 +87,7 @@ plans:
     budget_class: M
     public_visibility: ambos
     owner: TBD-PEO-asignar
-    dependencies: [PLANRUTA, PLANDIG, PLANJUS]
+    dependencies: [PLANRUTA, PLANDIG]
     legal_instruments:
       - Ley orgánica de fuerzas (tranche-2)
     last_updated: 2026-04-22
@@ -116,7 +116,7 @@ plans:
           - mensajería segura entre agencias
           - dashboards públicos
           - interoperabilidad
-        cost_estimate_24m: USD 1.2B operativo + USD 1.2B inversión
+        cost_estimate_24m: USD 0.8B operativo (USD 0.4B/año) + USD 1.2B inversión = USD 2.0B
       - id: B
         name: Capacidades Soberanas
         phase: deferred-tranche-3+
@@ -133,7 +133,7 @@ plans:
           - Auditoría externa de seguridad firmada
           - Demanda concreta de ≥ 3 PLANes consumidores en operación
           - Marco legal de protección de datos vigente y aplicado
-
+          - Opinión legal externa firmada para el componente
   - code: PLANISV
     title: Suelo, Insumos y Soberanía Vegetal
     version: 2026-04
@@ -274,7 +274,7 @@ plans:
     budget_class: XS
     public_visibility: interno
     owner: TBD-PEO-asignar
-    dependencies: [PLANRUTA]
+    dependencies: [PLANRUTA, PLANMESA]
     legal_instruments: []
     last_updated: 2026-08-03
 
@@ -405,13 +405,14 @@ plans:
     budget_class: M
     public_visibility: ambos
     owner: TBD-PEO-asignar
-    dependencies: [PLANREP, PLANDIG, PLANMON]
+    dependencies: [PLANMON, PLANDIG, PLANMESA, PLANJUS]
     ordinal: 23
     agency: CFF
     category: economia
-    constitutional_floor: "2,40% del PBI (7,5% del gasto primario consolidado) — piso ÚNICO y sustitutivo de los 17 anteriores"
+    constitutional_floor: "7,5% del gasto primario consolidado (2,40% del PBI con gasto primario del 32%) — piso ÚNICO y sustitutivo de los 17 anteriores"
     legal_instruments:
-      - Ley convenio de coparticipación (art. 75 inc. 2) — requiere 24 ratificaciones
+      - LMV-09 Decreto del Libro Mayor nacional y convenios de adhesión (Fase 0)
+      - Ley convenio de coparticipación (art. 75 inc. 2) — requiere 24 ratificaciones en Fase 2
     last_updated: 2026-07-27
   - code: PLANARCO
     title: Arco de la Vida, Calendario de Umbrales y Renta de Arco
@@ -439,7 +440,7 @@ plans:
     budget_class: L
     public_visibility: ambos
     owner: TBD-PEO-asignar
-    dependencies: [PLANDIG, PLANEDU, PLANEB, PLANTER, PLANMESA, PLANMEMORIA, PLANEN]
+    dependencies: [PLANDIG, PLANMESA, PLANTER, PLANFOCO, PLANEDU, PLANJUS, PLANTALLER]
     ordinal: 25
     agency: ANCON
     category: tecnologia
@@ -456,7 +457,7 @@ plans:
     budget_class: M
     public_visibility: ambos
     owner: TBD-PEO-asignar
-    dependencies: [PLANDIG, PLANMESA, PLANMEMORIA, PLANEDU, PLANJUS, PLANCUL, PLANREP]
+    dependencies: [PLANMESA, PLANEDU, PLANMEMORIA, PLANDIG, PLANJUS, PLANPACTO, PLANREP, PLANSAL, PLANTALLER]
     ordinal: 26
     agency: ANBAC
     category: cultura
@@ -474,7 +475,7 @@ plans:
     budget_class: S
     public_visibility: ambos
     owner: TBD-PEO-asignar
-    dependencies: [PLAN24CN, PLANREP, PLANEDU, PLANPACTO, PLANMESA, PLANEB, PLANRUTA]
+    dependencies: [PLANPACTO, PLAN24CN, PLANREP, PLANEDU, PLANSAL, PLANEB, PLANVIV, PLANAGUA, PLANMESA, PLANCUIDADO, PLANMEMORIA, PLANDIG, PLANRUTA]
     ordinal: 27
     agency: ANAR
     category: instituciones
@@ -500,7 +501,7 @@ support_documents:
     role: binding_prioritization
   - file: CASCADA_LEGAL_BASTA.md
     status: current
-    note: "Recomputada en Fase 6 con LMV de 8 instrumentos para tranche-1; histórico 16-mandatos preservado al final"
+    note: "Nueve instrumentos para el primer tramo, incluido LMV-09 para la Fase 0 de PLANPACTO. Se preserva el anexo histórico."
   - file: PROTOCOLOS_OPERATIVOS_BASTA.md
     status: current
     note: "Recomputado en Fase 15 con 25 flujos críticos para 22 PLANes + PLANRUTA y fallbacks manuales obligatorios; histórico 16-mandatos preservado como anexo"

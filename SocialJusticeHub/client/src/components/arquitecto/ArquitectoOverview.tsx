@@ -206,8 +206,8 @@ export default function ArquitectoOverview() {
         />
         <SummaryStat
           icon={DollarSign}
-          label="Presupuesto Total"
-          value={`USD ${(metrics.totalBudgetLow / 1000).toFixed(0)}–${(metrics.totalBudgetHigh / 1000).toFixed(0)}B`}
+          label="Subtotal bruto a 24 meses"
+          value={`USD ${metrics.firstTrancheGross24m.toLocaleString('es-AR')} M`}
           color="#10b981"
           delay={0.05}
         />

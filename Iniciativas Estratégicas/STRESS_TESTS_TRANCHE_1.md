@@ -1,7 +1,7 @@
 # Stress Tests del Primer Tranche
 
 > **STATUS:** current
-> **PRINCIPIO:** cada PLAN del tranche-1 debe sobrevivir a los 5 escenarios de stress sin necesitar rescate fiscal extraordinario ni postergar la promesa pública medible.
+> **PRINCIPIO:** los recortes y las demoras de las simulaciones cuantifican riesgos. Ninguna simulación autoriza bajar una meta, saltar una compuerta o gastar un respaldo ajeno. Si se compromete una promesa, el PEO y la Mesa de Gobierno registran el faltante y resuelven antes de ampliar el programa.
 > **OWNER DEL EJERCICIO:** Tesorero PEO + cabezas de PLAN.
 > **TRIGGER AUTOMÁTICO:** activación cuando una fuente del libro mayor caiga a confianza `baja`.
 
@@ -24,12 +24,12 @@
 
 **B — Sobrecosto +30%:**
 - Recorte: cobertura de cuencas baja de 5 a 3.
-- Postergación: canon piloto a 2028.
-- Decisión: reducir.
+- Postergación simulada del diseño del canon. El piloto de cobro sigue en tranche-2.
+- Decisión: elevar al PEO la pérdida de dos cuencas y preservar el acceso de emergencia.
 
 **C — Multilateral demorado 12m:**
-- Cobertura alternativa: F03 + reasignación F01.
-- Decisión: sostener con bonos largos a costo financiero mayor.
+- Cobertura alternativa: saldo libre de F03 y, con acto de Economía, cupo específico F01. Conciliar con vivienda, salud, educación y digital.
+- Decisión: sostener sólo lo cubierto. Si no alcanza, informar la brecha y elevar la decisión.
 
 **D — Provincias no adhieren:**
 - Recorte: pilotos provinciales hostiles se cancelan.
@@ -51,11 +51,11 @@
 - Decisión: sostener retrofit en hogares críticos.
 
 **B — Sobrecosto +30%:**
-- Recorte: 80k unidades baja a 55k.
+- Proyección sin mitigación: 55.000 retrofits terminados frente a 80.000 comprometidos. Faltarían 25.000.
 - Postergación: lotes de retrofit secundario.
-- Decisión: priorizar hogares con dependencia y niñez.
+- Decisión: priorizar hogares con dependencia y niñez y elevar la brecha al PEO y la Mesa de Gobierno. La meta sigue en 80.000.
 
-**C — Multilateral demorado:** Bonos largos F03 cubren parcialmente; ritmo de retrofit reducido.
+**C — Multilateral demorado:** comprobar si otros PLANes reclaman F03 como respaldo y resguardar las partidas F04 aprobadas. No suponer cobertura adicional.
 
 **D — Provincias no adhieren:** Ciudades hostiles se reemplazan por alineadas.
 
@@ -73,11 +73,11 @@
 - Decisión: priorizar materno-infantil + esenciales.
 
 **B — Sobrecosto +30%:**
-- Recorte: número de centros APS (5.000 baja a 3.500).
+- Proyección sin mitigación: 3.500 centros de APS frente a 5.000 comprometidos. Faltarían 1.500.
 - Postergación: ampliación de stock secundario.
-- Decisión: garantizar materno-infantil en 100% de pilotos.
+- Decisión: sostener la atención materno-infantil y elevar el faltante al PEO y a la Mesa. Con 3.500 centros no se cumple el Gate 2.
 
-**C — Multilateral demorado:** F09 retrasada; activar F01 como puente.
+**C — Multilateral demorado:** F09 retrasado. Verificar el saldo de F01 con Economía y descontar los cupos ya comprometidos. Elevar la diferencia sin cubrir.
 
 **D — Provincias no adhieren:** Operación nacional directa donde haya bloqueo.
 
@@ -121,7 +121,7 @@
 - Postergación: equipamiento.
 - Decisión: priorizar zonas con mayor diversidad de prácticas.
 
-**C — Multilateral demorado:** F02 parcialmente para PLANISV; INTA convenio absorbe.
+**C — Multilateral demorado:** sólo se reemplaza el cupo F02 de suelo con recursos efectivamente comprometidos por INTA. Elevar toda brecha restante.
 
 **D — Provincias no adhieren:** Operar en provincias alineadas + universidades.
 
@@ -156,7 +156,7 @@
 ## PLANDIG (estadio A)
 
 **A — Recesión -3%:**
-- Recorte: dashboards públicos por ministerio bajan de 6 a 4.
+- Riesgo de publicar menos de cinco tableros por PLAN a los 90 días de habilitado el piloto.
 - Postergación: módulos de interoperabilidad secundarios.
 - Decisión: sostener identidad-lite + audit logs.
 
@@ -165,7 +165,7 @@
 - Postergación: SOC 24/7 a Q4 del segundo año.
 - Decisión: priorizar identidad + auditoría.
 
-**C — Multilateral demorado:** F03 cubre; ritmo más lento.
+**C — Multilateral demorado:** verificar saldos F03 después de conciliar los demás respaldos. Informar los plazos comprometidos al PEO.
 
 **D — Provincias no adhieren:** Operación federal directa; provincias se suman cuando quieran.
 
@@ -197,8 +197,24 @@
 
 ---
 
+## PLANPACTO — Fase 0
+
+**A — Recesión -3%:** mantener el inventario nacional dentro de la partida verificada. Elevar cualquier faltante que afecte el Recibo.
+
+**B — Sobrecosto +30%:** separar el costo de la parte provincial y suspender ampliaciones sin crédito. El tramo nacional sigue sujeto a la meta común.
+
+**C — Multilateral demorado:** la Fase 0 no cuenta con F02 ni F09. Verificar que las demás coberturas no absorban su partida.
+
+**D — Provincias no adhieren:** publicar el Libro Mayor y el tramo nacional del Recibo con la lista de adhesiones reales. La simulación no autoriza giros.
+
+**E — PLANREP sin ahorros:** F06 no integra el financiamiento inicial.
+
+**Responsables:** Economía, CFF y Tesorero del PEO.
+
+---
+
 ## Reglas de activación
 
 - Si dos PLANes activan stress simultáneamente, el PEO convoca revisión extraordinaria.
 - Si un PLAN activa stress más de dos veces en 12 meses, su gate kill/scale se evalúa para freeze.
-- El stress test no es excusa para abandonar la promesa pública medible: si la promesa cae, el PLAN no se reduce sino que el stress se escala al PEO + Mesa de Gobierno.
+- Si peligra una promesa, publicar meta, proyección, diferencia, cobertura comprobada y decisión del PEO y de la Mesa. Sin recuperación documentada el indicador queda incumplido y la promoción pendiente.

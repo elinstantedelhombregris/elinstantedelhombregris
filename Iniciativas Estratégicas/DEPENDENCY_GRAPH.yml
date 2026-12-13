@@ -3,19 +3,22 @@
 # Si hay desajuste con el texto del PLAN, gana este grafo.
 
 format_version: 1
-canonical_count: 26_thematic_plus_PLANRUTA
-last_updated: 2026-08-02
+canonical_count: 27_thematic_plus_PLANRUTA
+last_updated: 2026-12-13
 
 # Cada nodo declara qué necesita (depends_on) y qué entrega (provides_to).
 # PLANes con estadios/líneas internas (PLANDIG, PLANTER, PLANMOV) son UN solo nodo.
-# Sus dependencias se marcan con la capacidad/línea aplicable, no creando nodos nuevos.
+# depends_on abarca el ciclo completo. Sólo bloquean el inicio los requisitos del Gate 1.
+# blocking_for_tranche_N identifica bloqueos efectivos de esa fase. Las dependencias
+# de escala, los aportes voluntarios y los ensayos de diseño no traban por sí solos un piloto.
 
 nodes:
   PLANAGUA:
     depends_on: [PLANDIG, PLANISV, PLANTER (L1 enforcement ambiental), PLANRUTA]
     provides_to: [PLANSAL, PLANISV, PLANVIV, PLANEN, PLANTER]
     integration_strength: alta
-    blocking_for_tranche_1: [PLANSAL]
+    blocking_for_tranche_1: []
+    notas: "La APS verifica agua segura local. No espera el despliegue nacional. La reparación de emergencia usa medios existentes."
 
   PLANVIV:
     depends_on: [PLANDIG, PLANTER (L1), PLANISV, PLANRUTA]
@@ -39,7 +42,8 @@ nodes:
     depends_on: [PLANRUTA]
     provides_to: [PLANAGUA, PLANTER (L1), PLANEN, PLANSAL]
     integration_strength: alta
-    blocking_for_tranche_1: [PLANAGUA, PLANVIV]
+    blocking_for_tranche_1: []
+    notas: "Los datos de suelo condicionan obras nuevas en los sitios afectados. Las reparaciones de emergencia y el aislamiento de viviendas existentes pueden empezar con los relevamientos locales."
 
   PLANEB:
     depends_on: [PLANDIG, PLANRUTA, PLANEDU]
@@ -51,8 +55,8 @@ nodes:
     depends_on: [PLANRUTA]
     provides_to: [todos los thematic salvo PLANGEO en tranche-1, vía estadio A]
     integration_strength: critica
-    blocking_for_tranche_1: [todo]
-    notas: "PLANDIG es UN solo PLAN. Sus capacidades del estadio A (núcleo) se entregan en tranche-1. Las capacidades del estadio B (soberanas) se difieren a tranche-3+ con condiciones duras. Ver PLANDIG_ESTADIOS_INTERNOS.md."
+    blocking_for_tranche_1: []
+    notas: "Estadio A para servicios básicos, con continuidad manual según PROTOCOLOS_OPERATIVOS_BASTA. Estadio B sujeto a seis condiciones desde tranche-3. PLANAGUA puede procesar datos anonimizados en nube convencional."
 
   PLANRUTA:
     depends_on: []
@@ -63,10 +67,12 @@ nodes:
 
   # Tranche-2
   PLANSEG:
-    depends_on: [PLANRUTA, PLANDIG, PLANJUS (piloto)]
+    depends_on: [PLANRUTA, PLANDIG]
     provides_to: [PLANJUS, PLANSUS, PLANTER, PLANMOV, PLANCUIDADO]
     integration_strength: alta
-    blocking_for_tranche_2: [PLANJUS-piloto]
+    blocking_for_tranche_2: []
+    blocking_for_tranche_3: [PLANJUS (piloto)]
+    notas: "El Gate 2 de PLANSEG usa derivación a la justicia ordinaria y habilita el piloto de PLANJUS. La coordinación posterior no condiciona la estabilización."
 
   PLANREP:
     depends_on: [PLANRUTA, PLANEDU]
@@ -143,7 +149,7 @@ nodes:
 
   PLANSUS:
     depends_on: [PLANSEG, PLANJUS, PLANSAL, PLANRUTA]
-    provides_to: [PLANSEG (fase posterior)]
+    provides_to: [PLANSAL (reducción de daños)]
     integration_strength: alta
     blocking_for_tranche_3: []
     diferido: true
@@ -186,7 +192,7 @@ nodes:
     provides_to: [PLANVIV, PLANCUIDADO, PLANEDU, PLANISV, PLANAGUA, PLANARCO, PLANFOCO]
     integration_strength: alta
     blocking_for_tranche_2: []
-    notas: "Reparte más de lo que pide. Su piso del 2,40% es BRUTO y SUSTITUTIVO de los diecisiete anteriores. No es punto único de falla: si no se sanciona, cada PLAN se queda con el reclamo de piso que ya tenía. Lo que la Escalera da es orden, no plata."
+    notas: "Fase 0 nacional por decreto y con crédito verificado. Las dependencias de fases posteriores no impiden publicar el Libro Mayor. El 7,5% del gasto primario consolidado sustituye los diecisiete pisos y no constituye una fuente disponible."
 
   PLANARCO:
     depends_on: [PLANCUIDADO, PLANMON, PLANTER, PLANDIG, PLANSAL, PLANREP, PLANPACTO]
@@ -207,15 +213,22 @@ nodes:
     provides_to: [PLANPREGUNTA, PLANDIG, PLANCUL]
     integration_strength: media
     blocking_for_tranche_2: []
-    notas: "El más desprendible: nueve aristas y solo tres críticas, con una Fase 0 que no depende de que nadie apruebe nada. Su dependencia de PLANDIG NO es crítica y el documento lo escribe: 'ninguna posterga un dispositivo'. Le paga a PLANDIG el Commons Atencional que aquel consagró y no presupuestó."
+    notas: "La administración existente prepara el sorteo con la pauta efectivamente reasignada. Las bibliotecas requieren convenios. El arranque admite planilla si falta PLANDIG."
+
+  PLANPUERTA:
+    depends_on: [PLANPACTO, PLAN24CN, PLANREP, PLANEDU, PLANSAL, PLANEB, PLANVIV, PLANAGUA, PLANMESA, PLANCUIDADO, PLANMEMORIA, PLANDIG, PLANRUTA]
+    provides_to: [PLAN24CN, PLANREP, PLANPREGUNTA, PLANGEO, PLANJUS, PLANMEMORIA, PLANSUS]
+    integration_strength: alta
+    blocking_for_tranche_2: []
+    notas: "La prueba civil no compromete fondos ni tierra. El Marco precede a los incentivos. Sin capacidad de vivienda y agua no abre la Ventana. Los lotes quedan diferidos con PLAN24CN."
 
 # Métricas del grafo (de la auditoría 2026-04-26)
 # `total_thematic` es el conteo de hoy; todo lo demás de este bloque se midió en
-# abril sobre veintidós PLANes y NO incluye a los cuatro nuevos. Volver a correr
-# el cross-reference scan sobre veintiséis es trabajo pendiente: hasta que se
-# corra, estos rankings describen un grafo más chico que el que existe.
+# abril sobre veintidós PLANes y excluye a los cinco incorporados después.
+# Para los datos actuales se consulta el atlas. Hasta que se vuelva a medir,
+# estos rankings sólo describen la línea de base de abril.
 metrics:
-  total_thematic: 26
+  total_thematic: 27
   highest_outbound_pre_audit:
     - PLANVIV: 230
     - PLANDIG: 196

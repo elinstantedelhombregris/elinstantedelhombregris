@@ -665,9 +665,46 @@ function nombresCapas(k) {
   if (k.docAporta) n.push(`tabla «aporta» de la contraparte (línea ${k.docAporta})`);
   return n.join(' · ');
 }
+const idx = Object.fromEntries(CODIGOS.map((c, i) => [c, i]));
+const paresAuditados = new Set();
+const documentosAuditados = new Map(TRANSVERSALES.map((doc) => [doc.archivo, doc]));
+const relaciones = JSON.parse(leer(join(AQUI, 'relaciones.json'))).map(({ planes, estado, resumen, fuentes }) => {
+  const [a, b] = [...planes].sort();
+  const par = `${a}/${b}`;
+  if (planes.length !== 2 || a === b || !ES_PLAN.has(a) || !ES_PLAN.has(b) || paresAuditados.has(par) ||
+      !['documentada', 'inferida'].includes(estado) || !resumen?.trim() || !fuentes?.length) {
+    throw new Error(`Relación inválida o repetida en relaciones.json: ${par}`);
+  }
+  paresAuditados.add(par);
+  return {
+    a: idx[a], b: idx[b], estado, resumen,
+    fuentes: fuentes.map(({ doc, linea, cita }) => {
+      const origen = ES_PLAN.has(doc) ? DOCS[doc] : documentosAuditados.get(doc);
+      if (!origen || !Number.isInteger(linea) || linea < 1 || typeof cita !== 'string' || !cita.trim()) {
+        throw new Error(`Fuente inválida en relaciones.json: ${par} · ${doc}:${linea}`);
+      }
+      const coincide = (texto) => texto?.includes(cita);
+      if (coincide(origen.lineas[linea - 1])) return { doc, linea, cita, vigente: true };
+      const primera = origen.lineas.findIndex(coincide);
+      const unica = primera >= 0 && primera === origen.lineas.findLastIndex(coincide);
+      return { doc, linea: unica ? primera + 1 : linea, cita, vigente: unica };
+    }),
+  };
+});
+
+// Una relación editorial documenta un intercambio sin convertirlo en condición
+// de arranque. Si cambia una fuente debe volver a la cola de revisión.
+const relacionesVigentes = new Set();
+for (const { a, b, fuentes } of relaciones) {
+  const par = [CODIGOS[a], CODIGOS[b]].sort().join('/');
+  if (fuentes.every(f => f.vigente)) relacionesVigentes.add(par);
+  for (const f of fuentes.filter(f => !f.vigente)) {
+    hallar('cita-relacion-rota', 'rota', f.doc, f.linea, `La cita de ${par} ya no coincide con su fuente`, f.cita);
+  }
+}
 // Vínculos que el texto sostiene y nadie declaró.
 for (const a of CODIGOS) for (const b of CODIGOS) {
-  if (a >= b) continue;
+  if (a >= b || relacionesVigentes.has([a, b].join('/'))) continue;
   if (ARISTAS.has(`${a}>${b}`) || ARISTAS.has(`${b}>${a}`)) continue;
   const ab = TXT.get(`${a}>${b}`) ?? 0;
   const ba = TXT.get(`${b}>${a}`) ?? 0;
@@ -825,6 +862,7 @@ const PENDIENTE = HIST.entradas.length ? diferencia(HIST.entradas.at(-1)) : null
 
 const TIPOS = {
   'ancla-corrida': ['Anclas corridas', 'Una cita por número de línea apunta a un texto que se movió. Se arregla renumerando la cita.'],
+  'cita-relacion-rota': ['Citas de relaciones sin respaldo', 'La cita de relaciones.json no se encontró de forma inequívoca en su fuente.'],
   'ancla-reescrita': ['Anclas reescritas', 'La línea citada cambió de texto desde la última vez que se fijaron las anclas.'],
   'linea-rota': ['Citas a líneas que no existen', 'El número está fuera del documento o cae en una línea vacía.'],
   'seccion-inexistente': ['Citas a secciones que no existen', '«PLANX §N» donde PLANX no tiene sección N.'],
@@ -951,32 +989,6 @@ if (process.argv.includes('--impacto')) {
 const esFirme = (x) => !!(x.capas.registro || x.capas.ymlNecesita || x.capas.ymlAporta || x.capas.arqNecesita || x.capas.arqAporta);
 for (const x of ARISTAS.values()) { const inv = ARISTAS.get(`${x.b}>${x.a}`); x.eco = !esFirme(x) && !!inv && esFirme(inv); }
 
-const idx = Object.fromEntries(CODIGOS.map((c, i) => [c, i]));
-const paresAuditados = new Set();
-const documentosAuditados = new Map(TRANSVERSALES.map((doc) => [doc.archivo, doc]));
-const relaciones = JSON.parse(leer(join(AQUI, 'relaciones.json'))).map(({ planes, estado, resumen, fuentes }) => {
-  const [a, b] = [...planes].sort();
-  const par = `${a}/${b}`;
-  if (planes.length !== 2 || a === b || !ES_PLAN.has(a) || !ES_PLAN.has(b) || paresAuditados.has(par) ||
-      !['documentada', 'inferida'].includes(estado) || !resumen?.trim() || !fuentes?.length) {
-    throw new Error(`Relación inválida o repetida en relaciones.json: ${par}`);
-  }
-  paresAuditados.add(par);
-  return {
-    a: idx[a], b: idx[b], estado, resumen,
-    fuentes: fuentes.map(({ doc, linea, cita }) => {
-      const origen = ES_PLAN.has(doc) ? DOCS[doc] : documentosAuditados.get(doc);
-      if (!origen || !Number.isInteger(linea) || linea < 1 || typeof cita !== 'string' || !cita.trim()) {
-        throw new Error(`Fuente inválida en relaciones.json: ${par} · ${doc}:${linea}`);
-      }
-      const coincide = (texto) => texto?.includes(cita);
-      if (coincide(origen.lineas[linea - 1])) return { doc, linea, cita, vigente: true };
-      const primera = origen.lineas.findIndex(coincide);
-      const unica = primera >= 0 && primera === origen.lineas.findLastIndex(coincide);
-      return { doc, linea: unica ? primera + 1 : linea, cita, vigente: unica };
-    }),
-  };
-});
 const planes = CODIGOS.map((c) => {
   const d = DOCS[c];
   const reg = REGISTRO[c] ?? {};

@@ -2,11 +2,11 @@
   "code": "PLANEN",
   "nombre": "Plan Nacional de Soberanía Energética y Transición de la Matriz Productiva",
   "version": "1.0 — Marzo 2026",
-  "tesis": "Argentina tiene gas, litio, viento, sol y tecnología nuclear pero subsidia, pierde energía y exporta materia prima; PLANEN industrializa los recursos, distribuye la generación con una Bastarda Energética y capitaliza el Fondo Soberano con regalías, coordinado por la ANEN.",
+  "tesis": "PLANEN propone industrializar el gas y el litio, ampliar la generación distribuida y reducir las pérdidas de red. La ANEN coordina la transición y aporta las series energéticas para conciliar las regalías con PLANTER.",
   "problema": "El documento diagnostica subsidios de USD 10.000-15.000 millones anuales que benefician sobre todo a generadoras y distribuidoras, siete millones de personas en pobreza energética, pérdidas de red del 15% al 25%, exportación de litio como carbonato y de gas sin industrializar, y ausencia de un fondo soberano que ahorre la renta.",
-  "resumen": "Organiza la transición en cinco pilares: gas natural como puente con GNL y polo petroquímico, renovables escalables, industrialización del litio, nuclear de nueva generación (CAREM y SMR) y el laboratorio LANEF. Crea la ANEN como agencia autárquica, la Bastarda Energética que distribuye al costo, el programa Cada Techo un Generador y un Panel Ciudadano Energético. Fija regalías progresivas que alimentan el Fondo Soberano, provee los datos energéticos del peso-canasta y regula el nexo con el agua.",
-  "horizonte": "Pre-fase de un año, fase fundacional en 2028, fase 1 (años 1-5) con gas y renovables, fase 2 (años 5-10) con industrialización y nuclear, fase 3 (años 10-15) de soberanía plena. Visión 2040 como horizonte no operativo.",
-  "financiamiento": "Inversión de USD 45.000-76.000 millones en 15 años: inversión privada condicionada, multilaterales y bonos verdes, reasignación de subsidios, reinversión del Fondo Soberano, swap deuda-por-infraestructura y presupuesto nacional. Ninguna fuente supera el 35%.",
+  "resumen": "El plan combina gas de transición, renovables, industrialización del litio, energía nuclear e investigación en el LANEF. Prioriza la resiliencia y los datos abiertos. La Bastarda Energética y los techos solares se proponen para etapas posteriores. PLANVIV registra el costo de las mejoras térmicas y PLANEN verifica el ahorro. PLANTER audita las regalías de hidrocarburos y litio. El laboratorio de PLANMON puede usar las series abiertas. Se plantea un panel ciudadano y coordinación con PLANAGUA.",
+  "horizonte": "El segundo tramo prioriza nodos de resiliencia y datos abiertos. El horizonte de quince años incluye preparación, expansión del gas y las renovables, industrialización y desarrollo nuclear. La Visión 2040 orienta el largo plazo.",
+  "financiamiento": "USD 45.700-76.500 millones en quince años. Fuentes proyectadas por USD 28.000-48.000 millones, sujetas a partidas, contratos y desembolsos. F01 exige reasignación formal. El Fondo Soberano Ciudadano queda fuera de las fuentes del plan.",
   "temas": [
     "agua-energia",
     "trabajo-produccion",
@@ -21,10 +21,10 @@
         "Agencia Nacional de Energía y Frontera Tecnológica"
       ],
       "tipo": "institucion",
-      "que_es": "Agencia autárquica que coordina los cinco pilares, administra las regalías al Fondo Soberano, supervisa a la Bastarda Energética, gestiona el Tablero y el LANEF. Directorio de 7: 3 técnicos, 2 sorteados, 2 de comunidades originarias.",
+      "que_es": "Equipo ejecutor de la transición energética. Coordina los cinco pilares y el Tablero. Su autarquía queda para evaluación posterior.",
       "seccion": "9.2",
       "linea": 1471,
-      "cita": "Ente autárquico con presupuesto constitucional protegido"
+      "cita": "La ANEN comienza como equipo ejecutor. La autarquía se evalúa en una etapa posterior."
     },
     {
       "nombre": "LANEF",
@@ -99,10 +99,10 @@
         "Panel Ciudadano Energético"
       ],
       "tipo": "institucion",
-      "que_es": "Órgano de 200 ciudadanos sorteados, mandato de 3 años, que aprueba cambios en regalías, inversiones del Fondo mayores a USD 500M y ponderaciones energéticas de la canasta.",
+      "que_es": "Panel propuesto de 200 ciudadanos sorteados por tres años. Evalúa a la ANEN y examina inversiones de más de USD 500 millones sin comprometer fondos del FSC.",
       "seccion": "11.2",
-      "linea": 1580,
-      "cita": "El Panel Ciudadano Energético es el órgano deliberativo que aprueba los cambios estructurales"
+      "linea": 1588,
+      "cita": "Examinar propuestas de inversión energética de más de USD 500M sin comprometer fondos del FSC."
     },
     {
       "nombre": "Comité Interagencial de Gobernanza Agua-Energía",
@@ -166,10 +166,10 @@
         "Regalías Progresivas"
       ],
       "tipo": "norma",
-      "que_es": "Piso del 18% sobre boca de pozo con escala 18/22/25% según el Brent; el diferencial sobre el 12% actual va al Fondo Soberano Bastardo.",
+      "que_es": "Escala propuesta del 18%, 22% o 25% según el Brent. PLANTER L2 verifica que el diferencial se incluya una sola vez en F08.",
       "seccion": "4.1",
-      "linea": 606,
-      "cita": "**C. Regalías Progresivas**"
+      "linea": 609,
+      "cita": "Se registra una sola vez en F08."
     },
     {
       "nombre": "Polo Petroquímico Integrado",
@@ -188,10 +188,10 @@
         "Ley de Soberanía Energética"
       ],
       "tipo": "norma",
-      "que_es": "Marco legal de la fase fundacional: regalías progresivas, condicionamiento de concesiones de litio, net metering como derecho, Bastarda como EPP habilitada y créditos de carbono soberanos.",
+      "que_es": "Marco en estudio para una etapa posterior. La primera propuesta legal prioriza datos energéticos abiertos.",
       "seccion": "8.2",
       "linea": 1366,
-      "cita": "Ley de Soberanía Energética que establece"
+      "cita": "Se prioriza el instrumento de datos energéticos abiertos."
     },
     {
       "nombre": "Programa Nacional de Eficiencia Energética",
@@ -199,7 +199,7 @@
         "Programa Nacional de Eficiencia Energética"
       ],
       "tipo": "programa",
-      "que_es": "Etiquetado de edificios, aislamiento de vivienda social, termotanques solares, LED, auditorías industriales y estándares de electrodomésticos; ahorro estimado de 2.300 MW equivalentes.",
+      "que_es": "Etiquetado, termotanques, iluminación, industria y electrodomésticos suman 1.800 MW brutos por verificar. Las mejoras térmicas de PLANVIV se miden por separado.",
       "seccion": "5.7",
       "linea": 1193,
       "cita": "Programa Nacional de Eficiencia Energética (dentro de PLANEN)"
@@ -221,10 +221,10 @@
         "Salario puente"
       ],
       "tipo": "mecanismo",
-      "que_es": "Durante la reconversión el trabajador cobra el 100% de su último salario, financiado con el ahorro en subsidios energéticos.",
+      "que_es": "Cobertura propuesta del 100% del último salario durante la reconversión. Requiere partida aprobada por cohorte y, si se usa F01, descuento del cupo de PLANEN.",
       "seccion": "14.2",
       "linea": 1743,
-      "cita": "Durante la reconversión, el trabajador recibe el 100% de su último salario"
+      "cita": "La propuesta cubre el 100% del último salario durante la reconversión. Cada cohorte requiere una partida aprobada."
     },
     {
       "nombre": "Protocolo de Datos Energéticos",
@@ -232,7 +232,7 @@
         "Protocolo de Datos Energéticos"
       ],
       "tipo": "mecanismo",
-      "que_es": "Cinco series de datos verificables (gas, petróleo, litio, generación renovable, índice renovable) que PLANEN publica on-chain para las ponderaciones energéticas del peso-canasta.",
+      "que_es": "Series abiertas sobre gas, petróleo, litio y generación renovable. El laboratorio de PLANMON puede evaluarlas con mediciones independientes.",
       "seccion": "6.3",
       "linea": 1141,
       "cita": "El Protocolo de Datos Energéticos para el Peso-Canasta"
@@ -240,14 +240,14 @@
   ],
   "usa": [
     {
-      "nombre": "Fondo Soberano Bastardo",
+      "nombre": "Fondo Soberano Ciudadano",
       "alias": [
-        "Fondo Soberano Bastardo"
+        "Fondo Soberano Ciudadano"
       ],
-      "origen": "PLANMON",
-      "para_que": "Recibe las regalías energéticas y el diferencial de regalías de hidrocarburos; sus transferencias se ejecutan por smart contract.",
-      "linea": 148,
-      "cita": "Fondo Soberano Bastardo de PLANMON"
+      "origen": "PLANTER",
+      "para_que": "PLANTER concilia las regalías en un registro único para F08. PLANEN aporta los datos y carece de partida adicional del fondo.",
+      "linea": 1120,
+      "cita": "Fondo Soberano Ciudadano (FSC). Hay un solo fondo y una sola fuente F08."
     },
     {
       "nombre": "peso-canasta",
@@ -255,19 +255,19 @@
         "peso-canasta"
       ],
       "origen": "PLANMON",
-      "para_que": "Su canasta pondera gas, petróleo, litio y renovables al 35%; PLANEN provee los datos que la alimentan.",
+      "para_que": "El laboratorio de PLANMON estudia una ponderación energética del 35% con datos abiertos. El programa opera independientemente.",
       "linea": 1143,
-      "cita": "asigna al sector energético el 35% de la canasta del peso-canasta"
+      "cita": "En el escenario de laboratorio de PLANMON se ensaya una ponderación energética del 35%"
     },
     {
       "nombre": "Protocolo Bastardo",
       "alias": [
         "Protocolo Bastardo"
       ],
-      "origen": "PLANEB",
-      "para_que": "Marco bajo el cual la Bastarda Energética opera como Empresa de Propósito Perpetuo.",
+      "origen": "PLANDIG",
+      "para_que": "Aportaría la infraestructura técnica de gobernanza. PLANEB define la figura empresarial y la ANEB coordina su aplicación en la red.",
       "linea": 982,
-      "cita": "La Bastarda Energética es una EPP bajo el Protocolo Bastardo de PLANEB."
+      "cita": "El Protocolo Bastardo de PLANDIG aporta la infraestructura técnica de gobernanza cuando se habilite."
     },
     {
       "nombre": "Red Bastarda",
@@ -290,9 +290,9 @@
       "cita": "Implementación de la Agencia del Litio del Cono Sur (ALCS) propuesta por PLANGEO."
     },
     {
-      "nombre": "Hub Logístico Austral",
+      "nombre": "Cooperación logística en Ushuaia",
       "alias": [
-        "Hub Logístico Austral"
+        "Ushuaia"
       ],
       "origen": "PLANGEO",
       "para_que": "Infraestructura portuaria de Ushuaia que serviría también para desplegar generación mareal.",
@@ -325,9 +325,9 @@
         "Licencia Territorial"
       ],
       "origen": "PLANTER",
-      "para_que": "Condiciona proyectos hidrocarburíferos y mineros a consulta previa y retorno comunitario.",
-      "linea": 1547,
-      "cita": "Licencia Territorial (reemplazo del RIGI)"
+      "para_que": "Complementa la concesión provincial y requiere consulta según corresponda. PLANTER L2 audita las regalías.",
+      "linea": 1554,
+      "cita": "Licencia Territorial adicional a la concesión provincial y auditoría de regalías en L2"
     },
     {
       "nombre": "Infraestructura Digital Soberana",
@@ -335,9 +335,9 @@
         "IDS"
       ],
       "origen": "PLANDIG",
-      "para_que": "Provee la smart grid IoT y la telemetría del Tablero Nacional de Energía.",
+      "para_que": "Requisitos de telemetría para el Tablero Nacional de Energía. La IDS sólo acredita identidad.",
       "linea": 1546,
-      "cita": "IDS provee Smart Grid IoT"
+      "cita": "Requisitos de telemetría para el Tablero Nacional de Energía. La IDS sólo acredita identidad."
     },
     {
       "nombre": "LANIA",
@@ -345,9 +345,9 @@
         "LANIA"
       ],
       "origen": "PLANDIG",
-      "para_que": "Infraestructura de cómputo soberana que el LANEF usa para simulaciones y modelado.",
+      "para_que": "Capacidad de simulación opcional para el LANEF tras la habilitación del estadio B, desde el tercer tramo. El segundo tramo funciona sin ella.",
       "linea": 794,
-      "cita": "la infraestructura de cómputo soberana del LANIA"
+      "cita": "El LANEF puede solicitar cómputo de LANIA para simulaciones y modelado únicamente tras la habilitación del estadio B de PLANDIG"
     },
     {
       "nombre": "Centros de la Vida",
@@ -363,17 +363,17 @@
   "cifras": [
     {
       "concepto": "Inversión total de PLANEN",
-      "valor": "USD 45.000-76.000 millones en 15 años",
+      "valor": "USD 45.700-76.500 millones en 15 años, incluida la preparación",
       "tipo": "presupuesto",
       "linea": 1602,
-      "cita": "La inversión total de PLANEN se estima en USD 45.000-76.000 millones en 15 años"
+      "cita": "La inversión total de PLANEN se estima en USD 45.700-76.500 millones en 15 años"
     },
     {
-      "concepto": "Regalías energéticas anuales al Fondo Soberano",
-      "valor": "USD 2.000-4.800 millones por año",
+      "concepto": "Escenarios sectoriales de ingresos",
+      "valor": "USD 2.000-4.800 millones anuales brutos, incluidos créditos de carbono separados de F08",
       "tipo": "fuente",
       "linea": 1139,
-      "cita": "| **Total regalías energéticas al Fondo Soberano** | | **2.000-4.800**"
+      "cita": "Los créditos de carbono se separan de las regalías de F08 | **2.000-4.800**"
     },
     {
       "concepto": "Escala de regalías de hidrocarburos",
@@ -432,18 +432,18 @@
       "cita": "Objetivo: 6-8% (cada pérdida es costo directo al usuario)"
     },
     {
-      "concepto": "Piso de financiamiento del LANEF",
-      "valor": "0,2% del PBI (~USD 1.000-1.300M/año)",
-      "tipo": "parametro",
-      "linea": 791,
-      "cita": "**0,2% del PBI** como piso dedicado a I+D energético"
+      "concepto": "Fuentes proyectadas a quince años",
+      "valor": "USD 28.000-48.000 millones, sujetos a disponibilidad y contrato",
+      "tipo": "fuente",
+      "linea": 1626,
+      "cita": "**28.000-48.000** | Escenarios sujetos a contratos, partidas y desembolsos."
     },
     {
-      "concepto": "Presupuesto constitucional protegido de la ANEN",
-      "valor": "mínimo 0,5% del PBI",
-      "tipo": "parametro",
-      "linea": 1471,
-      "cita": "mínimo 0,5% del PBI"
+      "concepto": "Potencia evitada del programa compartido con PLANVIV",
+      "valor": "200-300 MW equivalentes para 500.000 viviendas en quince años, sujetos a medición",
+      "tipo": "meta",
+      "linea": 1197,
+      "cita": "**200-300 MW equivalentes**, sujetos a medición."
     },
     {
       "concepto": "Total del programa LANEF a 15 años",
@@ -453,11 +453,11 @@
       "cita": "**TOTAL LANEF** | **USD 6.780-12.740M**"
     },
     {
-      "concepto": "Capitalización del Fondo solo por regalías energéticas",
-      "valor": "~USD 85.000M al 2043",
-      "tipo": "meta",
-      "linea": 1185,
-      "cita": "el Fondo acumularía ~USD 85.000M al 2043"
+      "concepto": "Reserva intergeneracional del Fondo Soberano Ciudadano",
+      "valor": "7% de los ingresos del FSC en régimen",
+      "tipo": "parametro",
+      "linea": 1176,
+      "cita": "Reserva intergeneracional | 7%"
     },
     {
       "concepto": "Techos solares financiados por la Bastarda",
@@ -477,9 +477,9 @@
   "acoples": [
     {
       "con": "PLANMON",
-      "que": "PLANEN transfiere regalías al Fondo Soberano por smart contract y provee dos de las tres fuentes de verificación de cada componente energético del peso-canasta.",
+      "que": "PLANMON puede estudiar las series energéticas abiertas en el laboratorio sin condicionar el funcionamiento de PLANEN.",
       "linea": 1166,
-      "cita": "PLANEN provee dos de las tres fuentes mínimas de verificación"
+      "cita": "El laboratorio de PLANMON puede contrastarlas con mediciones independientes"
     },
     {
       "con": "PLANAGUA",
@@ -495,21 +495,21 @@
     },
     {
       "con": "PLAN24CN",
-      "que": "La Bastarda Energética y una red renovable se entregan antes de que cada ciudad nueva reciba residentes; las ciudades nacen sin concesiones previas.",
+      "que": "Aporta parámetros para estudiar redes renovables en los laboratorios de diseño de ciudades nuevas.",
       "linea": 1543,
-      "cita": "Bastarda Energética antes de que la primera ciudad reciba residentes"
+      "cita": "Parámetros de redes renovables para los laboratorios de diseño, sin compromiso de obra."
     },
     {
       "con": "PLANDIG",
-      "que": "PLANDIG aporta telemetría, smart grid IoT y cómputo soberano; PLANEN sostiene energéticamente la infraestructura distribuida con cosecha electromagnética.",
+      "que": "Requisitos de telemetría para el Tablero Nacional de Energía. La IDS sólo acredita identidad.",
       "linea": 1546,
-      "cita": "IDS provee Smart Grid IoT y Tablero Nacional de Energía con telemetría"
+      "cita": "Requisitos de telemetría para el Tablero Nacional de Energía. La IDS sólo acredita identidad."
     },
     {
       "con": "PLANTER",
-      "que": "La Licencia Territorial condiciona proyectos hidrocarburíferos y mineros a consulta previa; PLANTER audita las regalías de hidrocarburos y litio.",
+      "que": "Bases y montos de regalías para conciliación con el fondo único. Sólo se registra el giro efectivo.",
       "linea": 1547,
-      "cita": "Licencia Territorial (reemplazo del RIGI) condiciona cualquier proyecto hidrocarburífero"
+      "cita": "Bases y montos de regalías para conciliación con el fondo único. Sólo se registra el giro efectivo."
     },
     {
       "con": "PLANMOV",
@@ -519,7 +519,7 @@
     },
     {
       "con": "PLANREP",
-      "que": "Los Centros de la Vida forman a trabajadores fósiles reconvertidos y a los nuevos oficios; PLANEN financia salario puente y jubilación anticipada.",
+      "que": "PLANREP aporta formación. PLANEN propone salario puente por cohorte sujeto a partida y jubilación anticipada voluntaria.",
       "linea": 1742,
       "cita": "Formación en los Centros de la Vida de PLANREP."
     },
@@ -534,46 +534,15 @@
       "que": "Residuos agrícolas convertidos en biogás y digestato; biochar y suelo vivo como vectores del programa de sistemas biológicos del LANEF.",
       "linea": 652,
       "cita": "Integración con PLANISV: los residuos agrícolas no son basura"
+    },
+    {
+      "que": "PLANVIV registra el costo integral de las 500.000 mejoras. PLANEN verifica MWh anuales por fuente y MW evitados en la hora pico, sin duplicar el ahorro.",
+      "con": "PLANVIV",
+      "linea": 1197,
+      "cita": "Con PLANVIV se intervienen las mismas 500.000 viviendas en 15 años."
     }
   ],
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "La ANEN recibe dos nombres desarrollados: «Agencia Nacional de Energía y Transición de Matriz» en la fase fundacional y en el glosario, y «Agencia Nacional de Energía y Frontera Tecnológica» en el título de la sección 9.",
-      "linea": 1365,
-      "cita": "(Agencia Nacional de Energía y Transición de Matriz)"
-    },
-    {
-      "con": "PLANMON",
-      "que": "El fondo receptor de las regalías se llama Fondo Soberano Bastardo en casi todo el documento y Fondo Soberano Ciudadano en la tabla de integración.",
-      "linea": 1556,
-      "cita": "capitalizan el Fondo Soberano Ciudadano"
-    },
-    {
-      "con": "interno",
-      "que": "La tesis numera a PLANEN como decimotercer mandato e invoca otros quince mandatos, mientras el canon declarado en la cabecera es de 27 PLANes más PLANRUTA.",
-      "linea": 164,
-      "cita": "PLANEN es el decimotercer mandato de ¡BASTA!"
-    },
-    {
-      "con": "interno",
-      "que": "El subsidio en 2038 aparece como 10-15% del nivel 2026 en la tabla de reducción, pero como 30% en los hitos de la fase 2.",
-      "linea": 1417,
-      "cita": "Subsidios energéticos reducidos al 30% del nivel 2026"
-    },
-    {
-      "con": "interno",
-      "que": "La Visión 2040 compara un fondo de USD 85.000-120.000M con el noruego y lo llama 15 veces menor per cápita; con los valores del documento la brecha es de más de cien veces.",
-      "linea": 1834,
-      "cita": "per cápita, es 15 veces menor que el noruego"
-    },
-    {
-      "con": "interno",
-      "que": "Se afirma que el 75% del subsidio beneficia a generadoras y distribuidoras, pero la tabla que lo descompone suma cerca del 87% en esos tres componentes.",
-      "linea": 232,
-      "cita": "el 75% del subsidio beneficia a empresas generadoras y distribuidoras"
-    }
-  ],
+  "tensiones": [],
   "sin_resolver": [
     {
       "que": "El documento admite que no se sabe si la extracción de salmuera afecta los acuíferos de agua dulce de la Puna, porque los modelos hidrogeológicos son aproximaciones.",
@@ -594,6 +563,11 @@
       "que": "La tercera y cuarta planta de GNL quedan sujetas a la demanda global, con evaluación cada cinco años.",
       "linea": 1428,
       "cita": "evaluación cada 5 años"
+    },
+    {
+      "que": "La diferencia entre los extremos correspondientes de costos y fuentes proyectadas está pendiente de conciliación.",
+      "linea": 1626,
+      "cita": "quedan USD 17.700-28.500M por conciliar."
     }
   ]
 }

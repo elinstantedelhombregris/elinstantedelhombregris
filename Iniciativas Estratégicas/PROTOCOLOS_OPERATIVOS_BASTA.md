@@ -66,7 +66,7 @@ Versión 1.0 | Marzo 2026
 
 Las secciones de integración de los 16 mandatos describen QUE fluye entre planes. Este documento describe COMO: formato, frecuencia, gobernanza, SLA, fallback.
 
-Cada mandato ¡BASTA! tiene su sección de integración donde enumera sus conexiones con los demas. PLANDIG (Seccion 18) mapea 14 conexiones. PLANAGUA (Seccion 18) mapea 9. PLANSEG (Seccion 10) mapea 14. PLANMON (Anexo C) mapea 15. Esas secciones definen la arquitectura logica — que dato necesita quien, y para que.
+Los apartados «Integración con el marco ¡BASTA!» de PLANDIG, PLANAGUA y PLANSEG y el anexo C de PLANMON describen los intercambios de datos. El registro y el grafo de dependencias distinguen entre requisitos iniciales y usos posteriores.
 
 Pero un flujo de datos sin protocolo operativo es una promesa vacia. Este documento convierte cada promesa en un contrato tecnico con formato, frecuencia, agencia responsable, tiempo maximo de entrega, calidad minima, y plan de contingencia.
 

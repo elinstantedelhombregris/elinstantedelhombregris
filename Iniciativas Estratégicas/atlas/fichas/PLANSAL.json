@@ -4,15 +4,21 @@
   "version": "1.0 — Marzo 2026",
   "tesis": "La salud sale de las doce dimensiones de la vida y no del sistema médico: una red comunitaria de Centros de Vitalidad, Familias Mentoras y una plataforma digital cultivan vitalidad, bajo un Pacto de Co-responsabilidad entre el Estado y cada ciudadano.",
   "problema": "Según el documento, el 80% de las enfermedades crónicas surge de cómo se vive: comida ultraprocesada, estrés laboral y económico, soledad y entornos hostiles. Tres subsistemas (público, obras sociales, prepagas) sin coordinación administran la enfermedad crónica como flujo de ingresos, con gasto cercano al 10% del PBI y resultados pobres.",
-  "resumen": "Propone una red de Centros de Vitalidad barriales, gobernados por asambleas, y un Sistema de Familias Mentoras que transmite hábitos de familia a familia. Suma una Plataforma Digital Nacional de autodiagnóstico en 12 áreas, los Ancianos de Sabiduría y programas para los primeros mil días y el trauma intergeneracional. La Agencia Nacional de Vitalidad Popular (ANVIP) coordina. El sistema médico se reconvierte en tres fases hacia emergencia y complejidad, con un protocolo de des-medicalización acompañada. Siete leyes sostienen el marco y un Tablero Nacional de Vitalidad mide resultados. El plan aclara que no reemplaza la medicina de emergencia, la discapacidad ni las infecciosas.",
-  "horizonte": "Fase 0 (meses 1-6) prepara la ANVIP y 10 barrios piloto; Fase 1 (años 1-3) demuestra; Fase 2 (años 3-7) escala a 500 Centros; Fase 3 (años 7-15) consolida 3.000+ Centros. Las siete leyes se aprueban hacia el año 5.",
-  "financiamiento": "El encabezado fija 1.8B/año más 2.0B de inversión a 24 meses; el cuerpo estima USD 6.000M en diez años, financiados por reasignación del gasto en enfermedad prevenible, impuesto a la azúcar industrial, obras sociales y cooperación internacional.",
-  "temas": ["salud", "cuidado-ciclo-de-vida", "democracia-participacion", "digital-datos"],
-
+  "resumen": "El piloto refuerza la atención primaria, el stock de medicamentos esenciales, la atención materno-infantil y el acceso a servicios nutricionales de los chicos elegibles en escuelas piloto. El escenario posterior de Vitalidad propone centros barriales y Familias Mentoras. La plataforma de autodiagnóstico queda sujeta al estadio B de PLANDIG. La eventual autarquía de la ANVIP requiere evaluación y ley.",
+  "horizonte": "A los 90 días de la habilitación se evalúan 1.000 centros. Al mes 24 del programa se exigen 5.000 centros de atención primaria y acceso nutricional para todos los chicos elegibles de escuelas piloto.",
+  "financiamiento": "USD 1.800M de operación anual y USD 2.000M de inversión en 24 meses. F09 contra desembolso y F01 como respaldo asignado por Economía. El escenario de Vitalidad a diez años cuesta USD 6.000M y requiere autorización separada.",
+  "temas": [
+    "salud",
+    "cuidado-ciclo-de-vida",
+    "democracia-participacion",
+    "digital-datos"
+  ],
   "conceptos": [
     {
       "nombre": "La Fábrica de Enfermos",
-      "alias": ["Fábrica de Enfermos"],
+      "alias": [
+        "Fábrica de Enfermos"
+      ],
       "tipo": "termino",
       "que_es": "Metáfora central del plan: la cadena de cinco fases (envenenamiento, desconexión, escape, síntoma, captura) que produce pacientes crónicos y que el sistema médico administra como último eslabón.",
       "seccion": null,
@@ -21,7 +27,10 @@
     },
     {
       "nombre": "12 Raíces de la Salud",
-      "alias": ["12 Raíces de la Salud", "12 Raíces"],
+      "alias": [
+        "12 Raíces de la Salud",
+        "12 Raíces"
+      ],
       "tipo": "termino",
       "que_es": "Las doce dimensiones de la vida (cuerpo, alimentación, vínculos, familia, tribu, trabajo, dinero, crecimiento, sentido, juego, entorno, comunidad) de cuyo cultivo resulta la salud; organizan diagnóstico, intervenciones e indicadores.",
       "seccion": null,
@@ -30,7 +39,11 @@
     },
     {
       "nombre": "Red Nacional de Centros de Vitalidad",
-      "alias": ["Red Nacional de Centros de Vitalidad", "Centros de Vitalidad", "Centro de Vitalidad"],
+      "alias": [
+        "Red Nacional de Centros de Vitalidad",
+        "Centros de Vitalidad",
+        "Centro de Vitalidad"
+      ],
       "tipo": "mecanismo",
       "que_es": "Espacio barrial comunitario, ni estatal ni privado, con huerta, cocina colectiva, sala de silencio y consultorio de orientación; gobernado por asamblea y financiado con gasto reasignado de enfermedad prevenible.",
       "seccion": "9.1",
@@ -39,7 +52,11 @@
     },
     {
       "nombre": "Sistema de Familias Mentoras",
-      "alias": ["Sistema de Familias Mentoras", "Familias Mentoras", "Familia Mentora"],
+      "alias": [
+        "Sistema de Familias Mentoras",
+        "Familias Mentoras",
+        "Familia Mentora"
+      ],
       "tipo": "mecanismo",
       "que_es": "Red horizontal de familias que transformaron su vida y acompañan a tres a cinco familias del barrio durante un año; se eligen por transformación demostrada y no por título.",
       "seccion": "9.2",
@@ -48,7 +65,10 @@
     },
     {
       "nombre": "Ancianos de Sabiduría",
-      "alias": ["Ancianos de Sabiduría", "Anciana de Sabiduría"],
+      "alias": [
+        "Ancianos de Sabiduría",
+        "Anciana de Sabiduría"
+      ],
       "tipo": "programa",
       "que_es": "Programa que da a los adultos mayores roles activos en los Centros: maestros de cocina, narradores, mediadores, mentores de huerta, historiadores orales y artesanos.",
       "seccion": "9.3",
@@ -57,7 +77,9 @@
     },
     {
       "nombre": "Plataforma Digital Nacional",
-      "alias": ["Plataforma Digital Nacional"],
+      "alias": [
+        "Plataforma Digital Nacional"
+      ],
       "tipo": "mecanismo",
       "que_es": "Plataforma pública, de código abierto, sin publicidad ni venta de datos, con autodiagnóstico en las 12 áreas, plan personalizado, seguimiento de hábitos y conexión con Centros y Familias Mentoras.",
       "seccion": "9.4",
@@ -66,16 +88,22 @@
     },
     {
       "nombre": "Agencia Nacional de Vitalidad Popular",
-      "alias": ["Agencia Nacional de Vitalidad Popular", "ANVIP"],
+      "alias": [
+        "Agencia Nacional de Vitalidad Popular",
+        "ANVIP"
+      ],
       "tipo": "institucion",
-      "que_es": "Órgano rector de PLANSAL: ente autárquico fuera del Ministerio de Salud, con directorio tripartito (Centros, Guías, Familias Mentoras), dirección por concurso con mandato de cinco años y partida presupuestaria propia.",
+      "que_es": "El Ministerio de Salud coordina el piloto. La agencia rectora se propone para la expansión, con autonomía condicionada a la evaluación y a una ley posterior.",
       "seccion": "14.1",
-      "linea": 1483,
-      "cita": "Agencia Nacional de Vitalidad Popular (ANVIP)"
+      "linea": 1485,
+      "cita": "En la primera etapa, el Ministerio de Salud coordina la atención primaria. La **Agencia Nacional de Vitalidad Popular (ANVIP)** se propone para el escenario de expansión, con autonomía y"
     },
     {
       "nombre": "Guías de Vitalidad",
-      "alias": ["Guías de Vitalidad", "Guía de Vitalidad"],
+      "alias": [
+        "Guías de Vitalidad",
+        "Guía de Vitalidad"
+      ],
       "tipo": "figura",
       "que_es": "Profesión nueva formada en salud integral, no médicos, que opera en los Centros y acompaña cambios de hábitos; en 2040 incluye médicos reconvertidos. Matrícula profesional creada por la Ley de Vitalidad Popular.",
       "seccion": "9.1",
@@ -84,7 +112,9 @@
     },
     {
       "nombre": "Pacto de Co-responsabilidad",
-      "alias": ["Pacto de Co-responsabilidad"],
+      "alias": [
+        "Pacto de Co-responsabilidad"
+      ],
       "tipo": "mecanismo",
       "que_es": "Compromiso de dos firmas: diez obligaciones del Estado (dejar de envenenar) y ocho compromisos voluntarios del ciudadano (decidir, moverse, alimentarse, sentir, conectar, descansar, buscar sentido, acompañar).",
       "seccion": "6",
@@ -93,7 +123,10 @@
     },
     {
       "nombre": "Protocolo de Des-medicalización Acompañada",
-      "alias": ["Protocolo de Des-medicalización Acompañada", "Ruta de Des-medicalización Acompañada"],
+      "alias": [
+        "Protocolo de Des-medicalización Acompañada",
+        "Ruta de Des-medicalización Acompañada"
+      ],
       "tipo": "mecanismo",
       "que_es": "Cuatro reglas para reducir medicación crónica: nunca contra el médico, indicadores biológicos como juez, gradualidad de un fármaco por vez y registro digital completo en la plataforma.",
       "seccion": "10.2",
@@ -102,7 +135,9 @@
     },
     {
       "nombre": "Tablero Nacional de Vitalidad",
-      "alias": ["Tablero Nacional de Vitalidad"],
+      "alias": [
+        "Tablero Nacional de Vitalidad"
+      ],
       "tipo": "metrica",
       "que_es": "Panel público en tiempo real con los indicadores de vitalidad, desagregado por provincia, municipio y barrio, alimentado por Centros, Familias Mentoras y la Plataforma Digital.",
       "seccion": "12",
@@ -111,7 +146,9 @@
     },
     {
       "nombre": "Índice Nacional de Vitalidad",
-      "alias": ["Índice Nacional de Vitalidad"],
+      "alias": [
+        "Índice Nacional de Vitalidad"
+      ],
       "tipo": "metrica",
       "que_es": "Indicador inspirado en la Felicidad Interior Bruta de Bután, operacionalizado por las 12 dimensiones de la vida, propuesto como complemento del PBI.",
       "seccion": "2.4",
@@ -120,7 +157,9 @@
     },
     {
       "nombre": "Programa Nacional de Recuperación de la Cena Familiar",
-      "alias": ["Programa Nacional de Recuperación de la Cena Familiar"],
+      "alias": [
+        "Programa Nacional de Recuperación de la Cena Familiar"
+      ],
       "tipo": "programa",
       "que_es": "Campaña nacional en tres niveles (sensibilización, recetas simples y económicas, medición) para recuperar la cena familiar compartida, que se incorpora como indicador de vitalidad.",
       "seccion": "7.4",
@@ -129,7 +168,9 @@
     },
     {
       "nombre": "Programa Nacional de Parto Respetado",
-      "alias": ["Programa Nacional de Parto Respetado"],
+      "alias": [
+        "Programa Nacional de Parto Respetado"
+      ],
       "tipo": "programa",
       "que_es": "Aplicación obligatoria de la Ley 25.929, formación perinatal, auditoría de cesáreas hacia el rango OMS de 10-15%, contacto piel con piel y clampeo tardío del cordón como estándar.",
       "seccion": "4.4",
@@ -138,7 +179,9 @@
     },
     {
       "nombre": "Círculos de palabra",
-      "alias": ["círculos de palabra"],
+      "alias": [
+        "círculos de palabra"
+      ],
       "tipo": "mecanismo",
       "que_es": "Encuentros grupales facilitados en cada Centro donde las personas cuentan historias familiares y nombran lo no dicho, como espacio comunitario para el trauma intergeneracional.",
       "seccion": "5.4",
@@ -147,7 +190,9 @@
     },
     {
       "nombre": "Trabajo de linaje",
-      "alias": ["trabajo de linaje"],
+      "alias": [
+        "trabajo de linaje"
+      ],
       "tipo": "mecanismo",
       "que_es": "Módulo del Sistema de Familias Mentoras en que cada familia traza su historia generacional, identifica traumas no procesados y realiza un acto simbólico de cierre.",
       "seccion": "5.4",
@@ -156,16 +201,20 @@
     },
     {
       "nombre": "Fondo de Vitalidad",
-      "alias": ["Fondo de Vitalidad"],
+      "alias": [
+        "Fondo de Vitalidad"
+      ],
       "tipo": "fondo",
-      "que_es": "Fondo que financia la expansión de los Centros, capitalizado con el ahorro de la reforma sanitaria: menos internaciones, menos medicamentos crónicos, menos ausentismo.",
+      "que_es": "Fondo para la expansión de los Centros de Vitalidad. Solo admite ahorros sanitarios verificados y reasignados.",
       "seccion": "21",
       "linea": 2116,
-      "cita": "El Fondo de Vitalidad que PLANSAL propone para financiar la expansión de los Centros"
+      "cita": "Solo los ahorros verificados y reasignados podrán capitalizar el Fondo de Vitalidad para la expansión de los Centros."
     },
     {
       "nombre": "Ley de Vitalidad Popular",
-      "alias": ["Ley de Vitalidad Popular"],
+      "alias": [
+        "Ley de Vitalidad Popular"
+      ],
       "tipo": "norma",
       "que_es": "Ley nueva que reconoce a Centros, Familias Mentoras y Guías de Vitalidad y obliga a obras sociales y prepagas a cubrir programas de vitalidad como prestaciones.",
       "seccion": "15.2",
@@ -174,7 +223,9 @@
     },
     {
       "nombre": "Ley de Alimentación Real",
-      "alias": ["Ley de Alimentación Real"],
+      "alias": [
+        "Ley de Alimentación Real"
+      ],
       "tipo": "norma",
       "que_es": "Reforma sobre la Ley 27.642: restringe ultraprocesados en instituciones públicas, crea impuesto a la azúcar industrial afectado a los Centros y regula la publicidad dirigida a menores de 16.",
       "seccion": "15.1",
@@ -183,7 +234,9 @@
     },
     {
       "nombre": "Recetas verdes",
-      "alias": ["Recetas verdes"],
+      "alias": [
+        "Recetas verdes"
+      ],
       "tipo": "mecanismo",
       "que_es": "Prescripción médica formal de horas semanales en contacto con la naturaleza, incorporada al protocolo de atención de los Centros y del sistema público.",
       "seccion": "7.11",
@@ -192,7 +245,9 @@
     },
     {
       "nombre": "Paneles Ciudadanos de Salud",
-      "alias": ["Paneles Ciudadanos de Salud"],
+      "alias": [
+        "Paneles Ciudadanos de Salud"
+      ],
       "tipo": "mecanismo",
       "que_es": "Paneles que deliberan las prioridades sanitarias de cada región con información real, inspirados en el modelo de PLANJUS.",
       "seccion": null,
@@ -201,7 +256,9 @@
     },
     {
       "nombre": "Consejo Nacional de Familias Mentoras",
-      "alias": ["Consejo Nacional de Familias Mentoras"],
+      "alias": [
+        "Consejo Nacional de Familias Mentoras"
+      ],
       "tipo": "institucion",
       "que_es": "Órgano formado por los coordinadores regionales de las redes de Familias Mentoras, con representación directa en el tercio de Familias del Directorio de ANVIP.",
       "seccion": "14.3",
@@ -209,11 +266,12 @@
       "cita": "Consejo Nacional de Familias Mentoras"
     }
   ],
-
   "usa": [
     {
       "nombre": "ArgenCloud",
-      "alias": ["ArgenCloud"],
+      "alias": [
+        "ArgenCloud"
+      ],
       "origen": "PLANDIG",
       "para_que": "Alojar la plataforma de autodiagnóstico, la historia clínica única y la IA poblacional; en tranche-1 queda diferido y se opera con capacidades del estadio A.",
       "linea": 2150,
@@ -221,15 +279,20 @@
     },
     {
       "nombre": "Casas JUS",
-      "alias": ["Casas JUS"],
+      "alias": [
+        "Casas JUS"
+      ],
       "origen": "PLANJUS",
-      "para_que": "Mediación comunitaria gratuita y vinculante para conflictos internos de los Centros de Vitalidad.",
+      "para_que": "Las Casas JUS ofrecen una vía de mediación comunitaria para las controversias no resueltas en los Centros de Vitalidad.",
       "linea": 1517,
-      "cita": "se derivan a *Casas JUS* (ver PLANJUS, Sección 6)"
+      "cita": "se derivan a *Casas JUS* (ver PLANJUS, Sección 5.5) para solicitar mediación comunitaria"
     },
     {
       "nombre": "Bastarda Sanitaria",
-      "alias": ["Bastarda Sanitaria", "Bastardas Sanitarias"],
+      "alias": [
+        "Bastarda Sanitaria",
+        "Bastardas Sanitarias"
+      ],
       "origen": "PLANEB",
       "para_que": "Farmacias al costo que distribuyen genéricos y comparten datos con los Centros de Vitalidad.",
       "linea": 2108,
@@ -237,7 +300,9 @@
     },
     {
       "nombre": "Estación Barrial",
-      "alias": ["Estación Barrial"],
+      "alias": [
+        "Estación Barrial"
+      ],
       "origen": "PLANSEG",
       "para_que": "Unidad de seguridad barrial cuya pacificación del territorio PLANSAL mide como caída de consultas por ansiedad y violencia doméstica.",
       "linea": 2130,
@@ -245,7 +310,9 @@
     },
     {
       "nombre": "Mesas Largas",
-      "alias": ["Mesas Largas"],
+      "alias": [
+        "Mesas Largas"
+      ],
       "origen": "PLANCUL",
       "para_que": "Espacios culturales de cocina y comida compartida que funcionan como salud comunitaria sin receta.",
       "linea": 2166,
@@ -253,15 +320,19 @@
     },
     {
       "nombre": "peso-canasta",
-      "alias": ["peso-canasta"],
+      "alias": [
+        "peso-canasta"
+      ],
       "origen": "PLANMON",
-      "para_que": "Unidad de cuenta estable para medir en términos duros el costo de prevenir frente al de tratar.",
+      "para_que": "Unidad de cuenta para comparar costos sanitarios. Los registros médicos se mantienen separados de la composición y ponderación de la canasta monetaria.",
       "linea": 2116,
-      "cita": "Cuando el peso-canasta dice que prevenir diabetes cuesta X"
+      "cita": "PLANSAL usa el peso-canasta de PLANMON como unidad de cuenta para comparar costos de prevención y tratamiento."
     },
     {
       "nombre": "Ocho ramas de trabajo vivo",
-      "alias": ["ramas de trabajo vivo"],
+      "alias": [
+        "ramas de trabajo vivo"
+      ],
       "origen": "PLANREP",
       "para_que": "Destino laboral con sentido para quienes dejan empleos que enferman; los Centros son puerta de entrada a esas ramas.",
       "linea": 134,
@@ -269,14 +340,15 @@
     },
     {
       "nombre": "Ley ANCV",
-      "alias": ["ANCV"],
+      "alias": [
+        "ANCV"
+      ],
       "origen": "PLANCUIDADO",
       "para_que": "Marco de PLANCUIDADO con el que la atención primaria territorial se articula desde la Fase 1.",
       "linea": 2278,
       "cita": "Fase 0 de PLANCUIDADO es Ley ANCV + piloto registral"
     }
   ],
-
   "cifras": [
     {
       "concepto": "Presupuesto canónico declarado en el encabezado",
@@ -335,32 +407,32 @@
       "cita": "**10 Centros de Vitalidad operativos:** Uno por barrio piloto."
     },
     {
-      "concepto": "Promesa pública medible de centros de salud",
-      "valor": "5.000 centros funcionando en 24 meses",
+      "concepto": "Meta pública de atención primaria al mes 24",
+      "valor": "5.000 centros con stock garantizado y atención materno-infantil",
       "tipo": "plazo",
       "linea": 2328,
-      "cita": "En 24 meses, cinco mil centros de salud van a estar funcionando con stock garantizado"
+      "cita": "Al mes 24 del programa común, cinco mil centros de salud van a estar funcionando con stock garantizado y atención materno-infantil."
     },
     {
-      "concepto": "Piso presupuestario de la ANVIP",
-      "valor": "5% del gasto total en salud, creciente al 15% en 10 años",
+      "concepto": "Escalón 2 de PLANPACTO para salud de base",
+      "valor": "0,50% del PBI para la función en el escenario central",
       "tipo": "parametro",
       "linea": 1499,
-      "cita": "propuesta inicial: 5%, creciente al 15% en 10 años"
+      "cita": "**Presupuesto.** La salud de base ocupa el segundo escalón de PLANPACTO, equivalente a 0,50% del PBI en el escenario central. La asignación para prevención del 5% del gasto total en salud, con"
     },
     {
-      "concepto": "Ahorro neto proyectado con reducción del 30% del gasto prevenible",
-      "valor": "~USD 7.200M por año; beneficio fiscal neto ~USD 6.600M",
+      "concepto": "Ahorro anual estimado con reducción del gasto prevenible del 30%",
+      "valor": "USD 7.800M brutos y USD 7.200M netos",
       "tipo": "meta",
-      "linea": 1398,
-      "cita": "el ahorro neto es de ~USD 7.200 millones por año"
+      "linea": 1951,
+      "cita": "Una reducción del 30% sobre USD 26.000M equivale a USD 7.800M de ahorro anual bruto. Descontando los USD 600M anuales medios de inversión, el escenario proyecta USD 7.200M netos al año."
     },
     {
-      "concepto": "Retorno por peso invertido en prevención",
-      "valor": "5 a 8 pesos a 5 años; 12 a 20 pesos a 10 años",
+      "concepto": "Hipótesis de ahorro bruto en tratamiento por peso invertido en prevención",
+      "valor": "5–8 pesos a cinco años y 12–20 a diez años, sujetos a validación",
       "tipo": "parametro",
       "linea": 1388,
-      "cita": "ahorra entre 5 y 8 pesos en tratamiento a 5 años, y entre 12 y 20 pesos a 10 años"
+      "cita": "La hipótesis de trabajo estima un ahorro bruto acumulado en tratamientos de 5 a 8 pesos a cinco años y de 12 a 20 pesos a diez años por cada peso invertido en prevención. Son escenarios"
     },
     {
       "concepto": "Esperanza de vida saludable (HALE) a 2036",
@@ -370,11 +442,11 @@
       "cita": "Esperanza de vida saludable (HALE) | ~66 años (OMS) | 71 años (+5)"
     },
     {
-      "concepto": "Licencia parental extendida",
-      "valor": "6 meses para persona gestante, 3 meses para co-progenitor",
+      "concepto": "Propuesta de licencia parental",
+      "valor": "6 meses para persona gestante. Mínimo de 30 días para co-progenitor con meta de 3 meses.",
       "tipo": "parametro",
       "linea": 1600,
-      "cita": "6 meses para persona gestante (hoy son 90 días), 3 meses para co-progenitor"
+      "cita": "**Propuesta:** 6 meses para la persona gestante y un mínimo inicial de 30 días para el co-progenitor, con meta de 3 meses al habilitarse el financiamiento tripartito. Extensión a 9 meses en"
     },
     {
       "concepto": "Espacio verde público mínimo por habitante en proyectos nuevos",
@@ -384,14 +456,13 @@
       "cita": "Mínimo de 10 m² de espacio verde público por habitante en todo proyecto urbanístico nuevo"
     },
     {
-      "concepto": "Zona de exclusión de fumigación",
-      "valor": "mínimo 1.500 metros de áreas pobladas, escuelas, hospitales y cursos de agua",
-      "tipo": "parametro",
-      "linea": 1612,
-      "cita": "mínimo 1.500 metros de áreas pobladas, escuelas, hospitales y cursos de agua"
+      "concepto": "Acceso efectivo a atención nutricional al mes 24",
+      "valor": "100% de los chicos elegibles de las escuelas piloto",
+      "tipo": "meta",
+      "linea": 2328,
+      "cita": "El 100% de los chicos elegibles de las escuelas piloto tendrá acceso efectivo a atención nutricional."
     }
   ],
-
   "acoples": [
     {
       "con": "PLANDIG",
@@ -401,15 +472,15 @@
     },
     {
       "con": "PLANCUIDADO",
-      "que": "La atención primaria territorial de PLANSAL funciona como ventana clínica que lee los Pactos de PLANCUIDADO como dato de salud; ambos comparten lo materno-infantil.",
+      "que": "La Red de Cuidado canaliza necesidades y derivaciones autorizadas hacia la APS territorial.",
       "linea": 2288,
-      "cita": "APS territorial provee la ventana clínica que lee Pactos como dato de salud"
+      "cita": "La Red de Cuidado canaliza necesidades y derivaciones autorizadas hacia la APS territorial."
     },
     {
       "con": "PLANSUS",
-      "que": "PLANSUS habilita el uso terapéutico de sustancias y psicodélicos; sus protocolos clínicos alimentan la medicina mental de PLANSAL y la ANVIP coordina la prescripción.",
+      "que": "El Puente Sanitario requiere capacidad de atención y partida de PLANSAL. La investigación y la reducción de daños no dependen de ventas.",
       "linea": 2279,
-      "cita": "PLANSUS habilita el uso terapéutico de sustancias e incluidos psicodélicos"
+      "cita": "El Puente Sanitario requiere capacidad de atención y partida de PLANSAL. La investigación y la reducción de daños no dependen de ventas."
     },
     {
       "con": "PLANAGUA",
@@ -461,9 +532,9 @@
     },
     {
       "con": "PLANMON",
-      "que": "PLANMON aporta la canasta como vara de costos y la arquitectura financiera para que el ahorro sanitario capitalice el Fondo de Vitalidad.",
-      "linea": 2116,
-      "cita": "se capitaliza con el ahorro que genera la reforma del sistema de salud"
+      "que": "PLANSAL expresa los costos sanitarios en peso-canasta. Los precios médicos observados no modifican la canasta de bienes de PLANMON.",
+      "linea": 2162,
+      "cita": "PLANMON define el peso-canasta a partir de bienes producidos en la Argentina. PLANSAL expresa los costos de prevención y tratamiento en esa unidad. Los datos de la Bastarda Sanitaria y la ANVIP"
     },
     {
       "con": "PLANSEG",
@@ -478,46 +549,7 @@
       "cita": "los Centros de Vitalidad son fuente de empleo digno para trabajadores reconvertidos"
     }
   ],
-
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "El encabezado prohíbe nuevas agencias autónomas en tranche-1, pero el plan crea la ANVIP como ente autárquico independiente del Ministerio de Salud desde la Fase 0.",
-      "linea": 18,
-      "cita": "sin nuevas agencias autónomas en tranche-1"
-    },
-    {
-      "con": "PLANDIG",
-      "que": "La Plataforma Digital Nacional con autodiagnóstico es pilar del plan y está prevista en la Fase 0, pero el parche de PLANDIG difiere la plataforma de autodiagnóstico al estadio B.",
-      "linea": 2154,
-      "cita": "La plataforma de autodiagnóstico se difiere al estadio B."
-    },
-    {
-      "con": "interno",
-      "que": "El encabezado fija 1.8B/año de presupuesto canónico, mientras el argumento económico estima USD 600M por año (6.000M en diez años).",
-      "linea": 12,
-      "cita": "1.8B/año + 2.0B inv 24m"
-    },
-    {
-      "con": "interno",
-      "que": "La estrategia con la industria habla de 5.000 Centros y 2 millones de Familias Mentoras, cuando el cronograma y la inversión llegan a 3.000+ Centros y 25.000+ Familias Mentoras.",
-      "linea": 1677,
-      "cita": "A escala — 5.000 Centros, 2 millones de Familias Mentoras, 30 millones de personas impactadas"
-    },
-    {
-      "con": "interno",
-      "que": "Con una reducción del 30% el ahorro anual se calcula en USD 7.200 millones en la Sección 11 y en USD 7.800 millones en la respuesta a la Crítica 5.",
-      "linea": 1951,
-      "cita": "el ahorro anual sería de USD 7.800 millones"
-    },
-    {
-      "con": "interno",
-      "que": "El documento habla de dieciséis mandatos de ¡BASTA! cuando el canon actual es de 27 PLANes temáticos más PLANRUTA.",
-      "linea": 104,
-      "cita": "Hay una filosofía que atraviesa los dieciséis mandatos del proyecto ¡BASTA!"
-    }
-  ],
-
+  "tensiones": [],
   "sin_resolver": [
     {
       "que": "Varias líneas base del Tablero Nacional (soledad, adicciones, consultas crónicas, gasto en medicamentos, parto respetado) no existen y se medirán en tranche-1.",

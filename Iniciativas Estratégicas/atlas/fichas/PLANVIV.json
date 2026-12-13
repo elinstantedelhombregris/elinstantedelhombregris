@@ -4,24 +4,32 @@
   "version": "3.0 — Marzo 2026",
   "tesis": "El déficit habitacional se cierra atacando seis dimensiones a la vez: vivienda al costo en suelo en fideicomiso perpetuo, hipoteca en unidad de cuenta estable, urbanización in situ de villas, retrofit térmico, mercado transparente y una plataforma digital que coordina a todos los actores.",
   "problema": "Según el documento, el déficit es de 3,5 millones de viviendas, con 1,7 millones de hogares hacinados, 1.800 asentamientos sin servicios ni títulos y cuatro millones de familias en alquileres precarios. El crédito hipotecario pesa 1% del PBI por la inflación, la especulación encarece el suelo y PROCREAR construyó menos de 100.000 viviendas en diez años.",
-  "resumen": "PLANVIV propone seis pilares: la Bastarda Inmobiliaria, que construye y alquila al costo sobre suelo en fideicomiso perpetuo; el Crédito Hipotecario Bastardo en peso-canasta, con Canasta-Lite como unidad de arranque; la urbanización de 1.800 asentamientos sin demolerlos; el retrofit térmico de 500.000 viviendas sociales; la facilitación del mercado con la Bolsa de Alquiler Bastarda; y la plataforma Housing OS con Hubs de Manufactura Local. Suma estrategias transversales (cooperativas, densificación, vouchers, captura de valor del suelo, kits de autoconstrucción) y una agencia, ANVIV, con panel ciudadano y tablero público.",
-  "horizonte": "Pre-Fase de preparación y Pre-Fase 0 de pilotos de validación; Fase 0 en 2026 sin leyes nuevas; Fase 1 años 1-5 (hasta 2031); Fase 2 años 5-10 (hasta 2036); Fase 3 años 10-15, con metas a 2040.",
-  "financiamiento": "Costo central de USD 80.000-120.000 millones en 15 años. Fuentes: retorno de créditos, alquileres y fees del ecosistema, Fondo Soberano, crédito multilateral y un piso presupuestario nacional del 2% del PBI. El texto admite que el rango inferior queda ajustado frente al costo.",
-  "temas": ["vivienda-ciudad", "moneda-finanzas", "digital-datos", "trabajo-produccion"],
-
+  "resumen": "PLANVIV propone construir y alquilar al costo sobre suelo en fideicomiso, ofrecer créditos en Canasta-Lite, urbanizar 1.800 asentamientos y mejorar el aislamiento de 500.000 viviendas sociales. La Bolsa de Alquiler Bastarda gestiona contratos y Housing OS conecta a familias, municipios, constructoras y bancos. ANVIV coordina el programa y publica los resultados. Se ensayan cooperativas, densificación, subsidios temporales para alquiler y kits de autoconstrucción. Los pilotos requieren financiamiento confirmado y autorización.",
+  "horizonte": "El piloto prevé 5.000 mejoras en 90 días desde la firma de LMV-03 y la confirmación de fondos. Al mes 24 de la cartera se proyectan 80.000 viviendas mejoradas y 200.000 hogares con alquiler protegido. El programa abarca 15 años.",
+  "financiamiento": "Costo bruto de USD 71.500-112.000 millones en 15 años. Cobros y crédito proyectados por USD 38.000-70.000 millones. Los aportes públicos y bonos se computan al asignarse. El escalón 4 de PLANPACTO sirve de referencia y el Fondo Soberano queda excluido.",
+  "temas": [
+    "vivienda-ciudad",
+    "moneda-finanzas",
+    "digital-datos",
+    "trabajo-produccion"
+  ],
   "conceptos": [
     {
       "nombre": "ANVIV — Agencia Nacional de Vivienda y Hábitat",
-      "alias": ["ANVIV"],
+      "alias": [
+        "ANVIV"
+      ],
       "tipo": "institucion",
-      "que_es": "Agencia que coordina todo el programa: directorio de nueve miembros, piso presupuestario, panel ciudadano y convenios de adhesión con las provincias. Opera además el Tablero y Housing OS.",
+      "que_es": "Equipo ejecutor de MinHabitat en el primer tramo. Coordina los pilotos, el Tablero y Housing OS. El diseño institucional definitivo se evalúa tras el piloto.",
       "seccion": "11",
-      "linea": 1489,
-      "cita": "ANVIV — AGENCIA NACIONAL DE VIVIENDA Y HÁBITAT"
+      "linea": 1495,
+      "cita": "Durante el primer tranche ANVIV es el equipo ejecutor de MinHabitat."
     },
     {
       "nombre": "Bastarda Inmobiliaria",
-      "alias": ["Bastarda Inmobiliaria"],
+      "alias": [
+        "Bastarda Inmobiliaria"
+      ],
       "tipo": "institucion",
       "que_es": "Empresa Bastarda constituida como fideicomiso de propósito perpetuo que construye y alquila vivienda al costo, sin accionistas ni margen, con gobernanza DAO de cuatro capas.",
       "seccion": "5.1",
@@ -30,7 +38,9 @@
     },
     {
       "nombre": "Fideicomiso de Suelo Perpetuo",
-      "alias": ["Fideicomiso de Suelo Perpetuo"],
+      "alias": [
+        "Fideicomiso de Suelo Perpetuo"
+      ],
       "tipo": "mecanismo",
       "que_es": "El suelo adquirido por compra o cesión estatal queda en el fideicomiso para siempre; los residentes compran o alquilan la vivienda pero no el suelo.",
       "seccion": "5.2",
@@ -39,7 +49,9 @@
     },
     {
       "nombre": "Células de Desarrollo Comunitario",
-      "alias": ["Células de Desarrollo Comunitario"],
+      "alias": [
+        "Células de Desarrollo Comunitario"
+      ],
       "tipo": "mecanismo",
       "que_es": "Modelo de comunidad en tres escalas (Núcleo, Célula, Barrio) con equipamiento comunitario presupuestado desde el día cero y co-diseño obligatorio de cuatro semanas con las familias.",
       "seccion": "5.4",
@@ -48,25 +60,31 @@
     },
     {
       "nombre": "Crédito Hipotecario Bastardo",
-      "alias": ["Crédito Hipotecario Bastardo"],
+      "alias": [
+        "Crédito Hipotecario Bastardo"
+      ],
       "tipo": "programa",
-      "que_es": "Hipoteca a 20-30 años denominada en peso-canasta, canalizada por la Bastarda Financiera, con cuota máxima del 25% del ingreso, mora con plan de reestructuración y sin penalidad de prepago.",
+      "que_es": "Hipoteca a 20-30 años en Canasta-Lite, con bancos adheridos al piloto. La cuota inicial se limita al 25% del ingreso verificable o al 20% del estimado.",
       "seccion": "6.2",
       "linea": 806,
-      "cita": "El Crédito Hipotecario Bastardo es un préstamo denominado en peso-canasta"
+      "cita": "El Crédito Hipotecario Bastardo se denomina en Canasta-Lite"
     },
     {
       "nombre": "Canasta-Lite",
-      "alias": ["Canasta-Lite"],
+      "alias": [
+        "Canasta-Lite"
+      ],
       "tipo": "mecanismo",
-      "que_es": "Unidad de cuenta propia de PLANVIV, que no requiere PLANMON ni ley: canasta de RIPTE, dólar MEP, costo de construcción y canasta alimentaria, publicada mensualmente por ANVIV y habilitada por circular del BCRA.",
+      "que_es": "Unidad de cuenta de PLANVIV basada en RIPTE, dólar MEP, costo de construcción y canasta alimentaria. Requiere habilitación y adhesión bancaria. Funciona con independencia de PLANMON.",
       "seccion": "6.4",
       "linea": 831,
       "cita": "Una unidad de cuenta que funciona desde el Día 1"
     },
     {
       "nombre": "Housing OS",
-      "alias": ["Housing OS"],
+      "alias": [
+        "Housing OS"
+      ],
       "tipo": "mecanismo",
       "que_es": "Plataforma digital de coordinación que conecta ciudadanos, municipios, constructoras, proveedores y bancos; ruta datos sin centralizarlos. Tiene versión Lite por WhatsApp para municipios sin informática.",
       "seccion": "10.1",
@@ -75,7 +93,11 @@
     },
     {
       "nombre": "Housing Switch y Dirección Habitacional Virtual (DHV)",
-      "alias": ["Housing Switch", "Dirección Habitacional Virtual", "DHV"],
+      "alias": [
+        "Housing Switch",
+        "Dirección Habitacional Virtual",
+        "DHV"
+      ],
       "tipo": "mecanismo",
       "que_es": "Identidad habitacional portable para cada ciudadano y conmutador que verifica identidad, propiedad, ingresos y crédito en tiempo real por interfaces estandarizadas, sin almacenar todo en un solo sistema.",
       "seccion": "10.2",
@@ -84,7 +106,9 @@
     },
     {
       "nombre": "Stack Conductual de Morosidad",
-      "alias": ["Stack Conductual"],
+      "alias": [
+        "Stack Conductual"
+      ],
       "tipo": "mecanismo",
       "que_es": "Ocho capas de intervención antes de la acción legal, desde el recordatorio amistoso hasta la refinanciación; busca bajar la morosidad histórica del 38% a menos del 10%.",
       "seccion": "10.2",
@@ -93,7 +117,9 @@
     },
     {
       "nombre": "ViviendaCover",
-      "alias": ["ViviendaCover"],
+      "alias": [
+        "ViviendaCover"
+      ],
       "tipo": "mecanismo",
       "que_es": "Garantía y seguro para todas las partes: reemplaza la garantía propietaria, protege al constructor contra impagos y cubre al comprador contra defectos.",
       "seccion": "10.2",
@@ -102,7 +128,9 @@
     },
     {
       "nombre": "Hubs de Manufactura Local",
-      "alias": ["Hubs de Manufactura Local"],
+      "alias": [
+        "Hubs de Manufactura Local"
+      ],
       "tipo": "mecanismo",
       "que_es": "Fábricas distribuidas de impresión 3D, paneles prefabricados, CLT y materiales locales, de infraestructura pública operada por PyMEs en concesión; también producen kits y forman oficios.",
       "seccion": "10.3",
@@ -111,16 +139,21 @@
     },
     {
       "nombre": "Bolsa de Alquiler Bastarda",
-      "alias": ["Bolsa de Alquiler Bastarda"],
+      "alias": [
+        "Bolsa de Alquiler Bastarda"
+      ],
       "tipo": "programa",
-      "que_es": "Servicio voluntario de gestión integral del alquiler para propietarios, con renta garantizada en peso-canasta y fee de gestión del 5-8%; apunta a unas 500.000 viviendas vacías activables.",
+      "que_es": "Servicio voluntario de gestión del alquiler con renta en Canasta-Lite y garantía sujeta al fondo de cobertura. Cobra una comisión del 5-8%.",
       "seccion": "9.1",
       "linea": 1214,
       "cita": "La Bolsa de Alquiler Bastarda** es un servicio de gestión integral del alquiler"
     },
     {
       "nombre": "Kit Bastardo",
-      "alias": ["Kit Bastardo", "Kits Bastardos"],
+      "alias": [
+        "Kit Bastardo",
+        "Kits Bastardos"
+      ],
       "tipo": "programa",
       "que_es": "Paquete industrializado de vivienda con planos, manual, tres visitas de supervisión y seguro de obra, vendido en los Hubs a familias o cooperativas; meta de 200.000 kits en 15 años.",
       "seccion": "5.10",
@@ -129,7 +162,9 @@
     },
     {
       "nombre": "Minga Digital",
-      "alias": ["Minga Digital"],
+      "alias": [
+        "Minga Digital"
+      ],
       "tipo": "mecanismo",
       "que_es": "Registro de Grupos de Minga de 5-10 familias que se ayudan a construir con calendario rotativo, con descuento del 10% en el kit y un Artesano del Refugio que supervisa al grupo.",
       "seccion": "5.10",
@@ -138,7 +173,9 @@
     },
     {
       "nombre": "Voucher de Vivienda Bastardo",
-      "alias": ["Voucher de Vivienda Bastardo"],
+      "alias": [
+        "Voucher de Vivienda Bastardo"
+      ],
       "tipo": "programa",
       "que_es": "Subsidio transitorio en Canasta-Lite que cubre la diferencia entre el 25% del ingreso familiar y el alquiler de mercado; va directo al propietario o a la Bolsa.",
       "seccion": "5.8",
@@ -147,7 +184,9 @@
     },
     {
       "nombre": "Escalera PLANVIV",
-      "alias": ["Escalera PLANVIV"],
+      "alias": [
+        "Escalera PLANVIV"
+      ],
       "tipo": "mecanismo",
       "que_es": "Secuencia de cinco peldaños de voucher a propiedad plena, con ahorro automático y seguimiento en Housing OS; nadie baja de peldaño involuntariamente.",
       "seccion": "5.8",
@@ -156,7 +195,9 @@
     },
     {
       "nombre": "Programa de Urbanización de Villas",
-      "alias": ["Programa de Urbanización de Villas"],
+      "alias": [
+        "Programa de Urbanización de Villas"
+      ],
       "tipo": "programa",
       "que_es": "Urbanización in situ de los 1.800 asentamientos del RENABAP en cuatro fases (servicios, conectividad, espacio público, títulos), con 50 barrios piloto y reubicación solo en casos inhabitables.",
       "seccion": null,
@@ -165,7 +206,9 @@
     },
     {
       "nombre": "Tablero Nacional de Vivienda",
-      "alias": ["Tablero Nacional de Vivienda"],
+      "alias": [
+        "Tablero Nacional de Vivienda"
+      ],
       "tipo": "metrica",
       "que_es": "Plataforma pública en tiempo real con déficit, urbanización, unidades, créditos, mercado, retrofits y satisfacción residencial; sustenta los indicadores de alerta temprana y el scorecard 2040.",
       "seccion": "11.2",
@@ -174,7 +217,10 @@
     },
     {
       "nombre": "Panel Ciudadano de Vivienda",
-      "alias": ["Panel Ciudadano de Vivienda", "Paneles Ciudadanos de Vivienda"],
+      "alias": [
+        "Panel Ciudadano de Vivienda",
+        "Paneles Ciudadanos de Vivienda"
+      ],
       "tipo": "institucion",
       "que_es": "Cincuenta ciudadanos por sorteo, con representación provincial y por condición habitacional; evalúan a ANVIV, evalúan los pilotos y tienen veto sobre decisiones que afecten a más de 50.000 familias.",
       "seccion": "11.1",
@@ -183,7 +229,9 @@
     },
     {
       "nombre": "Fondo de Mantenimiento Perpetuo",
-      "alias": ["Fondo de Mantenimiento Perpetuo"],
+      "alias": [
+        "Fondo de Mantenimiento Perpetuo"
+      ],
       "tipo": "fondo",
       "que_es": "Fideicomiso separado por proyecto, alimentado con el 5-8% del alquiler o la cuota, destinado solo al mantenimiento; reserva el 30% para una renovación mayor.",
       "seccion": "20.3",
@@ -192,7 +240,9 @@
     },
     {
       "nombre": "Consejo Barrial",
-      "alias": ["Consejo Barrial"],
+      "alias": [
+        "Consejo Barrial"
+      ],
       "tipo": "institucion",
       "que_es": "Órgano de 7-11 miembros sorteados del padrón barrial, con paridad de género y mandato de dos años, que administra el fondo de mantenimiento y los espacios comunes del Barrio.",
       "seccion": "20.2",
@@ -200,35 +250,42 @@
       "cita": "20.2 El Consejo Barrial"
     }
   ],
-
   "usa": [
     {
       "nombre": "Peso-canasta",
-      "alias": ["peso-canasta"],
+      "alias": [
+        "peso-canasta"
+      ],
       "origen": "PLANMON",
-      "para_que": "Unidad de cuenta que denomina el Crédito Hipotecario Bastardo, los alquileres de la Bastarda y los contratos de la Bolsa.",
+      "para_que": "Unidad que PLANMON estudia en laboratorio. Cualquier migración futura desde Canasta-Lite requiere una decisión y un marco habilitante.",
       "linea": 804,
-      "cita": "PLANMON crea el peso-canasta"
+      "cita": "PLANMON estudia el peso-canasta en el laboratorio."
     },
     {
-      "nombre": "Fondo Soberano",
-      "alias": ["Fondo Soberano"],
-      "origen": "PLANMON",
-      "para_que": "Capitaliza el fideicomiso de suelo y financia la Pre-Fase 0 y el valle de caja de los primeros años.",
-      "linea": 513,
-      "cita": "asignación del Fondo Soberano (PLANMON)"
+      "nombre": "Fondo Soberano Ciudadano",
+      "alias": [
+        "Fondo Soberano Ciudadano"
+      ],
+      "origen": "PLANTER",
+      "para_que": "El reparto del fondo no contempla giros a vivienda. El plan lo registra con aporte cero.",
+      "linea": 1707,
+      "cita": "Fondo Soberano Ciudadano de PLANTER | 0 | El reparto vigente no asigna fondos a vivienda."
     },
     {
       "nombre": "ANMON",
-      "alias": ["ANMON"],
+      "alias": [
+        "ANMON"
+      ],
       "origen": "PLANMON",
-      "para_que": "Fija la tasa de referencia del crédito hipotecario y su ley condiciona la indexación de alquileres en peso-canasta.",
+      "para_que": "La tasa queda a cargo de cada banco adherido durante el piloto. ANMON carece de atribuciones para fijarla.",
       "linea": 818,
-      "cita": "Tasa de referencia ANMON + spread de 1-2% (administración)"
+      "cita": "ANMON no fija tasas."
     },
     {
       "nombre": "Protocolo Bastardo",
-      "alias": ["Protocolo Bastardo"],
+      "alias": [
+        "Protocolo Bastardo"
+      ],
       "origen": "PLANEB",
       "para_que": "Molde institucional de la Bastarda Inmobiliaria: propiedad cero, gobernanza DAO, transparencia radical y precio igual a costo.",
       "linea": 497,
@@ -236,23 +293,29 @@
     },
     {
       "nombre": "ANEB",
-      "alias": ["ANEB"],
+      "alias": [
+        "ANEB"
+      ],
       "origen": "PLANEB",
-      "para_que": "Designa auditores rotativos de la Bastarda Inmobiliaria y aporta dos miembros al directorio de ANVIV.",
-      "linea": 501,
-      "cita": "Auditoría Permanente (ANEB designa auditores rotativos)"
+      "para_que": "Participa con ANVIV en el diseño del fideicomiso. La auditoría se asigna por sorteo entre profesionales certificados.",
+      "linea": 1550,
+      "cita": "Diseño del fideicomiso de la Bastarda Inmobiliaria | ANEB + ANVIV"
     },
     {
-      "nombre": "Artesanos del Refugio",
-      "alias": ["Artesanos del Refugio", "Artesano del Refugio"],
+      "nombre": "Formación en El Refugio",
+      "alias": [
+        "El Refugio"
+      ],
       "origen": "PLANREP",
       "para_que": "Fuerza laboral que construye, retrofitea y supervisa kits y obras de mantenimiento.",
       "linea": 1142,
-      "cita": "PLANREP forma a los Artesanos del Refugio"
+      "cita": "El Refugio de PLANREP forma a trabajadores de la construcción"
     },
     {
       "nombre": "Centros de la Vida",
-      "alias": ["Centros de la Vida"],
+      "alias": [
+        "Centros de la Vida"
+      ],
       "origen": "PLANREP",
       "para_que": "Sede de la formación de cooperativistas y de los módulos de aislación, carpinterías y energía solar.",
       "linea": 1142,
@@ -260,7 +323,9 @@
     },
     {
       "nombre": "ANAGUA",
-      "alias": ["ANAGUA"],
+      "alias": [
+        "ANAGUA"
+      ],
       "origen": "PLANAGUA",
       "para_que": "Co-diseña y supervisa la infraestructura hídrica de cada asentamiento urbanizado.",
       "linea": 1010,
@@ -268,7 +333,9 @@
     },
     {
       "nombre": "Estación Barrial",
-      "alias": ["Estación Barrial"],
+      "alias": [
+        "Estación Barrial"
+      ],
       "origen": "PLANSEG",
       "para_que": "Se instala en el asentamiento antes de la obra para dar confianza a los vecinos durante la urbanización.",
       "linea": 1000,
@@ -276,41 +343,47 @@
     },
     {
       "nombre": "Centro de Vitalidad",
-      "alias": ["Centro de Vitalidad", "Centros de Vitalidad"],
+      "alias": [
+        "Centro de Vitalidad",
+        "Centros de Vitalidad"
+      ],
       "origen": "PLANSAL",
       "para_que": "Salud primaria a 200 metros de cada Célula y en asentamientos de más de 500 familias.",
       "linea": 558,
       "cita": "**Centro de Vitalidad** (PLANSAL)"
     },
     {
-      "nombre": "panel JUS-1",
-      "alias": ["panel JUS-1"],
+      "nombre": "Panel JUS-2",
+      "alias": [
+        "JUS-2"
+      ],
       "origen": "PLANJUS",
-      "para_que": "Resuelve desalojos por vía rápida y escala los conflictos de convivencia barrial.",
+      "para_que": "Tramita los desalojos cuando se habilite el fuero. Dos ciudadanos y un experto resuelven en hasta 45 días, con alternativa habitacional obligatoria.",
       "linea": 1255,
-      "cita": "panel JUS-1, resolución en 15 días"
+      "cita": "JUS-2 con dos panelistas ciudadanos, un experto y resolución en hasta 45 días"
     },
     {
-      "nombre": "Infraestructura Digital Soberana",
-      "alias": ["IDS"],
+      "nombre": "Estadio A de PLANDIG",
+      "alias": [
+        "estadio A"
+      ],
       "origen": "PLANDIG",
-      "para_que": "Nodos sobre los que corren Housing OS y el registro digital de títulos de propiedad.",
-      "linea": 1811,
-      "cita": "corren sobre nodos IDS con firma criptográfica soberana"
+      "para_que": "Provee identidad básica, registro, datos abiertos y auditoría para Housing OS. Las funciones avanzadas requieren una aprobación posterior.",
+      "linea": 1433,
+      "cita": "Housing OS empieza con el registro, la identidad básica, los datos abiertos y la auditoría de PLANDIG en estadio A"
     }
   ],
-
   "cifras": [
     {
       "concepto": "Costo total de PLANVIV en 15 años",
-      "valor": "USD 80.000-120.000 millones (USD 5.300-8.000 millones por año)",
+      "valor": "USD 71.500-112.000 millones de costo bruto",
       "tipo": "presupuesto",
       "linea": 1675,
-      "cita": "Estimación central: USD 80.000-120.000 millones en 15 años."
+      "cita": "USD 71.500-112.000 millones en 15 años"
     },
     {
-      "concepto": "Presupuesto canónico declarado en el encabezado de auditoría",
-      "valor": "2.5B/año + 8.0B de inversión a 24 meses",
+      "concepto": "Referencia de la cartera de arranque",
+      "valor": "USD 2.500 millones anuales y USD 8.000 millones de inversión a 24 meses",
       "tipo": "presupuesto",
       "linea": 12,
       "cita": "2.5B/año + 8.0B inv 24m"
@@ -345,21 +418,21 @@
     },
     {
       "concepto": "Costo del retrofit por unidad",
-      "valor": "USD 5.000-10.000 por unidad, con ahorro energético del 40-60%",
+      "valor": "USD 5.000-10.000 por unidad y ahorro potencial del 40-60% del consumo total",
       "tipo": "parametro",
       "linea": 1136,
-      "cita": "**TOTAL por unidad** | **USD 5.000-10.000**"
+      "cita": "**USD 5.000-10.000** como previsión integral | **40-60%** del consumo total, a validar"
     },
     {
-      "concepto": "Piso presupuestario constitucional de ANVIV",
-      "valor": "no menos del 2% del PBI y del 8% del presupuesto nacional",
+      "concepto": "Referencia de PLANPACTO para vivienda",
+      "valor": "0,50% del PBI en el escenario central, sin giro automático",
       "tipo": "parametro",
       "linea": 1499,
-      "cita": "no menos del 2% del PBI, no menos del 8% del presupuesto nacional"
+      "cita": "El escalón 4 equivale al 0,50% del PBI en su escenario central"
     },
     {
-      "concepto": "Cuota máxima del Crédito Hipotecario Bastardo",
-      "valor": "25% del ingreso familiar verificable (20% del ingreso estimado en informales)",
+      "concepto": "Cuota inicial máxima del Crédito Hipotecario Bastardo",
+      "valor": "25% del ingreso familiar verificable al otorgamiento o 20% del estimado",
       "tipo": "parametro",
       "linea": 819,
       "cita": "Cuota máxima | 25% del ingreso familiar verificable"
@@ -379,32 +452,32 @@
       "cita": "**90.000-130.000** | **32.000-48.000**"
     },
     {
-      "concepto": "Total de fuentes de financiamiento a 15 años",
-      "valor": "USD 77.000-131.000 millones",
-      "tipo": "fuente",
-      "linea": 1711,
-      "cita": "**TOTAL** | **77.000-131.000**"
+      "concepto": "Costo integral del retrofit en 15 años",
+      "valor": "USD 2.500-5.000 millones para 500.000 viviendas",
+      "tipo": "presupuesto",
+      "linea": 1690,
+      "cita": "Retrofit térmico | 2.500-5.000 | USD 5.000-10.000/unidad | 500.000"
     },
     {
-      "concepto": "Total de fuentes sin doble conteo",
-      "valor": "USD 71.000-120.000 millones",
+      "concepto": "Cobros y crédito proyectados sin doble conteo",
+      "valor": "USD 38.000-70.000 millones",
       "tipo": "fuente",
       "linea": 1767,
-      "cita": "**Total (sin doble conteo)** | **71.000-120.000**"
+      "cita": "**Total (sin doble conteo)** | **38.000-70.000**"
     },
     {
-      "concepto": "Presupuesto nacional como fuente",
-      "valor": "USD 20.000-30.000 millones (2% del PBI anual)",
-      "tipo": "fuente",
-      "linea": 1709,
-      "cita": "Presupuesto nacional (piso constitucional) | 20.000-30.000 | 2% del PBI anual"
+      "concepto": "Financiamiento puente condicionado",
+      "valor": "USD 5.000-8.000 millones por cubrir",
+      "tipo": "presupuesto",
+      "linea": 1746,
+      "cita": "**Puente adicional condicionado** | **5.000-8.000**"
     },
     {
-      "concepto": "Costo de desarrollo de Housing OS en 15 años",
-      "valor": "USD 200-400 millones",
+      "concepto": "Desarrollo y mantenimiento de Housing OS en 15 años",
+      "valor": "USD 170-265 millones",
       "tipo": "presupuesto",
       "linea": 1447,
-      "cita": "**USD 200-400M**"
+      "cita": "Desarrollo más 11 ejercicios de mantenimiento | | **USD 170-265M**"
     },
     {
       "concepto": "Costo de los vouchers para 300.000 familias",
@@ -414,13 +487,12 @@
       "cita": "Para 300.000 familias (las más vulnerables): USD 600M-1.200M/año"
     }
   ],
-
   "acoples": [
     {
       "con": "PLANMON",
-      "que": "Entrega el peso-canasta que denomina hipotecas y alquileres, la tasa de referencia ANMON y asignaciones del Fondo Soberano; Canasta-Lite cubre la falta de PLANMON.",
+      "que": "Escenarios agregados de Canasta-Lite para comparar con el peso-canasta sin obligar a migrar los contratos.",
       "linea": 1814,
-      "cita": "Peso-canasta denomina el Crédito Hipotecario Bastardo"
+      "cita": "Escenarios agregados de Canasta-Lite para comparar con el peso-canasta sin obligar a migrar los contratos."
     },
     {
       "con": "PLANEB",
@@ -430,9 +502,9 @@
     },
     {
       "con": "PLANREP",
-      "que": "Provee los Artesanos del Refugio y la formación en Centros de la Vida para obra, retrofit, supervisión de kits y mantenimiento.",
+      "que": "Cronograma de obras y demanda de oficios para contrastar egresos y plazas por jurisdicción.",
       "linea": 1813,
-      "cita": "Artesanos del Refugio formados por PLANREP construyen y retrofitean las 1800 urbanizaciones planificadas"
+      "cita": "Cronograma de obras y demanda de oficios para contrastar egresos y plazas por jurisdicción."
     },
     {
       "con": "PLANAGUA",
@@ -442,9 +514,9 @@
     },
     {
       "con": "PLANDIG",
-      "que": "Aporta nube soberana, identidad digital y fibra sobre las que corre Housing OS, y los nodos IDS para el registro de títulos.",
+      "que": "Housing OS utiliza las capacidades del estadio A de PLANDIG. La nube soberana y el gemelo digital requieren autorización separada.",
       "linea": 1433,
-      "cita": "se construye sobre la infraestructura soberana de PLANDIG"
+      "cita": "los datos abiertos y la auditoría de PLANDIG en estadio A"
     },
     {
       "con": "PLANSEG",
@@ -454,15 +526,15 @@
     },
     {
       "con": "PLANJUS",
-      "que": "Provee el marco de regularización dominial acelerada, el panel JUS-1 para desalojos y la Sala de Propiedad para disputas de inquilinos y títulos.",
+      "que": "JUS-2 resolvería los desalojos en hasta 45 días. La garantía de alternativa habitacional rige también antes de habilitar el fuero.",
       "linea": 1255,
-      "cita": "El desalojo se tramita por vía rápida de PLANJUS (panel JUS-1, resolución en 15 días)"
+      "cita": "Se rechaza todo desalojo sin alternativa habitacional."
     },
     {
       "con": "PLANEN",
-      "que": "El retrofit reduce la demanda energética y aporta el cableado fotovoltaico y electricidad formal en las urbanizaciones; el ahorro se computa como fuente de financiamiento.",
+      "que": "PLANVIV registra el costo de las 500.000 viviendas y PLANEN mide el ahorro anual y la potencia evitada. La estimación conjunta de 200-300 MW equivalentes se cuenta una sola vez.",
       "linea": 1192,
-      "cita": "el ahorro agregado es equivalente a una planta de generación de 200-300 MW"
+      "cita": "una reducción de demanda de **200-300 MW equivalentes**, sujeta a medición"
     },
     {
       "con": "PLANSAL",
@@ -484,7 +556,7 @@
     },
     {
       "con": "PLAN24CN",
-      "que": "La Bastarda Inmobiliaria opera en las ciudades nuevas y en las existentes, con la misma entidad y gobernanza; el modelo de Células adapta el de PLAN24CN.",
+      "que": "La Bastarda Inmobiliaria opera en ciudades existentes. Los laboratorios de PLAN24CN estudian cómo adaptar el modelo sin comprometer obras ni suelo.",
       "linea": 517,
       "cita": "las 24 ciudades nuevas de PLAN24CN y las ciudades existentes"
     },
@@ -496,51 +568,19 @@
     },
     {
       "con": "PLANSUS",
-      "que": "En asentamientos con narcomenudeo, la urbanización se sincroniza con el protocolo de transición de PLANSUS.",
+      "que": "PLANSAL coordina la reducción de daños. La urbanización puede seguir mientras PLANSUS permanece en investigación.",
       "linea": 1004,
-      "cita": "la urbanización se sincroniza con el protocolo de transición de PLANSUS"
+      "cita": "La urbanización puede avanzar mientras la regulación de sustancias sigue en investigación."
     }
   ],
-
   "tensiones": [
     {
+      "que": "Los seis rubros de obra suman menos que el presupuesto integral. Falta justificar el margen con cotizaciones.",
       "con": "interno",
-      "que": "El texto declara a ANVIV con autonomía constitucional y piso presupuestario, pero el encabezado de auditoría la fija como celda de ejecución en un ministerio y difiere la autarquía a tranches posteriores.",
-      "linea": 43,
-      "cita": "ANVIV opera como **execution cell en MinHabitat**"
-    },
-    {
-      "con": "interno",
-      "que": "El presupuesto canónico del encabezado (2.5B por año más 8.0B a 24 meses) no coincide con el costo de USD 80.000-120.000 millones en 15 años del cuerpo del documento.",
-      "linea": 12,
-      "cita": "2.5B/año + 8.0B inv 24m"
-    },
-    {
-      "con": "interno",
-      "que": "El piso del 2% del PBI aparece como fuente por USD 20.000-30.000 millones en 15 años, cifra menor a lo que ese porcentaje implicaría, y el costo total se presenta como 1,0-1,5% del PBI.",
-      "linea": 1709,
-      "cita": "Presupuesto nacional (piso constitucional) | 20.000-30.000 | 2% del PBI anual"
-    },
-    {
-      "con": "PLANPUERTA",
-      "que": "La tabla de fuerza laboral deroga la fuente de trabajadores regionales por PLANPUERTA, pero la matriz de riesgos sigue contándola entre las fuentes de mano de obra.",
-      "linea": 1847,
-      "cita": "trabajadores regionales formalizados (5-10K)"
-    },
-    {
-      "con": "interno",
-      "que": "El indicador 14 remite a un cuestionario de §14.2, pero el documento no tiene sección 14 numerada: pasa de la sección 13 a la integración sin numerar y a la sección 15.",
-      "linea": 1872,
-      "cita": "cuestionario estandarizado de §14.2 en 90 días"
-    },
-    {
-      "con": "interno",
-      "que": "El texto cuenta dieciséis mandatos y se presenta como Decimoquinto Mandato, mientras el encabezado de auditoría fija la arquitectura canónica en 27 PLANes temáticos más PLANRUTA.",
-      "linea": 86,
-      "cita": "dieciséis mandatos que cubren cada dimensión de la vida argentina"
+      "linea": 1136,
+      "cita": "La diferencia entre extremos correspondientes (USD 400-2.000) queda como margen por justificar con presupuestos de obra."
     }
   ],
-
   "sin_resolver": [
     {
       "que": "El propio plan declara sin validar el modelo que mantiene estable la cuota de Canasta-Lite bajo crisis; se somete a un piloto de 200 créditos en Mendoza.",
@@ -553,14 +593,14 @@
       "cita": "El problema es la LOCALIZACIÓN: la mayoría de la tierra fiscal está en la periferia"
     },
     {
-      "que": "El documento reconoce que no tiene holgura financiera cómoda: el rango inferior de fuentes deja un gap posible de USD 9.000-49.000 millones.",
+      "que": "Al cruzar extremos de costos y fuentes proyectadas quedan USD 1.500-74.000 millones por justificar antes de computar partidas y bonos asignados.",
       "linea": 1769,
-      "cita": "PLANVIV NO tiene holgura financiera cómoda"
+      "cita": "dejan entre USD 1.500M y 74.000M por justificar al cruzar extremos."
     },
     {
-      "que": "La fuerza laboral proyectada para 2031 queda 30.000 trabajadores por debajo del objetivo de 80.000 en el rango inferior.",
-      "linea": 1569,
-      "cita": "El rango inferior (50.000) queda 30.000 corto del objetivo de 80.000"
+      "que": "Si el 40% de las obras reduce las horas un 30% con igual intensidad inicial, la demanda equivale a 70.400 trabajadores y faltan entre 2.400 y 20.400.",
+      "linea": 1571,
+      "cita": "**70.400 trabajadores equivalentes**. La brecha es de **2.400-20.400**."
     },
     {
       "que": "No existe un censo confiable de personas en situación de calle; las estimaciones van de 10.000 a 50.000, lo que condiciona la meta del componente Housing First.",

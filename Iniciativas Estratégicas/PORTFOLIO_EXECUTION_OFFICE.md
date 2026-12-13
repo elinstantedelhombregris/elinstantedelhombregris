@@ -31,7 +31,7 @@
 ## Tamaño y duración
 
 - **Tamaño máximo:** 25 personas.
-- **Duración prevista:** 36 meses (vinculada al primer tranche). Se decide su continuidad o sunset al cierre de tranche-1.
+- **Duración prevista:** 36 meses. Al mes 24 se evalúa el primer tramo. Si hay causal de cierre anticipado rige PLANRUTA. La decisión ordinaria se instrumenta al mes 36.
 - **Reportes a:** Mesa de Coordinación de Gobierno + PLANMESA piloto (cuando este último exista en tranche-2).
 
 ## Roles internos del PEO
@@ -58,8 +58,8 @@
 ## Sunset clauses
 
 - Si al mes 36 el primer tranche cumplió ≥ 70% de métricas, el PEO se reduce a oficina de gobernanza permanente de tamaño ≤ 10 personas.
-- Si cumplió < 50%, el PEO se disuelve y se reactiva freeze hasta nueva auditoría.
-- Si cumplió 50–70%, el PEO continúa otros 12 meses bajo revisión.
+- Si al mes 24 cumplió < 50% o se acredita operación fuera del registro, del libro mayor o de los controles, rige el cierre anticipado de PLANRUTA con auditoría externa.
+- Si cumplió al menos el 50% y menos del 70%, el PEO continúa otros 12 meses bajo revisión.
 
 ## Captura del PEO — mitigaciones
 

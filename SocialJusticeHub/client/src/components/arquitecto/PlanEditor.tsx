@@ -67,9 +67,9 @@ export default function PlanEditor() {
                 { label: 'Órgano', value: plan.organMetaphor },
                 { label: 'Categoría', value: plan.category },
                 { label: 'Presupuesto', value: plan.budgetLow === plan.budgetHigh ? `USD ${plan.budgetLow}M` : `USD ${plan.budgetLow}-${plan.budgetHigh}M` },
-                { label: 'Horizonte', value: plan.timelineYears === -1 ? 'Permanente' : `${plan.timelineYears} años` },
+                { label: 'Horizonte', value: plan.timelineYears === -1 ? 'Permanente' : plan.timelineYears === 1 ? 'Anual en régimen' : `${plan.timelineYears} años` },
                 { label: 'Leyes', value: `${plan.legalInstruments} instrumentos` },
-                { label: 'Piso PBI', value: plan.constitutionalFloor || '—' },
+                { label: plan.id === 'PLANPACTO' ? 'Escenario central' : 'Piso original sustituido', value: plan.constitutionalFloor || '—' },
               ].map(item => (
                 <div key={item.label} className="bg-white/5 rounded-lg p-2">
                   <div className="text-[10px] text-white/40 uppercase">{item.label}</div>

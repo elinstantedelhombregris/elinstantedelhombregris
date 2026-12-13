@@ -9,11 +9,11 @@
 >
 > **Alcance entregable:** pilotos de mediación + anti-backlog en fueros administrativos.
 >
-> **Presupuesto canónico:** (tranche-3) (línea PLANJUS del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** (tranche-3).
+> **Presupuesto canónico:** piloto de tranche-3 pendiente de costeo y asignación. Las tablas 10 y 18 modelan una expansión posterior.
 >
 > **Instrumento legal:** (tranche-3: marco mediación piloto).
 >
-> **Correcciones específicas aplicadas (Tarea 13.B):** Tranche-3 como piloto de resolución de disputas y antibacklog. Sin reforma judicial profunda en tranche-1/2/3. Reforma constitucional de la justicia → diferida indefinidamente. Pilotos en fueros administrativos federales primero (PAMI, ANSES, AFIP). Conexión con PLANSEG (no avanza sin PLANSEG estabilizado), PLANCUIDADO (violencia género/niñez fueros piloto), PLANTER (disputas territoriales originarias fueros piloto). PIA datos expediente. Tribunales populares → eliminados de cualquier tranche. Sortición de juradistas solo en delitos menores; no federales en piloto.
+> **Correcciones específicas aplicadas (Tarea 13.B):** Tranche-3 como piloto de resolución de disputas y antibacklog. Sin reforma judicial profunda en tranche-1/2/3. Reforma constitucional de la justicia → diferida indefinidamente. Pilotos en fueros administrativos federales primero (PAMI, ANSES, ARCA). Conexión con PLANSEG (Gate 2 firmado antes de abrir el piloto. Hasta entonces interviene la justicia ordinaria), PLANCUIDADO (violencia género/niñez fueros piloto), PLANTER (disputas territoriales originarias fueros piloto). PIA datos expediente. Tribunales populares → eliminados de cualquier tranche. Sortición de juradistas solo en delitos menores; no federales en piloto.
 >
 > **Principios aplicados (no negociables):** sin splits del PLAN; sin future returns en tranche-1; sin nuevas agencias autónomas en tranche-1; sin reformas constitucionales en tranche-1; sin capacidades del estadio B de PLANDIG en tranche-1; visión 2040 preservada como anexo.
 >
@@ -25,25 +25,25 @@
 >
 > **Opinión legal:** ver `LEGAL_OPINIONS/PLANJUS.md` si existe.
 >
-> **MARCO TEMPORAL CANÓNICO (REVISIÓN 2026-04-28):** este PLAN es **tranche-3** con entrada operativa en 2030-Q2. Todas las referencias "Año X" en el cuerpo del documento (cronogramas, tablas de inversión, metas de cobertura, planes de escalamiento, financial gap, fases) se anchorean según esta tabla:
+> **MARCO TEMPORAL CANÓNICO.** El piloto de tranche-3 sólo puede habilitarse desde 2030-Q2, una vez completados los controles de entrada. El calendario de simulación supone ese inicio. Cualquier demora desplaza las proyecciones de expansión.
 >
 > | Texto original | Ventana absoluta | Tranche |
 > |----------------|------------------|---------|
-> | Año 0 | 2030 | tranche-1 inicial |
-> | Año 1 | 2031 | tranche-1 |
-> | Año 2 | 2032 | tranche-1 → tranche-2 |
-> | Año 3 | 2033 | tranche-2 |
-> | Año 4 | 2034 | tranche-2 |
-> | Año 5 | 2035 | tranche-2 cierre |
-> | Año 7 | 2037 | tranche-3 |
-> | Año 10 | 2040 | tranche-3 maduración |
+> | Año 0 | 2030 | tranche-3, sujeto a habilitación |
+> | Año 1 | 2031 | tranche-3, sujeto a habilitación |
+> | Año 2 | 2032 | tranche-3, sujeto a habilitación |
+> | Año 3 | 2033 | escenario de expansión condicionado |
+> | Año 4 | 2034 | escenario de expansión condicionado |
+> | Año 5 | 2035 | escenario de expansión condicionado |
+> | Año 7 | 2037 | escenario de expansión condicionado |
+> | Año 10 | 2040 | escenario de expansión condicionado |
 > | Año 15+ | 2045+ | Horizonte 2040 (Visión, no compromiso operativo) |
 >
 > **Reglas de tranche aplicadas:** "Tranche-3 piloto mediación + anti-backlog; sin reforma judicial profunda; reforma constitucional justicia diferida indefinidamente; tribunales populares eliminados; sortición de juradistas solo en delitos menores"
 >
-> **Presupuesto canónico:** (tranche-3) — fuentes: F01, multilateral. **Future returns prohibidos como fuente activa de tranche-1.**
+> **Presupuesto del piloto:** reasignación judicial aprobada y aportes convenidos, sin reserva sobre F01 ni ingresos futuros. No hay partida propia confirmada en el primer tramo.
 >
-> **Instrumento legal:** (tranche-3). Reformas constitucionales **diferidas a horizonte 2040** por defecto.
+> **Instrumento legal:** marco de mediación piloto en tranche-3. Reforma constitucional diferida sin fecha.
 
 ---
 
@@ -93,7 +93,7 @@ Hay una filosofía que atraviesa las iniciativas del proyecto ¡BASTA!. La llama
 
 La justicia argentina apaga a la gente. Cada expediente que dura cinco años es una persona apagándose. Cada audiencia que se suspende por tercera vez es una persona que pierde un poco más de fe. Cada sentencia que llega tarde es una persona que ya no cree que el sistema la protege. PLANJUS existe para que cada argentino — cuando tenga un conflicto, cuando sufra una injusticia, cuando necesite que alguien escuche su reclamo y le dé una respuesta justa — pueda resolver su problema en días o semanas, no en años o décadas. Sin necesidad de un abogado caro. Sin necesidad de entender un código procesal incomprensible. Sin necesidad de ir a un edificio a hacer fila y esperar. Con la certeza de que el proceso es limpio, transparente, y que nadie — absolutamente nadie — puede comprar el resultado.
 
-PLANJUS es el quinto pilar de ¡BASTA!. Y es, de todos, el que hace posibles los otros. PLANEDU puede diseñar la mejor educación del mundo, pero si el sistema judicial permite que un funcionario desvíe los fondos sin consecuencias, PLANEDU muere. PLANISV puede reconstruir cada hectárea de suelo argentino, pero si la justicia tarda once años en condenar al que contamina, PLANISV es papel. PLANREP puede liberar a un millón de personas del empleo público improductivo, pero si los mecanismos legales de transición se atascan en los tribunales, PLANREP se paraliza. PLAN24CN puede fundar veinticuatro ciudades extraordinarias, pero si los contratos de construcción se litigan durante una década, no se funda nada.
+PLANJUS es un pilar de ¡BASTA!. Y es, de todos, el que hace posibles los otros. PLANEDU puede diseñar la mejor educación del mundo, pero si el sistema judicial permite que un funcionario desvíe los fondos sin consecuencias, PLANEDU muere. PLANISV puede reconstruir cada hectárea de suelo argentino, pero si la justicia tarda once años en condenar al que contamina, PLANISV es papel. PLANREP puede liberar a un millón de personas del empleo público improductivo, pero si los mecanismos legales de transición se atascan en los tribunales, PLANREP se paraliza. PLAN24CN puede fundar veinticuatro ciudades extraordinarias, pero si los contratos de construcción se litigan durante una década, no se funda nada.
 
 **La justicia es el sistema inmunológico de una sociedad. Si funciona, todo lo demás tiene oportunidad de funcionar. Si no funciona — si está enfermo, capturado, corrompido — nada funciona. Nada.**
 
@@ -104,7 +104,7 @@ PLANJUS no viene a reformar el sistema judicial. Viene a darle al pueblo argenti
 
 Todo lo que PLANJUS propone es la *primera mejor alternativa* basada en la mejor evidencia disponible en 2026. Los sistemas de justicia tienen que evolucionar al ritmo de la sociedad que sirven — y la sociedad argentina se dirige hacia la transformación económica más profunda de la historia humana. El Tablero Nacional de Justicia mide, la ANJUS evalúa, los Paneles Ciudadanos deliberan, y el sistema se adapta. Un sistema de justicia que no evoluciona con su sociedad no está administrando justicia — está preservando el pasado. PLANJUS está diseñado para ser tan dinámico como la realidad que le toca arbitrar.
 
-**Tesis Central:** El sistema judicial argentino no necesita una reforma más — necesita una alternativa que lo reemplace por excelencia. PLANJUS propone un sistema de justicia popular basado en **tres niveles de resolución** (JUS-1 para conflictos simples en 15 días, JUS-2 para conflictos medianos en 45 días, JUS-3 para conflictos complejos en 90 días); **paneles ciudadanos seleccionados por sorteo democrático** (no jueces de carrera sino ciudadanos capacitados, elegidos al azar, que rotan para ser incapturables); un **triple candado anticorrupción** (imposibilidad estructural + transparencia radical + incentivos económicos que hacen que corromperse sea irracional); **Casas JUS** en cada municipio del país como puntos de acceso físico; una **plataforma digital** para resolución remota de casos simples; **justicia restaurativa** como principio rector (reparar el daño, no solo castigar al responsable); **eliminación del requisito de abogado obligatorio** para acceder a PLANJUS; y una **estrategia de absorción gradual** que comienza como complemento del sistema judicial, se convierte en la opción preferida del pueblo por su velocidad y justicia, y termina siendo el sistema de facto — sin necesidad de destruir el viejo, simplemente dejando que evolucione en función de la demanda popular — un sistema que la gente elige libremente porque resuelve mejor, más rápido, y con más justicia. El marco institucional se sostiene en la **ANJUS** (Agencia Nacional de Justicia Popular) — ente autárquico, blindado contra el ciclo electoral, con financiamiento constitucional protegido — y en una **Ley de Justicia Popular** que habilita los mecanismos sin requerir reforma constitucional inmediata. El costo estimado es de USD 800–2.500M/año (progresivo en 10 años), financiado por reasignación del presupuesto judicial existente + ahorro por reducción de litigiosidad + contribución del sector privado por eficiencia comercial. El ROI estimado es de 6:1 a 10:1 en 15 años — contando solo el impacto económico directo, sin incluir el valor incalculable de una sociedad que vuelve a confiar en la justicia.
+**Tesis Central:** El sistema judicial argentino no necesita una reforma más — necesita una alternativa que lo reemplace por excelencia. PLANJUS propone un sistema de justicia popular basado en **tres niveles de resolución** (JUS-1 para conflictos simples en 15 días, JUS-2 para conflictos medianos en 45 días, JUS-3 para conflictos complejos en 90 días); **paneles ciudadanos seleccionados por sorteo democrático** (no jueces de carrera sino ciudadanos capacitados, elegidos al azar, que rotan para ser incapturables); un **triple candado anticorrupción** (imposibilidad estructural + transparencia radical + incentivos económicos que hacen que corromperse sea irracional); **Casas JUS** en cada municipio del país como puntos de acceso físico; una **plataforma digital** para resolución remota de casos simples; **justicia restaurativa** como principio rector (reparar el daño, no solo castigar al responsable); **eliminación del requisito de abogado obligatorio** para acceder a PLANJUS; y una **estrategia de absorción gradual** que comienza como complemento del sistema judicial, se convierte en la opción preferida del pueblo por su velocidad y justicia, y termina siendo el sistema de facto — sin necesidad de destruir el viejo, simplemente dejando que evolucione en función de la demanda popular — un sistema que la gente elige libremente porque resuelve mejor, más rápido, y con más justicia. El marco institucional se sostiene en la **ANJUS** (Agencia Nacional de Justicia Popular) — ente autárquico, blindado contra el ciclo electoral, con financiamiento constitucional protegido — y en una **Ley de Justicia Popular** que habilita los mecanismos sin requerir reforma constitucional inmediata. El escenario de implementación suma USD 3.310–5.650M en diez años (tabla 10). Sólo el piloto administrativo de tranche-3 puede avanzar tras el Gate 2 de PLANSEG, con acuerdo, evaluación y presupuesto. La extensión a otros fueros es condicional.
 
 ---
 
@@ -343,7 +343,7 @@ PLANJUS organiza todos los conflictos en tres niveles según su complejidad. Cad
 
 | | JUS-1: Conflictos Simples | JUS-2: Conflictos Medianos | JUS-3: Conflictos Complejos |
 |---|---|---|---|
-| **Tipos de caso** | Reclamos de consumo, deudas menores (<USD 5.000), conflictos vecinales, incumplimientos contractuales simples | Disputas laborales, conflictos inquilino/propietario, reclamos comerciales medianos (USD 5.000–50.000), herencias simples | Familia (custodia, divorcio, alimentos), comercial complejo (>USD 50.000), herencias complejas, daños y perjuicios |
+| **Tipos de caso** | Reclamos de consumo, deudas menores (<USD 5.000), conflictos vecinales, incumplimientos contractuales simples | Disputas laborales, conflictos inquilino/propietario (incluidos desalojos, con alternativa habitacional obligatoria, una vez habilitada la materia), reclamos comerciales medianos (USD 5.000–50.000), herencias simples | Familia (custodia, divorcio, alimentos), comercial complejo (>USD 50.000), herencias complejas, daños y perjuicios |
 | **Canal por defecto** | Digital (plataforma PLANJUS) | Híbrido (digital + 1 sesión presencial en Casa JUS) | Presencial (Casa JUS) con soporte digital |
 | **Panel** | 3 panelistas ciudadanos | 2 panelistas ciudadanos + 1 experto del dominio | 2 panelistas ciudadanos + 2 especialistas + 1 asesor técnico-legal |
 | **Plazo máximo** | 15 días | 45 días | 90 días |
@@ -355,7 +355,7 @@ PLANJUS organiza todos los conflictos en tres niveles según su complejidad. Cad
 
 PLANJUS no resuelve solo conflictos entre privados. Resuelve también los conflictos que millones de argentinos tienen con el Estado — y que hoy son una fuente de injusticia tan grande como cualquier disputa civil.
 
-Un jubilado al que ANSES le rechaza un reajuste. Un contribuyente al que AFIP le traba un embargo por un error que nadie corrige. Un comerciante al que el municipio le niega una habilitación sin explicar por qué. Una familia que espera un subsidio de vivienda que nunca llega. Hoy, estos conflictos van a la justicia contencioso-administrativa — un fuero especializado que funciona peor que el civil, porque el Estado tiene abogados ilimitados, tiempo ilimitado, y ningún incentivo para resolver rápido.
+Un jubilado al que ANSES le rechaza un reajuste. Un contribuyente al que ARCA le traba un embargo por un error que nadie corrige. Un comerciante al que el municipio le niega una habilitación sin explicar por qué. Una familia que espera un subsidio de vivienda que nunca llega. Hoy, estos conflictos van a la justicia contencioso-administrativa — un fuero especializado que funciona peor que el civil, porque el Estado tiene abogados ilimitados, tiempo ilimitado, y ningún incentivo para resolver rápido.
 
 **PLANJUS asume jurisdicción sobre disputas administrativas de baja y mediana complejidad:**
 
@@ -433,7 +433,7 @@ PLANJUS usa inteligencia artificial en cinco funciones críticas: categorizació
 **Datos de entrenamiento:** La IA de PLANJUS no se entrena con la jurisprudencia del sistema judicial existente — porque esa jurisprudencia está contaminada por los sesgos de clase, género, raza, y poder que PLANJUS existe para eliminar. Los modelos se entrenan con:
 - Resoluciones de sistemas de justicia comunitaria y restaurativa a nivel global (Kleros, Gacaca, tribunales comunitarios de Singapur, ODR holandés)
 - Casos simulados diseñados por el consorcio universitario con resultados validados por expertos en derechos humanos
-- Resoluciones reales de PLANJUS a partir del 2032 (tranche-1), ponderadas por satisfacción de las partes y tasa de apelación (las resoluciones de alta calidad pesan más en el entrenamiento)
+- Resoluciones reales de PLANJUS a partir del 2032, ponderadas por satisfacción de las partes y tasa de apelación (las resoluciones de alta calidad pesan más en el entrenamiento)
 - Nunca: resoluciones del sistema judicial argentino tradicional. Si se necesita jurisprudencia como referencia, se incluye solo la doctrina de la Corte Suprema y la Corte IDH — no las decisiones de instancias inferiores donde se concentra el sesgo.
 
 **Auditoría de sesgo:** Cada trimestre, un equipo independiente (contratado por el consorcio universitario, no por ANJUS) audita los modelos de IA en busca de:
@@ -840,7 +840,7 @@ PLANJUS no se presenta como reemplazo del sistema judicial. Se presenta como **a
 
 - PLANJUS es el sistema de justicia de facto para el 90%+ de los conflictos
 - El sistema judicial tradicional se reduce a una corte constitucional, tribunales penales para delitos graves, y jurisdicción residual
-- Reforma constitucional para formalizar lo que ya es realidad: PLANJUS como sistema primario
+- Una eventual reforma constitucional queda fuera del calendario de ejecución.
 - Los empleados judiciales restantes se integran o se retiran con programas de transición dignos
 - Meta: Argentina reconocida internacionalmente como líder en justicia comunitaria
 
@@ -920,16 +920,16 @@ PLANJUS debe ser nacional pero respetar la diversidad federal. La estrategia: **
 
 ### 10.2 Estrategia de Despliegue Provincial
 
-**Fase piloto (2031 (tranche-1)):** 4 provincias piloto seleccionadas por:
+**Fase piloto (2031):** 4 provincias piloto seleccionadas por:
 - Voluntad política del gobernador
 - Severidad de la crisis judicial
 - Diversidad geográfica (1 del AMBA, 1 del litoral, 1 del centro, 1 del norte)
 - Capacidad de infraestructura digital
 
 **Expansión progresiva (Años 2–5):**
-- 2032 (tranche-1): 8 provincias adicionales
-- 2033 (tranche-2 entrada): 8 más
-- 2035 (tranche-2): Cobertura nacional completa (24 provincias + CABA)
+- 2032: 8 provincias adicionales
+- 2033: 8 más
+- 2035: Cobertura nacional completa (23 provincias + CABA)
 
 **Adaptación local:** Cada provincia adapta PLANJUS a sus necesidades:
 - Provincias con población indígena: panelistas bilingües, integración de saberes comunitarios ancestrales en la mediación
@@ -944,14 +944,14 @@ Las cuatro provincias piloto no se eligen al azar. Se eligen porque cada una rep
 
 | Provincia | Crisis Judicial Específica | Ventaja para Piloto | Obstáculo Constitucional | Métrica Clave |
 |---|---|---|---|---|
-| **Buenos Aires (AMBA)** | Mayor backlog del país; concentración masiva de conflictos laborales y de consumo; tiempos promedio de resolución entre los más altos | Mayor densidad poblacional = más casos para demostrar velocidad; infraestructura digital existente; red de defensorías del consumidor como canal de difusión | Constitución Provincial favorable (Art. 15 establece juicio por jurados — precedente directo para paneles ciudadanos) | Reducción del backlog civil 30% en 2032 (tranche-1) |
-| **Córdoba** | Sistema judicial más saturado per cápita del interior; alta litigiosidad comercial; burocracia procesal extrema | Universidad Nacional con expertise jurídico de primer nivel; primera provincia en implementar jurados penales; cultura cívica fuerte | Sin obstáculos constitucionales significativos; tradición de innovación judicial | Satisfacción ciudadana >70% en 2031 (tranche-1) |
-| **Tucumán** | Menor acceso a justicia del NOA; brecha digital severa; alta concentración de conflictos laborales agrícolas; distancia geográfica a los tribunales para poblaciones rurales | Prueba de estrés para el modelo en zonas con menor conectividad; alta necesidad = alta demanda potencial; oportunidad de demostrar que PLANJUS funciona donde más se necesita | Art. 25 de la Constitución Provincial requiere juez natural (requiere ley de adhesión cuidadosamente redactada para compatibilizar) | Adopción rural >40% en 2032 (tranche-1) |
+| **Buenos Aires (AMBA)** | Mayor backlog del país; concentración masiva de conflictos laborales y de consumo; tiempos promedio de resolución entre los más altos | Mayor densidad poblacional = más casos para demostrar velocidad; infraestructura digital existente; red de defensorías del consumidor como canal de difusión | Constitución Provincial favorable (Art. 15 establece juicio por jurados — precedente directo para paneles ciudadanos) | Reducción del backlog civil 30% en 2032 |
+| **Córdoba** | Sistema judicial más saturado per cápita del interior; alta litigiosidad comercial; burocracia procesal extrema | Universidad Nacional con expertise jurídico de primer nivel; primera provincia en implementar jurados penales; cultura cívica fuerte | Sin obstáculos constitucionales significativos; tradición de innovación judicial | Satisfacción ciudadana >70% en 2031 |
+| **Tucumán** | Menor acceso a justicia del NOA; brecha digital severa; alta concentración de conflictos laborales agrícolas; distancia geográfica a los tribunales para poblaciones rurales | Prueba de estrés para el modelo en zonas con menor conectividad; alta necesidad = alta demanda potencial; oportunidad de demostrar que PLANJUS funciona donde más se necesita | Art. 25 de la Constitución Provincial requiere juez natural (requiere ley de adhesión cuidadosamente redactada para compatibilizar) | Adopción rural >40% en 2032 |
 | **Neuquén** | Conflictos ambientales y de recursos naturales crecientes; población dispersa en territorio extenso; comunidades originarias Mapuche con conflictos territoriales históricos | Prueba del modelo en baja densidad poblacional; oportunidad de integrar saberes comunitarios indígenas en la mediación; Constitución provincial progresista | Constitución favorable a participación ciudadana (Art. 227+); la provincia ya tiene experiencia con jurados populares | Resolución de conflictos ambientales <45 días |
 
 **¿Por qué estas cuatro y no otras?** Porque si PLANJUS resuelve un reclamo laboral en el AMBA en 15 días, resuelve un conflicto comercial en Córdoba en 45, funciona sin conectividad en el interior de Tucumán, y media un conflicto ambiental con comunidades originarias en Neuquén — no hay provincia argentina donde no pueda funcionar. Las cuatro provincias piloto no son las más fáciles. Son las más representativas. Y el éxito en las más representativas es la prueba que silencia a los escépticos.
 
-**Protocolo de selección alternativa:** Si alguna de las cuatro provincias no firma el convenio en los primeros 4 meses del 2030 (tranche-1 inicial), la lista de alternativas pre-identificadas es: Mendoza (reemplaza a Córdoba), Salta (reemplaza a Tucumán), Río Negro (reemplaza a Neuquén), y La Plata/GBA zona sur (reemplaza al AMBA si el convenio provincial se demora, operando a nivel municipal). El programa no se detiene por una firma que no llega.
+**Protocolo de selección alternativa:** Si alguna de las cuatro provincias no firma el convenio en los primeros 4 meses del 2030, la lista de alternativas pre-identificadas es: Mendoza (reemplaza a Córdoba), Salta (reemplaza a Tucumán), Río Negro (reemplaza a Neuquén), y La Plata/GBA zona sur (reemplaza al AMBA si el convenio provincial se demora, operando a nivel municipal). El programa no se detiene por una firma que no llega.
 
 ### 10.4 Coordinación Federal
 
@@ -1030,7 +1030,7 @@ PLANJUS invita al sector privado a:
 
 PLANJUS necesita un ente que lo gobierne sin que ningún gobierno pueda controlarlo. La solución: la **ANJUS** (Agencia Nacional de Justicia Popular), un ente autárquico con las siguientes características:
 
-- **Autarquía presupuestaria:** Financiamiento constitucionalmente protegido (piso del 1% del presupuesto nacional, no inferior a USD 800M/año). El gobierno no puede recortar el presupuesto de ANJUS por debajo del piso.
+- **Presupuesto:** el antiguo piso del 1% del presupuesto nacional fue sustituido. El escalón 6 de PLANPACTO equivale a 0,20% del PBI en el escenario central, sujeto a aprobación. La apertura exige partida efectiva.
 - **Conducción colegiada:** Directorio de 9 miembros — 3 seleccionados por sorteo ciudadano, 2 por el Congreso (uno por cada cámara), 2 por universidades nacionales, 1 por las Defensorías del Pueblo, 1 por las organizaciones de la sociedad civil. Ningún miembro del Poder Ejecutivo ni del Poder Judicial. Mandatos de 6 años, escalonados, no renovables.
 - **Blindaje político:** Los directores solo pueden ser removidos por mal desempeño grave, con voto de 2/3 del Congreso. No pueden ser removidos por el Poder Ejecutivo.
 - **Transparencia total:** Presupuesto, decisiones, métricas, auditorías — todo público en tiempo real.
@@ -1089,9 +1089,9 @@ PLANJUS no requiere reforma constitucional para su lanzamiento — se basa en la
 
 - **Enmienda del artículo 108–119** (Poder Judicial) para reconocer a PLANJUS como sistema primario de justicia civil
 - **Nuevo artículo** que consagre el derecho a justicia rápida (plazo máximo constitucional de resolución)
-- **Protección constitucional de ANJUS** (piso presupuestario, autarquía)
+- **Financiamiento de ANJUS** sujeto al régimen común de PLANPACTO y a la aprobación de su estructura.
 
-La ruta: reforma constitucional vía Congreso (Art. 30 de la Constitución) una vez que PLANJUS haya demostrado resultados durante 7–10 años y cuente con apoyo popular masivo.
+El debate sobre reforma constitucional queda diferido indefinidamente. La expansión requerirá su propia evaluación y las autorizaciones que correspondan.
 
 ### 13.4 Naturaleza Jurídica de las Resoluciones PLANJUS y Revisión Judicial
 
@@ -1147,7 +1147,7 @@ Antes de hablar de cuánto cuesta PLANJUS, hablemos de cuánto cuesta lo que ya 
 
 Leé esos números de nuevo. La Argentina gasta entre nueve mil y once mil millones de dólares por año en un sistema de justicia que produce menos del 20% de confianza ciudadana y tarda entre tres y seis años en resolver una causa civil promedio. Cada peso de esos once mil millones es un peso que no va a educación, a salud, a infraestructura — y que ni siquiera produce justicia.
 
-PLANJUS propone invertir USD 300–600M/año en su primera fase — menos del 5% de lo que la Argentina ya gasta en un sistema que no funciona. La pregunta no es si podemos pagarlo. La pregunta es si podemos seguir pagando lo que no funciona.
+La primera fase del escenario de expansión promedia USD 283,3–566,7M por año. Antes del piloto se requiere un presupuesto específico por jurisdicción.
 
 ### 14.1 Costo de PLANJUS
 
@@ -1162,10 +1162,10 @@ PLANJUS propone invertir USD 300–600M/año en su primera fase — menos del 5%
 | ANJUS (operación, personal, auditorías) | USD 50–100M | USD 80–120M | USD 100–150M | USD 230–370M |
 | Transición de empleados judiciales | USD 100–200M | USD 150–250M | USD 50–100M | USD 300–550M |
 | Comunicación y difusión | USD 50–100M | USD 30–50M | USD 20–30M | USD 100–180M |
-| **TOTAL ANUAL PROMEDIO** | **USD 300–600M/año** | **USD 450–700M/año** | **USD 400–600M/año** | — |
-| **TOTAL ACUMULADO** | **USD 850–1.700M** | **USD 1.750–2.800M** | **USD 1.150–1.780M** | **USD 3.310–5.650M** |
+| **PROMEDIO ANUAL** | **USD 283,3–566,7M** | **USD 327,5–542,5M** | **USD 383,3–593,3M** | **USD 331–565M** |
+| **TOTAL DEL PERÍODO** | **USD 850–1.700M** | **USD 1.310–2.170M** | **USD 1.150–1.780M** | **USD 3.310–5.650M** |
 
-### 14.2 Fuentes de Financiamiento
+### 14.2 Fuentes potenciales sujetas a convenio, reasignación y verificación de ahorro, sin sumarlas a la tabla 18
 
 | Fuente | Monto Estimado | Mecanismo |
 |---|---|---|
@@ -1178,9 +1178,9 @@ PLANJUS propone invertir USD 300–600M/año en su primera fase — menos del 5%
 
 | Métrica | Estimación |
 |---|---|
-| Costo total de PLANJUS (10 años) | USD 3.300–5.700M |
+| Costo total de PLANJUS (10 años) | USD 3.310–5.650M |
 | Beneficio económico directo (10 años) | USD 25.000–45.000M (resolución comercial + inversión + formalización + ahorro estatal) |
-| **ROI directo** | **6:1 a 10:1** |
+| **Beneficio directo / costo** | **7,8:1** en el caso base de la tabla 10B, antes de descuento |
 | Beneficio indirecto (confianza institucional, cohesión social, reducción de violencia) | Incalculable |
 
 ### 14.4 Análisis de Sensibilidad — Qué Pasa Si las Cosas No Salen Perfectas
@@ -1191,18 +1191,18 @@ Los números de arriba son el escenario base. Pero ningún plan sobrevive intact
 
 | Variable | Escenario Pesimista | Escenario Base | Escenario Optimista |
 |---|---|---|---|
-| Adopción ciudadana (2035 (tranche-2)) | 30% de conflictos en PLANJUS | 50% | 70% |
-| Casos resueltos/año (2035 (tranche-2)) | 2.000.000 | 5.000.000 | 8.000.000 |
-| Costo total (10 años) | USD 6.500M (+50% sobrecosto) | USD 4.500M | USD 3.300M (eficiencia por escala) |
+| Adopción ciudadana (2035) | 30% de conflictos en PLANJUS | 50% | 70% |
+| Casos resueltos/año (2035) | 2.000.000 | 4.000.000 | 8.000.000 |
+| Costo total (10 años) | USD 6.500M (+44,4% sobre el caso base) | USD 4.500M | USD 3.300M (eficiencia por escala) |
 | Beneficio económico directo (10 años) | USD 12.000M | USD 35.000M | USD 50.000M |
 | **ROI** | **1,8:1** | **7,8:1** | **15:1** |
-| Breakeven (año) | 2036 (tranche-3 entrada) | 2033 (tranche-2 entrada) | 2032 (tranche-1) |
+| Breakeven (año) | 2036 | 2033 | 2032 |
 
 **Lectura del escenario pesimista:** Incluso si la adopción es la mitad de lo esperado, los costos se desbordan un 50%, y los beneficios se reducen a un tercio del base — PLANJUS todavía genera un ROI positivo de 1,8:1. Pierde dinero en los primeros 5 años, alcanza el breakeven en el año 6, y genera retorno neto positivo en la segunda mitad de la década. No es un desastre — es un programa público con retorno moderado en un escenario adverso. Comparado con el sistema actual (que cuesta USD 9.300–11.200M/año y genera <20% de confianza), incluso el escenario pesimista de PLANJUS es mejor.
 
 **Variables de estrés para Argentina:**
 - **Inflación:** Todos los costos están denominados en USD constantes. En la implementación real, los contratos se indexan por un mix de IPC + USD para proteger contra la volatilidad cambiaria argentina. La compensación de panelistas se ajusta trimestralmente.
-- **Crisis fiscal:** Si el Estado recorta presupuesto, el piso constitucional de ANJUS (1% del presupuesto nacional) protege el mínimo operativo. En escenario extremo, PLANJUS puede operar al 60% de capacidad con el piso presupuestario + co-financiamiento del sector privado.
+- **Crisis fiscal:** priorizar la continuidad de los casos abiertos y revisar la escala según los fondos efectivamente asignados. Las nuevas adhesiones requieren cobertura presupuestaria.
 - **Devaluación abrupta:** Los costos en pesos (salarios, operación de Casas JUS) bajan en USD mientras los costos en USD (plataforma digital, equipamiento) suben. El efecto neto es modesto porque ~70% de los costos de PLANJUS son en pesos (panelistas, personal, operación).
 
 **Comparación con reformas anteriores:**
@@ -1250,7 +1250,7 @@ PLANJUS publica en tiempo real, accesible a cualquier ciudadano:
 
 ### 15.2 KPIs de Calidad
 
-| KPI | Objetivo 2031 (tranche-1) | Objetivo 2035 (tranche-2) | Objetivo 2040 (tranche-3 maduración) |
+| KPI | Objetivo 2031 | Objetivo 2035 | Objetivo 2040 |
 |---|---|---|---|
 | Tiempo promedio JUS-1 | <15 días | <10 días | <7 días |
 | Tiempo promedio JUS-2 | <45 días | <30 días | <21 días |
@@ -1270,7 +1270,7 @@ PLANJUS mide algo que ningún sistema judicial del mundo mide: **cuánto se fort
 
 > *"Un plan sin fechas es una fantasía. Un plan con fechas, KPIs y contingencias es una promesa."*
 
-### 16.1 Fase 0: Preparación (2030 (tranche-1 inicial) — 12 meses antes del lanzamiento)
+### 16.1 Fase 0: Preparación (2030 — 12 meses antes del lanzamiento)
 
 El año cero es el año donde se construye todo lo que tiene que estar listo antes de que el primer ciudadano presente su primer caso. No hay margen para improvisación. Cada hito tiene un responsable, un KPI, y un plan B.
 
@@ -1278,7 +1278,7 @@ El año cero es el año donde se construye todo lo que tiene que estar listo ant
 
 | Hito | KPI Específico | Target | Responsable | Trigger de Contingencia |
 |---|---|---|---|---|
-| Ley PLANJUS sancionada | Aprobación en ambas cámaras | Sanción antes del mes 6 del 2030 (tranche-1 inicial) | Comisión de Justicia del Congreso + equipo legislativo ¡BASTA! | Si ley no se aprueba en 12 meses → decreto de necesidad y urgencia para ANJUS transitoria con jurisdicción voluntaria en materias no legisladas |
+| Ley PLANJUS sancionada | Aprobación en ambas cámaras | Sanción antes del mes 6 del 2030 | Comisión de Justicia del Congreso + equipo legislativo ¡BASTA! | Si ley no se aprueba en 12 meses → decreto de necesidad y urgencia para ANJUS transitoria con jurisdicción voluntaria en materias no legisladas |
 | ANJUS constituida | Directorio completo operativo | 9 miembros designados y en funciones antes del mes 8 | Congreso + universidades + sorteo ciudadano | Si el sorteo ciudadano se demora → directorio interino de 5 miembros (Congreso + universidades) mientras se completa el proceso |
 | Plataforma digital MVP | MVP funcional con JUS-1 completo | Plataforma operativa para recibir casos JUS-1 en 4 provincias | Equipo tech de ANJUS + proveedor seleccionado por licitación | Si el MVP no está listo → protocolo 100% presencial en Casas JUS con registro manual hasta la digitalización; no se demora el lanzamiento |
 | Provincias piloto seleccionadas | Convenios firmados con 4 gobernadores | Convenios antes del mes 4 | ANJUS + Ministerio de Justicia | Si alguna provincia se baja → provincia alternativa pre-identificada (lista de 6 candidatas); el programa no se detiene por una firma |
@@ -1294,13 +1294,13 @@ La fase donde PLANJUS demuestra que funciona. No hay segunda oportunidad para un
 
 | Hito | KPI Específico | Target | Responsable | Trigger de Contingencia |
 |---|---|---|---|---|
-| JUS-1 operativo en 4 provincias piloto | Casos ingresados y resueltos por mes | 500.000 casos/año al final del 2031 (tranche-1) | Directores provinciales JUS | Si casos <300.000 al 2031 (tranche-1) → campaña intensiva de difusión + simplificar aún más el ingreso de casos + alianzas con defensorías del consumidor |
-| JUS-2 en piloto | Piloto operativo en 2 provincias | 50.000 casos JUS-2 en 2032 (tranche-1) | ANJUS + Consejos Provinciales | Si la complejidad de JUS-2 genera satisfacción <55% → reforzar formación de panelistas + agregar mentor JUS-3 a cada panel + revisar protocolos |
-| Casos resueltos acumulados | Resolución acumulada | 2.000.000 de casos al final del 2033 (tranche-2 entrada) | ANJUS nacional | Si el ritmo es <60% del target → priorizar JUS-1 masivo, demorar expansión de JUS-2/3, concentrar recursos en velocidad y calidad |
-| Panelistas activos | Pool certificado y en rotación | 20.000 panelistas al 2033 (tranche-2 entrada) | Dirección de Formación | Si <14.000 al 2032 (tranche-1) → programa de reclutamiento de emergencia + formación acelerada JUS-1 (10 días) + alianza con PLANEDU |
-| Casas JUS operativas | Casas en funcionamiento | 200 Casas JUS al 2033 (tranche-2 entrada) | ANJUS + municipios | Si <150 → priorizar densidad en provincias piloto sobre cobertura geográfica; calidad antes que cantidad |
+| JUS-1 operativo en 4 provincias piloto | Casos ingresados y resueltos por mes | 500.000 casos/año al final del 2031 | Directores provinciales JUS | Si casos <300.000 al 2031 → campaña intensiva de difusión + simplificar aún más el ingreso de casos + alianzas con defensorías del consumidor |
+| JUS-2 en piloto | Piloto operativo en 2 provincias | 50.000 casos JUS-2 en 2032 | ANJUS + Consejos Provinciales | Si la complejidad de JUS-2 genera satisfacción <55% → reforzar formación de panelistas + agregar mentor JUS-3 a cada panel + revisar protocolos |
+| Casos resueltos acumulados | Resolución acumulada | 2.000.000 de casos al final del 2033 | ANJUS nacional | Si el ritmo es <60% del target → priorizar JUS-1 masivo, demorar expansión de JUS-2/3, concentrar recursos en velocidad y calidad |
+| Panelistas activos | Pool certificado y en rotación | 20.000 panelistas al 2033 | Dirección de Formación | Si <14.000 al 2032 → programa de reclutamiento de emergencia + formación acelerada JUS-1 (10 días) + alianza con PLANEDU |
+| Casas JUS operativas | Casas en funcionamiento | 200 Casas JUS al 2033 | ANJUS + municipios | Si <150 → priorizar densidad en provincias piloto sobre cobertura geográfica; calidad antes que cantidad |
 | Satisfacción ciudadana | Encuesta post-resolución | >70% de satisfacción promedio nacional | Dirección de Calidad | Si satisfacción <60% en cualquier provincia durante 2 trimestres consecutivos → activar panel diagnóstico provincial + reforzar formación + auditoría de procesos |
-| Expansión a 12 provincias | Convenios firmados y operación iniciada | 12 provincias operativas al 2033 (tranche-2 entrada) | ANJUS + Ministerio de Justicia | Si <8 provincias al 2033 (tranche-2 entrada) → concentrar en las que funcionan, perfeccionar modelo, y usar resultados como palanca para las resistentes |
+| Expansión a 12 provincias | Convenios firmados y operación iniciada | 12 provincias operativas al 2033 | ANJUS + Ministerio de Justicia | Si <8 provincias al 2033 → concentrar en las que funcionan, perfeccionar modelo, y usar resultados como palanca para las resistentes |
 
 ### 16.3 Fase 2: La Preferencia (Años 3–7)
 
@@ -1310,13 +1310,13 @@ La fase donde PLANJUS deja de ser la alternativa y se convierte en la opción ob
 
 | Hito | KPI Específico | Target | Responsable | Trigger de Contingencia |
 |---|---|---|---|---|
-| Cobertura nacional completa | Provincias operativas | 24 provincias + CABA al 2035 (tranche-2) | ANJUS nacional | Si <20 provincias al 2035 (tranche-2) → operar con cobertura digital nacional + Casas JUS presenciales donde haya convenio; no esperar a los rezagados |
-| JUS-3 operativo | Casos JUS-3 resueltos | 200.000 casos JUS-3/año al 2035 (tranche-2) | ANJUS + Consejos Provinciales | Si calidad JUS-3 genera apelaciones >20% → reforzar formación de especialistas + agregar segundo asesor técnico-legal + revisión de protocolo |
-| Volumen total de casos | Casos resueltos por año | 5.000.000+ casos/año al 2037 (tranche-3) | ANJUS nacional | Si <3.500.000 → análisis de barreras de acceso + revisión de categorización + campaña de conciencia |
-| Panelistas activos | Pool certificado | 50.000+ panelistas activos al 2037 (tranche-3) | Dirección de Formación | Si <35.000 → escalar formación vía PLANEDU + programa de panelistas veteranos como formadores |
-| Reasignación presupuestaria | % del presupuesto judicial redirigido a PLANJUS | 20% del presupuesto judicial reasignado al 2035 (tranche-2), 40% al 2037 (tranche-3) | Congreso + Ministerio de Economía | Si reasignación bloqueada → PLANJUS opera con presupuesto propio (piso constitucional) + financiamiento del sector privado; no depende de la transferencia |
-| Adopción ciudadana | % de conflictos civiles/comerciales/laborales en PLANJUS | 50% al 2035 (tranche-2), 70% al 2037 (tranche-3) | ANJUS nacional | Si adopción <50% en 2035 (tranche-2) → campaña intensificada + revisión UX + programa embajadores + análisis de por qué la gente sigue eligiendo tribunales |
-| Casas JUS | Red nacional | 500+ Casas JUS al 2037 (tranche-3) | ANJUS + municipios | Si <400 → compensar con Casas JUS itinerantes + puntos de acceso digital en bibliotecas y centros comunitarios |
+| Cobertura nacional completa | Provincias operativas | 23 provincias + CABA al 2035 | ANJUS nacional | Si <20 provincias al 2035 → operar con cobertura digital nacional + Casas JUS presenciales donde haya convenio; no esperar a los rezagados |
+| JUS-3 operativo | Casos JUS-3 resueltos | 200.000 casos JUS-3/año al 2035 | ANJUS + Consejos Provinciales | Si calidad JUS-3 genera apelaciones >20% → reforzar formación de especialistas + agregar segundo asesor técnico-legal + revisión de protocolo |
+| Volumen total de casos | Casos resueltos por año | 5.000.000+ casos/año al 2037 | ANJUS nacional | Si <3.500.000 → análisis de barreras de acceso + revisión de categorización + campaña de conciencia |
+| Panelistas activos | Pool certificado | 50.000+ panelistas activos al 2037 | Dirección de Formación | Si <35.000 → escalar formación vía PLANEDU + programa de panelistas veteranos como formadores |
+| Reasignación presupuestaria | % del presupuesto judicial redirigido a PLANJUS | 20% del presupuesto judicial reasignado al 2035, 40% al 2037 | Congreso + Ministerio de Economía | Si reasignación bloqueada → limitar alcance a partidas disponibles y convenios firmados |
+| Adopción ciudadana | % de conflictos civiles/comerciales/laborales en PLANJUS | 50% al 2035, 70% al 2037 | ANJUS nacional | Si adopción <50% en 2035 → campaña intensificada + revisión UX + programa embajadores + análisis de por qué la gente sigue eligiendo tribunales |
+| Casas JUS | Red nacional | 500+ Casas JUS al 2037 | ANJUS + municipios | Si <400 → compensar con Casas JUS itinerantes + puntos de acceso digital en bibliotecas y centros comunitarios |
 
 ### 16.4 Fase 3: La Sucesión Natural (Años 7–15)
 
@@ -1326,8 +1326,8 @@ La fase donde la pregunta cambia de "¿funciona PLANJUS?" a "¿para qué necesit
 
 | Hito | KPI Específico | Target | Responsable | Trigger de Contingencia |
 |---|---|---|---|---|
-| 90%+ de conflictos en PLANJUS | Porcentaje de resolución total del país | 90% de conflictos civiles/comerciales/laborales/familia | ANJUS nacional | Si 90% no se alcanza al 2040 (tranche-3 maduración) → análisis de los nichos resistentes + adaptación específica; PLANJUS no necesita 100% para ser el sistema dominante |
-| Reforma constitucional | Artículos 108-119 reformados + nuevo artículo de justicia rápida | Reforma aprobada por convención constituyente | Congreso + ANJUS | Si reforma constitucional bloqueada → PLANJUS opera indefinidamente con ley ordinaria; no necesita la Constitución para funcionar — la Constitución necesita ponerse al día con PLANJUS |
+| 90%+ de conflictos en PLANJUS | Porcentaje de resolución total del país | 90% de conflictos civiles/comerciales/laborales/familia | ANJUS nacional | Si 90% no se alcanza al 2040 → análisis de los nichos resistentes + adaptación específica; PLANJUS no necesita 100% para ser el sistema dominante |
+| Continuidad del piloto | Convenios y revisión de resultados | Autorización vigente | Congreso y jurisdicciones adheridas | Si falta habilitación, mantener la vía judicial ordinaria |
 | Sistema judicial residual | Jurisdicción reducida | Poder Judicial limitado a jurisdicción penal grave, constitucional y contencioso-administrativo complejo | Congreso + Corte Suprema | Si hay resistencia judicial a la reducción → PLANJUS coexiste; la ciudadanía elige; los tribunales vacíos hablan solos |
 | Reconocimiento internacional | Evaluación externa | Argentina reconocida por organismos internacionales como líder en justicia comunitaria | ANJUS + Cancillería | Indicador de éxito, no de riesgo — si llega, acelera la exportación; si no llega, PLANJUS sigue funcionando para los argentinos |
 | Exportación del modelo | Países que adoptan variantes de PLANJUS | Al menos 3 países latinoamericanos implementando versiones adaptadas al 2045 (Visión 2040+) | ANJUS + Cancillería + cooperación internacional | Si ningún país adopta → no afecta operación interna; la exportación es un bono, no un requisito |
@@ -1340,19 +1340,19 @@ La fase donde la pregunta cambia de "¿funciona PLANJUS?" a "¿para qué necesit
 
 | Riesgo | Probabilidad | Impacto | Mitigación | Trigger de Contingencia |
 |---|---|---|---|---|
-| **Impugnación constitucional** | Alta | Alto | La Ley PLANJUS se redacta con jurisdicción voluntaria (las partes eligen), lo que evita conflicto constitucional. La Constitución no prohíbe mecanismos alternativos; los habilita. | Si la Corte Suprema declara inconstitucional algún aspecto en 2031 (tranche-1) → ajustar la ley al fallo + reforzar el carácter voluntario + amicus curiae de constitucionalistas internacionales en 30 días |
+| **Impugnación constitucional** | Alta | Alto | La Ley PLANJUS se redacta con jurisdicción voluntaria (las partes eligen), lo que evita conflicto constitucional. La Constitución no prohíbe mecanismos alternativos; los habilita. | Si la Corte Suprema declara inconstitucional algún aspecto en 2031 → ajustar la ley al fallo + reforzar el carácter voluntario + amicus curiae de constitucionalistas internacionales en 30 días |
 | **Sabotaje desde el Poder Judicial** | Alta | Medio | PLANJUS no depende del Poder Judicial. Opera en paralelo. El sabotaje más probable (fallos que limiten PLANJUS) se contrarresta con apoyo popular masivo y legislación blindada. | Si >5 fallos judiciales adversos en 6 meses → activar estrategia legal coordinada nacional + conferencia de prensa con datos de satisfacción comparada + presentación ante organismos internacionales |
 | **Lobby de Colegios de Abogados** | Alta | Medio | Pacto de la Transición: los abogados tienen rutas dentro de PLANJUS. Los que se oponen pierden relevancia a medida que los ciudadanos eligen PLANJUS. | Si lobby logra bloqueo legislativo → campaña ciudadana directa + vía decreto para componentes que no requieran ley + publicación de datos de cuánto cuesta el monopolio actual |
 | **Captura política de ANJUS** | Media | Alto | Conducción por sorteo ciudadano + mandatos no renovables + blindaje constitucional + transparencia total. Múltiples candados contra la captura. | Si se detecta intento de influencia política en el directorio → activación automática de auditoría extraordinaria + publicación de todos los registros de contacto + convocatoria de reemplazo por sorteo en 60 días |
 | **Baja calidad de panelistas** | Media | Alto | Formación rigurosa + evaluación continua + rotación + sistema de remoción automática por evaluaciones bajas. El sistema se autocorrige. | Si satisfacción de partes cae por debajo del 60% en cualquier provincia durante 2 trimestres → suspender certificación de nuevos panelistas en esa provincia + auditar formación + reforzar con mentores JUS-3 |
 | **Brecha digital** | Media | Medio | Casas JUS como punto de acceso para los que no tienen conectividad. Asistentes digitales en cada Casa. Línea telefónica de asistencia. | Si uso digital <30% en provincias con baja conectividad → duplicar presupuesto de Casas JUS itinerantes + activar alianza con centros comunitarios + protocolo 100% presencial como default |
-| **Resistencia cultural ("la gente no va a confiar")** | Media | Medio | Campañas de comunicación + primeros resultados visibles + boca a boca. La confianza se construye caso a caso. | Si adopción voluntaria <20% en cualquier provincia piloto en 2031 (tranche-1) → programa intensificado de embajadores ciudadanos + casos demostrativos con alta visibilidad + revisión de UX |
-| **Subfinanciamiento** | Media | Alto | Piso presupuestario constitucional + múltiples fuentes de financiamiento + el sector privado como co-financiador interesado. | Si financiamiento real cae >20% por debajo del piso → activar financiamiento de emergencia del sector privado + reducir velocidad de expansión + priorizar provincias piloto hasta estabilización |
+| **Resistencia cultural ("la gente no va a confiar")** | Media | Medio | Campañas de comunicación + primeros resultados visibles + boca a boca. La confianza se construye caso a caso. | Si adopción voluntaria <20% en cualquier provincia piloto en 2031 → programa intensificado de embajadores ciudadanos + casos demostrativos con alta visibilidad + revisión de UX |
+| **Subfinanciamiento** | Media | Alto | Convenios y partidas verificables por jurisdicción. | Si los recursos caen más del 20% respecto del presupuesto aprobado, priorizar el piloto y revisar la expansión |
 | **Corrupción interna en PLANJUS** | Baja (por diseño) | Alto | Triple candado anticorrupción. El sistema está diseñado para que la corrupción sea estructuralmente imposible, visible, e irracional. | Si se detecta caso confirmado de corrupción → publicación inmediata y completa del caso + sanción ejemplar + auditoría sistémica del nivel JUS afectado + refuerzo del candado vulnerado en 30 días |
 | **Fallo tecnológico a escala** | Media | Alto | Infraestructura cloud distribuida con redundancia. Protocolo de fallback presencial. Backups cada hora. | Si plataforma caída >24h en cualquier provincia → activar protocolo presencial completo en todas las Casas JUS afectadas + equipo de emergencia tech desplegado en 48h + comunicación transparente a usuarios |
 | **Demanda supera capacidad** | Media-Alta | Medio | Diseño modular que permite escalamiento progresivo. Priorización automática por nivel JUS. | Si demanda supera capacidad en >30% durante 2 meses consecutivos → congelar intake JUS-2/JUS-3, priorizar JUS-1, acelerar formación de panelistas con programa intensivo, abrir convocatoria extraordinaria |
-| **Precedente judicial adverso** | Media | Alto | Equipo legal permanente de ANJUS. Estrategia constitucional preparada con dictámenes de 20+ constitucionalistas. | Si >3 fallos provinciales contra PLANJUS en 2031 (tranche-1) → estrategia constitucional de emergencia + amicus curiae internacional + PLANJUS continúa operando bajo marco de arbitraje voluntario mientras se resuelve |
-| **Falla de reclutamiento de panelistas** | Media-Baja | Alto | Compensación competitiva + formación de calidad + reconocimiento social + carrera meritocrática como incentivos. | Si <70% del target de panelistas en 2031 (tranche-1) → incrementar compensación 30% + reducir edad mínima a 21 años + simplificar formación JUS-1 a 10 días intensivos + campaña de reclutamiento en universidades |
+| **Precedente judicial adverso** | Media | Alto | Equipo legal permanente de ANJUS. Estrategia constitucional preparada con dictámenes de 20+ constitucionalistas. | Si >3 fallos provinciales contra PLANJUS en 2031 → estrategia constitucional de emergencia + amicus curiae internacional + PLANJUS continúa operando bajo marco de arbitraje voluntario mientras se resuelve |
+| **Falla de reclutamiento de panelistas** | Media-Baja | Alto | Compensación competitiva + formación de calidad + reconocimiento social + carrera meritocrática como incentivos. | Si <70% del target de panelistas en 2031 → incrementar compensación 30% + reducir edad mínima a 21 años + simplificar formación JUS-1 a 10 días intensivos + campaña de reclutamiento en universidades |
 | **Presión internacional (tratados bilaterales de inversión)** | Baja | Medio | PLANJUS no afecta mecanismos de arbitraje internacional (ICSID, UNCITRAL). Comunicación diplomática pre-preparada. | Si algún país invoca cláusula de tratado bilateral → respuesta diplomática en 72h con análisis técnico demostrando que PLANJUS es voluntario y complementario + convocatoria de panel de expertos internacionales |
 
 ---
@@ -1376,7 +1376,7 @@ Van a atacar. Es inevitable. Cualquier sistema que amenace un monopolio de poder
 | **"Partes sofisticadas van a manipular a los panelistas"** | Siete salvaguardas procedimentales previenen esto arquitectónicamente: sorteo verificable (no sabés quién te toca), recusación sin causa, registro inmutable, piso de derechos, consistencia asistida por IA, alerta automática de anomalías, y evaluación post-resolución. Si una empresa intenta manipular sistemáticamente, el sistema de detección de anomalías lo identifica en los patrones antes de que cause daño real. No depende de la virtud del panelista — depende del diseño del sistema. |
 | **"Viola tratados internacionales de independencia judicial"** | PLANJUS es voluntario y complementario — no reemplaza la jurisdicción judicial para quienes prefieren el sistema tradicional. Los mecanismos de arbitraje internacional (ICSID, UNCITRAL) no se ven afectados en absoluto. Los tratados de independencia judicial se refieren al Poder Judicial como institución del Estado — PLANJUS no lo interviene ni lo modifica, opera en paralelo. Múltiples países con mecanismos alternativos robustos (Singapur, Holanda, Estonia) cumplen plenamente con estos tratados. |
 | **"Los inversores extranjeros necesitan tribunales de verdad"** | Lo que los inversores necesitan es resolución rápida, predecible, y ejecutable. El sistema actual argentino les da lo opuesto: 3 a 6 años, impredecibilidad total, y ejecución incierta. Es el sistema actual el que espanta inversores — no PLANJUS. Un JUS comercial que resuelve en 45 días con transparencia total y fuerza ejecutoria es exactamente lo que un inversor busca. Los que dicen "tribunales de verdad" confunden la toga con la justicia. |
-| **"¿Qué pasa si un gobierno populista captura la ANJUS?"** | Tendría que capturar un directorio donde 3 de 9 miembros son elegidos por sorteo ciudadano, 2 por universidades, 1 por Defensorías, y 1 por sociedad civil. Tendría que sortear mandatos de 6 años no renovables y escalonados. Tendría que conseguir 2/3 del Congreso para remover a un director. Tendría que violar el piso presupuestario constitucional. Tendría que evadir la auditoría trienal independiente de universidades nacionales e internacionales. Y tendría que hacerlo todo a la vista de un tablero público donde cada peso y cada decisión se publican en tiempo real. No es imposible — pero es más difícil que capturar al Poder Judicial actual, que se captura con un decreto y tres nombramientos. |
+| **"¿Qué pasa si un gobierno populista captura la ANJUS?"** | Tendría que capturar un directorio donde 3 de 9 miembros son elegidos por sorteo ciudadano, 2 por universidades, 1 por Defensorías, y 1 por sociedad civil. Tendría que sortear mandatos de 6 años no renovables y escalonados. Tendría que conseguir 2/3 del Congreso para remover a un director. Tendría que alterar partidas sujetas a revisión pública. Tendría que evadir la auditoría trienal independiente de universidades nacionales e internacionales. Y tendría que hacerlo todo a la vista de un tablero público donde cada peso y cada decisión se publican en tiempo real. No es imposible — pero es más difícil que capturar al Poder Judicial actual, que se captura con un decreto y tres nombramientos. |
 
 ---
 
@@ -1474,7 +1474,7 @@ No hay más excusas. No hay más "pero primero hay que reformar." No hay más "e
 
 Este es el instante del Hombre Gris. El momento en que el pueblo argentino deja de esperar que la justicia baje de un edificio con columnas y empieza a hacerla — en su barrio, con sus vecinos, con sus propias manos. No porque el Estado se lo permita. Porque el Estado ya no puede impedirlo. PLANJUS no es un plan más. Es el punto de no retorno. Es el instante donde la gente deja de esperar justicia y empieza a producirla.
 
-Y cuando la Argentina complete la transición que los otros cuatro mandatos de ¡BASTA! están construyendo — de una economía del empleo a una economía de la contribución — PLANJUS seguirá ahí. Porque donde hay personas, hay conflictos. Y donde hay conflictos, hace falta justicia. La forma del conflicto cambia. La necesidad de resolverlo, nunca.
+Y cuando la Argentina complete la transición que los demás mandatos de ¡BASTA! están construyendo — de una economía del empleo a una economía de la contribución — PLANJUS seguirá ahí. Porque donde hay personas, hay conflictos. Y donde hay conflictos, hace falta justicia. La forma del conflicto cambia. La necesidad de resolverlo, nunca.
 
 ---
 
@@ -1502,7 +1502,7 @@ La OEJ no es policía. No porta armas. No irrumpe en domicilios. No arresta a na
 
 | Componente | Función | Dotación estimada |
 |---|---|---|
-| **Coordinación Nacional** | Diseño de protocolos, relación con BCRA/AFIP/Registros, estadísticas, supervisión | 50 profesionales (Buenos Aires) |
+| **Coordinación Nacional** | Diseño de protocolos, relación con BCRA/ARCA/Registros, estadísticas, supervisión | 50 profesionales (Buenos Aires) |
 | **Oficinas Provinciales** | Ejecución directa en cada jurisdicción, coordinación con Casas JUS | 15–30 por provincia (total: ~500) |
 | **Unidad Digital** | Ejecución automatizada de retenciones, anotaciones registrales, notificaciones electrónicas | 80 profesionales + infraestructura IT |
 | **Unidad de Emergencia** | Ejecución inmediata de medidas protectoras (violencia de género, protección de menores) | 100 agentes con capacitación en crisis |
@@ -1520,7 +1520,7 @@ Toda resolución firme de PLANJUS activa automáticamente la Escalera de Cumplim
 |---|---|---|---|---|
 | **1. Notificación + Cumplimiento Voluntario** | 5 días hábiles desde la resolución firme | Notificación electrónica certificada + SMS + carta documento si es necesario. Se informa la resolución, el plazo, y las consecuencias exactas de cada peldaño. | Sistema automatizado + Casa JUS | Cero — cumplir en Peldaño 1 no genera costos adicionales |
 | **2. Mediación de Cumplimiento** | Días 6–15 | Un facilitador de la OEJ contacta a ambas partes y construye un plan de cumplimiento: plazos realistas, forma de pago, cronograma verificable. No es renegociar la resolución — es facilitar su ejecución. | Facilitador OEJ | Costo administrativo mínimo (~1 UMA) |
-| **3. Medidas Coercitivas Patrimoniales** | A partir del día 16 | Retención bancaria vía BCRA, retención salarial vía AFIP/empleador, anotación de litis en Registro de la Propiedad, inhibición general de bienes, anotación en Registro Público de Comercio | OEJ + BCRA + AFIP + Registros | Costos de ejecución + intereses compensatorios |
+| **3. Medidas Coercitivas Patrimoniales** | A partir del día 16 | Retención bancaria vía BCRA, retención salarial vía ARCA/empleador, anotación de litis en Registro de la Propiedad, inhibición general de bienes, anotación en Registro Público de Comercio | OEJ + BCRA + ARCA + Registros | Costos de ejecución + intereses compensatorios |
 | **4. Sanciones por Contumacia** | A partir del día 31 | Astreintes progresivas (multas diarias que se duplican cada 15 días), inscripción en el Registro Nacional de Incumplimiento JUS, notificación a cámaras comerciales, impacto en scoring crediticio | OEJ + ANJUS + BCRA (Central de Deudores) | Astreintes desde 1 UMA/día hasta 50 UMA/día + daño reputacional permanente |
 | **5. Derivación Judicial para Ejecución Física** | A partir del día 46 | Solicitud a juez de ejecución para embargo ejecutivo, allanamiento, secuestro de bienes, subasta. El único peldaño donde PLANJUS necesita al sistema judicial tradicional. | OEJ solicita → Juez de ejecución ordena → Fuerzas de seguridad ejecutan | Todos los costos anteriores + costas judiciales + honorarios de ejecución |
 
@@ -1537,9 +1537,9 @@ No todos los casos se ejecutan igual. La herramienta depende del tipo de obligac
 | Tipo de Caso | Obligación Típica | Herramientas Principales | Herramientas Secundarias | Plazo Estimado de Ejecución Completa |
 |---|---|---|---|---|
 | **Consumidor (JUS-1)** | Restitución de dinero, reemplazo de producto, reparación de servicio | Retención bancaria automática (montos bajos), débito directo desde cuenta del proveedor | Anotación en Registro de Incumplimiento, impacto en scoring | 5–15 días |
-| **Laboral (JUS-2)** | Pago de haberes adeudados, indemnización, reinstalación | Retención salarial vía AFIP al empleador, retención bancaria, embargo de cuentas comerciales | Astreintes, anotación en Registro, inhabilitación para contratar con el Estado | 15–30 días |
+| **Laboral (JUS-2)** | Pago de haberes adeudados, indemnización, reinstalación | Retención salarial vía ARCA al empleador, retención bancaria, embargo de cuentas comerciales | Astreintes, anotación en Registro, inhabilitación para contratar con el Estado | 15–30 días |
 | **Comercial (JUS-2/3)** | Cumplimiento de contrato, indemnización por incumplimiento, restitución de bienes | Retención bancaria, anotación en Registro de Comercio, inhibición general de bienes | Astreintes progresivas, publicación en Registro, embargo ejecutivo | 15–45 días |
-| **Familia (JUS-3)** | Cuota alimentaria, régimen de comunicación, división de bienes | Retención automática del ingreso del alimentante vía AFIP, débito bancario directo | Registro de Deudores Alimentarios (provincial + PLANJUS), restricción de salida del país, astreintes | 5–20 días (alimentaria: inmediato) |
+| **Familia (JUS-3)** | Cuota alimentaria, régimen de comunicación, división de bienes | Retención automática del ingreso del alimentante vía ARCA, débito bancario directo | Registro de Deudores Alimentarios (provincial + PLANJUS), restricción de salida del país, astreintes | 5–20 días (alimentaria: inmediato) |
 | **Administrativo (JUS-2/3)** | Cumplimiento de obligación estatal, restitución de derechos, cese de acto lesivo | Mandamiento directo a la administración, retención presupuestaria, responsabilidad personal del funcionario | Astreintes al funcionario responsable, publicación, denuncia penal por incumplimiento de deberes | 15–45 días |
 
 ### 22.5 Ejecución Interprovincial — Una Resolución, Un País
@@ -1613,7 +1613,7 @@ La OEJ no opera en la oscuridad. Cada acción de ejecución se mide, se publica,
 
 **TABLA 15: KPIs de Ejecución — Metas y Seguimiento**
 
-| Indicador | Meta 2031 (tranche-1) | Meta 2033 (tranche-2 entrada) | Meta 2037 (tranche-3) | Referencia Internacional |
+| Indicador | Meta 2031 | Meta 2033 | Meta 2037 | Referencia Internacional |
 |---|---|---|---|---|
 | **Tasa de cumplimiento voluntario (Peldaño 1)** | >70% | >80% | >85% | Tribunales de consumo de Singapur: ~82% |
 | **Tasa de cumplimiento acumulado (Peldaños 1+2)** | >85% | >90% | >93% | Mediación obligatoria Italia: ~88% |
@@ -1702,7 +1702,7 @@ El **Fondo de Restitución JUS (FREJUS)** es un fondo fiduciario administrado po
 | Rendimiento financiero del fondo | USD 5–15M | 5% |
 | **TOTAL estimado** | **USD 115–250M/año** | **100%** |
 
-### 23.4 Integración con el Sistema Financiero — BCRA, AFIP, y los Bancos
+### 23.4 Integración con el Sistema Financiero — BCRA, ARCA, y los Bancos
 
 PLANJUS no opera en una isla. Para que la ejecución funcione, para que las retenciones se hagan, para que los panelistas cobren, para que el FREJUS opere — necesita hablar con el sistema financiero. Y necesita que el sistema financiero le responda.
 
@@ -1711,12 +1711,12 @@ PLANJUS no opera en una isla. Para que la ejecución funcione, para que las rete
 | Entidad | Función en PLANJUS | Mecanismo |
 |---|---|---|
 | **BCRA** | Retención de fondos en cuentas bancarias por orden de la OEJ; reporte a la Central de Deudores; coordinación para el RENIJ | Convenio BCRA-ANJUS con protocolo de comunicación electrónica directa. Tiempo de ejecución de retención: <24 horas desde la orden |
-| **AFIP** | Retención de haberes del empleador para pago de deudas laborales; identificación patrimonial del deudor (CUIT, bienes registrados, declaraciones juradas) | Convenio AFIP-ANJUS. Acceso a la base de contribuyentes con fines de ejecución civil. Retención automática sobre sueldos depositados |
+| **ARCA** | Retención de haberes del empleador para pago de deudas laborales; identificación patrimonial del deudor (CUIT, bienes registrados, declaraciones juradas) | Convenio ARCA-ANJUS. Acceso a la base de contribuyentes con fines de ejecución civil. Retención automática sobre sueldos depositados |
 | **Bancos comerciales** | Ejecución de retenciones ordenadas vía BCRA; depósito de fondos del FREJUS; operación de la Billetera JUS | Circular BCRA obligatoria para todos los bancos del sistema. Multa por demora en ejecución de retención |
 | **Registros de la Propiedad (provinciales)** | Anotación de medidas cautelares, inhibiciones, embargos | Convenio ANJUS + cada Registro Provincial. Interoperabilidad digital (meta: anotación electrónica en <48 horas) |
 | **ANSES** | Identificación de beneficiarios de prestaciones sociales para fines de acceso a PLANJUS; coordinación de aportes previsionales de panelistas | Convenio ANJUS-ANSES. Datos compartidos con restricciones de privacidad |
 
-La integración no es negociable. Sin ella, PLANJUS es un sistema que dicta resoluciones que no puede ejecutar — es decir, el sistema viejo con otro nombre. La ANJUS tiene el mandato legal de celebrar estos convenios, y la Ley de Justicia Popular les da fuerza vinculante. Si un banco demora una retención, la OEJ informa al BCRA y el BCRA sanciona. Si AFIP no coopera, la ANJUS eleva al Poder Ejecutivo. La cadena de responsabilidad es clara y pública.
+La integración no es negociable. Sin ella, PLANJUS es un sistema que dicta resoluciones que no puede ejecutar — es decir, el sistema viejo con otro nombre. La ANJUS tiene el mandato legal de celebrar estos convenios, y la Ley de Justicia Popular les da fuerza vinculante. Si un banco demora una retención, la OEJ informa al BCRA y el BCRA sanciona. Si ARCA no coopera, la ANJUS eleva al Poder Ejecutivo. La cadena de responsabilidad es clara y pública.
 
 ### 23.5 Transparencia Presupuestaria — El Tablero del Dinero
 
@@ -1746,9 +1746,9 @@ No todos los casos mueven plata de la misma manera. Un caso de consumo tiene un 
 | Tipo de Caso | Flujo Principal | Monto Típico | Intermediación PLANJUS | Instrumento |
 |---|---|---|---|---|
 | **Consumidor (JUS-1)** | Proveedor → Consumidor | ARS 10.000 – 500.000 | OEJ facilita retención bancaria si no hay cumplimiento voluntario | Transferencia directa o retención automática |
-| **Laboral (JUS-2)** | Empleador → Trabajador | ARS 100.000 – 5.000.000 | FREJUS anticipa hasta 70% si hay demora; OEJ ejecuta contra empleador | Anticipo FREJUS + retención salarial AFIP |
+| **Laboral (JUS-2)** | Empleador → Trabajador | ARS 100.000 – 5.000.000 | FREJUS anticipa hasta 70% si hay demora; OEJ ejecuta contra empleador | Anticipo FREJUS + retención salarial ARCA |
 | **Comercial (JUS-2/3)** | Parte incumplidora → Parte acreedora | USD 1.000 – 500.000+ | Escrow en FREJUS; ejecución vía retención bancaria y embargo | Escrow + retención + embargo ejecutivo |
-| **Familia — Alimentaria (JUS-3)** | Alimentante → Alimentado (vía progenitor/a) | ARS 50.000 – 300.000/mes | FREJUS garantiza pago inmediato; OEJ retiene del ingreso del alimentante | Débito automático AFIP + garantía FREJUS |
+| **Familia — Alimentaria (JUS-3)** | Alimentante → Alimentado (vía progenitor/a) | ARS 50.000 – 300.000/mes | FREJUS garantiza pago inmediato; OEJ retiene del ingreso del alimentante | Débito automático ARCA + garantía FREJUS |
 | **Familia — División de bienes (JUS-3)** | Entre las partes | Variable (puede involucrar inmuebles) | OEJ coordina con escribanía y registros para transferencias | Escritura + anotación registral |
 | **Administrativo (JUS-2/3)** | Estado → Ciudadano o Estado → cumplimiento de obligación | Variable | OEJ intima a la administración; mandamiento directo | Retención presupuestaria + responsabilidad personal |
 
@@ -1781,9 +1781,9 @@ Las empresas pagan la tasa con entusiasmo — porque aun pagando, se ahorran el 
 
 | Año | Casos comerciales estimados | Monto promedio en disputa | Recaudación estimada |
 |---|---|---|---|
-| 2031 (tranche-1) | 50.000 | USD 25.000 | USD 15–25M |
-| 2033 (tranche-2 entrada) | 200.000 | USD 30.000 | USD 40–70M |
-| 2037 (tranche-3) | 500.000 | USD 35.000 | USD 80–150M |
+| 2031 | 50.000 | USD 25.000 | USD 15–25M |
+| 2033 | 200.000 | USD 30.000 | USD 40–70M |
+| 2037 | 500.000 | USD 35.000 | USD 80–150M |
 
 ### 23.8 Fondo de Emergencia Provincial
 
@@ -1809,9 +1809,9 @@ La justicia no puede depender de la suerte geográfica. Un habitante de Formosa 
 
 Juntemos todos los números. ¿Cuánto cuesta PLANJUS? ¿De dónde sale la plata? ¿Y vale la pena?
 
-**TABLA 18: Proyección Financiera Consolidada — 10 Años**
+**TABLA 18: Escenario anual consolidado de expansión.** Incluye fondos, reservas y ejecución judicial. Se superpone con la tabla 10, que estima costos de implementación. No se suman entre sí.
 
-| Concepto | 2031 (tranche-1) | 2033 (tranche-2 entrada) | 2035 (tranche-2) | 2037 (tranche-3) | 2040 (tranche-3 maduración) |
+| Concepto | 2031 | 2033 | 2035 | 2037 | 2040 |
 |---|---|---|---|---|---|
 | **INGRESOS** | | | | | |
 | Presupuesto nacional (reasignación judicial) | USD 200M | USD 400M | USD 600M | USD 800M | USD 1.000M |
@@ -1837,7 +1837,7 @@ Juntemos todos los números. ¿Cuánto cuesta PLANJUS? ¿De dónde sale la plata
 | **Casos resueltos** | 500.000 | 2.000.000 | 4.000.000 | 6.000.000 | 8.000.000 |
 | **Costo por caso resuelto** | USD 566 | USD 275 | USD 203 | USD 170 | USD 156 |
 
-El 2031 (tranche-1) tiene un déficit mínimo cubierto por cooperación internacional. A partir del 2037 (tranche-3), PLANJUS se autofinancia — y genera excedente que se reinvierte en calidad del servicio, expansión de Casas JUS, y capitalización del FREJUS.
+Los saldos de 2031, 2033 y 2035 son negativos aun contando la cooperación prevista. Las brechas exigen recursos adicionales o una escala menor. Los saldos positivos de 2037 y 2040 incluyen reasignación judicial y dependen de que se concreten los ingresos proyectados.
 
 **El dato demoledor: costo por caso.** Un juicio civil en el sistema actual le cuesta al Estado entre USD 3.000 y USD 8.000 por caso (presupuesto judicial dividido por casos resueltos). PLANJUS resuelve un caso por USD 156 en régimen de crucero. Es 20 a 50 veces más eficiente. No porque pague mal a su gente — porque no tiene 24.500 empleados con estabilidad vitalicia procesando expedientes de papel en edificios del siglo XIX.
 
@@ -1847,7 +1847,7 @@ El dinero en un sistema de justicia es como el agua en un cuerpo. Si fluye — s
 
 El sistema judicial argentino tiene el agua estancada. El 96% del presupuesto se queda en sueldos — el agua no circula, se acumula en los mismos charcos de siempre. Los acreedores que ganan juicios no cobran — el agua no llega a donde tiene que llegar. Los costos de litigar son astronómicos — el agua está contaminada con intermediarios que la encarecen sin purificarla. Y las provincias pobres tienen menos justicia que las ricas — el agua no llega a los extremos del cuerpo.
 
-PLANJUS diseña la cañería desde cero. La Billetera JUS hace que los panelistas cobren en 48 horas — el agua llega fresca. El FREJUS garantiza que las víctimas cobren primero y el sistema ejecute después — el agua llega a quien la necesita. La integración con BCRA y AFIP hace que las retenciones se ejecuten en horas, no en meses — el agua fluye sin obstrucciones. La Tasa Comercial JUS hace que el sector privado financie su propia eficiencia — el agua se renueva. El Fondo de Emergencia Provincial hace que Formosa tenga la misma justicia que CABA — el agua llega a los extremos. Y el tablero financiero público hace que todo el sistema sea visible — el agua es transparente.
+PLANJUS diseña la cañería desde cero. La Billetera JUS hace que los panelistas cobren en 48 horas — el agua llega fresca. El FREJUS garantiza que las víctimas cobren primero y el sistema ejecute después — el agua llega a quien la necesita. La integración con BCRA y ARCA hace que las retenciones se ejecuten en horas, no en meses — el agua fluye sin obstrucciones. La Tasa Comercial JUS hace que el sector privado financie su propia eficiencia — el agua se renueva. El Fondo de Emergencia Provincial hace que Formosa tenga la misma justicia que CABA — el agua llega a los extremos. Y el tablero financiero público hace que todo el sistema sea visible — el agua es transparente.
 
 No es un sistema perfecto. Es un sistema honesto. Cada peso tiene un destino. Cada destino tiene un control. Cada control tiene una publicación. Y cada publicación tiene 46 millones de auditores — los argentinos, que por primera vez en la historia, van a poder ver exactamente cuánto cuesta su justicia, a dónde va cada centavo, y si el precio que pagan vale lo que reciben.
 
@@ -2300,7 +2300,7 @@ Millones de argentinos compran en plataformas internacionales. Millones venden. 
 
 La clave es la ejecución. Una resolución que dice "el vendedor le debe $500.000 al consumidor" pero que no se puede cobrar es papel decorativo. PLANJUS resuelve esto por dos vías:
 
-1. **Contra activos en Argentina.** Si la plataforma tiene filial, representación, o activos en Argentina (MercadoLibre tiene sede en Buenos Aires, Amazon opera a través de AFIP como importador registrado, etc.), la resolución se ejecuta directamente contra esos activos — con la misma fuerza que cualquier resolución PLANJUS.
+1. **Contra activos en Argentina.** Si la plataforma tiene filial, representación, o activos en Argentina (MercadoLibre tiene sede en Buenos Aires, Amazon opera a través de ARCA como importador registrado, etc.), la resolución se ejecuta directamente contra esos activos — con la misma fuerza que cualquier resolución PLANJUS.
 
 2. **Contra la reputación global.** PLANJUS mantiene un registro público de vendedores y plataformas con resoluciones incumplidas. Este registro se comparte con organismos de defensa del consumidor de otros países (vía la Red Internacional de Protección al Consumidor — ICPEN) y con las propias plataformas. Un vendedor con resoluciones incumplidas en PLANJUS se convierte en un vendedor señalado — y las plataformas que quieran operar en Argentina tienen incentivos para no albergar vendedores señalados.
 
@@ -2404,7 +2404,7 @@ Si PLANJUS logra — y va a lograr — resoluciones comerciales internacionales 
 
 Eso no es solo justicia. Es política exterior. Es competitividad. Es decirle al mundo: "Vengan a hacer negocios con nosotros. Si hay un problema, lo resolvemos en tres meses. No en tres años."
 
-Un sistema de justicia que funciona no solo protege a los que están adentro. Atrae a los que están afuera. Y un país que atrae — negocios, talento, confianza — es un país que crece. PLANJUS no es solo el quinto pilar de ¡BASTA!. Es la carta de presentación de la Argentina ante un mundo que dejó de creer en nuestras promesas — y necesita que le mostremos resultados.
+Un sistema de justicia que funciona no solo protege a los que están adentro. Atrae a los que están afuera. Y un país que atrae — negocios, talento, confianza — es un país que crece. PLANJUS no es solo un pilar de ¡BASTA!. Es la carta de presentación de la Argentina ante un mundo que dejó de creer en nuestras promesas — y necesita que le mostremos resultados.
 
 ---
 
@@ -2416,7 +2416,7 @@ Un sistema de justicia que funciona no solo protege a los que están adentro. At
 
 ---
 
-## INTEGRACIÓN CON EL MARCO ¡BASTA!
+## SECCIÓN 20: INTEGRACIÓN CON EL MARCO ¡BASTA!
 
 Esta sección documenta cómo PLANJUS se acopla al resto del ecosistema de mandatos. Todo vínculo declarado acá tiene su contraparte espejo en el plan referenciado: si acá aparece *"aporta a PLANXXX"*, en PLANXXX aparecerá *"recibe de PLANJUS"*.
 
@@ -2432,22 +2432,22 @@ Esta sección documenta cómo PLANJUS se acopla al resto del ecosistema de manda
 | **PLANCUIDADO** | IMPORTANT | INSTITUTIONAL | Mediación de disputas de Pactos en primera instancia no-jurisdiccional |
 | **PLANMEMORIA** | IMPORTANT | INSTITUTIONAL | Inscripción de Captura coopera con investigaciones sin reemplazarlas |
 | **PLANTER** | CRITICAL | INSTITUTIONAL | Co-jurisdicción con derecho originario; disputas territoriales |
-| **PLANDIG** | IMPORTANT | TECHNICAL | LANIA y la plataforma de Resolución Popular proveen el modelo IA legal y la traza digital de disputas |
+| **PLANDIG** | IMPORTANT | TECHNICAL | Requisitos de expediente y consentimiento del piloto. El uso de LANIA exige estadio B. |
 
 ### Lo que PLANJUS necesita de otros
 
 | Plan fuente | Naturaleza | Tipo | Qué recibe |
 |---|---|---|---|
 | **PLANDIG** | IMPORTANT | TECHNICAL | Plataforma digital de resolución y modelo IA legal |
-| **PLANEB** | CRITICAL | INSTITUTIONAL | Resolución Popular resuelve disputas de usuarios de cada Bastarda en primera instancia no-jurisdiccional, con apelación a JUS formal |
-| **PLANMON** | CRITICAL | INSTITUTIONAL | Sala Financiera de JUS arbitra disputas on-chain del Pulso y del Fondo Soberano con enforcement automatizado |
-| **PLANSUS** | IMPORTANT | INSTITUTIONAL | Sala de Sustancias resuelve conflictos de licencias, zonificación y disputas comunitarias sobre uso de sustancias |
-| **PLANVIV** | IMPORTANT | INSTITUTIONAL | Sala de Propiedad resuelve disputas de inquilinos, fideicomisos y títulos digitales de vivienda |
-| **PLANMESA** | IMPORTANT | INSTITUTIONAL | JUS aporta control legal de las Resoluciones de Mesa y arbitra disputas sobre auto-postulación o Credenciales revocadas |
-| **PLANCUIDADO** | IMPORTANT | INSTITUTIONAL | JUS provee mediación de disputas de Pactos en primera instancia no-jurisdiccional antes de escalar al sistema formal |
-| **PLANMEMORIA** | IMPORTANT | INSTITUTIONAL | JUS coopera con la Inscripción de Captura en investigaciones sin sustituir su función mnémica autónoma |
-| **PLANTER** | CRITICAL | INSTITUTIONAL | JUS implementa la co-jurisdicción con derecho originario y arbitra disputas territoriales entre pueblos y Estado |
-
+| **PLANEB** | IMPORTANT | INSTITUTIONAL | Derivaciones desde la Resolución Popular de la Red sólo en materias habilitadas y con consentimiento. |
+| **PLANMON** | IMPORTANT | INSTITUTIONAL | Hipótesis de disputas monetarias para evaluar una eventual Sala Financiera de JUS fuera del piloto inicial. |
+| **PLANSUS** | IMPORTANT | INSTITUTIONAL | Casos hipotéticos sobre licencias y zonificación para evaluar competencia futura, sin abrir un fuero nuevo. |
+| **PLANVIV** | IMPORTANT | INSTITUTIONAL | Requisitos habitacionales para disputas de alquiler en JUS-2, con alternativa habitacional y plazo máximo de 45 días. |
+| **PLANMESA** | IMPORTANT | INSTITUTIONAL | Las Resoluciones de Mesa y sus antecedentes sirven para evaluar el control de legalidad en materias habilitadas. |
+| **PLANCUIDADO** | IMPORTANT | INSTITUTIONAL | Los Pactos delimitan controversias que pueden remitirse a mediación voluntaria en materias habilitadas. |
+| **PLANMEMORIA** | IMPORTANT | INSTITUTIONAL | Antecedentes y actas del Archivo para la Inscripción de Captura, sujetos a control de acceso. |
+| **PLANTER** | IMPORTANT | INSTITUTIONAL | Delimitación de asuntos de consulta y jurisdicción territorial para una eventual intervención por convenio. |
+| **PLANPUERTA** | IMPORTANT | LEGAL | El Marco de arraigo recoge la protección del estatus migratorio en el acceso a la justicia. |
 
 ---
 
@@ -2475,8 +2475,8 @@ Ver `READINESS_GATES_ADVERSARIAL.md` sección `PLANJUS`. Cada attack path con mi
 
 ### 6. Dependencias canónicas
 Ver `DEPENDENCY_GRAPH.yml` sección `PLANJUS`. Esta prosa cede ante el grafo en caso de conflicto.
-- Depende de: PLANSEG, PLANDIG, PLANRUTA.
-- Provee a: PLANSUS, PLANTER, PLANCUIDADO, PLANMEMORIA.
+- Depende de PLANSEG (Gate 2 firmado), PLANDIG y PLANRUTA. Hasta entonces se documentan las derivaciones a la justicia ordinaria.
+- Provee a: PLANSUS, PLANTER, PLANCUIDADO, PLANMEMORIA. Estas son las dependencias de la secuencia de ejecución. La tabla de integraciones también incluye posibles servicios de etapas posteriores.
 
 ### 7. Privacy Impact Assessment
 Ver `PIA/PLANJUS.md`. **Gate:** este PLAN no avanza a piloto operativo sin PIA aprobado.

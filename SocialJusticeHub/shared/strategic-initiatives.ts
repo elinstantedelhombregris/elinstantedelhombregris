@@ -98,7 +98,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANISV',
     subtitle: 'Plan Nacional para la Reconstrucción de la Infraestructura de Suelo Vivo de la Argentina',
     category: 'medio-ambiente',
-    summary: 'El suelo que genera el 60–70% de los ingresos por exportaciones de Argentina se degrada aceleradamente. PLANISV propone tratar al suelo como infraestructura estratégica nacional — medible, gestionable y reconstruible — mediante ingeniería biológica y física del agua, con un retorno de inversión estimado de 8:1 a 15:1 en 10 años.',
+    summary: 'PLANISV propone medir y regenerar el suelo agrícola. La primera etapa prevé entre 50 y 300 pilotos con una línea de base comparable. Los recursos de agua sólo pueden aplicarse al suelo mediante un cupo expreso, sin duplicar el crédito.',
     iconName: 'Leaf',
     documentFile: 'PLANISV_Argentina_ES.md',
     elProblema: {
@@ -166,7 +166,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       ],
     },
     elCamino: {
-      overview: 'PLANISV se despliega en 4 fases, trabajando hacia atrás desde la visión de una Argentina con suelos reconstruidos, autofinanciada por créditos de carbono y líder global en agricultura regenerativa verificada.',
+      overview: 'El primer tramo financia entre 50 y 300 pilotos con mediciones públicas. El despliegue nacional y el mercado de carbono dependen de resultados verificados y financiación posterior.',
       steps: [
         {
           id: 1,
@@ -195,8 +195,8 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 4,
           title: 'Demostración, datos de línea base y capacidad institucional',
-          description: 'Oficina de Programa PLANISV dentro de SAGyP, con INTA como líder operativo. 50 sitios de demostración Nivel 1 en 6 agro-regiones con stack tecnológico completo Biología + Agua e instrumentación MRV. Muestreo de línea base del Censo Nacional de Suelo Vivo. Especificaciones técnicas de desempeño y protocolo de certificación INTI. 300+ extensionistas capacitados (INTA, provincial, CREA). Tablero Nacional de Salud del Suelo (beta). Solicitudes de financiamiento internacional (GCF, BID, Banco Mundial). Propuesta de reestructuración de retenciones para capitalizar el Fondo Nacional.',
-          timeline: 'Mes 0-12',
+          description: 'INTA y Agricultura coordinan los pilotos. A los 90 días de la habilitación con fondos confirmados, 50 sitios deben publicar su línea de base. Al mes 24 de la cartera se esperan datos comparados de 200 o más sitios y una publicación científica. El costo a dos años es USD 250 millones. F02 sólo cubre la parte autorizada para suelo y descontada de agua.',
+          timeline: 'Meses 6–18 para los pilotos y evaluación común al mes 24',
           dependencies: ['Red regional y pagos por resultados'],
           orderIndex: 4,
         },
@@ -311,7 +311,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLAN24CN',
     subtitle: 'Plan Nacional de Fundación de 24 Ciudades Nuevas para la Argentina',
     category: 'infraestructura',
-    summary: 'La Argentina pierde entre USD 25.000 y 40.000 millones por año en costos del mal diseño urbano. PLAN24CN propone fundar 24 ciudades nuevas — una por provincia — diseñadas integralmente con los mejores conocimientos disponibles en bienestar humano, ecología, energía y gobernanza, con un retorno estimado de 5:1 a 12:1.',
+    summary: 'PLAN24CN estudia cómo diseñar 24 ciudades nuevas y compara sus costos con la mejora de las ciudades existentes. La etapa vigente cubre diseño. Los lotes, las obras y el financiamiento previsional requieren una decisión posterior.',
     iconName: 'Building2',
     documentFile: 'PLAN24CN_Argentina_ES.md',
     elProblema: {
@@ -342,9 +342,9 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
 <p><strong>Crisis de salud pública:</strong> 7.000-10.000 muertes prematuras anuales por contaminación del aire (USD 3.000M/año en costos de salud). El commute sedentario de millones de personas incrementa el riesgo cardiovascular hasta un 30%. Los chicos en entornos sin espacios verdes muestran déficits cognitivos medibles.</p>
 
 <p><strong>Concentración irreversible:</strong> Sin polos de atracción alternativos, la migración hacia el AMBA continuará. Las provincias seguirán perdiendo talento, atrapadas en economías extractivas de baja complejidad. Las comunidades una vez perdidas no regresan.</p>`,
-      pullQuote: 'La Argentina pierde entre USD 25.000 y 40.000 millones por año en costos asociados al mal diseño urbano. Es más de lo que cuesta construir las 24 ciudades que propone este plan.',
+      pullQuote: 'La estimación de pérdidas por mal diseño urbano alcanza USD 25.000–40.000 millones al año. Para evaluar una ciudad nueva hay que compararla con la alternativa de mejorar las ciudades existentes.',
       stats: [
-        { label: 'Pérdida acumulada (25 años)', value: 'USD 625 mil-1 B M' },
+        { label: 'Pérdida acumulada en 25 años', value: 'USD 625.000–1.000.000 M' },
         { label: 'Subsidios energía / año', value: 'USD 10-15 mil M' },
         { label: 'Muertes contaminación / año', value: '7.000-10.000' },
         { label: 'Agua tratada perdida', value: '40%+' },
@@ -352,7 +352,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
-      content: `<p>Fundar <strong>24 ciudades nuevas</strong> — una por provincia — diseñadas integralmente desde la primera piedra hasta la última fibra óptica. No réplicas de las ciudades existentes. Ciudades completas, cada una un faro, cada una única porque Misiones no es Mendoza y Tierra del Fuego no es Tucumán.</p>
+      content: `<p>PLAN24CN estudia el diseño de <strong>24 ciudades nuevas</strong>. Durante los tres primeros tramos los laboratorios universitarios comparan alternativas sin iniciar obras, reservar tierra ni adjudicar lotes. El diseño de largo plazo se guía por los siguientes principios.</p>
 
 <p><strong>Seis Leyes del Urbanismo Vivo:</strong></p>
 <p><strong>1. Escala Humana:</strong> Máximo 1.200m a todo lo esencial, todo caminable en menos de 15 minutos. Máxima altura 4-6 pisos. Densidad 50-80 hab/ha.</p>
@@ -364,49 +364,49 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
 
 <p><strong>Siete Anillos Concéntricos:</strong> Cada ciudad se estructura desde un Núcleo Cívico (plaza central, gobierno, mercado) hacia afuera: anillo residencial denso, barrios con identidad propia, anillo productivo (talleres, laboratorios, cooperativas), anillo agro-productivo, ecotono de transición, y paisaje circundante (1:10 — 10 hectáreas gestionadas por cada 1 urbana). Más una capa digital (fibra óptica soberana, datacenter, IoT, IA, plataforma de gobernanza participativa).</p>
 
-<p><strong>Lo que este plan es — y lo que no es:</strong> las 24 ciudades albergan entre 1 y 1,8 millones de personas. No resuelven por sí solas el déficit habitacional de 3,5 millones de viviendas, y este plan no lo pretende. Su caso es otro: crear polos de atracción que descompriman el AMBA, reequilibren el mapa federal y demuestren — con ciudades reales, medibles, habitadas — un estándar urbano que las ciudades existentes puedan copiar. El déficit masivo se ataca con PLANVIV; PLAN24CN ataca la macrocefalia.</p>
+<p><strong>Escala de diseño.</strong> Los 24 casos suman 960.000 habitantes. La prioridad inmediata es mejorar las ciudades existentes con PLANVIV. Antes de considerar una fundación se exigen resultados visibles en vivienda, consulta previa documentada, financiamiento confirmado y otra auditoría.</p>
 
-<p><strong>Financiamiento — captura de valorización del suelo:</strong> el mecanismo central es que el Estado compra tierra fiscal o rural barata, la urbaniza, y la valorización resultante repaga la inversión: la diferencia entre el precio del suelo rural y el del suelo urbano con servicios es la fuente de fondeo más grande y menos usada del urbanismo argentino. Se complementa con el FGS de ANSES como inversor ancla y con bonos de ciudad atados a la recaudación futura de cada ciudad. Por eso las ciudades pueden autofinanciarse: el valor lo crea el plan, y el plan lo captura para el público en vez de regalárselo a la especulación.</p>`,
+<p><strong>Financiamiento en estudio.</strong> El escenario de quince años explora la valorización del suelo público, bonos y otras fuentes nacionales. El ingreso neto depende de costos y de operaciones concretas. El FGS respalda jubilaciones y cualquier aporte requeriría una evaluación previsional con PLANARCO y aprobación específica. No hay recursos reservados.</p>`,
       pullQuote: 'No pedimos mejores ciudades. Pedimos ciudades dignas de la vida humana. Ciudades que nos hagan mejores personas por el solo hecho de habitarlas.',
       stats: [
         { label: 'Ciudades nuevas', value: '24' },
         { label: 'Espacio verde per cápita', value: '25-40 m²' },
-        { label: 'Inversión total', value: 'USD 27-76 mil M' },
-        { label: 'ROI estimado (25 años)', value: '5:1 a 12:1' },
+        { label: 'Inversión hipotética a 15 años', value: 'USD 26.250–75.500 M' },
+        { label: 'Población de diseño', value: '960.000 habitantes' },
       ],
     },
     elCamino: {
-      overview: 'PLAN24CN se despliega en 4 fases, trabajando hacia atrás desde 24 ciudades maduras y autofinanciadas hasta 4 ciudades piloto iniciales — cada una en una región distinta del país.',
+      overview: 'El trabajo actual llega hasta el diseño de cuatro casos. Los plazos de construcción, ocupación y expansión de las 24 ciudades se simulan desde una futura autorización, que todavía no tiene fecha.',
       steps: [
         {
           id: 1,
           title: 'Efecto faro: 24 ciudades maduras',
-          description: '1 a 1,8 millones de residentes en total. Ciudades autofinanciadas por valorización de tierra, economía circular y recaudación propia. Modelo exportado a otras naciones latinoamericanas. Efecto faro: cada ciudad demuestra que otra forma de vivir es posible. Índice Nacional de Ciudades Nuevas (INCN) establece ranking público. Las ciudades con puntaje >80 durante 3 años reciben estatus de "Faro".',
-          timeline: 'Año 15-20 — META',
+          description: 'El escenario de madurez estudia la capacidad de alojar a 960.000 personas entre las 24 ciudades. Se mide si los ingresos locales alcanzan para cubrir los gastos y cómo evoluciona el Índice Nacional de Ciudades Nuevas.',
+          timeline: 'Años 15–20 de la simulación',
           dependencies: [],
           orderIndex: 1,
         },
         {
           id: 2,
           title: 'Las 24 ciudades operativas',
-          description: 'Todas las 24 ciudades en funcionamiento con 300.000 a 800.000 residentes en total. Primeras ciudades alcanzando autofinanciamiento. Economías circulares locales generando empleo y reduciendo dependencia externa. Tablero Nacional público con datos en tiempo real de cada ciudad en 7 dimensiones: construcción, población, economía, bienestar, medio ambiente, gobernanza y finanzas.',
-          timeline: 'Año 10-15',
+          description: 'Se simula la incorporación de ocho ciudades a las dieciséis de las etapas previas. La llegada de residentes se condiciona a la disponibilidad efectiva de vivienda, redes, agua y servicios.',
+          timeline: 'Años 10–15 de la simulación',
           dependencies: ['Efecto faro: 24 ciudades maduras'],
           orderIndex: 2,
         },
         {
           id: 3,
           title: 'Escalamiento a 16 ciudades',
-          description: 'Expansión a 16 ciudades adicionales en todas las provincias restantes. Primeros residentes habitando las 4 ciudades piloto. 50.000+ trabajadores capacitados en oficios de construcción viva. Protocolo de diseño urbano validado y documentado para replicación. Lecciones de las 4 ciudades piloto integradas en los diseños posteriores.',
-          timeline: 'Año 3-10',
+          description: 'Si la prueba inicial funcionara, se estudiarían doce ciudades adicionales. Las cuatro primeras servirían para comparar costos, ocupación, empleo y acceso a servicios.',
+          timeline: 'Años 3–10 de la simulación',
           dependencies: ['Las 24 ciudades operativas'],
           orderIndex: 3,
         },
         {
           id: 4,
-          title: '4 ciudades piloto: diseño y construcción',
-          description: 'Cuatro ciudades fundacionales en regiones distintas: Ciudad Raíz (pampa/litoral), Ciudad Sol Alto (Cuyo/NOA), Ciudad Viento (Patagonia) y Ciudad Selva (NEA/Mesopotamia). Aprobación de la Ley Nacional de Ciudades Nuevas. Selección y aseguramiento de tierras fiscales. Concursos internacionales de diseño. Financiamiento inicial: USD 3.000-7.000 millones. Creación de la Agencia Nacional de Ciudades Nuevas.',
-          timeline: 'Mes 0-18',
+          title: 'Diseño de cuatro ciudades piloto',
+          description: 'Los laboratorios universitarios estudian Ciudad Raíz en Buenos Aires, Ciudad Sol Alto en Jujuy, Ciudad Valle en Río Negro y Ciudad Selva en Misiones. Se publican diseños y aprendizajes. No hay licitaciones de obra ni oferta de lotes.',
+          timeline: 'Tramos 1 a 3, sólo diseño',
           dependencies: ['Escalamiento a 16 ciudades'],
           orderIndex: 4,
         },
@@ -415,15 +415,15 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     kpis: [
       {
         id: 'poblacion-ciudades-nuevas',
-        metric: 'Población en Ciudades Nuevas',
+        metric: 'Población de diseño en el escenario de ciudades nuevas',
         currentValue: 0,
-        targetValue: 1800,
+        targetValue: 960,
         unit: 'K hab',
-        source: 'PLAN24CN — Objetivo de Programa',
+        source: 'PLAN24CN — Matriz de 24 ciudades',
         milestones: [
-          { date: 'Año 5', targetValue: 50 },
-          { date: 'Año 10', targetValue: 800 },
-          { date: 'Año 20', targetValue: 1800 },
+          { date: 'Simulación, año 5', targetValue: 50 },
+          { date: 'Simulación, año 10', targetValue: 800 },
+          { date: 'Simulación, año 20', targetValue: 960 },
         ],
       },
       {
@@ -434,9 +434,9 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         unit: 'm²/hab',
         source: 'Objetivo vs. promedio nacional actual',
         milestones: [
-          { date: 'Año 5', targetValue: 25 },
-          { date: 'Año 10', targetValue: 35 },
-          { date: 'Año 20', targetValue: 40 },
+          { date: 'Simulación, año 5', targetValue: 25 },
+          { date: 'Simulación, año 10', targetValue: 35 },
+          { date: 'Simulación, año 20', targetValue: 40 },
         ],
       },
       {
@@ -447,23 +447,23 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         unit: '/100',
         source: 'PLAN24CN — Tablero Nacional',
         milestones: [
-          { date: 'Año 5', targetValue: 50 },
-          { date: 'Año 10', targetValue: 65 },
-          { date: 'Año 20', targetValue: 80 },
+          { date: 'Simulación, año 5', targetValue: 50 },
+          { date: 'Simulación, año 10', targetValue: 65 },
+          { date: 'Simulación, año 20', targetValue: 80 },
         ],
       },
       {
         id: 'ciudades-operativas',
-        metric: 'Ciudades Operativas',
+        metric: 'Ciudades operativas en la simulación',
         currentValue: 0,
         targetValue: 24,
         unit: 'ciudades',
         source: 'PLAN24CN — Cronograma (operativa = con primeros residentes)',
         milestones: [
-          { date: 'Año 3', targetValue: 2 },
-          { date: 'Año 5', targetValue: 8 },
-          { date: 'Año 10', targetValue: 16 },
-          { date: 'Año 15', targetValue: 24 },
+          { date: 'Simulación, año 3', targetValue: 2 },
+          { date: 'Simulación, año 5', targetValue: 8 },
+          { date: 'Simulación, año 10', targetValue: 16 },
+          { date: 'Simulación, año 15', targetValue: 24 },
         ],
       },
       {
@@ -474,9 +474,9 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         unit: '%',
         source: 'PLAN24CN — Meta de soberanía energética',
         milestones: [
-          { date: 'Año 5', targetValue: 60 },
-          { date: 'Año 10', targetValue: 85 },
-          { date: 'Año 20', targetValue: 100 },
+          { date: 'Simulación, año 5', targetValue: 60 },
+          { date: 'Simulación, año 10', targetValue: 85 },
+          { date: 'Simulación, año 20', targetValue: 100 },
         ],
       },
       {
@@ -487,9 +487,9 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         unit: '%',
         source: 'PLAN24CN — Meta de economía circular',
         milestones: [
-          { date: 'Año 5', targetValue: 40 },
-          { date: 'Año 10', targetValue: 60 },
-          { date: 'Año 20', targetValue: 80 },
+          { date: 'Simulación, año 5', targetValue: 40 },
+          { date: 'Simulación, año 10', targetValue: 60 },
+          { date: 'Simulación, año 20', targetValue: 80 },
         ],
       },
     ],
@@ -512,7 +512,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     state: 'rojo',
     stateDecision: 'Pausar',
     citizenRoles: ['declarante', 'organizador'],
-    citizenAsk: 'Diseno local, aprendizaje y observacion, no despliegue',
+    citizenAsk: 'Participar en los laboratorios de diseño y comparar las alternativas locales',
     mainRisk: 'Fuga de recursos y fantasia urbanistica temprana',
     stateCapacity: 'muy-alta',
     socialCapacity: 'media',
@@ -524,7 +524,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANREP',
     subtitle: 'Plan Nacional de Reconversión del Empleo Público hacia la Economía Privada Productiva',
     category: 'economia',
-    summary: 'La Argentina tiene entre 1,2 y 1,8 millones de empleados públicos en puestos que no generan valor. PLANREP propone no echar gente sino liberarla: un programa masivo, voluntario y financiado de reconversión hacia la Economía de la Vida (8 oficios irreemplazables) y la Economía de la Inteligencia (servicios IA para el mundo), con potencial de USD 15-47 mil millones anuales.',
+    summary: 'PLANREP propone reconversión voluntaria hacia la Economía de la Vida y empleos de conocimiento. La formación se mide por personas y por participaciones en cada rama. Los excedentes podrán financiar educación sólo después de verificarse y asignarse.',
     iconName: 'TrendingUp',
     documentFile: 'PLANREP_Argentina_ES.md',
     elProblema: {
@@ -567,17 +567,17 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
-      content: `<p>PLANREP propone no echar gente sino <strong>liberarla</strong>. Un programa masivo, voluntario, gradual y financiado de reconversión laboral con una <strong>estrategia dual</strong>: el Escudo y la Espada.</p>
+      content: `<p>PLANREP prepara una transición laboral voluntaria en dos áreas. El primer tramo se concentra en la gestión de compras públicas. Desde el segundo, los pilotos de reconversión combinan formación, apoyo al ingreso y retiros voluntarios. La oferta de trabajadores para otras iniciativas se verifica por oficio, lugar y fecha de egreso.</p>
 
-<p><strong>EL ESCUDO — Economía de la Vida</strong> (8 ramas de trabajo que requieren presencia humana irreemplazable):</p>
-<p><strong>1. La Belleza</strong> (Oficios Artesanales) — 150.000-200.000 personas. Madera, cerámica, textil, cuero, metal, vidrio, joyería.</p>
-<p><strong>2. El Amparo</strong> (Economía del Cuidado) — 200.000-250.000 personas. Cuidado de ancianos, niños, apoyo terapéutico.</p>
-<p><strong>3. La Reparación</strong> (Remediación Ambiental) — 150.000-200.000 personas. Ríos, suelos, basurales, ecosistemas.</p>
-<p><strong>4. El Refugio</strong> (Construcción Viva) — 200.000-250.000 personas. Vivienda digna, restauración patrimonial, bioconstrucción.</p>
-<p><strong>5. La Mesa</strong> (Alimentación de Origen) — 150.000-200.000 personas. Producción, elaboración y gastronomía artesanal.</p>
-<p><strong>6. El Encuentro</strong> (Economía de la Experiencia) — 100.000-150.000 personas. Turismo, hospitalidad, eventos, cultura viva.</p>
-<p><strong>7. La Imaginación</strong> (Industria Creativa) — 100.000-150.000 personas. Cine, música, gaming, diseño, narrativa.</p>
-<p><strong>8. La Precisión</strong> (Economía Circular) — 80.000-120.000 personas. Reparación, remanufactura, microfabricación.</p>
+<p><strong>El Escudo, Economía de la Vida.</strong> Una persona puede trabajar en varias ramas. Para 2036 se proyectan 600.000 personas activas y 670.000 participaciones. La visión 2040 contempla un millón de personas y 1.250.000 participaciones, distribuidas entre ocho ramas.</p>
+<p><strong>1. La Belleza.</strong> 170.000 participaciones en oficios artesanales, de la madera a la joyería.</p>
+<p><strong>2. El Amparo.</strong> 220.000 en cuidados de personas mayores, infancias y apoyo terapéutico.</p>
+<p><strong>3. La Reparación.</strong> 170.000 en remediación ambiental de ríos y suelos.</p>
+<p><strong>4. El Refugio.</strong> 220.000 en construcción. La meta intermedia de 35.000 personas activas en 2032 es nacional. Las 800–1.000 plazas de instructores no representan egresados disponibles para obras de 2031.</p>
+<p><strong>5. La Mesa.</strong> 170.000 en producción de alimentos y gastronomía artesanal.</p>
+<p><strong>6. El Encuentro.</strong> 100.000 en turismo, eventos y cultura.</p>
+<p><strong>7. La Imaginación.</strong> 100.000 en industrias creativas.</p>
+<p><strong>8. La Precisión.</strong> 100.000 en reparación, remanufactura y microfabricación.</p>
 
 <p><strong>LA ESPADA — Economía de la Inteligencia:</strong> Servicios AI-aumentados para mercados globales. 50 Centros de Inteligencia. Ventaja argentina: zona horaria de EE.UU., afinidad cultural, ADN creativo, costos competitivos. Mercado global de USD 500.000 millones para 2030.</p>
 
@@ -591,7 +591,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       ],
     },
     elCamino: {
-      overview: 'PLANREP se despliega en 5 fases, trabajando hacia atrás desde una Argentina donde el empleo público es esencial y productivo, la Economía de la Vida representa el 8-12% del PBI, y la Economía de la Inteligencia exporta USD 17-25 mil millones anuales.',
+      overview: 'Los ingresos al programa, las personas con trabajo activo y las participaciones por rama se informan por separado. Un giro de F06 exige superávit sostenido y verificado. La primera ventana prevista para distribuirlo es 2032–2036.',
       steps: [
         {
           id: 1,
@@ -604,16 +604,16 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 2,
           title: 'Transformación: 1M+ reconvertidos',
-          description: 'Más de 1.000.000 de personas reconvertidas (~700K Vida, ~300K Inteligencia). Reducción de 2-3 puntos de PBI en presión fiscal. Economía de la Vida visible en cada ciudad. Economía de la Inteligencia: USD 5.000-10.000 millones/año en exportación de servicios. Argentina posicionada como hub regional de talento AI-aumentado. Modelo exportado a otros países de la región.',
-          timeline: 'Año 5-10',
+          description: 'Para 2036 se proyectan 1.200.000 ingresos acumulados al programa. En las ocho ramas de la Economía de la Vida, 600.000 personas con actividad productiva sumarían 670.000 participaciones. Un giro a Educación dependería del saldo verificado y del reparto de F06.',
+          timeline: 'Maduración hasta 2036',
           dependencies: ['La nueva normalidad'],
           orderIndex: 2,
         },
         {
           id: 3,
           title: 'Escala: 120 Centros + 50 Centros de Inteligencia',
-          description: 'Todos los 120 Centros de la Vida operativos (mínimo 5 por provincia). Todos los 50 Centros de Inteligencia operativos. 300.000 nuevos participantes por año (~200K Vida, ~100K Inteligencia). Primeras cooperativas PLANREP operando. Contratos de compra pública de productos y servicios de la Vida ejecutándose. Primeros egresados de Inteligencia generando ingresos en USD internacionalmente. 200.000+ reducción en nómina pública.',
-          timeline: 'Año 2-5',
+          description: 'Verificar la capacidad de 120 Centros de la Vida y 50 Centros de Inteligencia. Para 2032 se proyectan 500.000 ingresos acumulados al programa y 200.000 personas con actividad en la Economía de la Vida.',
+          timeline: 'Expansión hasta 2032',
           dependencies: ['Transformación: 1M+ reconvertidos'],
           orderIndex: 3,
         },
@@ -621,7 +621,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
           id: 4,
           title: 'Piloto: 20 Centros, 25.000 personas',
           description: '20 Centros de la Vida operativos (1 por ciudad grande). 10 Centros de Inteligencia operativos (CABA, Córdoba, Rosario, Mendoza, Tucumán, Mar del Plata, La Plata, Neuquén, Salta, Resistencia). 1.000 personas por Centro de Vida + 500 por Centro de Inteligencia. Métricas de éxito: >85% retención, >7/10 satisfacción, >60% empleados 1 año post-egreso, ≥80% del salario público previo.',
-          timeline: 'Año 1-2',
+          timeline: 'Piloto voluntario desde el segundo tramo',
           dependencies: ['Escala: 120 Centros + 50 Centros de Inteligencia'],
           orderIndex: 4,
         },
@@ -629,7 +629,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
           id: 5,
           title: 'Diagnóstico y diseño',
           description: 'Censo nacional de empleo público: auditoría funcional de 3,5 millones de puestos (esencial / optimizable / prescindible). Mapeo de demanda artesanal + demanda de servicios IA. Diseño curricular (40+ oficios × 4 niveles y 4 tracks). Selección de sitios: 20 Centros de Vida + 10 Centros de Inteligencia. Convocatoria: 600 Maestros Artesanos + 580 mentores IA. Campaña: "De la oficina al taller — y al mundo". Legislación: Ley Nacional de Reconversión del Empleo Público.',
-          timeline: 'Mes 0-12',
+          timeline: 'Preparación y acuerdos del segundo tramo',
           dependencies: ['Piloto: 20 Centros, 25.000 personas'],
           orderIndex: 5,
         },
@@ -638,29 +638,29 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     kpis: [
       {
         id: 'personas-reconvertidas',
-        metric: 'Personas Reconvertidas (acumulado)',
+        metric: 'Personas ingresadas al programa, acumulado',
         currentValue: 0,
         targetValue: 1800,
         unit: 'K personas',
-        source: 'PLANREP — Objetivo de Programa',
+        source: 'PLANREP — Tabla 18, ingresos acumulados',
         milestones: [
-          { date: 'Año 2', targetValue: 25 },
-          { date: 'Año 5', targetValue: 500 },
-          { date: 'Año 10', targetValue: 1200 },
-          { date: 'Año 20', targetValue: 1800 },
+          { date: 'Piloto voluntario', targetValue: 25 },
+          { date: '2032', targetValue: 500 },
+          { date: '2036', targetValue: 1200 },
+          { date: '2040+', targetValue: 1800 },
         ],
       },
       {
         id: 'ahorro-fiscal-neto',
-        metric: 'Ahorro Fiscal Neto Acumulado',
+        metric: 'Saldo fiscal neto anual proyectado',
         currentValue: 0,
-        targetValue: 200,
-        unit: 'mil M USD',
-        source: 'PLANREP — Proyección fiscal',
+        targetValue: 26000,
+        unit: 'USD M/año',
+        source: 'PLANREP — Tablas 11 y 18, sin adelantar giros de F06',
         milestones: [
-          { date: 'Año 5', targetValue: 5 },
-          { date: 'Año 10', targetValue: 50 },
-          { date: 'Año 20', targetValue: 200 },
+          { date: '2032', targetValue: -350 },
+          { date: '2036', targetValue: 12050 },
+          { date: '2040+', targetValue: 26000 },
         ],
       },
       {
@@ -684,9 +684,9 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         unit: 'cooperativas',
         source: 'PLANREP — Red de Economía de la Vida',
         milestones: [
-          { date: 'Año 5', targetValue: 500 },
-          { date: 'Año 10', targetValue: 1200 },
-          { date: 'Año 20', targetValue: 2000 },
+          { date: '2032', targetValue: 500 },
+          { date: '2036', targetValue: 1200 },
+          { date: '2040+', targetValue: 2000 },
         ],
       },
       {
@@ -697,9 +697,9 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         unit: 'puntos PBI',
         source: 'PLANREP — Meta fiscal',
         milestones: [
-          { date: 'Año 5', targetValue: 1 },
-          { date: 'Año 10', targetValue: 3 },
-          { date: 'Año 20', targetValue: 5 },
+          { date: '2032', targetValue: 1 },
+          { date: '2036', targetValue: 3 },
+          { date: '2040+', targetValue: 5 },
         ],
       },
       {
@@ -710,9 +710,9 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         unit: '%',
         source: 'PLANREP — Indicador de efectividad',
         milestones: [
-          { date: 'Año 5', targetValue: 60 },
-          { date: 'Año 10', targetValue: 70 },
-          { date: 'Año 20', targetValue: 80 },
+          { date: '2032', targetValue: 60 },
+          { date: '2036', targetValue: 70 },
+          { date: '2040+', targetValue: 80 },
         ],
       },
     ],
@@ -745,7 +745,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANEDU',
     subtitle: 'Plan Nacional de Refundación Educativa para la Soberanía del Conocimiento Humano',
     category: 'educacion',
-    summary: 'Argentina ocupa el puesto 63 de 81 en PISA gastando más del 5% de su PBI en educación. El 46% de los alumnos no alcanza el nivel mínimo de comprensión lectora — y en el quintil más pobre, el analfabetismo funcional llega al 70%. PLANEDU propone una refundación basada en Siete Capacidades, Maestros Creadores, el Modelo 3+5 (3 horas de dominio adaptativo + 5 horas de talleres, proyectos y emprendimientos), "Leer para Encender" como Pilar Cero de alfabetización, y la PAA 2.0 (Socrática + Adaptativa) — adaptando las innovaciones de Alpha School para educación pública a escala, con el objetivo de ubicar a Argentina en el top 20 mundial en 15 años.',
+    summary: 'PLANEDU prioriza alfabetización, asistencia y apoyo docente. La ampliación a nuevas escuelas y la formación por capacidades dependen de fondos verificados. La primera etapa se financia con reasignaciones y convenios, sin anticipar el ahorro de PLANREP.',
     iconName: 'GraduationCap',
     documentFile: 'PLANEDU_Argentina_ES.md',
     elProblema: {
@@ -814,7 +814,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
 
 <p><strong>500 Escuelas del Futuro:</strong> Laboratorios vivientes distribuidos en todo el país, abiertos 14 horas/día, 350 días/año, sirviendo a toda la comunidad. Espacios de taller, biblioteca con 5.000+ volúmenes, incubadora de emprendimientos, makerspace.</p>
 
-<p><strong>ANCE:</strong> Agencia Nacional de Calidad Educativa — ente autárquico, blindado contra el ciclo electoral, con directorio de 9 miembros (docentes, académicos, familias, sindicatos, estudiantes) y piso presupuestario del 0,5% del PBI.</p>`,
+<p><strong>Gobernanza y presupuesto.</strong> Educación y las provincias coordinan los pilotos. La ANCE se estudia para una etapa posterior. El arranque prevé USD 600 millones anuales de operación y USD 800 millones de inversión a 24 meses. F01 requiere cupo firmado y F10, convenios efectivos. La Escalera de PLANPACTO sustituye el antiguo piso individual.</p>`,
       pullQuote: 'PLANEDU no copia a Alpha School — la supera. Alpha demostró que el tiempo sobra. PLANEDU demuestra que el tiempo liberado puede encender a una generación entera.',
       stats: [
         { label: 'Modelo diario', value: '3+5 horas' },
@@ -824,7 +824,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       ],
     },
     elCamino: {
-      overview: 'PLANEDU se despliega en 4 fases, trabajando hacia atrás desde una Argentina en el top 20 mundial de educación, con bilingüismo universal, docencia como profesión de élite, y la PAA usada por 50 millones de hispanohablantes.',
+      overview: 'Primero se miden alfabetización y asistencia y se organizan tutorías. La reforma curricular y las Escuelas del Futuro requieren otra autorización. Las fuentes proyectadas a régimen suman USD 6.200–13.500 millones anuales si coinciden. Sin giros de PLANREP, quedan USD 4.700–10.000 millones frente a un costo anual de USD 10.280 millones. PLAN24CN sigue en diseño y el crédito depende de desembolsos.',
       steps: [
         {
           id: 1,
@@ -852,8 +852,8 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         },
         {
           id: 4,
-          title: 'Siembra: ANCE, currículo y cohorte fundacional',
-          description: 'Creación de la ANCE por ley del Congreso. Diseño del currículo de Siete Capacidades + Modelo 3+5 + talleres rotativos. Selección de 2.000 Maestros Creadores fundacionales + Residencia de Transformación de 12 meses. Desarrollo del "Dash Argentino" (PAA 2.0) y motor "Leer para Encender". Inicio de construcción de 50 EdF con espacios de taller. Pacto de la Dignidad con sindicatos (incluye evolución del rol docente en Modelo 3+5). Campaña "La educación que merecemos".',
+          title: 'Alfabetización, asistencia y tutorías',
+          description: 'Tras la habilitación con fondos confirmados, las escuelas piloto tienen 90 días para publicar una medición de alfabetización y la asistencia diaria. Al mes 24 de la cartera, la meta es al menos 90% de alfabetización en tercer grado y menos del 5% de abandono. Las tutorías y la plataforma utilizan los servicios básicos de PLANDIG.',
           timeline: 'Mes 0-24',
           dependencies: ['Demostración: 50 Escuelas del Futuro'],
           orderIndex: 4,
@@ -993,7 +993,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANJUS',
     subtitle: 'Plan Nacional de Justicia Popular y Resolución de Conflictos',
     category: 'justicia',
-    summary: 'El sistema judicial argentino tarda entre 3 y 11 años en resolver un caso, cuesta miles de dólares, y tiene menos del 20% de confianza ciudadana. PLANJUS propone un sistema de justicia popular con paneles ciudadanos seleccionados por sorteo democrático que resuelven conflictos en 15, 45 o 90 días — gratuito, transparente, e incorruptible por diseño arquitectónico.',
+    summary: 'PLANJUS propone un piloto voluntario de mediación y resolución de disputas. Empieza por asuntos administrativos en el tercer tramo, tras la estabilización de PLANSEG. Hasta entonces, las derivaciones se hacen a la justicia ordinaria.',
     iconName: 'Scale',
     documentFile: 'PLANJUS_Argentina_ES.md',
     elProblema: {
@@ -1029,7 +1029,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
       content: `<p><strong>PLANJUS</strong> es un sistema de justicia popular que funciona como un sistema inmunológico: distribuido en todo el cuerpo social, sin punto único de fallo, proporcional en su respuesta, adaptativo, y antifragil — se vuelve más fuerte cada vez que alguien intenta corromperlo.</p>
-<p><strong>Tres niveles JUS:</strong> JUS-1 para conflictos simples (consumo, deudas menores, vecindad) resueltos en 15 días por plataforma digital. JUS-2 para conflictos medianos (laborales, vivienda, comerciales) resueltos en 45 días con modelo híbrido. JUS-3 para conflictos complejos (familia, custodia, herencias) resueltos en 90 días en Casas JUS presenciales.</p>
+<p><strong>Tres niveles de resolución.</strong> JUS-1 cubre conflictos simples en hasta 15 días. JUS-2 incluye asuntos laborales, alquileres y disputas comerciales, con dos ciudadanos y un experto en hasta 45 días. Se rechaza el desalojo sin alternativa habitacional. JUS-3 atiende casos complejos en hasta 90 días.</p>
 <p><strong>Paneles ciudadanos por sorteo:</strong> No jueces de carrera sino ciudadanos capacitados, seleccionados al azar por algoritmo público y auditable, que rotan después de cada caso. Imposibles de capturar porque nadie sabe quiénes van a ser hasta que el caso empieza.</p>
 <p><strong>Triple candado anticorrupción:</strong> (1) Imposibilidad estructural — el sorteo aleatorio hace que sobornar sea matemáticamente irracional. (2) Transparencia radical — cada decisión es pública y verificable, registrada en sistema inmutable. (3) Incentivos económicos — ser honesto paga más que ser corrupto, por diseño.</p>
 <p><strong>Sin abogado obligatorio:</strong> Las partes se representan a sí mismas. Salvaguardas arquitectónicas (piso de derechos, consistencia asistida por IA, apelación automática) reemplazan la función protectora del abogado con mecanismos más confiables y gratuitos.</p>
@@ -1046,7 +1046,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       ],
     },
     elCamino: {
-      overview: 'PLANJUS se despliega en tres fases: "El Alivio" (complemento que demuestra resultados), "La Preferencia" (la gente elige PLANJUS masivamente), y "La Sucesión Natural" (PLANJUS se convierte en el sistema de justicia de facto). La estrategia es ganar por excelencia, no por confrontación.',
+      overview: 'El piloto de PLANJUS requiere la firma previa de la segunda evaluación de PLANSEG. Hasta entonces las derivaciones van a la justicia ordinaria. Las etapas de expansión dependen de los resultados del piloto autorizado.',
       steps: [
         {
           id: 1,
@@ -1066,18 +1066,18 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         },
         {
           id: 3,
-          title: 'Fase 1 — El Alivio: Lanzamiento en 4 provincias piloto',
-          description: 'JUS-1 operativo completo en 4 provincias. 500.000 casos resueltos en el primer año. Satisfacción >65%. Demostración de velocidad y calidad. Expansión a 12 provincias al tercer año con 2 millones de casos/año.',
-          timeline: 'Años 1-3',
+          title: 'Primer piloto judicial autorizado',
+          description: 'Se evalúa el piloto en los fueros administrativos federales habilitados, con registro de tiempos de resolución y mediación. La expansión territorial y la incorporación de otros fueros requieren una evaluación posterior.',
+          timeline: 'Meses 54–72 de la cartera',
           dependencies: ['Fase 2 — La Preferencia: Cobertura nacional + JUS-2 y JUS-3'],
           orderIndex: 3,
         },
         {
           id: 4,
-          title: 'Plataforma digital y primeras 50 Casas JUS',
-          description: 'Desarrollo del MVP de la plataforma digital PLANJUS, construcción o adaptación de las primeras 50 Casas JUS en 4 provincias piloto, y formación del primer contingente de 1.000 panelistas JUS-1.',
-          timeline: 'Año 0-1',
-          dependencies: ['Fase 1 — El Alivio: Lanzamiento en 4 provincias piloto'],
+          title: 'Preparación y autorización del piloto',
+          description: 'Se verifica la firma de la segunda evaluación de PLANSEG, la protección de los datos de los expedientes, el diálogo con la magistratura, los fueros habilitados y la revisión de riesgos.',
+          timeline: 'Meses 48–54 de la cartera',
+          dependencies: ['Primer piloto judicial autorizado'],
           orderIndex: 4,
         },
         {
@@ -1202,7 +1202,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANSAL',
     subtitle: 'Plan Nacional de Salud Integral y Vitalidad Popular',
     category: 'salud',
-    summary: 'La Argentina gasta ~10% del PBI en salud con resultados de país en desarrollo: 28% de obesidad adulta, 12.7% de diabetes tipo 2, y menos del 30% de satisfacción ciudadana. PLANSAL propone la primera arquitectura que cultiva vitalidad en vez de administrar enfermedad, con 3.000 Centros de Vitalidad barriales, 25.000 Familias Mentoras, y un retorno estimado de 12:1 a 20:1 en 10 años.',
+    summary: 'PLANSAL prioriza atención primaria, medicamentos esenciales y nutrición en las escuelas piloto. La meta a 24 meses comprende 5.000 centros de atención primaria. La cobertura del servicio y los resultados de salud se miden por separado.',
     iconName: 'HeartPulse',
     documentFile: 'PLANSAL_Argentina_ES.md',
     elProblema: {
@@ -1249,9 +1249,9 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       ],
     },
     elCamino: {
-      overview: 'Cuatro fases en 15 años: demostrar antes de escalar, medir antes de expandir, convencer con hechos antes de pedir confianza. Cada fase tiene métricas claras y condiciones para avanzar.',
+      overview: 'El arranque se apoya en centros de atención primaria existentes. Las nuevas unidades de Vitalidad se evalúan por separado. Una demora del crédito de salud sólo permite recurrir a F01 si existe una reasignación firmada.',
       steps: [
-        { id: 1, title: 'Fase 0 — Preparar', description: 'Crear ANVIP (agencia), seleccionar 10 barrios piloto diversos, reclutar primeras 100 Familias Mentoras, desarrollar Plataforma v1, entrenar 50 Guías de Vitalidad, presentar Ley de Vitalidad Popular al Congreso.', timeline: 'Meses 1-6', dependencies: [], orderIndex: 1 },
+        { id: 1, title: 'Fase 0 — Atención primaria', description: 'A los 90 días de habilitado el piloto, publicar el inventario auditado y garantizar la rutina materno-infantil en 1.000 centros. Al mes 24 de la cartera se buscan 5.000 centros operativos y cobertura nutricional para todos los chicos bajo la línea de pobreza en escuelas piloto. La prevalencia de desnutrición se mide por separado.', timeline: 'Primeros 24 meses', dependencies: [], orderIndex: 1 },
         { id: 2, title: 'Fase 1 — Demostrar', description: '10 Centros de Vitalidad operativos, 1.000 Familias Mentoras activas, medición cuasi-experimental rigurosa (barrios con Centro vs barrios control), primeros resultados publicados.', timeline: 'Años 1-3', dependencies: ['Fase 0 completa'], orderIndex: 2 },
         { id: 3, title: 'Fase 2 — Escalar', description: '500 Centros, 5.000 Familias Mentoras, integración formal con obras sociales y PAMI, redireccionamiento de presupuesto basado en evidencia, expansión rural, 7 leyes promulgadas.', timeline: 'Años 3-7', dependencies: ['Fase 1 con resultados demostrados'], orderIndex: 3 },
         { id: 4, title: 'Fase 3 — Consolidar', description: '3.000+ Centros (80% cobertura barrial), 25.000+ Familias Mentoras (red autosustentable), sistema dual consolidado: hospitales para emergencias, Centros para vitalidad. Argentina como referencia mundial.', timeline: 'Años 7-15', dependencies: ['Fase 2 escalada exitosamente'], orderIndex: 4 },
@@ -1353,7 +1353,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANEB',
     subtitle: 'Plan Nacional de Empresas Bastardas y Soberanía Económica Popular',
     category: 'economia',
-    summary: 'Los argentinos pierden entre USD 10.600 y 21.950 millones al año en extracción sobre costos reales en servicios esenciales. PLANEB propone Empresas Bastardas — entidades sin dueño, sin accionistas, gobernadas como DAOs, que proveen servicios al costo real con transparencia radical — como referencia de precio que discipline al mercado entero.',
+    summary: 'PLANEB propone empresas sin dueño que prestan servicios al costo y rinden cuentas a sus usuarios. El lanzamiento prevé un piloto con capital cooperativo confirmado. La escala y las nuevas figuras jurídicas requieren evaluación posterior.',
     iconName: 'Store',
     documentFile: 'PLANEB_Argentina_ES.md',
     elProblema: {
@@ -1384,25 +1384,25 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
-      content: `<p>PLANEB propone el derecho de los ciudadanos a crear <strong>Empresas Bastardas</strong> — entidades constituidas como Fideicomisos de Propósito Perpetuo, gobernadas como DAOs (Organizaciones Autónomas Descentralizadas), sin dueño, sin accionistas, sin fines de lucro, que proveen servicios esenciales al costo real con transparencia radical: cada peso que entra y cada peso que sale es auditable en tiempo real por cualquier ciudadano.</p>
-<p>La <strong>Red Bastarda</strong> — la red de Empresas Bastardas interconectadas — opera sobre el <strong>Protocolo Bastardo</strong>, infraestructura compartida open-source con identidad descentralizada, tesorería on-chain, gobernanza por sorteo democrático, y un motor de transparencia que publica automáticamente cada dato financiero.</p>
-<p>La primera Bastarda ataca el sector de seguros: producto obligatorio, alta demanda, riesgo bien modelado. Los usuarios pagan el costo real dinámico con un techo mensual. La capitalización es ciudadana: 25.000 fundadores eliminan la necesidad de inversores. El ROI social es de 6:1 a 20:1 en cinco años. Capitalización pública de la red: USD 500–600M (piso constitucional de 0,10% del PBI), adicional a los USD 8–17M de inversión privada-ciudadana de la primera Bastarda.</p>`,
+      content: `<p>PLANEB propone empresas al costo con rendición pública de cuentas. Al principio, el equipo de ANEB en Producción coordina los pilotos con controles por sorteo y auditoría comunitaria.</p>
+<p><strong>El Protocolo Bastardo.</strong> Cada piloto publica su contabilidad y compara el costo efectivo con una referencia de mercado. La red nacional y sus herramientas tecnológicas avanzadas quedan sujetas a evaluación.</p>
+<p>Se priorizan medicamentos genéricos esenciales. Fertilizantes o materiales de construcción son las alternativas. Los USD 700 millones previstos en dos años incluyen USD 100 millones anuales de operación y USD 500 millones de inversión. Cada desembolso requiere cobertura documentada, con capital cooperativo confirmado en F07 y sin exención automática de IVA.</p>`,
       pullQuote: 'Bastarda: sin padre, sin dueño, sin patrón. Pero con propósito, con transparencia, con la gente.',
       stats: [
         { label: 'Ahorro por usuario', value: '20-35%' },
-        { label: 'Inversión primera Bastarda', value: 'USD 8-17M' },
+        { label: 'Presupuesto piloto a 24 meses', value: 'USD 700 M' },
         { label: 'ROI social a 5 años', value: '6:1 a 20:1' },
         { label: 'Ahorro ciudadano Año 5', value: 'USD 90-180M/año' },
       ],
     },
     elCamino: {
-      overview: 'Modelo de cascada: cada Bastarda exitosa hace la siguiente más barata, más rápida y más confiable. La primera construye todo el Protocolo; para la quinta, el 95% de la infraestructura ya existe.',
+      overview: 'El primer tramo comprende uno o dos pilotos de bajo riesgo. La expansión de la red y el ingreso a otros sectores dependen de costos auditados, ahorro verificado y autorizaciones específicas.',
       steps: [
-        { id: 1, title: 'Año 0 — Fundación', description: 'PLANEB publicado. ANEB constituida. Protocolo Bastardo v1.0 desarrollado. Petición de la Bastarda Aseguradora lanzada. 25.000 firmantes reunidos.', timeline: 'Pre-lanzamiento', dependencies: [], orderIndex: 1 },
-        { id: 2, title: 'Año 1 — Bastarda Aseguradora', description: 'Primera Empresa Bastarda constituida y lanzada públicamente con producto de responsabilidad civil automotor. 10.000 usuarios. Licencia SSN obtenida.', timeline: 'Meses 1-18', dependencies: ['ANEB operativa', 'Protocolo v1.0'], orderIndex: 2 },
-        { id: 3, title: 'Año 2 — Expansión Aseguradora', description: 'Multi-producto (auto + hogar + micro-pólizas). 30.000 usuarios. Petición de Bastarda Financiera alcanza 25.000 firmas.', timeline: 'Meses 19-36', dependencies: ['Bastarda Aseguradora operativa'], orderIndex: 3 },
+        { id: 1, title: 'Preparación del piloto', description: 'Firmar LMV-06, confirmar el capital cooperativo, publicar el marco contable y designar controles comunitarios.', timeline: 'Meses 12–18', dependencies: [], orderIndex: 1 },
+        { id: 2, title: 'Primera empresa al costo', description: 'A los 90 días de la habilitación, una empresa debe operar al 25% de su capacidad. Al mes 24 de la cartera se publican los costos y el ahorro frente a la referencia de mercado.', timeline: 'Primeros 24 meses', dependencies: ['LMV-06 firmada', 'Capital confirmado'], orderIndex: 2 },
+        { id: 3, title: 'Evaluación del segundo piloto', description: 'Comparar resultados y evaluar un segundo rubro de bajo riesgo. La expansión nacional y los servicios financieros requieren otra decisión.', timeline: 'Tras la evaluación inicial', dependencies: ['Resultados auditados'], orderIndex: 3 },
         { id: 4, title: 'Año 3 — Bastarda Financiera', description: 'Bastarda bancaria en piloto. Bastarda Conectada (telecom) en fase de petición. Red de 80.000 usuarios totales.', timeline: 'Año 3', dependencies: ['80% del Protocolo reutilizable'], orderIndex: 4 },
-        { id: 5, title: 'Año 4 — Expansión de Red', description: 'Bastarda Conectada + Bastarda Energética en estudio. Primera ciudad PLAN24CN con servicios Bastardos. 150.000 usuarios.', timeline: 'Año 4', dependencies: ['Múltiples Bastardas operativas'], orderIndex: 5 },
+        { id: 5, title: 'Año 4 — Expansión de Red', description: 'Bastarda Conectada + Bastarda Energética en estudio. PLAN24CN estudia los servicios en sus laboratorios de diseño. 150.000 usuarios.', timeline: 'Año 4', dependencies: ['Múltiples Bastardas operativas'], orderIndex: 5 },
         { id: 6, title: 'Año 5 — Red Bastarda a Escala', description: '5+ Bastardas activas. Ahorro ciudadano >USD 100M/año. Ley de Entidades de Propósito Perpetuo en el Congreso. 300.000+ usuarios.', timeline: 'Año 5', dependencies: ['Efecto cascada', '95% Protocolo reutilizable'], orderIndex: 6 },
       ],
     },
@@ -1489,7 +1489,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANSUS',
     subtitle: 'Plan Nacional de Soberanía sobre Sustancias y Desarrollo Productivo del Conocimiento Expandido',
     category: 'instituciones',
-    summary: 'La prohibición le regaló al narcotráfico un mercado de USD 3.000-8.000M anuales que no paga impuestos, no controla calidad y mata gente. PLANSUS propone la ruptura soberana con las convenciones de la ONU y una regulación integral en cascada: cannabis en el Año 1, psicodélicos terapéuticos en el Año 3, regulación completa en el Año 5. ROI estimado 5:1 a 15:1.',
+    summary: 'PLANSUS estudia alternativas a la prohibición. El programa vigente se limita a investigación y acciones sanitarias con PLANSAL. La comercialización queda fuera de los tres tramos y no financia los demás planes.',
     iconName: 'FlaskConical',
     documentFile: 'PLANSUS_Argentina_ES.md',
     elProblema: {
@@ -1520,91 +1520,91 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
-      content: `<p>PLANSUS reemplaza el paradigma de prohibición por uno de soberanía. Cuatro vías de licenciamiento: <strong>Ceremonial</strong> (tradiciones ancestrales, exenta de impuestos), <strong>Terapéutica</strong> (investigación y tratamiento clínico, impuesto reducido 5-8%), <strong>Recreativa/Personal</strong> (tres escalones Micro/Meso/Macro para prevenir monopolios, tributación progresiva 10-30%), e <strong>Industrial</strong> (cáñamo, farmacéutica, exportación).</p>
-<p>La <strong>ANSUS</strong> (Agencia Nacional de Soberanía sobre Sustancias) administra el sistema con un directorio de 9 miembros (científicos, sociedad civil, representantes indígenas, sorteo ciudadano), presupuesto constitucional protegido, y auditoría blockchain.</p>
-<p>La <strong>Amnistía "El Puente"</strong> ofrece a los operadores del mercado negro una transición hacia la legalidad — porque la única forma de destruir al narcotráfico es quitarle el mercado, no dispararle a sus soldados. Las penalidades para venta a menores son las más duras del continente. Los ingresos proyectados son de USD 2.200-4.400M/año al Año 5.</p>`,
-      pullQuote: 'La única forma de destruir al narcotráfico es quitarle el mercado, no dispararle a sus soldados.',
+      content: `<p>Durante los tres primeros tramos <strong>PLANSUS se limita a investigación y reducción de daños</strong>. PLANSAL coordina la atención sanitaria. Licencias, ventas, comercialización y cambios penales quedan fuera de la programación vigente.</p>
+<p>El estudio compara posibles vías ceremoniales, terapéuticas, de investigación y de uso adulto. Una agencia reguladora y el programa de transición laboral se evaluarían sólo después de estabilizar PLANSEG, realizar una nueva auditoría y obtener la autorización correspondiente.</p>
+<p><strong>Escenario comercial hipotético.</strong> En su quinto año se modelan USD 2.150–4.400 millones de ingresos brutos por impuestos, licencias y otros conceptos. Falta determinar qué parte recaudaría efectivamente el Estado. La proyección queda fuera del presupuesto de seguridad y del Fondo Soberano Ciudadano.</p>`,
+      pullQuote: 'La atención sanitaria y la reducción de daños pueden avanzar sin autorizar ventas.',
       stats: [
-        { label: 'Ingresos proyectados Año 5', value: 'USD 2.200-4.400M/año' },
-        { label: 'Empleos directos Año 5', value: '100.000-200.000' },
-        { label: 'Costo de implementación (5 años)', value: 'USD 800M-2.200M' },
-        { label: 'ROI a 10 años', value: '5:1 a 15:1' },
+        { label: 'Ingreso bruto teórico, año 5', value: 'USD 2.150–4.400 M/año' },
+        { label: 'Empleos del escenario comercial, año 5', value: '100.000–200.000' },
+        { label: 'Presupuesto operativo comercial', value: 'Sin asignación' },
+        { label: 'Ventas en los tramos 1 a 3', value: 'Sin habilitación' },
       ],
     },
     elCamino: {
-      overview: 'Cascada controlada en 5 años. La secuencia es fija pero el avance depende de evidencia, no de política. Cada fase avanza solo cuando un sistema tripartito de verificación (ANSUS + evaluadores internacionales + panel ciudadano) confirma que las precondiciones se cumplen.',
+      overview: 'El único trabajo programado es la investigación, con reducción de daños en los tramos 2 y 3. Los indicadores comerciales y sus plazos describen una simulación que comenzaría después de una nueva autorización. El escenario carece de fecha de inicio.',
       steps: [
-        { id: 1, title: 'Pre-Fase — Los Cimientos', description: 'Encuesta nacional de base, 5 laboratorios regionales equipados, equipo ANSUS operativo, safe harbor bancario del BCRA, plataforma de trazabilidad, protocolos DUI, campaña de comunicación.', timeline: '12 meses antes de la ley', dependencies: [], orderIndex: 1 },
-        { id: 2, title: 'Fase 1 — El Alivio (Cannabis + Despenalización)', description: 'Ley aprobada. Convenciones ONU denunciadas. Liberación inmediata de presos por tenencia. ANSUS establecida formalmente. Primeras micro-licencias de cannabis. Amnistía Tier 1 operativa. Primeras ventas legales al Mes 6.', timeline: 'Año 1', dependencies: ['10 hitos pre-fase cumplidos'], orderIndex: 2 },
-        { id: 3, title: 'Fase 2 — La Expansión (Psicodélicos)', description: 'Legalización completa de psicodélicos (si Gate 2 es verde). Primeros centros terapéuticos licenciados. Vía Ceremonial operativa. Hub de I+D con primeras patentes. Primeras exportaciones de cannabis con denominación de origen.', timeline: 'Años 2-3', dependencies: ['Consumo juvenil estable', 'Mercado negro contraído 20%+'], orderIndex: 3 },
-        { id: 4, title: 'Fase 3 — La Soberanía (Regulación Completa)', description: 'MDMA legalizado. Cocaína regulada con controles de pureza/dosis. Todas las sustancias incorporadas. Amnistía Tier 3 completada. Mercado plenamente operativo. Evaluación integral a 5 años publicada.', timeline: 'Años 3-5', dependencies: ['Mercado negro contraído 40%+', 'Sistema de salud absorbiendo demanda'], orderIndex: 4 },
-        { id: 5, title: 'Visión 2040', description: 'Mercado negro contraído 90%+. Cannabis es 4to producto agrícola de exportación. Buenos Aires, Córdoba y Mendoza son referentes mundiales en investigación psicodélica. Violencia narco reducida 80%. Presos por drogas cerca de cero.', timeline: '14 años post-implementación', dependencies: ['Cascada completada exitosamente'], orderIndex: 5 },
+        { id: 1, title: 'Estudio y reducción de daños', description: 'Medir la situación de partida y coordinar los programas sanitarios con PLANSAL. Los tratamientos requieren partidas aprobadas y seguimiento propio.', timeline: 'Tramos 1 a 3', dependencies: [], orderIndex: 1 },
+        { id: 2, title: 'Evaluación de un posible piloto', description: 'Verificar la estabilización de PLANSEG y la presencia previa de al menos 250 estaciones barriales por doce meses. La habilitación exige una nueva auditoría y el marco legal aplicable.', timeline: 'Sin fecha aprobada', dependencies: ['Estabilización de PLANSEG', 'Nueva auditoría'], orderIndex: 2 },
+        { id: 3, title: 'Escenario de regulación inicial', description: 'Simular las primeras licencias y evaluar consumo juvenil, capacidad sanitaria y cambios en el mercado informal.', timeline: 'Años 1–3 del escenario', dependencies: ['Piloto autorizado'], orderIndex: 3 },
+        { id: 4, title: 'Escenario de ampliación', description: 'Comparar resultados independientes antes de evaluar nuevas categorías. Informar los costos y separar las ventas privadas de la recaudación pública.', timeline: 'Años 3–5 del escenario', dependencies: ['Evaluación sanitaria y territorial'], orderIndex: 4 },
+        { id: 5, title: 'Evaluación de largo plazo', description: 'Contrastar la evolución del mercado ilegal, los daños en salud, el empleo y la violencia con la línea de base.', timeline: 'Año 10 del escenario', dependencies: ['Datos de seguimiento'], orderIndex: 5 },
       ],
     },
     kpis: [
       {
         id: 'mercado-negro',
-        metric: 'Contracción del Mercado Negro',
+        metric: 'Contracción del mercado ilegal en el escenario regulado',
         currentValue: 0,
         targetValue: 90,
         unit: '%',
         source: 'PLANSUS — Tablero Nacional de Sustancias',
         milestones: [
-          { date: 'Año 1', targetValue: 10 },
-          { date: 'Año 3', targetValue: 40 },
-          { date: 'Año 10', targetValue: 90 },
+          { date: 'Escenario, año 1', targetValue: 10 },
+          { date: 'Escenario, año 3', targetValue: 40 },
+          { date: 'Escenario, año 10', targetValue: 90 },
         ],
       },
       {
         id: 'recaudacion-fiscal',
-        metric: 'Recaudación Fiscal por Sustancias',
+        metric: 'Ingresos brutos del escenario comercial, extremo inferior',
         currentValue: 0,
-        targetValue: 2200,
+        targetValue: 2150,
         unit: 'USD M/año',
-        source: 'PLANSUS — Ingresos proyectados (piso del rango USD 2.200-4.400M al Año 5)',
+        source: 'PLANSUS — Escenario hipotético de ingresos, sin giro presupuestario',
         milestones: [
-          { date: 'Año 1', targetValue: 100 },
-          { date: 'Año 3', targetValue: 800 },
-          { date: 'Año 5', targetValue: 2200 },
+          { date: 'Escenario, año 1', targetValue: 500 },
+          { date: 'Escenario, año 3', targetValue: 900 },
+          { date: 'Escenario, año 5', targetValue: 2150 },
         ],
       },
       {
         id: 'muertes-narco',
-        metric: 'Muertes por Violencia Narco + Adulteración',
+        metric: 'Muertes por violencia y adulteración en el escenario regulado',
         currentValue: 3500,
         targetValue: 700,
         unit: 'personas/año',
         source: 'PLANSUS — Indicador de seguridad',
         milestones: [
-          { date: 'Año 1', targetValue: 2800 },
-          { date: 'Año 5', targetValue: 1400 },
-          { date: 'Año 10', targetValue: 700 },
+          { date: 'Escenario, año 1', targetValue: 2800 },
+          { date: 'Escenario, año 5', targetValue: 1400 },
+          { date: 'Escenario, año 10', targetValue: 700 },
         ],
       },
       {
         id: 'empleos-legales',
-        metric: 'Empleos Directos en Economía Legal de Sustancias',
+        metric: 'Empleos directos en el escenario comercial',
         currentValue: 0,
         targetValue: 200000,
         unit: 'empleos',
         source: 'PLANSUS — Desarrollo productivo',
         milestones: [
-          { date: 'Año 1', targetValue: 10000 },
-          { date: 'Año 3', targetValue: 60000 },
-          { date: 'Año 5', targetValue: 200000 },
+          { date: 'Escenario, año 1', targetValue: 10000 },
+          { date: 'Escenario, año 3', targetValue: 60000 },
+          { date: 'Escenario, año 5', targetValue: 200000 },
         ],
       },
       {
         id: 'presos-drogas',
-        metric: 'Presos Federales por Delitos de Drogas',
+        metric: 'Presos federales por delitos de drogas en el escenario regulado',
         currentValue: 40,
         targetValue: 2,
         unit: '% del total',
         source: 'PLANSUS — Indicador de justicia',
         milestones: [
-          { date: 'Año 1', targetValue: 15 },
-          { date: 'Año 3', targetValue: 5 },
-          { date: 'Año 5', targetValue: 2 },
+          { date: 'Escenario, año 1', targetValue: 15 },
+          { date: 'Escenario, año 3', targetValue: 5 },
+          { date: 'Escenario, año 5', targetValue: 2 },
         ],
       },
     ],
@@ -1623,7 +1623,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     temporalOrder: 'transicion',
     priority: 'diferida',
     state: 'rojo',
-    stateDecision: 'Simplificar fuerte',
+    stateDecision: 'Investigar y coordinar la reducción de daños con Salud',
     citizenRoles: ['custodio', 'declarante'],
     citizenAsk: 'Deliberacion, control comunitario y prevencion',
     mainRisk: 'Abrir un frente de maxima confrontacion demasiado temprano',
@@ -1637,7 +1637,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANAGUA',
     subtitle: 'Plan Nacional de Soberanía Hídrica y Resiliencia Climática',
     category: 'medio-ambiente',
-    summary: '7 millones de argentinos no tienen acceso a agua segura. El 40% del agua tratada se pierde en fugas. 4+ millones están expuestos a arsénico sobre el límite de la OMS. PLANAGUA propone una arquitectura de soberanía hídrica con Censo Nacional del Agua, 50.000 sensores IoT, personería jurídica para ríos, y Bastardas Hídricas al costo. ROI estimado 4:1 a 8:1.',
+    summary: 'PLANAGUA prioriza reparaciones de emergencia, agua segura y seguimiento de cinco cuencas piloto. En los primeros 24 meses se diseña el canon en dos cuencas. El cobro queda sujeto a aprobación en el segundo tramo.',
     iconName: 'Droplets',
     documentFile: 'PLANAGUA_Argentina_ES.md',
     elProblema: {
@@ -1680,10 +1680,10 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       ],
     },
     elCamino: {
-      overview: 'Cuatro fases en 10 años. Cada fase tiene hitos verificables, inversión asignada y responsables identificados. Si un hito se incumple, se activa un protocolo de revisión — no hay postergación silenciosa.',
+      overview: 'El primer tramo prioriza agua segura y medición en cinco cuencas. El diseño del canon se prepara en dos de ellas y el cobro requiere aprobación en el segundo tramo. Los ingresos futuros quedan fuera de la financiación de emergencia.',
       steps: [
-        { id: 1, title: 'Fase 1 — Diagnóstico y Emergencia', description: 'Lanzar Censo Nacional del Agua. Constituir ANAGUA. 100% comunidades indígenas con agua potable. Ósmosis inversa en 500 localidades con arsénico. Piloto IoT en 3 cuencas. Ley de Criosfera al Congreso. Primera Bastarda Hídrica piloto.', timeline: 'Años 0-2', dependencies: [], orderIndex: 1 },
-        { id: 2, title: 'Fase 2 — Construcción', description: 'Censo completado. 50.000+ nodos IoT. Gemelo Digital operativo. AOP en 20 plantas. Pérdidas de 40% a 30%. Ley de Criosfera promulgada. Personería jurídica para Paraná y Guaraní. 5 Bastardas Hídricas operativas. Remediación de Riachuelo/Reconquista/Salí-Dulce lanzada.', timeline: 'Años 2-5', dependencies: ['Censo y ANAGUA de Fase 1'], orderIndex: 2 },
+        { id: 1, title: 'Fase 1 — Diagnóstico y emergencia', description: 'Tras la habilitación con recursos confirmados se prevén 90 días para publicar mapas en cinco cuencas y sumar 100.000 personas con agua segura. Al mes 24 de la cartera se busca un millón de personas adicionales y convenios preparados para el canon en dos cuencas.', timeline: 'Meses 1–24', dependencies: [], orderIndex: 1 },
+        { id: 2, title: 'Fase 2 — Construcción', description: 'Censo completado. 50.000+ nodos IoT. Modelo hídrico con datos anonimizados y procesamiento convencional cuando corresponda. AOP en 20 plantas. Pérdidas de 40% a 30%. Ley de Criosfera promulgada. Evaluación de convenios de cuenca. 5 Bastardas Hídricas operativas. Remediación de Riachuelo/Reconquista/Salí-Dulce lanzada.', timeline: 'Años 2-5', dependencies: ['Convenios y mediciones de la primera fase'], orderIndex: 2 },
         { id: 3, title: 'Fase 3 — Expansión', description: 'AOP en 100+ plantas (75% población urbana). Pérdidas <20%. 3 plantas desalinizadoras. 30% reúso industrial. 20+ Bastardas. Co-manejo indígena en todas las cuencas relevantes. Riachuelo ICA >40.', timeline: 'Años 5-8', dependencies: ['Infraestructura base y Tablero de Fase 2'], orderIndex: 3 },
         { id: 4, title: 'Fase 4 — Consolidación', description: 'Pérdidas <15% (rango OCDE). AOP estándar en todas las plantas >10.000 habitantes (200+). Riachuelo nadable (ICA >60). 50% reúso industrial. 30+ Bastardas con 1M+ usuarios. Argentina reconocida como líder mundial en legislación hídrica. Sistema financieramente autosustentable.', timeline: 'Años 8-10', dependencies: ['Fase 3 alcanza masa crítica'], orderIndex: 4 },
       ],
@@ -1783,7 +1783,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANGEO',
     subtitle: 'Plan Nacional de Posicionamiento Geopolítico y Plataforma de Soberanía Exportable',
     category: 'geopolitica',
-    summary: 'Argentina con ¡BASTA! no es una anomalía aislada: son muchos PLANes en marcha al mismo tiempo. PLANGEO es el plan que hace que los demás PLANes lleguen al mundo sin que el mundo los destruya. Propone una estrategia de doble capa (diplomacia convencional + infraestructura paralela) y una Plataforma de Soberanía Exportable: siete Stacks open-source que empaquetan cada herramienta ¡BASTA! como infraestructura adoptable por cualquier país. La Red Soberana — una comunidad de países y ciudades que comparten estos Stacks — convierte a Argentina en un nodo demasiado útil para sancionar, demasiado interconectado para aislar y demasiado transparente para difamar.',
+    summary: 'PLANGEO estudia cómo sostener la cooperación internacional y proteger la autonomía de las decisiones públicas. La etapa vigente se limita a análisis interno y diplomacia pública. Exportar el modelo queda como escenario de largo plazo.',
     iconName: 'Globe',
     documentFile: 'PLANGEO_Argentina_ES.md',
     elProblema: {
@@ -1791,7 +1791,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       content: `<p>Argentina posee uno de los inventarios estratégicos más completos del planeta: terceras reservas mundiales de litio, segundas de shale gas (Vaca Muerta), capacidad alimentaria para 400 millones de personas, participación en el Acuífero Guaraní, presencia antártica continua más antigua del mundo (desde 1904) y el mayor porcentaje de universitarios de América Latina.</p>
 <p>Sin embargo, exporta litio como carbonato (USD 10.000-15.000/t) e importa baterías (USD 100.000-200.000/t) — un multiplicador perdido de 7 a 25 veces. Exporta datos por cero dólares hacia servidores en Virginia. Exporta cerebros y reimporta consultores. La estructura del comercio global está diseñada para que países como Argentina sean proveedores de insumos baratos y compradores de productos caros.</p>
 <p>Peor aún: cuando un país intenta cambiar esta estructura, el sistema responde. No necesita coordinación. Calificadoras bajan el rating en 48 horas, mercados financieros mueven capitales en minutos, el FMI condiciona préstamos en meses, SWIFT puede desconectar en días, y medios internacionales instalan narrativas en horas. Es un sistema inmunológico que detecta la anomalía, moviliza anticuerpos y ataca.</p>
-<p>¡BASTA! propone 22 PLANes simultáneos (al 23 de abril de 2026) que amenazan a aseguradoras multinacionales (PLANEB), al régimen prohibicionista de drogas (PLANSUS), a la hegemonía digital de Silicon Valley (PLANDIG), al control sobre recursos estratégicos (PLANAGUA, litio), al modelo de ciudades financiarizadas (PLAN24CN) y a la lógica misma del capitalismo accionarial (PLANREP). Cada una de estas iniciativas, lanzada individualmente, podría sobrevivir. Los 22 juntos activan el sistema inmunológico completo: corporaciones presionan Estados, Estados presionan multilaterales, multilaterales imponen condiciones. Sin una estrategia geopolítica que anticipe esta cascada, ¡BASTA! es una revolución doméstica brillante que el mundo puede asfixiar.</p>`,
+<p>El proyecto reúne 27 planes temáticos y el protocolo PLANRUTA. Su relación con otros países varía según la etapa de cada iniciativa. Los convenios deben distinguir las pruebas autorizadas de las hipótesis comerciales y monetarias que todavía se investigan.</p>`,
       pullQuote: 'La Argentina no tiene un problema de recursos. Tiene un problema de arquitectura: el sistema global está diseñado para extraer valor del Sur y procesarlo en el Norte. No por maldad — por estructura. La maldad sería más fácil de combatir.',
       stats: [
         { label: 'Multiplicador perdido (litio)', value: '7-25x' },
@@ -1802,7 +1802,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     quePasaSiNoCambiamos: {
       title: '¿Qué pasa si no cambiamos?',
-      content: `<p><strong>Sin PLANGEO, cada PLAN de ¡BASTA! queda expuesto:</strong> PLANEB enfrenta demandas millonarias en tribunales de inversión sin estrategia de defensa legal internacional. PLANSUS denuncia convenciones de drogas sin coalición reformista, aislando a Argentina. PLANDIG construye soberanía digital sin alianza con la UE, permitiendo que Big Tech restrinja servicios. El litio se sigue exportando como materia prima porque no hay acuerdos de transferencia tecnológica con India, China o la UE.</p>
+      content: `<p><strong>Sin PLANGEO, cada PLAN de ¡BASTA! queda expuesto:</strong> PLANEB enfrenta demandas millonarias en tribunales de inversión sin estrategia de defensa legal internacional. Un futuro cambio de política sobre sustancias necesitaría evaluar sus efectos sobre los convenios internacionales. PLANDIG construye soberanía digital sin alianza con la UE, permitiendo que Big Tech restrinja servicios. El litio se sigue exportando como materia prima porque no hay acuerdos de transferencia tecnológica con India, China o la UE.</p>
 
 <p><strong>Escenario cascada (sin preparación):</strong> Argentina denuncia convenciones → EEUU presiona al FMI → Moody's hace downgrade → capital flight → Big Tech restringe servicios → medios internacionales publican "estado fallido" → oposición interna capitaliza la narrativa. Este escenario no es hipotético — es el playbook estándar que el sistema aplicó a docenas de países que intentaron reformas estructurales sin escudo geopolítico.</p>
 
@@ -1841,12 +1841,12 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       ],
     },
     elCamino: {
-      overview: 'PLANGEO se despliega en cuatro fases coordinadas con el secuenciamiento de los 22 PLANes de ¡BASTA! — primero los inobjetables, luego los estratégicos, después los confrontativos, finalmente los transformativos. La capa de infraestructura siempre adelanta a la diplomática.',
+      overview: 'PLANGEO coordina la agenda internacional de los 27 planes temáticos y PLANRUTA. Las negociaciones se ajustan a las etapas autorizadas de cada programa.',
       steps: [
         {
           id: 1,
           title: 'Los Inobjetables',
-          description: 'Constituir CNEG. Publicar Protocolo Bastardo en GitHub. Desplegar ArgenCloud. Firmar primeros MoU con Uruguay, Senegal, Costa Rica. Lanzar PLANEB seguros, PLANEDU reforma, PLANISV escala. Construir credibilidad sin activar el sistema inmunológico.',
+          description: 'Preparar acuerdos de cooperación y publicar el Protocolo Bastardo. Compartir los resultados de los pilotos de genéricos, alfabetización y suelo vivo. Los servicios digitales iniciales se limitan al estadio A.',
           timeline: '2026-2028',
           dependencies: [],
           orderIndex: 1,
@@ -1854,7 +1854,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 2,
           title: 'Los Estratégicos',
-          description: 'Desplegar nodos internacionales de ArgenCloud. Firmar acuerdo GNL con UE. Ampliar swap con China. Acuerdo litio-genéricos con India. Proponer DAO del Guaraní. La CNEG publica el ISN piloto (Calificadora Soberana) y lanza el programa Atlántico Sur: hub logístico austral, trazabilidad pesquera y cables submarinos como base de infraestructura de la estrategia Malvinas. Lanzar internacionalmente PLANDIG y PLAN24CN. Red Soberana alcanza 15-20 adoptantes.',
+          description: 'Estudiar convenios para ArgenCloud sujetos a la autorización del estadio B. Firmar acuerdo GNL con UE. Ampliar swap con China. Acuerdo litio-genéricos con India. Proponer DAO del Guaraní. La CNEG publica el ISN piloto (Calificadora Soberana) y lanza el programa Atlántico Sur: hub logístico austral, trazabilidad pesquera y cables submarinos como base de infraestructura de la estrategia Malvinas. Lanzar internacionalmente PLANDIG y PLAN24CN. Red Soberana alcanza 15-20 adoptantes.',
           timeline: '2028-2030',
           dependencies: ['Los Inobjetables'],
           orderIndex: 2,
@@ -1862,7 +1862,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 3,
           title: 'Los Confrontativos',
-          description: 'Denuncia formal de convenciones de drogas con coalición de 8+ países. Lanzamiento internacional de PLANSUS y PLANREP. Sistema de pagos soberano operativo. Transición FMI completada. DAO del Guaraní operativa. Red Soberana alcanza 30+ países.',
+          description: 'Explorar cooperación en salud e investigación sobre sustancias, sin anticipar cambios de tratados ni ventas. Evaluar alianzas de formación con PLANREP y posibles convenios de pagos sujetos al estadio B de PLANDIG.',
           timeline: '2030-2033',
           dependencies: ['Los Estratégicos'],
           orderIndex: 3,
@@ -1907,7 +1907,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       },
       {
         id: 'nodos-argencloud-int',
-        metric: 'Nodos Internacionales de ArgenCloud',
+        metric: 'Nodos internacionales de ArgenCloud, condicionados al estadio B',
         currentValue: 0,
         targetValue: 47,
         unit: 'nodos',
@@ -1947,7 +1947,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       },
       {
         id: 'coalicion-reformista',
-        metric: 'Países en Coalición Reformista (Drogas)',
+        metric: 'Países en el escenario de cooperación sobre sustancias',
         currentValue: 0,
         targetValue: 15,
         unit: 'países',
@@ -2000,7 +2000,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANMON',
     subtitle: 'Plan Nacional de Soberanía Monetaria y Arquitectura Financiera',
     category: 'economia',
-    summary: 'Argentina destruyó 5 monedas en 50 años, eliminó 13 ceros, y sus ciudadanos guardan entre USD 250.000 y 400.000 millones fuera del sistema — un PBI entero bajo el colchón. PLANMON propone El Pulso: una moneda de red ciudadana emitida por protocolo (no por el Banco Central), respaldada por una canasta verificable de commodities argentinas, con anti-confiscación por diseño y desdolarización por obsolescencia.',
+    summary: 'PLANMON estudia el peso-canasta y su versión digital, el Pulso. El laboratorio trabaja por convenio, sin presupuesto operativo ni regalías anticipadas. La vivienda puede usar Canasta-Lite mientras se evalúa el diseño monetario.',
     iconName: 'Coins',
     documentFile: 'PLANMON_Argentina_ES.md',
     elProblema: {
@@ -2034,59 +2034,59 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
-      content: `<p>PLANMON no busca la "mejor política monetaria" dentro del paradigma actual. Rediseña la arquitectura monetaria para que los problemas recurrentes — inflación crónica, bimonetarismo, fuga de capitales, dependencia del dólar, ciclos de endeudamiento — <strong>dejen de tener las condiciones estructurales para existir.</strong></p>
+      content: `<p><strong>PLANMON está en investigación.</strong> Los tres primeros tramos permiten estudiar el diseño monetario en un laboratorio académico. No hay presupuesto operativo, emisión, migración de contratos ni lanzamiento comercial aprobados.</p>
 
-<p><strong>El Pulso</strong> — una moneda de red ciudadana emitida por el Protocolo Monetario Bastardo, no por el Banco Central. Cada Pulso está referenciado a una canasta verificable de commodities que Argentina efectivamente produce: soja (18%), gas natural (12%), maíz (10%), petróleo (10%), economía del conocimiento (10%), litio (8%), carne (8%), trigo (7%), energía renovable (5%), créditos de carbono (5%), vino y economías regionales (4%), y reservas minerales (3%). Cualquier argentino con un celular puede verificar en tiempo real que el respaldo es real.</p>
+<p>El laboratorio estudia una unidad de cuenta basada en una canasta de productos, el peso-canasta, y una moneda de red, el Pulso. Los experimentos comparan la estabilidad del índice y la sensibilidad a cambios en precios y producción.</p>
 
-<p><strong>Anti-confiscación por diseño:</strong> El Pulso opera en wallets soberanas, no en cuentas bancarias. Ningún gobierno puede congelar tu wallet — los fondos solo pueden ser embargados por resolución judicial individualizada. Un corralito es arquitectónicamente imposible porque no existe un punto central que pueda bloquear las transacciones.</p>
+<p><strong>Protección de los usuarios.</strong> El diseño de las billeteras y las garantías de privacidad requieren evaluación técnica y jurídica previa.</p>
 
-<p><strong>Desdolarización por obsolescencia:</strong> No se prohíbe el dólar — se lo vuelve innecesario. En 4 fases a lo largo de 15 años, el Pulso coexiste con el peso y el dólar, y la migración es voluntaria. Los argentinos eligen el Pulso no por patriotismo ni por obligación, sino porque es mejor negocio.</p>
+<p>Se simula una adopción gradual y voluntaria durante quince años. PLANVIV mantiene Canasta-Lite y referencias de mercado publicadas por los bancos adheridos. Una futura migración requeriría autorización propia.</p>
 
-<p><strong>Fondo Soberano Bastardo:</strong> El Fondo Soberano Ciudadano consolida afluentes: regalías energéticas (PLANEN, USD 85–120 mil M), commons del subsuelo (PLANTER, USD 80–150 mil M) y recaudación de sustancias (PLANSUS), con una meta agregada de USD 165–270 mil M a 15 años. Se suman el superávit de la Red Bastarda y el capital repatriado. Regla de gasto del 3% del valor total (modelo Noruega). Gobernanza mixta: técnicos + ciudadanos por sorteo.</p>
+<p><strong>Fondo Soberano Ciudadano.</strong> PLANTER registra las regalías una sola vez en F08 y PLANEN aporta los datos. El escenario anual en régimen es USD 16.500–31.000 millones para todo el fondo, sin anticipar ingresos comerciales de PLANSUS. PLANMON puede estudiar los flujos publicados.</p>
 
-<p><strong>Bastarda Financiera</strong> como banca al costo: reservas 100% (no fraccionarias), crédito productivo desde fondos separados, wallet soberana, puentes nativos a crypto.</p>
+<p>El diseño de la Bastarda Financiera contempla reservas separadas para depósitos y crédito. La institución publicaría una referencia de mercado si se habilita.</p>
 
-<p><strong>Mecanismo de redención y arbitraje:</strong> el Pulso sostiene su referencia mediante convertibilidad parcial contra la canasta, con la Bastarda Financiera operando como market maker. El protocolo define una banda de flotación respecto del índice de canasta: si el Pulso se desvía por debajo de la banda, la Bastarda recompra Pulsos liquidando reservas de commodities tokenizadas; si se desvía por encima, vende Pulsos contra peso-canasta. El arbitraje ciudadano hace el resto: cualquier tenedor puede liquidar en peso-canasta al valor del índice, así que ningún desvío persistente es rentable. No es una promesa de paridad fija — es una banda defendida con reservas verificables en cadena.</p>`,
-      pullQuote: 'El Pulso no nace estable — nace honesto. La estabilidad se construye con adopción, con commodities verificables, y con la imposibilidad arquitectónica de que alguien imprima más de lo que el protocolo permite.',
+<p><strong>Valor de referencia.</strong> La canasta sirve para calcular el índice. No existe derecho de canje por materias primas ni garantía de paridad. Cualquier piloto futuro exige estabilidad macroeconómica, dictamen jurídico y habilitación de la infraestructura digital necesaria.</p>`,
+      pullQuote: 'El laboratorio permite probar cómo respondería el índice a una crisis antes de considerar su uso en contratos.',
       stats: [
         { label: 'Componentes de canasta', value: '12 commodities' },
-        { label: 'Fondo Soberano meta (15 años)', value: 'USD 165-270 mil M' },
-        { label: 'Desdolarización meta (15 años)', value: '<10% depósitos' },
-        { label: 'Formalización meta', value: '85%+ economía' },
+        { label: 'Presupuesto operativo de PLANMON', value: 'Sin asignación' },
+        { label: 'Depósitos dolarizados en la simulación', value: '<10% a 15 años' },
+        { label: 'Formalización en la simulación', value: '85% o más' },
       ],
     },
     elCamino: {
-      overview: 'PLANMON se despliega en 4 fases de desdolarización por obsolescencia, trabajando hacia atrás desde una Argentina monetariamente soberana con moneda creíble, fondo soberano robusto y economía formalizada.',
+      overview: 'El laboratorio estudia escenarios durante los tres primeros tramos. Las metas de uso y los años posteriores se cuentan desde una eventual autorización, todavía sin fecha. El Fondo Soberano Ciudadano se registra en PLANTER.',
       steps: [
         {
           id: 1,
-          title: 'Fase 3-4: Soberanía Monetaria Plena',
-          description: 'El Pulso es la moneda dominante en Argentina. Fondo Soberano supera USD 100 mil millones. Dolarización de depósitos cae debajo del 10%. Economía formalizada al 85%+. Argentina emite deuda en peso-canasta aceptada internacionalmente. El BCRA se reduce a departamento residual de transición. Propuesta de Bancor Sudamericano para comercio intra-Mercosur.',
-          timeline: 'Año 8-15 — META',
+          title: 'Soberanía Monetaria Plena',
+          description: 'Estudiar un escenario con menos del 10% de los depósitos dolarizados y al menos 85% de formalización. Medir estabilidad, adopción y capacidad de sostener las operaciones ante una crisis.',
+          timeline: 'Años 8–15 de la simulación',
           dependencies: [],
           orderIndex: 1,
         },
         {
           id: 2,
-          title: 'Fase 2: Migración Orgánica',
-          description: 'Contratos privados empiezan a denominarse en peso-canasta. Inmuebles cotizan en Pulso. Crédito hipotecario a 20 años en peso-canasta (imposible hoy en pesos). 10-15 millones de usuarios. DeFi nativa en peso-canasta operativa. Capital repatriado supera USD 25 mil millones. Dolarización de depósitos cae del 70% al 30-40%.',
-          timeline: 'Año 4-8',
+          title: 'Migración Orgánica',
+          description: 'Comparar escenarios de adopción voluntaria en contratos privados y evaluar la estabilidad de las cuotas hipotecarias. Canasta-Lite sigue siendo independiente de la prueba.',
+          timeline: 'Años 4–8 de la simulación',
           dependencies: ['Soberanía Monetaria Plena'],
           orderIndex: 2,
         },
         {
           id: 3,
-          title: 'Fase 1: Señalización Estatal',
-          description: 'El Estado denomina ciertos contratos en peso-canasta: obra pública, salarios de nuevas ciudades PLAN24CN, precios de Empresas Bastardas. Bastarda Financiera opera como nodo ancla. 1-5 millones de usuarios. Fondo Soberano capitalizado desde múltiples fuentes. Ley Marco de Monedas de Red Ciudadana en Congreso. Puentes nativos a BTC/ETH/stablecoins operativos.',
-          timeline: 'Año 1-4',
+          title: 'Señalización Estatal',
+          description: 'Simular contratos de referencia y ensayar las condiciones de coexistencia de distintas unidades de cuenta sin modificar pagos, salarios ni obligaciones de los otros planes.',
+          timeline: 'Años 1–4 de la simulación',
           dependencies: ['Migración Orgánica'],
           orderIndex: 3,
         },
         {
           id: 4,
-          title: 'Fase 0: Coexistencia y Lanzamiento',
-          description: 'El Pulso se lanza como moneda complementaria bajo ley vigente (no necesita ley nueva). Peso actual, dólar y peso-canasta coexisten. Cero restricciones. ANMON constituida como custodio del protocolo. Protocolo Monetario Bastardo v1.0 desplegado en testnet, luego mainnet con caps conservadores. Red de validadores comunitarios activa. Tablero Nacional de Estabilidad Monetaria en línea.',
-          timeline: 'Mes 0-12',
+          title: 'Laboratorio académico',
+          description: 'Comparar series de precios y producción, probar el índice y publicar supuestos y resultados. Un posible piloto requeriría nueva decisión, estabilidad macroeconómica, dictamen externo y estadio B de PLANDIG habilitado.',
+          timeline: 'Tramos 1 a 3, sólo investigación',
           dependencies: ['Señalización Estatal'],
           orderIndex: 4,
         },
@@ -2095,69 +2095,56 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     kpis: [
       {
         id: 'usuarios-pulso',
-        metric: 'Usuarios Activos del Pulso',
+        metric: 'Usuarios del Pulso en la simulación',
         currentValue: 0,
         targetValue: 25000000,
         unit: 'usuarios',
         source: 'PLANMON — Tablero Nacional',
         milestones: [
-          { date: 'Año 1', targetValue: 200000 },
-          { date: 'Año 5', targetValue: 5000000 },
-          { date: 'Año 10', targetValue: 15000000 },
-          { date: 'Año 15', targetValue: 25000000 },
+          { date: 'Simulación, año 1', targetValue: 200000 },
+          { date: 'Simulación, año 5', targetValue: 5000000 },
+          { date: 'Simulación, año 10', targetValue: 15000000 },
+          { date: 'Simulación, año 15', targetValue: 25000000 },
         ],
       },
       {
         id: 'dolarizacion-depositos',
-        metric: 'Dolarización de Depósitos',
+        metric: 'Dolarización de depósitos en la simulación',
         currentValue: 70,
         targetValue: 10,
         unit: '%',
         source: 'BCRA — Informe de Estabilidad Financiera',
         milestones: [
-          { date: 'Año 5', targetValue: 50 },
-          { date: 'Año 10', targetValue: 25 },
-          { date: 'Año 15', targetValue: 10 },
-        ],
-      },
-      {
-        id: 'fondo-soberano',
-        metric: 'Fondo Soberano Bastardo',
-        currentValue: 0,
-        targetValue: 270,
-        unit: 'USD mil M',
-        source: 'PLANMON — Fondo Soberano (agregado de afluentes PLANEN + PLANTER + PLANSUS)',
-        milestones: [
-          { date: 'Año 5', targetValue: 25 },
-          { date: 'Año 10', targetValue: 100 },
-          { date: 'Año 15', targetValue: 270 },
+          { date: 'Simulación, año 5', targetValue: 50 },
+          { date: 'Simulación, año 10', targetValue: 25 },
+          { date: 'Simulación, año 15', targetValue: 10 },
         ],
       },
       {
         id: 'economia-formal',
-        metric: 'Economía Formal',
+        metric: 'Economía formal en la simulación',
         currentValue: 55,
         targetValue: 85,
         unit: '%',
         source: 'INDEC / PLANMON',
         milestones: [
-          { date: 'Año 5', targetValue: 63 },
-          { date: 'Año 10', targetValue: 75 },
-          { date: 'Año 15', targetValue: 85 },
+          { date: 'Simulación, año 5', targetValue: 63 },
+          { date: 'Simulación, año 10', targetValue: 75 },
+          { date: 'Simulación, año 15', targetValue: 85 },
         ],
       },
       {
         id: 'poder-adquisitivo',
-        metric: 'Poder Adquisitivo del Pulso (% del poder de compra interanual preservado contra el índice de canasta)',
+        metric: 'Poder adquisitivo simulado del Pulso frente al índice de la canasta',
         currentValue: 0,
         targetValue: 97,
         unit: '% preservado',
         source: 'ANMON — Índice Canasta Argentina (12 commodities, precios INDEC-verificables en cadena)',
         milestones: [
-          { date: 'Año 3', targetValue: 85 },
-          { date: 'Año 5', targetValue: 92 },
-          { date: 'Año 10', targetValue: 95 },
-          { date: 'Año 15', targetValue: 97 },
+          { date: 'Simulación, año 3', targetValue: 85 },
+          { date: 'Simulación, año 5', targetValue: 92 },
+          { date: 'Simulación, año 10', targetValue: 95 },
+          { date: 'Simulación, año 15', targetValue: 97 },
         ],
       },
     ],
@@ -2358,7 +2345,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANDIG',
     subtitle: 'Plan Nacional de Soberanía Digital e Inteligencia Artificial',
     category: 'tecnologia',
-    summary: 'La Argentina es una colonia digital: sus datos residen en servidores extranjeros, su capacidad de cómputo se alquila a corporaciones extranjeras, y la inteligencia artificial entrenada con datos argentinos pertenece a otros. PLANDIG propone construir un sistema nervioso soberano — infraestructura, datos e IA propios — con un ROI estimado de 2:1 a 7:1 a 10 años.',
+    summary: 'PLANDIG empieza por la identidad básica, el intercambio de datos y los servicios digitales esenciales. Su primera etapa prevé USD 400 millones anuales de operación y USD 1.200 millones de inversión en dos años. La nube soberana y las capacidades avanzadas quedan condicionadas a una evaluación posterior.',
     iconName: 'Cpu',
     documentFile: 'PLANDIG_Argentina_ES.md',
     elProblema: {
@@ -2394,23 +2381,23 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
-      content: `<p>PLANDIG propone construir un <strong>sistema nervioso soberano</strong> en dos capas. Un <strong>núcleo soberano</strong> de 20–31 datacenters reconvertidos desde infraestructura existente (fábricas cerradas, bases militares, edificios públicos) con 140–270 MW de capacidad, alimentados por energía renovable. Y una <strong>malla comunitaria</strong> de 100.000 nodos donde ciudadanos, escuelas, cooperativas y municipios contribuyen cómputo y almacenamiento a cambio de Créditos de Cómputo Nacional.</p>
+      content: `<p>El <strong>estadio A</strong> cubre identidad básica, datos abiertos, registros de auditoría, mensajería segura, tableros, interoperabilidad, continuidad sin conexión y resiliencia digital. Lo coordina la Subsecretaría de Datos de Jefatura de Gabinete.</p>
 
-<p>El <strong>LANIA</strong> (Laboratorio Nacional de Inteligencia Artificial) entrena modelos fundacionales de código abierto sobre datos argentinos en infraestructura argentina. Una <strong>Arquitectura de Datos en Tres Capas</strong> — pública abierta, intergubernamental auditada, y ciudadana-privada cifrada con llave exclusiva del ciudadano. <strong>El Mapa</strong>: red de 40.000–70.000 sensores IoT + constelación SAOCOM para conciencia situacional del territorio en tiempo real.</p>
+<p>El <strong>estadio B</strong> queda sujeto a seis condiciones de habilitación. Reúne ArgenCloud a escala, los medios de pago completos, la infraestructura de cómputo avanzado del LANIA, los modelos nacionales de inteligencia artificial y el gemelo digital.</p>
 
-<p>Un ecosistema digital soberano completo: <strong>Identidad Digital Soberana (IDS)</strong>, sistema de pagos <strong>SAPI</strong> (como PIX de Brasil pero soberano), Mensajero Nacional, red social cívica <strong>La Tribu</strong>, y plataformas de educación y salud. El <strong>Arquitecto de Fuerza Laboral IA</strong> acompaña a cada trabajador público en su reconversión (integración con PLANREP).</p>
+<p>Los servicios de agua, educación y vivienda comienzan con capacidades básicas. Los modelos hídricos pueden usar procesamiento convencional con datos anonimizados. Las plataformas avanzadas requieren aprobación separada.</p>
 
-<p>Todo gobernado por la <strong>ANDIG</strong> — Agencia Nacional de Infraestructura Digital y Soberanía Tecnológica — ente autárquico con presupuesto constitucional protegido, gobernado por sorteo democrático y representación técnica. Inversión estimada: USD 4.700–9.900M en 10 años. Retorno en régimen: USD 4.300–12.300M/año.</p>`,
+<p>En el primer tramo se prevén USD 400 millones de operación por año y USD 1.200 millones de inversión en 24 meses, un total de USD 2.000 millones. Sólo se registra la reasignación de subsidios F01 aprobada para PLANDIG. La autarquía de ANDIG se evalúa al cierre del estadio A.</p>`,
       pullQuote: 'Imaginá un país donde cada dato te pertenece, donde la inteligencia artificial trabaja para vos — no para un accionista en otro continente. Eso no es ciencia ficción. Es el 2040 si empezamos hoy.',
       stats: [
         { label: 'ROI a 10 años', value: '2:1 a 7:1' },
-        { label: 'Inversión total (10 años)', value: 'USD 4.700-9.900 M' },
+        { label: 'Estadio A, total a 24 meses', value: 'USD 2.000 M' },
         { label: 'Retorno anual en régimen', value: 'USD 4.300-12.300 M' },
         { label: 'Nodos comunitarios meta', value: '100.000' },
       ],
     },
     elCamino: {
-      overview: 'PLANDIG se despliega en una cascada de 10 años, trabajando hacia atrás desde la visión de una Argentina digitalmente soberana — con datos propios, IA propia, infraestructura propia — que exporta servicios cloud e inteligencia artificial en español a toda América Latina.',
+      overview: 'Los primeros 24 meses corresponden al estadio A. Las etapas de escala y los indicadores de SAPI, cómputo y malla nacional son escenarios sujetos a la habilitación del estadio B.',
       steps: [
         {
           id: 1,
@@ -2438,8 +2425,8 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         },
         {
           id: 4,
-          title: 'Fundación: ley, agencia, primeros nodos',
-          description: 'Ley de Soberanía Digital al Congreso. Creación de ANDIG con directorio por sorteo/concurso. Primeros 3 nodos del núcleo soberano operativos (reconversión). SAPI en piloto con 5M de usuarios. Fine-tuning del primer Modelo Argentino. 10.000 nodos comunitarios desplegados. Mensajero Nacional v1. Plataforma educativa soberana en 500 escuelas. Adquisición de primeras 256 GPUs para LANIA. 500 becas LANIA.',
+          title: 'Estadio A, servicios digitales básicos',
+          description: 'A los 90 días de la habilitación se requieren registros de auditoría inmutables y cinco tableros públicos por plan del primer tramo. Al mes 24 de la cartera se buscan diez millones de usuarios de identidad básica y estándares de datos abiertos en seis ministerios.',
           timeline: 'Mes 0-24',
           dependencies: ['Escala: plataformas y malla nacional'],
           orderIndex: 4,
@@ -2462,13 +2449,13 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       },
       {
         id: 'usuarios-sapi',
-        metric: 'Usuarios de SAPI (Sistema Abierto de Pagos e Identidad)',
+        metric: 'Usuarios de SAPI en el escenario del estadio B',
         currentValue: 0,
         targetValue: 30,
         unit: 'M usuarios',
         source: 'ANDIG / BCRA',
         milestones: [
-          { date: 'Año 2', targetValue: 5 },
+          { date: 'Piloto del estadio B', targetValue: 5 },
           { date: 'Año 4', targetValue: 15 },
           { date: 'Año 6', targetValue: 25 },
           { date: 'Año 10', targetValue: 30 },
@@ -2476,13 +2463,13 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       },
       {
         id: 'nodos-comunitarios',
-        metric: 'Nodos Comunitarios Desplegados',
+        metric: 'Nodos comunitarios en el escenario del estadio B',
         currentValue: 0,
         targetValue: 100000,
         unit: 'nodos',
         source: 'ANDIG — Malla Comunitaria',
         milestones: [
-          { date: 'Año 2', targetValue: 10000 },
+          { date: 'Piloto del estadio B', targetValue: 10000 },
           { date: 'Año 4', targetValue: 50000 },
           { date: 'Año 6', targetValue: 70000 },
           { date: 'Año 10', targetValue: 100000 },
@@ -2490,13 +2477,13 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       },
       {
         id: 'capacidad-datacenters',
-        metric: 'Capacidad de Datacenters Soberanos',
+        metric: 'Capacidad de centros de datos en el escenario del estadio B',
         currentValue: 50,
         targetValue: 270,
         unit: 'MW',
         source: 'ANDIG / ARSAT',
         milestones: [
-          { date: 'Año 2', targetValue: 80 },
+          { date: 'Piloto del estadio B', targetValue: 80 },
           { date: 'Año 5', targetValue: 150 },
           { date: 'Año 10', targetValue: 270 },
         ],
@@ -2530,19 +2517,19 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANEN',
     subtitle: 'Plan Nacional de Soberanía Energética y Transición de la Matriz Productiva',
     category: 'infraestructura',
-    summary: 'La Argentina tiene el segundo yacimiento de shale gas del mundo, el tercer recurso de litio del planeta, vientos de clase mundial y sol de primer nivel — y sin embargo subsidia la energía USD 10.000–15.000 millones por año, tiene siete millones de personas en pobreza energética, y exporta litio como polvo. PLANEN propone una transición de 15 años que se paga a sí misma en menos de 5.',
+    summary: 'PLANEN propone modernizar la red, ampliar la generación distribuida y mejorar la eficiencia energética. El escenario a quince años cuesta USD 45.700–76.500 millones. Las mejoras térmicas de 500.000 viviendas se coordinan con PLANVIV y se presupuestan allí una sola vez.',
     iconName: 'Zap',
     documentFile: 'PLANEN_Argentina_ES.md',
     elProblema: {
       title: 'El Problema',
       content: `<p>La Argentina produce energía para el mundo y no puede garantizar energía confiable y accesible para su propia gente. Tiene Vaca Muerta (308 TCF de shale gas, segundo del mundo), 19,3 millones de toneladas de litio identificadas (tercero del mundo), vientos clase 6-7 en la Patagonia con factores de capacidad del 45–55%, y sol de 5–6 kWh/m²/día en el NOA. No es una crisis de recursos — es una crisis de soberanía.</p>
-<p>El Estado subsidia la energía entre <strong>USD 10.000 y 15.000 millones por año</strong> — más que el presupuesto de educación, más que el de salud. El 75% del subsidio beneficia a empresas generadoras y distribuidoras, no al consumidor. Es una anestesia que esconde el dolor sin curar la enfermedad. Siete millones de personas viven en pobreza energética. El sistema eléctrico pierde entre el 15% y el 25% de la energía que transporta.</p>
+<p>En el escenario de 2026, los subsidios energéticos alcanzan <strong>USD 10.000–15.000 millones al año</strong>. Generación eléctrica, gas natural y distribución eléctrica concentran alrededor del 87% de los pagos. La pobreza energética afecta a entre cinco y siete millones de personas y las pérdidas de red se estiman en 15–25%.</p>
 <p>Argentina exporta carbonato de litio a USD 10.000–15.000/t e importa baterías a USD 80.000–200.000/t — la diferencia de 7x a 25x es la medida exacta de la inserción colonial en la cadena de valor global. Exporta gas crudo cuando un metro cúbico convertido en fertilizante vale entre 5x y 10x más. Y no tiene fondo soberano: la renta de Vaca Muerta se gasta en el año que se genera.</p>
 <p>Un carpintero del Chaco pierde 12 días de producción por mes por cortes de luz, con sol de 14 horas cayéndole encima. Una jubilada de Moreno elige entre prender la estufa o comer. Una ingeniera eólica en Comodoro Rivadavia diseña parques para España porque en Argentina no consigue financiamiento. Un químico kolla ve cómo el litio de su Puna se va sin transformar.</p>`,
       pullQuote: 'Un país que tiene energía debajo de la tierra, en el viento, en el sol, en los ríos — y no puede mantener la luz prendida en un taller del Chaco — no tiene un problema técnico. Tiene un problema político.',
       stats: [
         { label: 'Subsidios energéticos / año', value: 'USD 10-15 mil M' },
-        { label: 'Pobreza energética', value: '7 millones' },
+        { label: 'Pobreza energética estimada', value: '5–7 millones' },
         { label: 'Pérdidas de red', value: '15-25%' },
         { label: 'Industrialización litio doméstica', value: '0%' },
       ],
@@ -2551,12 +2538,12 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       title: '¿Qué pasa si no cambiamos?',
       content: `<p>El péndulo argentino oscila entre subsidiar (popular pero insostenible) y ajustar tarifas (impopular pero necesario). Ningún gobierno ataca la causa raíz: generación cara (térmicas a gas), distribución ineficiente (redes viejas, pérdidas altas), cero inversión en renovables, y ningún mecanismo de ahorro de la renta energética.</p>
 
-<p><strong>Costo fiscal acumulado:</strong> A ritmo actual, los subsidios energéticos suman USD 150.000–225.000 millones en 15 años. El costo total de no hacer nada — subsidios + pobreza energética + pérdidas de red + dependencia importadora — se estima en USD 300.000–400.000 millones en 15 años. Es entre 4 y 8 veces lo que cuesta PLANEN.</p>
+<p><strong>Costo fiscal acumulado.</strong> Mantener el nivel anual de subsidios implicaría USD 150.000–225.000 millones en quince años. El costo de la inacción, que también incluye pérdidas de red, pobreza energética y dependencia importadora, se estima en USD 300.000–400.000 millones para ese período.</p>
 
 <p><strong>Ventana de oportunidad cerrándose:</strong> La ventana de máximo valor del gas es 2025–2045; después la demanda global cae con la transición renovable. Sin plantas de GNL, Argentina no puede vender gas al mundo a precio premium (GNL spot: USD 10–18/MMBTU vs. gasoducto: USD 3–5). Cada año sin infraestructura de licuefacción es USD 10.000–20.000 millones de exportaciones perdidas. El litio se multiplica por 5 en demanda entre 2025 y 2035 — si Argentina no industrializa ahora, se queda exportando polvo para siempre.</p>
 
 <p><strong>Maldición de los recursos:</strong> Venezuela tiene las mayores reservas de petróleo del mundo y es un desastre económico. Nigeria tiene petróleo desde los años 60 y el 40% de su población vive con menos de USD 2/día. La "maldición de los recursos" no es una maldición — es una decisión: gastar en vez de ahorrar, exportar crudo en vez de industrializar. Sin PLANEN, Argentina toma esa decisión por omisión.</p>`,
-      pullQuote: 'PLANEN cuesta menos de la mitad de lo que cuestan los subsidios energéticos en el mismo período. Y a diferencia de los subsidios — que no resuelven nada —, PLANEN construye infraestructura que reduce los costos permanentemente.',
+      pullQuote: 'Reducir pérdidas de red y costos de producción puede aliviar las facturas. El presupuesto sólo registra los subsidios efectivamente reducidos y reasignados.',
       stats: [
         { label: 'Subsidios acumulados (15 años)', value: 'USD 150-225 mil M' },
         { label: 'Costo de no hacer nada (15 años)', value: 'USD 300-400 mil M' },
@@ -2566,53 +2553,53 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
-      content: `<p>PLANEN organiza la transición en <strong>cinco pilares simultáneos</strong>. <strong>Pilar 1 — Gas como puente:</strong> Vaca Muerta industrializado, no exportado crudo. 2–4 plantas de GNL (USD 10.000–20.000M de inversión, USD 15.000–25.000M/año de retorno), polo petroquímico integrado, y regalías progresivas del 18–25% que alimentan el Fondo Soberano Bastardo. Fecha de vencimiento explícita: maximizar valor 20 años, no enamorarse del gas.</p>
+      content: `<p>PLANEN propone cinco pilares. El primero usa el gas como transición hacia una matriz con más renovables. Incluye proyectos de GNL y un polo petroquímico. Las regalías progresivas propuestas del 18–25% se integran al registro de PLANTER. F08 queda fuera de los primeros dos tramos.</p>
 
 <p><strong>Pilar 2 — Renovables escalables:</strong> 20.000 MW eólicos en Patagonia + 10.000 MW solares en NOA + rehabilitación hidro + bioenergía. Meta: 85% renovable+nuclear al año 15 (desde ~45% actual). <strong>Pilar 3 — Industrialización del litio:</strong> de carbonato a cátodos, celdas y baterías — 10 GWh/año — convirtiendo valor de 7x–25x. <strong>Pilar 4 — Nuclear de nueva generación:</strong> CAREM + SMRs como base firme. Argentina exporta reactores.</p>
 
 <p><strong>Pilar 5 — Frontera Tecnológica (LANEF):</strong> Laboratorio Nacional de Energía del Futuro — electrolizadores de ultra-alta eficiencia (>90%), cosecha electromagnética ambiental, geotermia profunda andina, energía mareal atlántica, almacenamiento avanzado, fusión. Cada programa con horizonte de transferencia a la industria.</p>
 
-<p>La <strong>Bastarda Energética</strong> distribuye energía al costo real, sin extracción de margen, con transparencia radical y generación distribuida. El programa <strong>Cada Techo un Generador</strong> convierte hogares en prosumidores — 1 millón de techos solares en 10 años. Las regalías (USD 2.000–5.000M/año) capitalizan el Fondo Soberano Bastardo de PLANMON. El subsidio desaparece no porque se elimine, sino porque deja de ser necesario.</p>`,
+<p>La <strong>Bastarda Energética</strong> estudia la distribución al costo y la generación en techos. En las mismas 500.000 viviendas que mejora PLANVIV en quince años, muros, techo y doble vidrio cuestan USD 3.300–5.700 por unidad dentro del paquete integral. Se busca reducir 30–50% el consumo de climatización con la aislación y 40–60% el consumo total con el paquete completo. PLANVIV registra el gasto y PLANEN mide los MWh anuales por fuente y los MW evitados en la hora pico. Los 200–300 MW equivalentes son una sola estimación sujeta a medición.</p>`,
       pullQuote: 'Dinamarca tiene el viento de un suspiro comparado con la Patagonia. Y con ese suspiro alimenta al país entero. Nosotros tenemos un huracán permanente y lo dejamos pasar.',
       stats: [
-        { label: 'Inversión total (15 años)', value: 'USD 45-76 mil M' },
+        { label: 'Inversión con preparación, 15 años', value: 'USD 45.700–76.500 M' },
         { label: 'Exportaciones energéticas (Año 10)', value: 'USD 20-35 mil M' },
-        { label: 'Fondo Soberano (Año 15)', value: 'USD 85-120 mil M' },
-        { label: 'Empleos directos generados', value: '300.000-450.000' },
+        { label: 'Fuentes potenciales, 15 años', value: 'USD 28.000–48.000 M' },
+        { label: 'Reducción de demanda en estudio', value: '200–300 MW equivalentes' },
       ],
     },
     elCamino: {
-      overview: 'PLANEN se despliega en una cascada de 15 años, trabajando hacia atrás desde la visión de una Argentina energéticamente soberana — con matriz 85%+ renovable+nuclear, exportadora neta de energía y tecnología, pobreza energética cero en áreas Bastarda, y un Fondo Soberano de USD 85.000–120.000 millones.',
+      overview: 'El modelo a quince años separa las inversiones de las fuentes sujetas a contratos y desembolsos. F01 se reconoce cuando Economía asigna un cupo a PLANEN tras verificar el ahorro. El Fondo Soberano Ciudadano se contabiliza en PLANTER y carece de partida adicional para energía.',
       steps: [
         {
           id: 1,
           title: 'Soberanía energética plena',
-          description: 'Matriz eléctrica 85%+ renovable+nuclear. Exportación de hidrógeno verde, baterías de litio, tecnología nuclear (CAREM/SMRs). Fondo Soberano: USD 85.000M+. Bastarda Energética cubre 50%+ del territorio. 1 millón de techos solares. Pobreza energética: cero en áreas Bastarda. Subsidios eliminados — la energía cuesta menos de producir que la tarifa subsidiada de 2026. Factura promedio 40–60% menor en términos reales.',
-          timeline: 'Año 10-15 — META',
+          description: 'La meta es llegar al 85% de generación renovable y nuclear, un millón de techos solares y menos de un millón de personas en pobreza energética. El escenario combina almacenamiento, hidrógeno verde, baterías y tecnología nuclear.',
+          timeline: 'Años 11–15 del escenario',
           dependencies: [],
           orderIndex: 1,
         },
         {
           id: 2,
           title: 'Industrialización y almacenamiento a escala',
-          description: 'Eólica total: 18.000–25.000 MW. Solar total: 10.000–14.000 MW. Hub de litio a escala industrial: planta de celdas con 5–10 GWh/año. Almacenamiento de energía con baterías + hidro de bombeo + primeros proyectos de H₂ verde. Segunda planta de GNL operativa. Polo petroquímico operativo. SMR en construcción. Bastarda en 30% del territorio. 500.000 techos solares. Renovables+nuclear: 60%+ de generación. Exportaciones energéticas: USD 20.000–35.000M/año.',
-          timeline: 'Año 5-10',
+          description: 'Ampliar el almacenamiento y la generación eólica y solar. El escenario contempla una planta de celdas de 5–10 GWh anuales y 500.000 techos solares. Para 2038 se busca reducir los subsidios al 10–15% del nivel de 2026.',
+          timeline: 'Años 6–10 del escenario',
           dependencies: ['Soberanía energética plena'],
           orderIndex: 2,
         },
         {
           id: 3,
           title: 'Gas como puente + renovables primera ola',
-          description: 'Primera planta de GNL operativa (Año 4-5). 5.000–8.000 MW eólicos nuevos + 3.000–5.000 MW solares. Hub de litio: planta piloto de cátodos. CAREM-25 operativo. Bastarda Energética en 5+ ciudades PLAN24CN. 200.000 techos solares. Polo petroquímico en construcción. Regalías al Fondo Soberano: USD 1.000–3.500M/año. Renovables: 28%+ de generación eléctrica.',
+          description: 'Evaluar la primera planta de GNL, la ampliación de renovables y la planta piloto de cátodos. Ensayar la distribución al costo en ciudades existentes. PLANTER audita las regalías y concilia los giros al Fondo Soberano Ciudadano. PLAN24CN sólo recibe parámetros de diseño.',
           timeline: 'Año 1-5',
           dependencies: ['Industrialización y almacenamiento a escala'],
           orderIndex: 3,
         },
         {
           id: 4,
-          title: 'Marco legal, ANEN y auditoría energética',
-          description: 'Auditoría energética nacional completa — cada central, cada línea, cada red. Creación de la ANEN (Agencia Nacional de Energía y Transición de Matriz) como ente autárquico. Ley de Soberanía Energética: regalías progresivas 18/22/25%, condicionamiento litio, net metering ciudadano. Tablero Nacional de Energía con datos en tiempo real. Primera Bastarda Energética en ciudad PLAN24CN. Inicio de regalías al Fondo Soberano: USD 800–1.000M/año. Diseño regulatorio completo.',
-          timeline: 'Mes 0-12',
+          title: 'Preparación, datos abiertos y resiliencia',
+          description: 'La preparación comienza en 2028. La ANEN inicia su trabajo como equipo ejecutor. La prioridad son los nodos de resiliencia y los datos energéticos abiertos. La autarquía y las reformas sectoriales se evalúan después.',
+          timeline: 'Habilitación operativa en los meses 36–48 de la cartera',
           dependencies: ['Gas como puente + renovables primera ola'],
           orderIndex: 4,
         },
@@ -2633,16 +2620,16 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         ],
       },
       {
-        id: 'fondo-soberano-energia',
-        metric: 'Fondo Soberano (regalías energéticas)',
+        id: 'subsidios-energeticos',
+        metric: 'Reducción de subsidios frente a 2026, extremo conservador',
         currentValue: 0,
-        targetValue: 85000,
-        unit: 'M USD',
-        source: 'PLANMON / Fondo Soberano Bastardo',
+        targetValue: 85,
+        unit: '% del nivel de 2026',
+        source: 'PLANEN — Escenario de reducción gradual de subsidios',
         milestones: [
-          { date: 'Año 5', targetValue: 12000 },
-          { date: 'Año 10', targetValue: 42000 },
-          { date: 'Año 15', targetValue: 85000 },
+          { date: '2031', targetValue: 20 },
+          { date: '2035', targetValue: 65 },
+          { date: '2038', targetValue: 85 },
         ],
       },
       {
@@ -2701,7 +2688,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANSEG',
     subtitle: 'Plan Nacional de Seguridad Ciudadana y Transición del Orden Público',
     category: 'instituciones',
-    summary: 'La Argentina gasta USD 8.000–12.000 millones anuales en un sistema de seguridad que no protege a la gente: 340.000 efectivos, una tasa de homicidios de 5,3/100K, cárceles al 150% de capacidad con 70% de presos sin sentencia, y una reincidencia superior al 60%. PLANSEG propone cuatro pilares — policía comunitaria modelo koban, protocolo de transición narco sincronizado con PLANSUS, reforma carcelaria restaurativa, e infraestructura de prevención por diseño — para construir seguridad desde la comunidad, no desde la represión.',
+    summary: 'PLANSEG combina prevención barrial, participación ciudadana y reinserción. El diseño a quince años estima USD 21.100–35.750 millones. La estabilización se financia con partidas verificadas y no depende de una futura comercialización de sustancias.',
     iconName: 'Shield',
     documentFile: 'PLANSEG_Argentina_ES.md',
     elProblema: {
@@ -2723,16 +2710,16 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     quePasaSiNoCambiamos: {
       title: '¿Qué pasa si no cambiamos?',
-      content: `<p>PLANSUS — el sexto mandato de ¡BASTA! — va a legalizar las sustancias en cascada a lo largo de cinco años. Cuando el mercado negro que emplea a cientos de miles de personas empiece a desaparecer, ¿qué pasa con los territorios? ¿Con las bandas que pierden su fuente de ingresos? ¿Con los 60.000 efectivos cuya función principal era el enforcement de la prohibición? El vacío de seguridad que PLANSUS genera no se llena solo. Se llena con PLANSEG — o se llena con caos.</p>
+      content: `<p>La estabilización territorial debe financiarse con recursos aprobados aunque nunca se autorice un mercado de sustancias. El diseño de PLANSEG estima USD 21.100–35.750 millones en quince años. Excluye del escenario base USD 5.000–10.000 millones de posibles reasignaciones y USD 1.000–3.000 millones de ingresos asociados a una eventual legalización.</p>
 
 <p><strong>La lección colombiana:</strong> Cuando las FARC se desmovilizaron, las zonas que controlaban quedaron vacías. En muchos territorios, grupos disidentes y bandas criminales llenaron el vacío. 1.300 líderes sociales asesinados desde el acuerdo de paz. Si PLANSUS le quita el mercado al narco en Rosario y PLANSEG no tiene un plan de presencia territorial, otro grupo va a ocupar ese espacio.</p>
 
 <p><strong>El sistema carcelario seguirá fabricando reincidentes</strong> a un costo creciente. Cada preso que entra sale peor — sin trabajo, sin red, sin herramientas, con las habilidades del delito como única competencia. USD 1.500-2.500 millones anuales para financiar un sistema con más de 60% de reincidencia es una inversión en inseguridad futura.</p>
 
 <p><strong>El costo económico acumulado en 15 años:</strong> USD 290.000-530.000 millones en pérdidas directas e indirectas — productividad destruida, turismo perdido, inversión disuadida, salud por trauma, gasto carcelario inútil, y seguridad privada que suplanta al Estado. La Argentina gastará el equivalente al presupuesto educativo en un sistema que no funciona.</p>`,
-      pullQuote: 'PLANSUS le quita el mercado al narco. Pero el vacío de seguridad que eso genera no se llena solo. Se llena con PLANSEG — o se llena con caos.',
+      pullQuote: 'La seguridad de los barrios y la atención sanitaria requieren recursos propios desde el inicio.',
       stats: [
-        { label: 'Efectivos a reconvertir', value: '50.000-80.000' },
+        { label: 'Reconversión bajo eventual regulación', value: '48.500–78.000 efectivos' },
         { label: 'Reincidencia carcelaria', value: '>60%' },
         { label: 'Costo inseguridad (15 años)', value: 'USD 290-530 mil M' },
         { label: 'Líderes asesinados (Colombia)', value: '1.300+' },
@@ -2744,21 +2731,21 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
 
 <p><strong>Pilar 1 — Policía Comunitaria:</strong> 5.000 Estaciones Barriales (EB) modelo koban japonés, cada una cubriendo 5.000-10.000 habitantes. Oficiales comunitarios con 1.120 horas de formación (70% relacional y preventiva, 7% uso de fuerza), que viven en el barrio que protegen, evaluados por Paneles Ciudadanos (40% de la calificación), no por el comisario. El éxito se mide por ausencia de delito, no por arrestos.</p>
 
-<p><strong>Pilar 2 — Protocolo de Transición Narco:</strong> Sincronizado milimétricamente con la cascada de PLANSUS. Sistema VERDE/AMARILLO/ROJO por territorio. Mapeo territorial previo, amnistía inteligente para operadores de bajo nivel vía PLANREP, despliegue anticipado de EB en zonas rojas (Rosario, Conurbano sur, corredores fronterizos), y enforcement focalizado contra organizaciones que rechacen la transición.</p>
+<p><strong>Pilar 2 — Prevención territorial.</strong> La estabilización exige control civil, auditoría externa y derivaciones documentadas a la justicia ordinaria. El protocolo de transición ligado a PLANSUS se reserva para una eventual reforma futura.</p>
 
-<p><strong>Pilar 3 — Reforma Carcelaria:</strong> Reducción del 50% de la población carcelaria en 10 años mediante liberación de presos por drogas (PLANSUS), eliminación de prisión preventiva como regla, justicia restaurativa (PLANJUS) y penas alternativas. Los que sí deben estar en prisión reciben educación, trabajo remunerado, salud mental, y un plan de reinserción desde el día uno — modelo Halden/Noruega.</p>
+<p><strong>Pilar 3 — Reinserción.</strong> Educación, trabajo remunerado, atención de salud mental y seguimiento desde el ingreso. Las metas de reducción de la población carcelaria se evalúan sin dar por aprobadas amnistías ni excarcelaciones de PLANSUS.</p>
 
 <p><strong>Pilar 4 — Infraestructura de Prevención:</strong> CPTED (Prevención del Delito por Diseño Ambiental) en todas las ciudades existentes: 500.000 luminarias LED inteligentes, recuperación de 2.000 espacios abandonados, 10.000 murales comunitarios, y Redes Comunitarias de Alerta Temprana coordinadas por las EB. <strong>Vigilancia Digital con Derechos:</strong> body cams obligatorias al 100%, IA con orden judicial para reconocimiento facial, datos soberanos en infraestructura PLANDIG, y Junta Civil de supervisión por sorteo democrático.</p>`,
       pullQuote: 'La seguridad no se mide por la cantidad de policías en la calle. Se mide por la cantidad de personas que pueden caminar tranquilas por ella.',
       stats: [
         { label: 'Estaciones Barriales meta', value: '5.000' },
         { label: 'Oficiales comunitarios meta', value: '50.000+' },
-        { label: 'Inversión total (15 años)', value: 'USD 21-36 mil M' },
-        { label: 'ROI estimado (15 años)', value: '1:1 a 1,5:1' },
+        { label: 'Diseño a 15 años', value: 'USD 21.100–35.750 M' },
+        { label: 'Financiación base por legalización', value: 'USD 0' },
       ],
     },
     elCamino: {
-      overview: 'PLANSEG se despliega en 4 fases sincronizadas con la cascada de legalización de PLANSUS, trabajando hacia atrás desde una Argentina con tasa de homicidios menor a 2/100K, cárceles rehabilitadoras, y policía comunitaria consolidada.',
+      overview: 'PLANSEG entra en el segundo tramo. Su evaluación de estabilización requiere derivaciones recibidas por la justicia ordinaria. Sólo después de firmarla puede evaluarse el primer piloto de PLANJUS. Ninguna etapa depende de ingresos o ventas de PLANSUS.',
       steps: [
         {
           id: 1,
@@ -2778,18 +2765,18 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         },
         {
           id: 3,
-          title: 'Transición sincronizada con PLANSUS',
-          description: 'De 500 a 2.500 EB desplegadas. Cascada de legalización de PLANSUS en marcha con protocolo VERDE/AMARILLO/ROJO activo. Amnistía inteligente en ejecución. Primeros Centros de Rehabilitación inaugurados. Body cams al 100%. Liberación de 25.000-30.000 presos por delitos de drogas. Reconversión de 50% de los efectivos de enforcement. Segundo Camino (PLANSUS) activo.',
-          timeline: 'Año 1-5',
+          title: 'Estabilización y prevención comunitaria',
+          description: 'Publicar auditorías trimestrales, acreditar la recepción de derivaciones judiciales y verificar fondos de estabilización sin contar ingresos de PLANSUS. La segunda evaluación exige al menos 50% de confianza ciudadana y ningún caso de captura sin sanción. La expansión posterior apunta a 2.500 estaciones al quinto año.',
+          timeline: 'Segunda evaluación en los meses 30–48 de la cartera',
           dependencies: ['Consolidación: modelo comunitario completo'],
           orderIndex: 3,
         },
         {
           id: 4,
-          title: 'Fundación: mapeo, piloto y capacidad institucional',
-          description: 'Mapeo territorial nacional del panorama narco. Auditoría de fuerzas de seguridad e identificación de efectivos comprometidos. 250 EB operativas (50 piloto + 200 nuevas) en zonas rojas y amarillas. 1.000 oficiales comunitarios formados con programa completo de 1.120 horas. ANSEG constituida con Panel Ciudadano sorteado. Ley de Seguridad Ciudadana sancionada. Tablero Nacional de Seguridad online. Protocolo VERDE activado en todo el país, AMARILLO en zonas rojas.',
-          timeline: 'Mes 0-12',
-          dependencies: ['Transición sincronizada con PLANSUS'],
+          title: 'Auditoría y preparación del piloto',
+          description: 'Comprobar auditoría de fuerzas, mando civil, canal de denuncias, protección de datos y análisis de riesgos. Tras la habilitación, el diseño inicial prevé 50 estaciones piloto y 200 adicionales con convenios y fondos confirmados.',
+          timeline: 'Primera evaluación en los meses 24–30 de la cartera',
+          dependencies: ['Estabilización y prevención comunitaria'],
           orderIndex: 4,
         },
       ],
@@ -2840,7 +2827,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         currentValue: 0,
         targetValue: 5000,
         unit: 'EB',
-        source: 'ANSEG — Cronograma de despliegue',
+        source: 'PLANSEG — Años de expansión después de la fase inicial',
         milestones: [
           { date: 'Año 1', targetValue: 500 },
           { date: 'Año 5', targetValue: 2500 },
@@ -2877,7 +2864,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANVIV',
     subtitle: 'Plan Nacional de Vivienda Digna y Hábitat para las Ciudades Existentes',
     category: 'infraestructura',
-    summary: 'La Argentina tiene un déficit habitacional de 3,5 millones de viviendas, 1.800 asentamientos informales con más de 4 millones de residentes sin cloacas ni títulos, 2 millones de viviendas vacías, y un crédito hipotecario que representa apenas el 1% del PBI. PLANVIV propone seis pilares simultáneos — Bastarda Inmobiliaria, Crédito Hipotecario Bastardo en peso-canasta, urbanización de villas, retrofit térmico, facilitación del mercado y la Plataforma Tecnológica Housing OS — para reducir el déficit a menos de 500.000 unidades en 15 años.',
+    summary: 'PLANVIV combina vivienda al costo, crédito, urbanización de barrios y mejoras térmicas. La meta es completar 80.000 mejoras en los primeros 24 meses y 500.000 en quince años. El costo conjunto de las seis partidas se estima en USD 71.500–112.000 millones.',
     iconName: 'Home',
     documentFile: 'PLANVIV_Argentina_ES.md',
     elProblema: {
@@ -2916,28 +2903,28 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
-      content: `<p>PLANVIV ataca el problema con <strong>seis pilares simultáneos</strong> — porque el problema argentino tiene seis dimensiones al mismo tiempo. Ningún país hizo lo que PLANVIV intenta: combinar construcción al costo, crédito en moneda estable, urbanización de asentamientos, retrofit energético, facilitación del mercado y plataforma tecnológica, todo integrado con un ecosistema de 22 PLANes (al 23 de abril de 2026).</p>
+      content: `<p>PLANVIV combina construcción al costo, crédito hipotecario, urbanización, mejoras térmicas, alquiler protegido y coordinación digital en ciudades existentes. El costo bruto de quince años incluye la cartera de créditos. Las fuentes proyectadas suman USD 38.000–70.000 millones antes de partidas y bonos efectivamente asignados. El crédito puente de USD 5.000–8.000 millones sigue condicionado. El escalón 4 de PLANPACTO, equivalente al 0,50% del PBI en el escenario central, sirve de referencia sin giro automático.</p>
 
 <p><strong>Pilar 1 — Bastarda Inmobiliaria + PyMEs Acreditadas:</strong> Vivienda al costo real, sin margen de desarrollador, sobre fideicomiso de suelo perpetuo (el suelo nunca vuelve al mercado especulativo). Construcción organizada en Células de 150-250 familias con patios interiores, comercio en planta baja, escuela, centro de salud y espacio verde — comunidades, no cajas apiladas. Meta: 500.000+ unidades.</p>
 
-<p><strong>Pilar 2 — Crédito Hipotecario Bastardo:</strong> Denominado en peso-canasta (PLANMON), a 30 años, con cuota que nunca supera el 25% del ingreso real. El primer crédito hipotecario funcional en Argentina desde los 90. <strong>Pilar 3 — Urbanización de Villas:</strong> Los 1.800 asentamientos del RENABAP se urbanizan en 15 años — agua, cloacas, electricidad, internet, calles, títulos de propiedad. Las familias no se mudan — se quedan, con la infraestructura que el Estado les debe.</p>
+<p><strong>Crédito Hipotecario Bastardo.</strong> El piloto propone Canasta-Lite a 20–30 años. Cada banco publica su referencia de mercado. La cuota inicial llega como máximo al 25% del ingreso familiar verificable o al 20% del estimado. PLANMON continúa en investigación. <strong>Urbanización.</strong> Se prevé llevar servicios, conectividad y títulos a 1.800 asentamientos en quince años.</p>
 
-<p><strong>Pilar 4 — Retrofit Térmico:</strong> 500.000 viviendas sociales aisladas térmicamente, ahorrando 30-40% de energía por unidad. <strong>Pilar 5 — Facilitación del Mercado:</strong> La Bolsa de Alquiler Bastarda ofrece renta garantizada en peso-canasta a propietarios, disciplinando al mercado por competencia, no por regulación. <strong>Pilar 6 — Housing OS:</strong> La plataforma tecnológica que coordina todo el ecosistema — ciudadanos, municipios, Bastarda, PyMEs, proveedores — con Hubs de Manufactura Local que industrializan la construcción con impresión 3D, prefabricados y madera laminada. ANVIV coordina todo con autonomía constitucional, paneles ciudadanos y tablero público.</p>`,
+<p><strong>Mejoras térmicas.</strong> El programa conjunto con PLANEN abarca 500.000 viviendas en quince años a USD 5.000–10.000 por vivienda, o USD 2.500–5.000 millones en total. Incluye muros, techo y doble vidrio por USD 3.300–5.700. El ahorro potencial del paquete integral es del 40–60% del consumo total y de 200–300 MW equivalentes de potencia, sujeto a medición. <strong>Alquiler protegido.</strong> La Bolsa usa Canasta-Lite y garantías sujetas a cobertura. <strong>Housing OS.</strong> El equipo de ANVIV comienza con los servicios básicos de PLANDIG y coordina los centros locales de manufactura.</p>`,
       pullQuote: 'No pedimos una casa. Pedimos un lugar donde sea posible vivir como persona. Y vivir como persona empieza por tener un techo que no se llueva, una puerta que se cierre, y un espacio donde tus hijos puedan crecer sin que crecer signifique solamente sobrevivir.',
       stats: [
         { label: 'Viviendas nuevas meta', value: '500.000+' },
-        { label: 'Inversión total (15 años)', value: 'USD 80-120 mil M' },
+        { label: 'Costo bruto a 15 años', value: 'USD 71.500–112.000 M' },
         { label: 'Asentamientos a urbanizar', value: '1.800' },
         { label: 'Costo Bastarda vs. mercado', value: '30-45% menos' },
       ],
     },
     elCamino: {
-      overview: 'PLANVIV se despliega en 4 fases, trabajando hacia atrás desde la meta de reducir el déficit habitacional de 3,5 millones a menos de 500.000 unidades, con cero asentamientos sin urbanizar y el ecosistema Housing OS conectando las 24 provincias.',
+      overview: 'El arranque prevé USD 2.500 millones anuales de operación y USD 8.000 millones de inversión a 24 meses, con reasignaciones de vivienda y bonos. Los desembolsos de arranque se cruzan con el puente financiero para evitar duplicarlos. La reducción de subsidios sólo financia vivienda si se le asigna un giro F01.',
       steps: [
         {
           id: 1,
           title: 'Déficit cerrado: vivienda digna para todos',
-          description: 'Déficit habitacional reducido de 3,5 millones a menos de 500.000 unidades. Cero asentamientos informales sin urbanizar. 500.000 viviendas retrofiteadas. Crédito hipotecario del 1% al 5-8% del PBI. 400.000+ créditos bastardos activos. Housing OS en 24 provincias con 500+ PyMEs y 24 Hubs de Manufactura. Alquiler no supera el 30% del ingreso de ninguna familia en la Red Bastarda. 3.000+ cooperativas activas. Argentina como referencia en vivienda social integrada.',
+          description: 'Déficit habitacional reducido de 3,5 millones a menos de 500.000 unidades. Cero asentamientos informales sin urbanizar. 500.000 viviendas retrofiteadas. Crédito hipotecario del 1% al 5-8% del PBI. Más de 400.000 créditos Canasta-Lite acumulados. Housing OS en 24 provincias con 500+ PyMEs y 24 Hubs de Manufactura. Alquiler no supera el 30% del ingreso de ninguna familia en la Red Bastarda. 3.000+ cooperativas activas. Argentina como referencia en vivienda social integrada.',
           timeline: 'Año 10-15 — META',
           dependencies: [],
           orderIndex: 1,
@@ -2945,7 +2932,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 2,
           title: 'Escala completa: el ecosistema funciona',
-          description: '2 millones de familias ayudadas acumuladas. 400.000 retrofits. 1.000 barrios urbanizados. 200.000 unidades nuevas (Bastarda + PyMEs). 100+ Células completas. Housing OS en 20 provincias. 15 Hubs de Manufactura operativos. 250.000 créditos Canasta-Lite acumulados. 150.000 empleos directos en el pico de actividad. Vouchers bajando porque las familias migran a vivienda propia.',
+          description: '2 millones de familias ayudadas acumuladas. 400.000 retrofits. 1.000 barrios urbanizados. 200.000 unidades nuevas (Bastarda + PyMEs). 100+ Células completas. Housing OS en 20 provincias. 15 Hubs de Manufactura operativos. 250.000 créditos Canasta-Lite acumulados. Demanda laboral revisada según las horas de obra medidas. Vouchers bajando porque las familias migran a vivienda propia.',
           timeline: 'Año 5-10',
           dependencies: ['Déficit cerrado: vivienda digna para todos'],
           orderIndex: 2,
@@ -2953,16 +2940,16 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 3,
           title: 'Escala de lo probado + piloto de lo nuevo',
-          description: '730.000 familias ayudadas. 300.000 vouchers activos. 200.000 retrofits. 400 barrios urbanizados. 30.000 unidades cooperativas. Primera Célula Bastarda completa + 5.000 unidades en construcción. 5 Hubs de Manufactura piloto. Housing OS Core en 12 provincias. 50 PyMEs acreditadas. 80.000 créditos Canasta-Lite. 80.000 empleos directos en construcción.',
+          description: '730.000 familias ayudadas. 300.000 vouchers activos. 200.000 retrofits. 400 barrios urbanizados. 30.000 unidades cooperativas. Primera Célula Bastarda completa + 5.000 unidades en construcción. 5 Hubs de Manufactura piloto. Housing OS Core en 12 provincias. 50 PyMEs acreditadas. 80.000 créditos Canasta-Lite. Si el 40% de la producción ahorra un 30% de horas con igual intensidad inicial, el pico de 80.000 baja a 70.400 trabajadores equivalentes. Ante una oferta de 50.000–68.000 faltarían 2.400–20.400.',
           timeline: 'Año 1-5',
           dependencies: ['Escala completa: el ecosistema funciona'],
           orderIndex: 3,
         },
         {
           id: 4,
-          title: 'Impacto inmediato y fundación institucional',
-          description: 'Censo Nacional de Vivienda actualizado. Mapeo georreferenciado de 1.800 asentamientos. Relevamiento de suelo fiscal disponible. ANVIV constituida. Bastarda Inmobiliaria capitalizada como fideicomiso. Ley ANVIV sancionada. Housing OS MVP en 5 provincias piloto. 50.000 vouchers de vivienda activos. 10.000 unidades en Bolsa de Alquiler Bastarda. 10.000 retrofits iniciados. 50 barrios piloto en urbanización. 5.000 Artesanos del Refugio certificados (PLANREP).',
-          timeline: 'Mes 0-12',
+          title: 'Piloto en seis ciudades y evaluación de la cartera',
+          description: 'Con LMV-03 firmada, convenios y fondos confirmados, el piloto tiene 90 días para terminar y verificar 5.000 mejoras y abrir el programa de alquileres en tres ciudades. Al mes 24 común se proyectan 80.000 mejoras terminadas y 200.000 hogares con alquiler protegido. Las obras iniciadas se registran aparte.',
+          timeline: 'Piloto habilitado y evaluación común al mes 24',
           dependencies: ['Escala de lo probado + piloto de lo nuevo'],
           orderIndex: 4,
         },
@@ -3014,7 +3001,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         currentValue: 1,
         targetValue: 7,
         unit: '%',
-        source: 'BCRA / PLANMON',
+        source: 'BCRA / PLANVIV',
         milestones: [
           { date: 'Año 5', targetValue: 2 },
           { date: 'Año 10', targetValue: 4 },
@@ -3050,7 +3037,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANMESA',
     subtitle: 'Plan Nacional de Mesa Civil, Decisión por Mérito Demostrado y República que Aprende',
     category: 'instituciones',
-    summary: 'La república no se decide solo en urna — se decide en mesa. PLANMESA crea Mesas Civiles donde la silla se gana por track record ciudadano auditable (Credencial de Materia) y toda intervención pasa por ciclo LDEA (Aprender, Diseñar, Experimentar, Analizar). Rompe la trampa entre elección política profesional y credencialismo académico: la decisión se gana practicando.',
+    summary: 'PLANMESA propone mesas ciudadanas que estudian, diseñan, prueban y evalúan soluciones. Cada piloto deja constancia de los antecedentes consultados, incluso antes de la apertura del archivo federal de PLANMEMORIA.',
     iconName: 'Landmark',
     documentFile: 'PLANMESA_Argentina_ES.md',
     elProblema: {
@@ -3084,11 +3071,11 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
-      content: `<p>La <strong>Mesa Civil</strong> es un órgano de deliberación y decisión vinculante donde la silla se gana por <strong>mérito demostrado en la materia y en el territorio</strong>, y donde la decisión no es acto aislado sino ciclo de cuatro fases: <strong>Aprender, Diseñar, Experimentar, Analizar (LDEA)</strong>.</p>
+      content: `<p>La <strong>Mesa Civil</strong> propone una deliberación por materia y territorio. Sus pilotos son consultivos y exigen respuesta fundada. Los participantes recorren cuatro fases para aprender, diseñar, experimentar y analizar.</p>
 <p><strong>La Credencial de Materia.</strong> Track record ciudadano auditable por dominio (agua, vivienda, salud, energía, cuidado, memoria, justicia, producción). Se construye cumpliendo cinco capas simultáneas: <strong>Estudio, Declaración, Decisión, Producción, Vínculo</strong>. Las cinco o nada — un académico que leyó todo pero nunca contribuyó no tiene Credencial; un militante que contribuyó mucho pero nunca estudió tampoco.</p>
 <p><strong>Activación automática.</strong> Cuando el Mandato Vivo detecta tensión territorial sobre una materia, se abre Caso de Mesa con jurisdicción específica. Los ciudadanos con Credencial se auto-postulan en ventana pública de 15 días. Composición equilibrada: practicantes + afectados + estudiosos + ejecutores.</p>
-<p><strong>El ciclo LDEA.</strong> Fase APRENDER con Consulta Ancestral obligatoria del Archivo de Memoria. Fase DISEÑAR con 2-3 propuestas rivales, teoría de cambio, métricas. Fase EXPERIMENTAR con piloto acotado ejecutado en Tallers (piel en el juego real). Fase ANALIZAR con voto firmado: qué escala, qué se mantiene experimental, qué se descarta.</p>
-<p><strong>La AMCC.</strong> Agencia de Mesa y Cédula Civil — ente autárquico con presupuesto constitucional protegido, gobernado por sorteo estratificado entre Síndicos de Archivo y paneles técnicos. Administra el Protocolo de Mesa, valida Credenciales, audita composición, sortea dietas de servicio. No decide dentro de las Mesas — custodia la infraestructura.</p>
+<p><strong>Consulta de precedentes.</strong> En la fase de aprendizaje cada Mesa revisa y firma los antecedentes considerados. Los pilotos de 2028–2030 consultan actas y registros manualmente. Al integrarse con PLANMEMORIA en 2032–2033 se incorporan las actas y se automatiza la búsqueda. Se conserva la firma.</p>
+<p><strong>Coordinación del piloto.</strong> El equipo del PEO y Jefatura de Gabinete administra el protocolo, las credenciales y la auditoría de composición. La AMCC se estudia para una fase posterior, sin piso fiscal propio.</p>
 <p><strong>Path dependency cívica.</strong> Las Resoluciones firmadas se inyectan al Arquitecto como activación de iniciativa, y a PLANMEMORIA con lineage completo. Un gobierno nuevo que quiera revertir debe convocar nuevo ciclo LDEA con evidencia más robusta que la original. La rotación de gobiernos no rompe el aprendizaje. La reducción de reversiones que PLANMESA reclama (25-40%) es la cuota atribuible a la calidad deliberativa y la continuidad de mandatos; la cuota de PLANMEMORIA (Consulta Ancestral, memoria institucional) es complementaria — juntas, no de forma aditiva, apuntan a la reducción nacional.</p>
 <p><strong>Estadificación constitucional.</strong> Las Resoluciones nacen <strong>consultivas con obligación de respuesta fundada</strong> en las Fases 0-2: el poder político puede apartarse, pero debe explicar por qué, por escrito y con evidencia. Se vuelven <strong>vinculantes solo por adhesión legislativa</strong> — cada Congreso o legislatura que adhiere les da fuerza normativa en su jurisdicción. La <strong>reforma constitucional</strong> que las consagra como capa decisional llega recién en régimen, cuando el track record de los ciclos LDEA la vuelve defendible.</p>`,
       pullQuote: 'Mesas no es deliberación. Es la disciplina republicana del aprender haciendo.',
@@ -3121,16 +3108,16 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 3,
           title: 'Piloto — 3 materias con ciclo LDEA completo',
-          description: 'Protocolo de Mesa Civil piloto en 3 materias de distinta complejidad (cuidado, agua, empleo público). Primeras 500 Credenciales de Materia emitidas. Dietas de servicio calibradas. Documento "Precedentes Considerados" estandarizado. Primera Resolución firmada con inyección al Arquitecto. Primeros Síndicos de Archivo designados. Integración con plataforma ¡BASTA! (Mapa, Mandato Vivo, Semilla, Life Areas). Evaluación intermedia con ciclo LDEA aplicado al propio protocolo.',
-          timeline: 'Año 1-2',
+          description: 'Seis Mesas piloto completan un ciclo de aprendizaje, diseño, experimentación y análisis. Cada una firma la revisión manual de precedentes, publica su resolución consultiva y recibe una respuesta fundada.',
+          timeline: '2028–2030',
           dependencies: ['Expansión — 40+ Mesas activas en 18 materias'],
           orderIndex: 3,
         },
         {
           id: 4,
           title: 'Fase 0 — Arranque técnico y ley AMCC',
-          description: 'Ley de Mesa Civil al Congreso (sancionada en paquete con PLANTALLER y PLANMEMORIA). AMCC constituida como ente autárquico con presupuesto protegido 0.07% PBI. Protocolo de Credencial de Materia v1 publicado. Primer Tablero Nacional de Mesas online. 3 materias piloto seleccionadas. Gobernanza por sorteo estratificado diseñada y auditada por Defensoría de Integridad.',
-          timeline: 'Año 0 Q1-Q2',
+          description: 'Constituir el equipo del piloto y publicar el protocolo de credenciales, los criterios de composición, el registro manual de antecedentes y el mecanismo de respuesta fundada.',
+          timeline: 'Preparación del segundo tramo',
           dependencies: ['Piloto — 3 materias con ciclo LDEA completo'],
           orderIndex: 4,
         },
@@ -3209,7 +3196,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
 <p><strong>1. Acceso universal:</strong> cualquier argentino con Credencial Básica de la materia entra. El oficio ya está — no hay examen, no hay pedigree, no hay filtro de capital.</p>
 <p><strong>2. Disciplina científica:</strong> cada Taller declara Hipótesis Productiva y la prueba con método LDEA. El practicante aprende haciendo, con mentor al lado, con hallazgo a publicar.</p>
 <p><strong>3. Archivo común:</strong> los hallazgos circulan en la red federal permitiendo replicación y aprendizaje cruzado. El saber obrero se inscribe. Los fracasos se documentan como <em>Archivo de Fracaso Productivo</em>.</p>
-<p><strong>La ANT.</strong> Agencia Nacional de Talleres — ente autárquico con presupuesto constitucional protegido y gobernanza mixta (Síndicos de Archivo + Coordinadores Consolidados + representantes técnicos). Administra el Protocolo Taller, audita la red, certifica nuevos Tallers, articula con Red Bastarda y AMCC.</p>
+<p><strong>La ANT.</strong> Agencia Nacional de Talleres — propuesta de gestión con presupuesto sujeto a aprobación y gobernanza mixta (Síndicos de Archivo + Coordinadores Consolidados + representantes técnicos). Administra el Protocolo Taller, audita la red, certifica nuevos Tallers, articula con Red Bastarda y AMCC.</p>
 <p><strong>Primer prototipo:</strong> Taller de Reparación de Electrodomésticos y Reconstrucción Doméstica en La Matanza. Sector con demanda clara (familias argentinas gastan 12-18% del ingreso anual en reposición evitable), umbral técnico accesible y valor visible. Inversión inicial por Taller: USD 120-180K (galpón, herramental base, insumos, 6 meses de operación).</p>
 <p><strong>Proyección 2040:</strong> 4.000 Tallers operativos, 1,5-2 millones de practicantes activos, 12.000+ hallazgos publicados, producción al costo equivalente al 6-9% del PBI manufacturero nacional.</p>`,
       pullQuote: 'Un Taller no es un lugar para trabajar. Es un lugar para probar. Y una república donde millones pueden probar es una república que aprende.',
@@ -3250,8 +3237,8 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 4,
           title: 'Fase 0 — Primer Taller prototipo operativo',
-          description: 'Ley ANT al Congreso (sancionada junto con AMCC y ANM). ANT constituida. Primer Taller prototipo — Reparación de Electrodomésticos y Reconstrucción Doméstica en La Matanza — operativo con 30 practicantes, herramental base, mentor técnico, canal Bastarda piloto. Protocolo Taller v1 publicado en open-source. Relevamiento nacional de galpones subutilizados (meta: 2.000 identificados).',
-          timeline: 'Año 0 Q1-Q2',
+          description: 'El primer taller piloto requiere estándares de seguridad firmados, seguro obligatorio y auditoría externa trimestral. Se prioriza la gestión cooperativa. La red nacional se evalúa después de conocer los resultados.',
+          timeline: 'Piloto en el segundo tramo',
           dependencies: ['Red Piloto — 50 Tallers en 10 provincias'],
           orderIndex: 4,
         },
@@ -3290,7 +3277,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANCUIDADO',
     subtitle: 'Plan Nacional de Cuidado, Vínculo, Parentesco Jurídicamente Plural y Obligación de Sostén',
     category: 'salud',
-    summary: 'Nadie vive ni muere solo en esta república. PLANCUIDADO es la capa cero del pacto republicano — Pacto de Cuidado Registrado, Libro de Cuidado redimible en jubilación, Jornada 6+2, Registro Nacional de Vínculos y Alerta de Soledad Total. Convierte al cuidado de deuda invisible de mujeres en infraestructura cívica con protocolo, Referente y derechos legales.',
+    summary: 'PLANCUIDADO propone registrar y reconocer los vínculos de cuidado. La jornada 6+2 se ensaya por adhesión voluntaria. Cualquier obligación posterior requiere una decisión expresa tras evaluar el piloto.',
     iconName: 'HandHeart',
     documentFile: 'PLANCUIDADO_Argentina_ES.md',
     elProblema: {
@@ -3334,7 +3321,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
 <p><strong>Cinco dispositivos integrados:</strong></p>
 <p><strong>1. Pacto de Cuidado.</strong> Figura jurídica nueva que permite a dos personas registrar bilateralmente un vínculo de cuidado con consentimiento, tipo declarado (niñez, vejez, enfermedad, discapacidad, duelo, compadrazgo, fraterno), frecuencia, protocolo, y efectos legales concretos: visita hospitalaria prioritaria, decisión médica conjunta, herencia reconocida, licencias laborales, previsión social, derechos migratorios.</p>
 <p><strong>2. Libro de Cuidado.</strong> Registro público de horas dadas y recibidas, redimibles en derechos previsionales, sanitarios y habitacionales. Convierte la hora de cuidado de fantasma invisible en <em>unidad contable republicana</em>.</p>
-<p><strong>3. Jornada 6+2.</strong> Rediseño de la jornada laboral legal a 6 horas de trabajo remunerado + 2 horas de cuidado comunitario acreditable, financiado por empleador como responsabilidad sobre la sociedad que lo sostiene. Progresividad según tamaño y sector.</p>
+<p><strong>3. Jornada 6+2.</strong> Se ensayan seis horas de trabajo remunerado y dos de cuidado comunitario acreditable en empresas voluntarias. Entre 2032 y 2034 la participación sigue siendo voluntaria incluso en empresas de más de 500 personas. La obligatoriedad exige una decisión legislativa posterior, evaluación pública, diálogo y aprobación del análisis de impacto sobre la privacidad.</p>
 <p><strong>4. Registro Nacional de Vínculos.</strong> Base de datos pública (opt-in con privacidad garantizada) de Pactos activos. Permite ver quién te sostiene, a quién sostenés, y qué redes de cuidado existen en tu territorio.</p>
 <p><strong>5. Alerta de Soledad Total.</strong> Detección algorítmica de ciudadanos sin Pactos activos durante más de 6 meses con señales de necesidad latente. Dispara protocolo territorial de acompañamiento ejecutado por Círculo de Cuidado más cercano. Respuesta humana — personas que se presentan, escuchan, proponen Pacto.</p>
 <p><strong>El Referente Territorial.</strong> Rol institucional nuevo pago por ANCV (Agencia Nacional de Cuidado y Vínculo). Ciudadano con Credencial de Cuidado Consolidada que acompaña Pactos en su territorio, detecta sobrecargas, media conflictos, facilita formación, articula con otros órganos del ¡BASTA!.</p>`,
@@ -3352,16 +3339,16 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 1,
           title: 'Régimen Pleno — Pacto universal, Jornada 6+2 nacional',
-          description: 'Jornada 6+2 vigente en todas las empresas con más de 50 empleados. Libro de Cuidado con aporte previsional real para más de 10 millones de ciudadanos. Pacto de Cuidado como figura jurídica consolidada — más de 8M de Pactos activos. Alerta de Soledad Total opera en todo el territorio. 40.000 Referentes Territoriales de Cuidado pagos. Argentina: primer país del mundo con capa cero del pacto republicano como infraestructura cívica.',
-          timeline: 'Año 8-15 — META',
+          description: 'La visión 2040 estudia una cobertura amplia de la jornada 6+2, con reglas para pymes y condiciones específicas de aprobación. La conversión de cuidados en aportes requiere coordinación con PLANARCO.',
+          timeline: 'Visión 2040, sujeta a aprobación',
           dependencies: [],
           orderIndex: 1,
         },
         {
           id: 2,
           title: 'Jornada 6+2 progresiva + Libro redimible',
-          description: 'Jornada 6+2 escalada a empresas con 200+ empleados. Libro de Cuidado con conversión efectiva a años de aporte previsional (fórmula definida por Mesa Civil especializada). Alerta de Soledad Total en 15 provincias. 10.000 Referentes Territoriales. 1,5M de Pactos activos. Integración con PLANSAL (APS), PLANVIV (vivienda intergeneracional), PLANSEG (detección de violencia de género vía red de Pactos).',
-          timeline: 'Año 4-7',
+          description: 'Tras evaluar los pilotos se propone ampliar la adhesión voluntaria a empresas con más de 500 empleados. Se estudia el reconocimiento previsional del Libro de Cuidado con PLANARCO.',
+          timeline: '2030–2034',
           dependencies: ['Régimen Pleno — Pacto universal, Jornada 6+2 nacional'],
           orderIndex: 2,
         },
@@ -3369,15 +3356,15 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
           id: 3,
           title: 'Expansión de Pactos + Registro Nacional',
           description: 'Registro Nacional de Vínculos operativo. 200.000 Pactos activos. 1.500 Referentes Territoriales formados. Primeras Alertas de Soledad Total ejecutadas en 3 provincias piloto. Jornada 6+2 en piloto con 50 empresas voluntarias de 1.000+ empleados. Formación en cuidado integrada en PLANEDU (currículum desde primaria). Primera cohorte de cuidadoras domiciliarias formalizadas como Referentes.',
-          timeline: 'Año 1-3',
+          timeline: 'Pilotos voluntarios en 2028–2030',
           dependencies: ['Jornada 6+2 progresiva + Libro redimible'],
           orderIndex: 3,
         },
         {
           id: 4,
           title: 'Fase 0 — Ley ANCV + Registro piloto',
-          description: 'Ley del Pacto de Cuidado al Congreso. ANCV constituida con presupuesto protegido 0,45% PBI. Protocolo de Pacto v1 publicado. Primeros 500 Referentes Territoriales en formación. Fondo Federal de Cuidado capitalizado. Registro Nacional de Vínculos en versión piloto con 3.000 Pactos iniciales. Cuentas Satélite de Cuidado integradas al INDEC.',
-          timeline: 'Año 0 Q3-Q4',
+          description: 'Preparar el marco del Pacto, el registro voluntario, el análisis de privacidad y la formación de referentes. La programación presupuestaria sigue la Escalera de PLANPACTO y requiere partidas aprobadas.',
+          timeline: 'Preparación del segundo tramo',
           dependencies: ['Expansión de Pactos + Registro Nacional'],
           orderIndex: 4,
         },
@@ -3387,7 +3374,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       { id: 'pactos-activos', metric: 'Pactos de Cuidado Activos', currentValue: 0, targetValue: 8000000, unit: 'pactos', source: 'ANCV — Registro Nacional', milestones: [{ date: 'Año 3', targetValue: 200000 }, { date: 'Año 7', targetValue: 1500000 }, { date: 'Año 15', targetValue: 8000000 }] },
       { id: 'referentes-territoriales', metric: 'Referentes Territoriales Formados', currentValue: 0, targetValue: 40000, unit: 'referentes', source: 'ANCV', milestones: [{ date: 'Año 3', targetValue: 1500 }, { date: 'Año 7', targetValue: 10000 }, { date: 'Año 15', targetValue: 40000 }] },
       { id: 'reduccion-hospitalizacion', metric: 'Reducción Hospitalización Evitable Mayores', currentValue: 0, targetValue: 50, unit: '%', source: 'Superintendencia de Salud', milestones: [{ date: 'Año 7', targetValue: 15 }, { date: 'Año 15', targetValue: 50 }] },
-      { id: 'cobertura-jornada', metric: 'Cobertura Jornada 6+2', currentValue: 0, targetValue: 80, unit: '% empresas +50 empl.', source: 'Ministerio de Trabajo', milestones: [{ date: 'Año 4', targetValue: 5 }, { date: 'Año 7', targetValue: 25 }, { date: 'Año 15', targetValue: 80 }] },
+      { id: 'cobertura-jornada', metric: 'Cobertura voluntaria de Jornada 6+2 en el escenario de expansión', currentValue: 0, targetValue: 80, unit: '% empresas +50 empl.', source: 'Ministerio de Trabajo', milestones: [{ date: 'Año 4', targetValue: 5 }, { date: 'Año 7', targetValue: 25 }, { date: 'Año 15', targetValue: 80 }] },
     ],
     tags: ['cuidado', 'pacto', 'jornada 6+2', 'soledad', 'vínculo', 'parentesco plural', 'referente', 'ANCV', 'capa cero'],
     relatedInitiativeSlugs: ['plansal-salud-integral', 'planrep-reconversion-empleo-publico', 'planedu-refundacion-educativa', 'planmesa-mesa-civil'],
@@ -3417,7 +3404,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANMEMORIA',
     subtitle: 'Plan Nacional de Memoria Operativa, Vínculo Ancestral y No-Reversibilidad Republicana',
     category: 'cultura',
-    summary: 'Lo que no se graba se repite. PLANMEMORIA construye la infraestructura memorial operativa que a Argentina le falta — Archivo de Depósito Ciudadano, Bastón Memorial de los 12, Consulta Ancestral Obligatoria, Inscripción de Captura en tiempo real, Síndico de Archivo y red federada criptográfica de 7 nodos. Convierte al país que olvida mejor que recuerda en uno que, por fin, puede aprender.',
+    summary: 'PLANMEMORIA propone una red de archivos para conservar decisiones, resultados y aprendizajes públicos. Las mesas usan registros locales hasta su integración. El presupuesto de régimen comparte un escalón con PLANMESA.',
     iconName: 'Archive',
     documentFile: 'PLANMEMORIA_Argentina_ES.md',
     elProblema: {
@@ -3484,25 +3471,25 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 2,
           title: 'Red de 7 Nodos + Consulta Ancestral universal',
-          description: '7 nodos federados desplegados (regional + AGN + universitario rotativo + cooperativo). Consulta Ancestral integrada en Protocolo de Mesa Civil. 800 Síndicos de Archivo con Credencial Consolidada. Primeras Inscripciones de Captura firmadas con efecto sobre Credencial. Memoria Operativa del Arquitecto integrada en tablero. 3M de argentinos con Depósito activo.',
-          timeline: 'Año 3-5',
+          description: 'Integrar la búsqueda de precedentes con las Mesas Civiles. Importar las actas manuales de los pilotos y preservar la revisión firmada. Actualizar el protocolo a partir de los resultados publicados.',
+          timeline: '2032–2033',
           dependencies: ['Régimen — Archivo Activo y No-Reversibilidad'],
           orderIndex: 2,
         },
         {
           id: 3,
-          title: 'Bastón Memorial Piloto + 2 Nodos',
-          description: 'Primeros 2 nodos federados con hash criptográfico activos. Bastón Memorial piloto en 20 escuelas distribuidas en 5 provincias. Primer Ritual del Bastón ejecutado. 50.000 Depósitos Ciudadanos ingresados. Protocolo Memorial v1. 100 Síndicos de Archivo formados. Primera Consulta Ancestral ejecutada en Mesa Civil piloto.',
-          timeline: 'Año 1-2',
+          title: 'Expansión de la red de archivos',
+          description: 'Expandir la red a siete nodos, formar 2.000 síndicos y extender el Bastón Memorial a 200 escuelas. Mantener la consulta manual firmada hasta completar la integración.',
+          timeline: '2031–2032',
           dependencies: ['Red de 7 Nodos + Consulta Ancestral universal'],
           orderIndex: 3,
         },
         {
           id: 4,
-          title: 'Fase 0 — Arranque federado y Ley ANM',
-          description: 'Ley de Memoria al Congreso (paquete con AMCC y ANT). ANM constituida con presupuesto protegido 0,10-0,14% PBI. Protocolo Memorial v0.5 publicado. Infraestructura de Archivo Federado inicial con 2 nodos. Convenios con Archivo General de la Nación, 3 universidades nacionales y 1 cooperativa de preservación digital. Primer Tablero Nacional de Memoria Activa.',
-          timeline: 'Año 0 Q1-Q2',
-          dependencies: ['Bastón Memorial Piloto + 2 Nodos'],
+          title: 'Comisión asesora y dos nodos piloto',
+          description: 'Iniciar el archivo de políticas públicas bajo la Comisión Asesora de Memoria, con dos nodos, 300 síndicos y un piloto escolar en 20 escuelas. La información personal sensible queda fuera del arranque.',
+          timeline: '2030–2031, a partir del mes 48',
+          dependencies: ['Expansión de la red de archivos'],
           orderIndex: 4,
         },
       ],
@@ -3542,7 +3529,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANTER',
     subtitle: 'Plan Nacional de Tierra, Subsuelo, Pueblos Originarios y Soberanía Territorial',
     category: 'medio-ambiente',
-    summary: 'La tierra se posee a sí misma. Los humanos somos síndicos, no dueños. PLANTER reemplaza al RIGI por Licencia Territorial de 12 años, declara Commons del Subsuelo, crea Fondo Soberano Ciudadano con Dividendo Ciudadano Mensual, reconoce Personalidad Jurídica de ríos/acuíferos/bosques/mar, da co-soberanía operativa a 35 pueblos originarios y termina con la deforestación impune. Le devuelve a Argentina la palabra "no".',
+    summary: 'PLANTER propone administrar los bienes comunes y auditar las rentas extractivas. El 40% de los ingresos del fondo único daría USD 16,67–31,31 por adulto al mes antes de estabilización, bajo los supuestos de la visión 2040. El pago depende de los ingresos efectivos.',
     iconName: 'Mountain',
     documentFile: 'PLANTER_Argentina_ES.md',
     elProblema: {
@@ -3583,63 +3570,63 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
-      content: `<p>PLANTER propone <strong>seis dispositivos integrados</strong> que rompen el paradigma colonial de propiedad territorial.</p>
+      content: `<p>PLANTER comienza por el cumplimiento ambiental, la auditoría de regalías y la consulta previa. Su visión de largo plazo reúne seis propuestas. Los cambios constitucionales y la personería jurídica de los territorios se difieren al horizonte 2040.</p>
 <p><strong>1. Personalidad Jurídica de los Territorios.</strong> Figura legal nueva inspirada en precedentes comparados (Whanganui, Nueva Zelanda 2017; Atrato, Colombia 2016; Ganges-Yamuna, India 2017). Otorga a ríos estratégicos (Paraná, Uruguay, Colorado, Limay), acuíferos (Guaraní, Puelche), montañas (Aconcagua, Fitz Roy), bosques nativos (Chaco, Yungas), Mar Argentino y humedales (Iberá) la condición de sujetos de derecho con <strong>síndicos</strong> que ejercen personería con mandato fiduciario público, auditable, rotativo.</p>
-<p><strong>2. Commons del Subsuelo.</strong> Declaración constitucional de que los recursos del subsuelo (hidrocarburos, litio, minerales críticos, aguas profundas) pertenecen al conjunto de argentinos vivos e intergeneracionales como <strong>bien común irrepartible</strong>. Como el art. 124 CN otorga a las provincias el dominio originario de sus recursos naturales, el Commons no se impone desde Nación: se construye mediante una <strong>ley-convenio de adhesión provincial</strong> — provincia por provincia, como la coparticipación. Lo articula el <strong>Fondo Soberano Ciudadano (FSC)</strong>, que centraliza regalías y distribuye el <strong>Dividendo Ciudadano Mensual (DCM)</strong>: USD 70–180 por adulto por año en régimen, pagado en cuotas mensuales, según la regla noruega de gasto del 3–4% sobre un FSC de USD 80–150 mil M — modelo Alaska Permanent Dividend + Fondo Pensión Noruega adaptado.</p>
-<p><strong>3. Licencia Territorial.</strong> Reemplaza al RIGI. Todo proyecto extractivo requiere simultáneamente: (a) voto vinculante de la población afectada, (b) consentimiento del síndico de la persona jurídica territorial, (c) CLPI de la comunidad originaria afectada, (d) internalización total del costo ecológico en el FSC. Plazo máximo 12 años (no 30), revisión trimestral, potestad de revocación con compensación proporcional limitada.</p>
+<p><strong>2. Fondo Soberano Ciudadano.</strong> El modelo requiere adhesión provincial. El fondo único registra las regalías en F08 y proyecta USD 16.500–31.000 millones de ingresos al año en régimen. El 40% para el dividendo equivale a USD 6.600–12.400 millones anuales. Entre 33 millones de adultos y doce meses, la referencia es USD 16,67–31,31 por persona al mes antes de estabilización. Depende del cobro efectivo y del padrón. El saldo se distribuye entre compensación territorial (20%), reserva intergeneracional (7%), investigación (8%), restauración (15%) y operación (10%).</p>
+<p><strong>3. Licencia Territorial.</strong> La propuesta agrega requisitos de consulta y evaluación ambiental a la concesión provincial. El vencimiento de los contratos del RIGI pertenece al escenario de largo plazo.</p>
 <p><strong>4. Co-Soberanía Intercultural.</strong> Doble pista jurisdiccional en territorio ancestral. Representación política reservada (8 senadurías + 10 diputaciones adicionales). Veto vinculante sobre proyectos extractivos en territorio ancestral. Bilingüismo operativo. Cronograma efectivo de completamiento de Ley 26.160.</p>
 <p><strong>5. Mar Argentino Soberano.</strong> Incremento del Servicio de Guardacostas de 15 a 60 buques con patrullaje continuo hasta la milla 200. Régimen de cuotas pesqueras como commons gestionado por Mesa Civil con Credencial Pesca. Expulsión y sanción por pesca ilegal. Flota cooperativa argentina vía Bastardas Pesqueras.</p>
 <p><strong>6. Bosques con Deforestación Cero Operativa.</strong> Monitoreo satelital de alta resolución (ARSAT + CONAE). Verificación cívica por Referentes de Territorio. Responsabilidad penal nominal de directores. Restauración obligatoria proporcional al daño. Reconversión con PLANISV.</p>
-<p><strong>La ANTSPO.</strong> Agencia Nacional autárquica con presupuesto protegido 0,20% PBI y gobernanza plural (5 miembros originarios en directorio de 11).</p>`,
+<p><strong>Coordinación.</strong> El tercer tramo comienza con una comisión asesora interministerial y adhesión provincial. La ANTSPO se plantea como diseño de largo plazo, sin asignación constitucional individual.</p>`,
       pullQuote: 'La tierra no es un bien. La tierra es el soporte de todos los bienes. Confundir la tierra con los bienes es el error civilizatorio que queremos desandar.',
       stats: [
-        { label: 'Dividendo Ciudadano (régimen)', value: 'USD 70-180/adulto/año' },
-        { label: 'Beneficiarios DCM', value: '~33 M' },
+        { label: 'Dividendo mensual estimado por adulto', value: 'USD 16,67–31,31' },
+        { label: 'Padrón de referencia', value: '33 millones de adultos' },
         { label: 'Guardacostas ampliados a', value: '60 buques' },
         { label: 'Plazo máximo Licencia Territorial', value: '12 años' },
       ],
     },
     elCamino: {
-      overview: 'PLANTER se despliega en 4 fases trabajando hacia atrás desde una Argentina donde ríos, bosques, montañas y mar son sujetos de derecho; donde el subsuelo es commons intergeneracional; donde los 35 pueblos originarios co-gobiernan sus territorios; y donde cada argentino recibe dividendo mensual por la riqueza del país.',
+      overview: 'Las tres líneas del tercer tramo avanzan en orden. Los pagos de dividendos pertenecen al horizonte 2040, una vez constituido el fondo y verificados los ingresos. Las regalías quedan excluidas de los dos primeros tramos.',
       steps: [
         {
           id: 1,
           title: 'Régimen — FSC consolidado + DCM universal',
-          description: 'Fondo Soberano Ciudadano consolidado con USD 80-150B de activos. Dividendo Ciudadano Mensual pagado a 33M+ argentinos adultos. Todas las concesiones extractivas migradas a Licencia Territorial. Deforestación del Chaco reducida en 80% vs. línea base 2024. Servicio de Guardacostas con 60 buques operativos. 35 pueblos originarios con relevamiento territorial completo. Modelo exportado regionalmente.',
-          timeline: 'Año 8-15 — META',
+          description: 'Evaluar el dividendo universal con el padrón efectivo, publicar la distribución completa y medir la reserva intergeneracional. La personería territorial y la participación de los pueblos originarios requieren el marco correspondiente.',
+          timeline: 'Visión 2040',
           dependencies: [],
           orderIndex: 1,
         },
         {
           id: 2,
-          title: 'Fase 3 — Mar Soberano + Deforestación Cero',
-          description: 'Servicio de Guardacostas expandido a 40 buques. Bastardas Pesqueras operativas en 5 provincias costeras. Monitoreo satelital forestal en tiempo real. Primeras sanciones penales nominales a directores por deforestación ilegal. FSC con USD 20-40B acumulados. DCM activo para 15M de adultos. 15 pueblos originarios con relevamiento territorial finalizado.',
-          timeline: 'Año 4-7',
+          title: 'L3 — Consulta previa en territorios piloto',
+          description: 'Con controles ambientales y de regalías estables, documentar la consulta previa y los protocolos acordados con las comunidades de cinco a diez territorios piloto.',
+          timeline: '2033–2035',
           dependencies: ['Régimen — FSC consolidado + DCM universal'],
           orderIndex: 2,
         },
         {
           id: 3,
-          title: 'Fase 2 — Commons Subsuelo + DCM piloto',
-          description: 'Personalidad Jurídica otorgada a Paraná, Iberá, Chaco nativo, Aconcagua y Mar Argentino. Commons del Subsuelo aprobado. DCM piloto para 2M de adultos. Primeras 10 Licencias Territoriales en reemplazo de contratos RIGI expirados. Bastarda Fluvial Soberana arrancada — renegociación de Hidrovía iniciada. Expansión Guardacostas a 25 buques.',
-          timeline: 'Año 2-3',
-          dependencies: ['Fase 3 — Mar Soberano + Deforestación Cero'],
+          title: 'L2 — Auditoría de regalías',
+          description: 'Una vez estabilizada la línea ambiental, verificar regalías por jurisdicción y contrastar sus bases con PLANEN. Registrar una vez cada giro efectivamente percibido.',
+          timeline: '2031–2033',
+          dependencies: ['L3 — Consulta previa en territorios piloto'],
           orderIndex: 3,
         },
         {
           id: 4,
-          title: 'Fase 1 — Ley ANTSPO + 10 Personas Territoriales piloto',
-          description: 'Ley ANTSPO al Congreso. ANTSPO constituida con presupuesto protegido 0,20% PBI y 5 miembros originarios en directorio. Primeras 10 personas territoriales reconocidas (3 ríos + 2 acuíferos + 2 bosques + 1 montaña + Mar Argentino + 1 humedal). Derogación del RIGI iniciada. Expansión Guardacostas comienza (de 15 a 20 buques). Cronograma vinculante de cumplimiento Ley 26.160.',
-          timeline: 'Año 1 Q3-Q4',
-          dependencies: ['Fase 2 — Commons Subsuelo + DCM piloto'],
+          title: 'L1 — Cumplimiento ambiental',
+          description: 'Preparar el marco de la comisión asesora, revisar los requisitos jurídicos, obtener la adhesión de al menos ocho provincias y comenzar el monitoreo ambiental.',
+          timeline: '2030–2031',
+          dependencies: ['L2 — Auditoría de regalías'],
           orderIndex: 4,
         },
       ],
     },
     kpis: [
-      { id: 'dcm-beneficiarios', metric: 'Argentinos Recibiendo DCM', currentValue: 0, targetValue: 33000000, unit: 'adultos', source: 'ANTSPO — FSC', milestones: [{ date: 'Año 3', targetValue: 2000000 }, { date: 'Año 7', targetValue: 15000000 }, { date: 'Año 15', targetValue: 33000000 }] },
+      { id: 'dcm-beneficiarios', metric: 'Adultos en el padrón de referencia del dividendo', currentValue: 0, targetValue: 33000000, unit: 'adultos', source: 'PLANTER — Escenario 2040, sujeto a ingresos y padrón efectivos' },
       { id: 'deforestacion-chaco', metric: 'Reducción Deforestación del Chaco', currentValue: 0, targetValue: 80, unit: '% vs. 2024', source: 'ARSAT + CONAE', milestones: [{ date: 'Año 3', targetValue: 20 }, { date: 'Año 7', targetValue: 50 }, { date: 'Año 15', targetValue: 80 }] },
-      { id: 'fsc-activos', metric: 'Fondo Soberano Ciudadano — Activos', currentValue: 0, targetValue: 100000, unit: 'USD M', source: 'ANTSPO — Balance Público', milestones: [{ date: 'Año 3', targetValue: 5000 }, { date: 'Año 7', targetValue: 30000 }, { date: 'Año 15', targetValue: 100000 }] },
+      { id: 'fsc-ingresos-anuales', metric: 'Ingresos anuales del fondo en régimen, extremo inferior del escenario', currentValue: 0, targetValue: 16500, unit: 'USD M/año', source: 'PLANTER — Tabla 11.1, escenario de USD 16.500–31.000 millones anuales' },
       { id: 'guardacostas-operativos', metric: 'Buques Guardacostas Operativos', currentValue: 15, targetValue: 60, unit: 'buques', source: 'Prefectura Naval', milestones: [{ date: 'Año 3', targetValue: 25 }, { date: 'Año 7', targetValue: 40 }, { date: 'Año 15', targetValue: 60 }] },
       { id: 'pueblos-relevamiento', metric: 'Pueblos Originarios con Relevamiento Completo (Ley 26.160)', currentValue: 3, targetValue: 35, unit: 'pueblos', source: 'ANTSPO + Ministerio del Interior', milestones: [{ date: 'Año 3', targetValue: 10 }, { date: 'Año 7', targetValue: 25 }, { date: 'Año 15', targetValue: 35 }] },
     ],
@@ -3726,12 +3713,12 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
 <p><strong>6. Reactivación Ferroviaria + Rieles Columna Múltiple.</strong> 25.000 km de carga + 8.000 km de pasajeros regionales con priorización técnica LDEA. Cada km reconstruido lleva tendido eléctrico (PLANEN), fibra óptica (PLANDIG) y ductos de gas/agua cuando corresponde.</p>
 <p><strong>7. Red Federal de Puertos.</strong> Desconcentración del eje Buenos Aires-Rosario activando Ushuaia, Madryn, Bahía Blanca, Mar del Plata, Quequén, Barranqueras y Formosa.</p>
 <p><strong>8. Hidrovía Paraná-Paraguay Soberana.</strong> Rescisión o renegociación de la concesión a Hidrovía S.A. + Bastarda Fluvial con gobernanza ciudadana.</p>
-<p><strong>CAPA III — Soberanía Cognitiva y Activos Disponibles.</strong></p>
+<p><strong>Propuestas diferidas de movilidad y automatización.</strong> Los instrumentos siguientes permanecen en estudio. La movilidad autónoma se limita a investigación en los tres primeros tramos.</p>
 <p><strong>9. Bastarda de Activos Móviles Disponibles (BAMD).</strong> Agrega flotas privadas ociosas, cómputo disperso, galpones clausurados y flota estatal subutilizada en pool mutualista. Remunera aportantes en Créditos de Kilómetros. Es el dispositivo de Julia.</p>
 <p><strong>10. Laboratorio Nacional de Movilidad Autónoma (LNMA).</strong> Ente técnico-científico montado sobre LANIA (PLANDIG) que desarrolla algoritmos, sensores, flotas AV y la Certificación PCAV. Código abierto como default. Datos de movilidad como commons.</p>
 <p><strong>11. Fondo de Reconversión Móvil (FRM) + Canon de Automatización Logística.</strong> Canon sobre operadores AV nivel SAE 3+ fondea Pensión Puente Móvil (85-100% salario previo), programa "Cinco Años Dignos" para +50 años, rutas de reconversión vía PLANREP y PLANTALLER. Es el dispositivo de Diego.</p>
 <p><strong>DOCTRINA TRANSVERSAL — Doble Desplazamiento.</strong> Toda automatización desplaza <em>renta capturada</em> antes que <em>trabajo humano</em>: ninguna flota AV se autoriza sin plan de reconversión demostrable; ahorro automatizado se reparte entre usuarios (tarifas bajas) y reconvertidos (FRM), no entre accionistas; datos generados en rutas argentinas son commons argentino sobre ArgenCloud.</p>
-<p>Todo bajo la <strong>ANMov</strong> (ente autárquico, presupuesto 0,50% PBI), articulado con PLANDIG, PLANEN, PLANTER, PLANEB, PLANTALLER, PLANREP, PLANMESA, PLANMEMORIA, PLANCUIDADO, PLANCUL, PLANSEG y PLANVIV.</p>`,
+<p>La inversión ferroviaria requiere fuentes expresamente asignadas. El reparto del Fondo Soberano Ciudadano ya abarca el 100% de sus ingresos, sin una partida adicional para trenes. La ANMov se estudia dentro del marco de PLANPACTO y sin piso fiscal independiente.</p>`,
       pullQuote: 'Un país no está conectado cuando tiene rutas entre sus ciudades. Está conectado cuando un producto del norte llega al sur sin perder la mitad en flete, cuando el chofer ve venir la ola AV sin aterrorizarse porque el país armó un plan para él, y cuando el auto de la bibliotecaria trabaja para la malla pública los días que su dueña no lo necesita.',
       stats: [
         { label: 'Inversión 20 años (según escenario)', value: 'USD 80-104 mil M' },
@@ -3741,7 +3728,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       ],
     },
     elCamino: {
-      overview: 'PLANMOV v2.0 se despliega en 5 fases (Fase 0 a Fase 4) hacia Visión 2046 trabajando hacia atrás desde una Argentina con red ferroviaria reactivada (25.000 km), hidrovía soberana, puertos federales activos, AMBA reformado, BAMD consolidada, régimen AV público soberano y cada argentino con MKC activado. Las fases respetan la amortización natural de infraestructura ferroviaria y portuaria (50-80 años) y la curva de absorción laboral de la ola AV. Inversión total USD 80.000–104.000M según escenario (austero | pleno; el escenario pleno se compone de Capa I USD 13.500M + Capa II USD 80.500M + Capa III USD 10.000M).',
+      overview: 'En el tercer tramo se evalúan movilidad básica, carga ferroviaria y coordinación metropolitana. La movilidad autónoma sólo admite investigación. La red ampliada, el mandato de movilidad y los mecanismos de automatización pertenecen a una visión posterior.',
       steps: [
         {
           id: 1,
@@ -3754,7 +3741,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 2,
           title: 'Fase 3 — Maduración (2035-2040)',
-          description: 'Reactivación ferroviaria masiva a 18.000 km operativos. Columna múltiple completa en corredores principales (carga + eléctrico + fibra). AMBA estructural — renovación integral de 3 líneas suburbanas + extensiones subte A/B/C. Bastarda Fluvial operativa con Hidrovía Soberana. 5 puertos federales activos. Piloto AV soberano en corredores dedicados. BAMD en pilotos metropolitanos y interior productivo. LNMA certifica primeros vehículos AV Nivel 4 en rutas argentinas. Inversión Fase 3: USD 47.300M.',
+          description: 'Evaluar una red de 18.000 km, integración de tendidos eléctricos y fibra, mejoras del transporte suburbano y expansión de los servicios portuarios. Cada obra depende de su evaluación y financiamiento.',
           timeline: 'Año 9-14 (2035-2040)',
           dependencies: ['Fase 4 — Régimen Pleno (Visión 2046)'],
           orderIndex: 2,
@@ -3762,25 +3749,25 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
         {
           id: 3,
           title: 'Fase 2 — Consolidación (2031-2034)',
-          description: 'AMBA-T operando con CABA + provincia + 40 municipios. Renovación de material rodante Sarmiento y Mitre. Hidrovía renegociada o rescindida; Bastarda Fluvial Soberana arrancada. 12 corredores ferroviarios piloto operativos (12.000 km). BLF en 15 rutas productivas. MKC universal activado sobre Cédula Civil. BAMD escalada a AMBA. Canon de Automatización Logística genera primeros ingresos al FRM. Diego Maidana y colegas en rutas de reconversión con PPM garantizada. Inversión Fase 2: USD 25.000M.',
+          description: 'Revisar los convenios metropolitanos y el material rodante. Comprobar demanda y costos de los corredores ferroviarios piloto antes de ampliarlos. La investigación sobre movilidad autónoma se evalúa por separado.',
           timeline: 'Año 5-8 (2031-2034)',
           dependencies: ['Fase 3 — Maduración (2035-2040)'],
           orderIndex: 3,
         },
         {
           id: 4,
-          title: 'Fase 1 — Arranque (2028-2030)',
-          description: 'Reactivación ferroviaria piloto en 3 corredores: Belgrano Cargas Salta-Rosario, San Martín y Mitre Cargas. Bastarda Logística Federal constituida y operativa en corredor Humahuaca-Buenos Aires. Ley del Canon de Automatización Logística sancionada (Fase 1). Reformas al Código de Tránsito (niveles SAE integrados). Ley de Hidrovía Soberana y Régimen Laboral de Transición del Transportista en trámite. Primer piloto BAMD en Villa Devoto. LNMA certifica primer corredor dual AV. Inversión Fase 1: cubierta en USD 9.000M junto con Fase 0.',
-          timeline: 'Año 2-4 (2028-2030)',
+          title: 'Fase 1 — Pilotos condicionados',
+          description: 'Priorizar el acceso a movilidad básica y evaluar corredores de carga y coordinación metropolitana. Los compromisos de capital requieren compras transparentes y fondos asignados.',
+          timeline: 'Desde el tercer tramo',
           dependencies: ['Fase 2 — Consolidación (2031-2034)'],
           orderIndex: 4,
         },
         {
           id: 5,
-          title: 'Fase 0 — Preparación (2026-2027)',
-          description: 'Ley de Movilidad y Logística Federal (crea ANMov). Ley de Autoridad Metropolitana de Transporte (AMBA-T y homólogas). Ley BAMD. Ley LNMA + Protocolo PCAV. Régimen del Mandato Kilométrico Ciudadano. ANMov constituida con presupuesto 0,50% PBI. Pacto Metropolitano previo entre CABA, provincia y municipios. Plan ferroviario maestro + auditoría Hidrovía + formación de 500 cuadros técnicos. Arquitectura de tres capas institucionalizada. Inversión Fase 0-1: USD 9.000M.',
-          timeline: 'Año 0-1 (2026-2027)',
-          dependencies: ['Fase 1 — Arranque (2028-2030)'],
+          title: 'Fase 0 — Preparación de movilidad',
+          description: 'Reunir información sobre necesidades de movilidad, preparar los convenios interjurisdiccionales y revisar privacidad y capacidad presupuestaria. La automatización y el mandato kilométrico quedan diferidos.',
+          timeline: 'Preparación para el tercer tramo',
+          dependencies: ['Fase 1 — Pilotos condicionados'],
           orderIndex: 5,
         },
       ],
@@ -3788,7 +3775,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     kpis: [
       { id: 'km-ferroviarios', metric: 'Km Ferroviarios de Carga Operativos', currentValue: 9000, targetValue: 25000, unit: 'km', source: 'ADIF + ANMov', milestones: [{ date: 'Año 5', targetValue: 13000 }, { date: 'Año 10', targetValue: 18000 }, { date: 'Año 20', targetValue: 25000 }] },
       { id: 'flete-alimento', metric: 'Peso del Flete en Valor del Producto', currentValue: 30, targetValue: 12, unit: '%', source: 'BCRA + ANMov', milestones: [{ date: 'Año 7', targetValue: 24 }, { date: 'Año 15', targetValue: 17 }, { date: 'Año 20', targetValue: 12 }] },
-      { id: 'mkc-activado', metric: 'Argentinos con MKC Activado', currentValue: 0, targetValue: 42000000, unit: 'personas', source: 'ANMov — Cédula Civil', milestones: [{ date: 'Año 2', targetValue: 1000000 }, { date: 'Año 7', targetValue: 10000000 }, { date: 'Año 20', targetValue: 42000000 }] },
+      { id: 'mkc-activado', metric: 'Usuarios del mandato kilométrico en la visión de largo plazo', currentValue: 0, targetValue: 42000000, unit: 'personas', source: 'PLANMOV — Escenario diferido' },
       { id: 'puestos-ferroviarios', metric: 'Puestos Formales del Sistema Ferroviario (60.000 directos + 22.000 en talleres y logística)', currentValue: 22000, targetValue: 82000, unit: 'puestos', source: 'ANMov + PLANREP', milestones: [{ date: 'Año 7', targetValue: 40000 }, { date: 'Año 15', targetValue: 65000 }, { date: 'Año 20', targetValue: 82000 }] },
       { id: 'puertos-federales', metric: 'Puertos Federales Activos', currentValue: 2, targetValue: 7, unit: 'puertos', source: 'ANMov + AGP', milestones: [{ date: 'Año 3', targetValue: 3 }, { date: 'Año 10', targetValue: 5 }, { date: 'Año 20', targetValue: 7 }] },
     ],
@@ -3809,7 +3796,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     state: 'ambar',
     stateDecision: 'Ejecutar con horizonte 20 años hacia Visión 2046 — amortización natural de infraestructura + curva de absorción AV + doble desplazamiento blindado',
     citizenRoles: ['constructor', 'testigo', 'custodio', 'declarante'],
-    citizenAsk: 'Activar MKC, participar en Mesas de Corredor, depositar saber técnico en Archivo, aportar a la BAMD los días que no usás tu vehículo',
+    citizenAsk: 'Participar en las mesas de corredores y documentar las necesidades locales de transporte',
     mainRisk: 'Paros del sector camión ante anuncio de moratoria AV + litigio internacional por Canon de Automatización + ciberataque a flota AV pública + captura regulatoria del PCAV',
     stateCapacity: 'media',
     socialCapacity: 'media',
@@ -3822,7 +3809,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANPACTO',
     subtitle: 'Plan Nacional de Pacto Fiscal, Reparto Federal y Escalera de Garantías',
     category: 'economia',
-    summary: 'Argentina discutió cuarenta años cuánto gastar y no discutió nunca quién paga ni cómo se reparte. La Ley 23.548 se sancionó con vigencia declarada de dos años y lleva treinta y ocho; el artículo 75 inciso 2 es el mandato constitucional incumplido más largo de la república. PLANPACTO no es una reforma tributaria: es el acuerdo previo a cualquier reforma tributaria. Parte el Techo en dos —Techo A de rigidez total, Techo B de afectación nueva, que es donde se aplica el LIFO—, reemplaza los diecisiete pisos constitucionales que los otros PLANes reclamaban por un piso ÚNICO y sustitutivo del 2,40% del PBI expresado como 7,5% del gasto primario consolidado, y ordena qué se conserva en la Escalera de Garantías: ocho escalones que suman ese 2,40% exacto. Administra el Consejo Federal Fiscal (CFF). USD 500–700M/año en régimen, 1.400–1.500M en transición.',
+    summary: 'PLANPACTO propone reglas compartidas de recaudación y gasto. Su Escalera sustituye los pisos individuales y reserva el 7,5% del gasto primario consolidado, equivalente al 2,40% del PBI en el escenario central. La preparación inicial requiere costeo propio.',
     iconName: 'Scale',
     documentFile: 'PLANPACTO_Argentina_ES.md',
     elProblema: {
@@ -3844,22 +3831,22 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     elDisenoIdeal: {
       title: 'El Diseño Ideal',
       content: `<p><strong>El Techo se parte en dos.</strong> Techo A es la rigidez total (80% del gasto consolidado con intereses, bajando un punto por año hasta 70% en el año diez) y es un objetivo de convergencia, no un disparador. Techo B es la afectación nueva (7-8% del gasto primario consolidado) y es lo único que este PLAN controla de verdad: ahí se aplica el LIFO, y <strong>el LIFO nunca se aplica sobre A</strong>.</p>
-<p><strong>Un piso constitucional único: 2,40% del PBI</strong>, expresado como 7,5% del gasto primario consolidado y no como porcentaje del producto, porque un piso en % del PBI baja en pesos justo cuando más se lo necesita. Es <strong>bruto y sustitutivo</strong>: reemplaza los diecisiete pisos anteriores, no se suma a ellos.</p>
-<p><strong>La Escalera de Garantías</strong> se define por lo que conserva y no por lo que recorta: ocho escalones que suman ese 2,40% exacto, en orden — agua y alimento, salud de base, educación obligatoria, techo, cuidado y arco, justicia, deliberación y memoria, seguridad.</p>`,
+<p><strong>Garantía común.</strong> Se propone el 7,5% del gasto primario consolidado. Si ese gasto representa el 32% del PBI, equivale al 2,40% del PBI. La regla sustituye los diecisiete pisos anteriores y su protección constitucional se difiere.</p>
+<p><strong>La Escalera de Garantías.</strong> El orden de las ocho prioridades es agua y alimentos, salud de base, educación obligatoria, vivienda, cuidado y arco de la vida, justicia, deliberación y memoria, y seguridad. Cada desembolso requiere una asignación específica.</p>`,
       pullQuote: 'Este documento existe porque el proyecto arrastró durante meses una cifra que nadie había verificado; no va a estrenar otra.',
     },
     elCamino: {
       overview: 'Fase 0 no le pide permiso a nadie: se ejecuta con la información que el Estado ya tiene. La Fase 2 depende de 24 ratificaciones provinciales que el país no juntó en treinta años, y ese corte va en el cuerpo del PLAN y no en una nota al pie.',
       steps: [
         { id: 1, title: 'Fase 0 — La cuenta', description: 'Publicación del inventario real de pisos y afectaciones comprometidas, del Techo A y del Techo B medidos, y del registro LIFO. No requiere ley: requiere publicar lo que ya se sabe.', timeline: 'Año 1 (2027)', dependencies: [], orderIndex: 1 },
-        { id: 2, title: 'Fase 1 — La Escalera por ley ordinaria', description: 'Sanción del piso único del 2,40% y de los ocho escalones, con la cláusula de sustitución expresa de los diecisiete pisos anteriores.', timeline: 'Año 2-3 (2028-2029)', dependencies: ['Fase 0 — La cuenta'], orderIndex: 2 },
+        { id: 2, title: 'Fase 1 — La Escalera por ley ordinaria', description: 'Proponer la garantía del 7,5% del gasto primario consolidado y la sustitución de los diecisiete pisos anteriores por ocho escalones.', timeline: 'Año 2-3 (2028-2029)', dependencies: ['Fase 0 — La cuenta'], orderIndex: 2 },
         { id: 3, title: 'Fase 2 — La ley convenio', description: 'Coparticipación por ley convenio del art. 75 inc. 2: requiere ratificación de las 24 jurisdicciones. Es el cuello de botella del PLAN y se declara como tal.', timeline: 'Año 4-8 (2030-2034)', dependencies: ['Fase 1 — La Escalera por ley ordinaria'], orderIndex: 3 },
         { id: 4, title: 'Fase 3 — Régimen', description: 'Consejo Federal Fiscal operando, Fondo de Compensación en régimen y convergencia del Techo A hacia el 70%.', timeline: 'Año 9-15 (2035-2041)', dependencies: ['Fase 2 — La ley convenio'], orderIndex: 4 },
       ],
     },
     kpis: [
-      { id: 'pacto-rigidez', metric: 'Rigidez fiscal consolidada (Techo A)', currentValue: 66.3, targetValue: 70, unit: '%', source: 'PLANPACTO §2', milestones: [{ date: '2031', targetValue: 76 }, { date: '2036', targetValue: 72 }] },
-      { id: 'pacto-piso', metric: 'Piso constitucional único vigente', currentValue: 0, targetValue: 2.4, unit: '% del PBI', source: 'Escalera de Garantías' },
+      { id: 'pacto-rigidez', metric: 'Rigidez fiscal consolidada y límite del Techo A', currentValue: 66.3, targetValue: 70, unit: '%', source: 'PLANPACTO §2', milestones: [{ date: 'Año 4', targetValue: 76 }, { date: 'Año 8', targetValue: 72 }, { date: 'Año 10', targetValue: 70 }] },
+      { id: 'pacto-piso', metric: 'Garantía común propuesta', currentValue: 0, targetValue: 7.5, unit: '% del gasto primario consolidado', source: 'PLANPACTO §4.4' },
       { id: 'pacto-ratif', metric: 'Jurisdicciones que ratificaron la ley convenio', currentValue: 0, targetValue: 24, unit: 'jurisdicciones', source: 'art. 75 inc. 2 CN' },
     ],
     tags: ['pacto fiscal', 'coparticipación', 'Escalera de Garantías', 'Techo A y B', 'LIFO', 'piso constitucional'],
@@ -3901,7 +3888,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       title: 'El Diseño Ideal',
       content: `<p>El <strong>Calendario de Umbrales</strong> fija, estación por estación del arco, qué le debe el Estado a cada persona y qué institución la atiende. No es una lista de beneficios: es un mapa de responsables con nombre.</p>
 <p>La <strong>Renta de Arco</strong> y la <strong>Dote</strong> ordenan las transferencias por edad dentro de la Escalera de PLANPACTO, como eje intergeneracional y no como instrumento paralelo — dos reglas de reparto que corren en paralelo se contradicen en la primera recesión y no hay árbitro.</p>
-<p>El <strong>Fondo de Garantía de Sustentabilidad</strong> pasa a tener dueño explícito, con tope negociado del 8% para PLAN24CN escrito por las dos partes.</p>`,
+<p>El <strong>Fondo de Garantía de Sustentabilidad</strong> respalda jubilaciones. PLANARCO participa en la evaluación del riesgo que tendría una posible inversión en ciudades nuevas. No existe un tope negociado ni una reserva para PLAN24CN.</p>`,
       pullQuote: 'Un pago universal sobrevive solo; una estación del arco necesita alguien que la habite.',
     },
     elCamino: {
@@ -3916,7 +3903,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     kpis: [
       { id: 'arco-estaciones', metric: 'Estaciones del arco con institución responsable asignada', currentValue: 0, targetValue: 16, unit: 'estaciones', source: 'Calendario de Umbrales' },
       { id: 'arco-continuidad', metric: 'Personas que atraviesan un umbral sin interrupción de cobertura', currentValue: 0, targetValue: 90, unit: '%', source: 'ANAV' },
-      { id: 'arco-fgs', metric: 'Tope del FGS comprometido con PLAN24CN', currentValue: 20, targetValue: 8, unit: '% de activos', source: 'acuerdo escrito PLANARCO-PLAN24CN' },
+      { id: 'arco-fgs', metric: 'Activos del FGS libres de compromisos con PLAN24CN durante el diseño', currentValue: 100, targetValue: 100, unit: '% de activos', source: 'PLANARCO §4.4 y nota de coordinación de PLAN24CN' },
     ],
     tags: ['arco de la vida', 'previsional', 'Calendario de Umbrales', 'Renta de Arco', 'Dote', 'FGS'],
     relatedInitiativeSlugs: ['planpacto-pacto-fiscal-reparto-federal', 'plancuidado-cuidado-vinculo'],
@@ -3959,14 +3946,14 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       title: 'El Diseño Ideal',
       content: `<p>La unidad no es el proyecto ni la institución: es <strong>la Pregunta</strong>. La <strong>Pregunta Nacional</strong> se formula públicamente, se le asigna presupuesto y se le sortea un jurado con incompatibilidad de autoría: quien escribe una Pregunta no dirige el equipo que la contesta.</p>
 <p>El <strong>Censo de Ignorancia</strong> registra en las dos direcciones lo que el país no sabe y lo que sabe y no usa. La <strong>Prueba de Barro</strong> exige doce meses de uso real <strong>en manos de alguien que no lo inventó</strong>. Y un <strong>cupo del 5 al 8% de Cátedras</strong> queda reservado a Credencial Consolidada sin trayectoria académica: el baqueano, la partera, el productor.</p>
-<p>No reclama piso constitucional, no toca el 0,39% legal (que es de PLANDIG) ni el 0,20% del LANEF (que es de PLANEN): se financia con <strong>ocho puntos del Fondo Soberano Ciudadano de PLANTER</strong>.</p>`,
+<p>El <strong>Fondo de la Pregunta</strong> recibiría el 8% de los ingresos del Fondo Soberano Ciudadano, con cargo a la anterior participación de la reserva intergeneracional. El giro depende de ingresos efectivos y de la regla de protección del dividendo. El LANEF solicita partidas de investigación por separado.</p>`,
       pullQuote: 'La Prueba de Barro no valida el diseño: valida la adopción, y por eso el autor tiene que estar afuera.',
     },
     elCamino: {
       overview: 'La Fase 0 es administrativa, no necesita ley y funciona en papel si la plataforma no llega: registrar la ignorancia antes que la plata.',
       steps: [
         { id: 1, title: 'Fase 0 — El registro antes que la plata', description: 'Censo de Ignorancia en papel y por decreto. Sin ley, sin agencia y sin plataforma.', timeline: 'Año 1-2 (2029-2030)', dependencies: [], orderIndex: 1 },
-        { id: 2, title: 'Fase 1 — Las primeras cien Preguntas', description: 'Ley de la ANCON y del Fondo de la Pregunta. Primeras Preguntas Nacionales con jurado sorteado y presupuesto asignado.', timeline: 'Año 3-4 (2031-2032)', dependencies: ['Fase 0 — El registro antes que la plata'], orderIndex: 2 },
+        { id: 2, title: 'Fase 1 — Las primeras cien Preguntas', description: 'Ley de la ANCON y del Fondo de la Pregunta. Las primeras convocatorias exigen jurado sorteado y fondos efectivamente asignados.', timeline: 'Año 3-4 (2031-2032)', dependencies: ['Fase 0 — El registro antes que la plata'], orderIndex: 2 },
         { id: 3, title: 'Fase 2 — La Cátedra y el Regreso', description: 'Cátedra Portátil y Cátedra de Regreso operando, con el cupo de Credencial Consolidada cubierto.', timeline: 'Año 5-6 (2033-2034)', dependencies: ['Fase 1 — Las primeras cien Preguntas'], orderIndex: 3 },
         { id: 4, title: 'Fase 3 — Régimen pleno', description: 'Nueve verticales con dueño, Sello Abierto publicando en el Acervo de PLANFOCO y Prueba de Barro como requisito de escalamiento.', timeline: 'Año 7-15 (2035-2043)', dependencies: ['Fase 2 — La Cátedra y el Regreso'], orderIndex: 4 },
     ],
@@ -3994,7 +3981,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANFOCO',
     subtitle: 'Plan Nacional de la Palabra Pública, la Biblioteca Viva y el Acervo Común',
     category: 'cultura',
-    summary: 'La palabra pública no se arregla poniéndole reglas al que habla: se arregla cambiando adónde mira el país y construyendo el lugar donde esa mirada aterriza. El Estado no regula, no licencia, no censura y no le toca un pelo a ningún medio — se aplica una sola disciplina a sí mismo, sobre su propia billetera. La Pauta Ciega le quita al Estado la capacidad de elegir a qué medio le da un peso y después extingue la publicidad oficial en cinco años, hasta cero. Con esa plata, que ya existe, financia la Biblioteca Viva (1.200–1.500 sedes con bibliotecario, acervo y horario), La Antena (dotación de canal para cualquiera que la pida), La Cartelera, El Acervo Abierto, La Sala Común, La Procedencia y el Desmontaje, que dicta PLANEDU. Sin piso constitucional: su techo lo fija la fuente que apaga. Lo administra la ANBAC. USD 300–450M/año.',
+    summary: 'PLANFOCO propone reemplazar de forma gradual la publicidad oficial por acceso a la palabra pública y una red de bibliotecas. Las compras y la apertura de sedes dependen de recursos efectivamente reasignados.',
     iconName: 'BookOpen',
     documentFile: 'PLANFOCO_Argentina_ES.md',
     elProblema: {
@@ -4052,7 +4039,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     title: 'PLANPUERTA',
     subtitle: 'Plan Nacional de Arraigo, Búsqueda de Talento y Poblamiento',
     category: 'instituciones',
-    summary: 'Ningún país se puebla por lo que decide en la frontera: se puebla por lo que ofrece adentro, y hace un siglo que la Argentina discute lo primero sin haber discutido nunca lo segundo. Por eso el indicador rector no es cuántos entran sino cuántos siguen acá a los diez años — la única métrica que no se puede falsear con marketing, porque para moverla hay que arreglar el país. Empieza por lo más barato, que es lo que ya está adentro y no se usa: se deja de revalidar por trámite y se pasa a revalidar mirando a la persona trabajar. Después sale a buscar contra La Lista de Faltantes, que escriben los otros veintiséis PLANes y no un ministerio, con un Techo de Origen que prohíbe buscar donde la falta duele más que acá. El Acuerdo de Residencia del MERCOSUR no se toca. El órgano es la piel, no el sistema inmune, y la restricción es absoluta: este PLAN no crea ni un gramo de poder de expulsión nuevo — el incumplimiento revoca el Paquete y la residencia queda intacta. Lo administra la ANAR. USD 450–900M a quince años, sin piso constitucional.',
+    summary: 'PLANPUERTA vincula el arraigo con necesidades de trabajo y formación verificadas. La prueba civil precede a los incentivos. Cada destino debe acreditar capacidad de vivienda y agua, y los lotes de ciudades nuevas siguen diferidos.',
     iconName: 'DoorOpen',
     documentFile: 'PLANPUERTA_Argentina_ES.md',
     elProblema: {
@@ -4069,7 +4056,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
     },
     quePasaSiNoCambiamos: {
       title: 'Qué Pasa Si No Cambiamos',
-      content: `<p>Los otros veintiséis PLANes diseñan qué hace el país y ninguno se preguntó quién lo habita. PLAN24CN levanta veinticuatro ciudades nuevas sin tener escrito quién las va a vivir; PLANREP declaró el riesgo de que la Argentina sea una <strong>fábrica de emigrantes subsidiada</strong> y no escribió la puerta de vuelta.</p>
+      content: `<p>Los otros veintiséis PLANes diseñan qué hace el país y ninguno se preguntó quién lo habita. PLAN24CN estudia el diseño de veinticuatro ciudades nuevas sin tener escrito quién las va a vivir; PLANREP declaró el riesgo de que la Argentina sea una <strong>fábrica de emigrantes subsidiada</strong> y no escribió la puerta de vuelta.</p>
 <p>Del otro lado está el precedente que ordena todos los límites de este PLAN: la <strong>Ley 4.144</strong> —la Ley de Residencia de 1902— habilitaba la expulsión sin juicio previo y estuvo vigente cincuenta y seis años, hasta 1958. Un régimen de atracción montado antes que sus límites es esa ley entrando por la ventana con otro nombre, y por eso el Marco de la Puerta se sanciona <strong>antes</strong> que el primer peso de incentivo.</p>`,
       pullQuote: 'Un país sin piel no se defiende: no siente.',
     },
@@ -4077,7 +4064,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       title: 'El Diseño Ideal',
       content: `<p><strong>Se mide por arraigo y no por llegadas.</strong> El indicador rector es la permanencia a diez años, publicada aunque dé mal, con umbrales de alarma escritos antes del dato y contra una cohorte de control. De ella depende que la Ventana de Pases abra o no. Una campaña no la mueve: la mueve arreglar la escuela, el quirófano y el expediente parado hace ocho meses.</p>
 <p>Once dispositivos en cinco tramos. <strong>La Lista de Faltantes</strong> no la escribe un ministerio con criterio propio: se la escriben los otros veintiséis PLANes, cada uno declarando qué posición tiene vacante, con qué problema concreto y con qué plata ya asignada. Sobre esa lista sale <strong>El Cuerpo de Scouts</strong>, con un <strong>Techo de Origen</strong> que prohíbe reclutar en los países de la Lista de Salvaguardia de la OMS — no se financia un proyecto anti-extractivo extrayendo cerebros de gente más pobre. La <strong>Revalidación por Desempeño</strong> mide si sabe hacerlo en lugar de medir si sabe rendir. El <strong>Compadrazgo de Llegada</strong> no inventa nada: le pone nombre a la vecina que sube una mesa por la escalera, y cuesta una planilla.</p>
-<p><strong>El Marco de la Puerta son diecisiete renglones que se sancionan primero</strong>, y el más importante es el que este PLAN no puede tocar nunca: no crea ni un gramo de poder de expulsión nuevo. El incumplimiento revoca el Paquete y la residencia queda intacta; el delito grave lo resuelve el derecho penal vigente. El Acuerdo de Residencia del MERCOSUR (Ley 25.903) no se toca, y la ANAR no absorbe Migraciones: la línea mantiene separados el poder y el archivo.</p>`,
+<p><strong>El Marco de la Puerta son dieciséis renglones que se sancionan primero</strong>, y el más importante es el que este PLAN no puede tocar nunca: no crea ni un gramo de poder de expulsión nuevo. El incumplimiento revoca el Paquete y la residencia queda intacta; el delito grave lo resuelve el derecho penal vigente. El Acuerdo de Residencia del MERCOSUR (Ley 25.903) no se toca, y la ANAR no absorbe Migraciones: la línea mantiene separados el poder y el archivo.</p>`,
       pullQuote: 'No se mide por cuántos entran, sino por cuántos siguen acá a los diez años.',
     },
     elCamino: {
@@ -4085,7 +4072,7 @@ export const STRATEGIC_INITIATIVES: StrategicInitiative[] = [
       steps: [
         { id: 1, title: 'Fase 0 — Sin permiso', description: 'Scouts civiles sobre la red de diáspora de PLANREP, fichaje directo de las Empresas Bastardas, Compadrazgo con una planilla y una cohorte piloto de 100 a 300 personas medida desde el día uno. No necesita ley, decreto ni un peso: no entrega lote ni compromete exención.', timeline: 'Meses 0-12', dependencies: [], orderIndex: 1 },
         { id: 2, title: 'Fase 1 — La Lista y el Marco', description: 'Los otros veintiséis PLANes escriben sus faltantes con las cinco columnas y el veto de subsidiariedad levantado. Se sancionan el Marco —diecisiete renglones— y la ley de ANAR. Sin esa ley la Fase 2 no arranca.', timeline: 'Año 1-2', dependencies: ['Fase 0 — Sin permiso'], orderIndex: 2 },
-        { id: 3, title: 'Fase 2 — El Paquete', description: 'La exención, contra el techo de gasto tributario que PLANPACTO todavía no tiene. Primeros lotes en ciudades de PLAN24CN. Primera Ventana de Pases formal, con los dos frenos activos y la fórmula publicada antes de que abra. Revalidación por Desempeño en piloto.', timeline: 'Año 2-4', dependencies: ['Fase 1 — La Lista y el Marco'], orderIndex: 3 },
+        { id: 3, title: 'Fase 2 — El Paquete', description: 'La exención, contra el techo de gasto tributario que PLANPACTO todavía no tiene. Los lotes de PLAN24CN dependen de una futura autorización y de servicios disponibles. Donde falten, la Ventana que los requiere queda cerrada. Primera Ventana de Pases formal, con los dos frenos activos y la fórmula publicada antes de que abra. Revalidación por Desempeño en piloto.', timeline: 'Año 2-4', dependencies: ['Fase 1 — La Lista y el Marco'], orderIndex: 3 },
         { id: 4, title: 'Fase 3 — Régimen', description: 'Cohortes anuales. El año que el Tablero de Arraigo no sale, la Ventana no abre y la falta se inscribe en PLANMEMORIA: la sanción cae sobre el PLAN y jamás sobre una persona.', timeline: 'Año 4-12', dependencies: ['Fase 2 — El Paquete'], orderIndex: 4 },
         { id: 5, title: 'Fase 4 — El juicio', description: 'La primera cohorte cumple diez años de permanencia entre el año doce y el catorce. Se compara contra los que entraron el mismo año por la Puerta de Derecho, sin Contrato y sin Paquete. Si las dos series dan lo mismo, el Paquete no compró arraigo y el PLAN se reformula.', timeline: 'Año 12+', dependencies: ['Fase 3 — Régimen'], orderIndex: 5 },
       ],

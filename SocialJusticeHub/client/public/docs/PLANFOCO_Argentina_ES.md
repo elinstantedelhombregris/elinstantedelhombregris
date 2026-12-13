@@ -4,9 +4,9 @@
 > **REGISTRY:** ver `PLAN_REGISTRY.yml`
 > **ACTA DE HABILITACIÓN:** `ACTA_LEVANTAMIENTO_FREEZE_2026-07-26.md` — este PLAN existe porque esa acta levantó el freeze, y la habilitación se escribe entera. **PLANFOCO no falla el gate de spin-off de la regla 3: el gate no lo alcanza.** Nunca tuvo huésped asignado (`ACTA_LEVANTAMIENTO_FREEZE_2026-07-26.md:31`, `:59`, `:97`), así que no hay denominador y no hay cociente: el hueco «Cultura/Medios/Artes» quedó calificado IMPORTANTE en la auditoría de marzo y `COVERAGE_GAPS_ASSIGNMENTS.md` no le asignó ninguno. No es un spin-off — es un hueco que el freeze dejó abierto. Hay un registro posterior que dice lo contrario y corresponde citarlo: `MASTER_COHERENCE_REPORT.md:399` lo marca «RESUELTO: PLANCUL», y no alcanza, porque PLANCUL no tiene agencia, ni presupuesto, ni piso (`PLANCUL:106`), trata la concentración mediática como acción «deseable, no esencial» y declara que no depende de que tenga éxito (`PLANCUL:383`). PLANCUL cubre la cultura viva y la cubre bien. El poder de los medios seguía sin dueño.
 >
-> **Tranche assignment:** **no hereda tranche, porque no hereda huésped.** Se asigna por su propia forma: la **Fase 0 es tranche-1** —la Pauta Ciega se ejecuta por decreto sobre la billetera del propio Estado y no le pide permiso a nadie— y **todo el resto es tranche-2**, porque ANBAC es agencia nueva y los principios no negociables prohíben agencias autónomas nuevas en tranche-1.
+> **Tranche assignment:** **no hereda tranche, porque no hereda huésped.** PLANFOCO entra en operación en **tranche-2**. En tranche-1 solo se prepara la Fase 0 con el organismo existente y sus recursos autorizados. No se inicia un programa de gasto ni se crea una agencia autónoma.
 >
-> **Alcance entregable:** la Pauta Ciega es Fase 0 —administrativa, sin ley, y funciona con una planilla si la plataforma no llega—; la Biblioteca Viva, el Acervo Abierto, La Antena y la ANBAC necesitan ley; el umbral de qué cuenta como medio necesita ley y **no puede estar en una resolución de la agencia**; el Desmontaje necesita a PLANEDU adentro y el fuero de la Cartelera necesita a PLANJUS.
+> **Alcance entregable:** el diseño de la Pauta Ciega es preparatorio en Fase 0 y funciona con una planilla si la plataforma no llega; la Biblioteca Viva, el Acervo Abierto, La Antena y la ANBAC necesitan ley; el umbral de qué cuenta como medio necesita ley y **no puede estar en una resolución de la agencia**; el Desmontaje necesita a PLANEDU adentro y el fuero de la Cartelera necesita a PLANJUS.
 >
 > **Presupuesto canónico:** **USD 300–450M/año en régimen**, con el techo puesto por la fuente y no por la ambición: la publicidad oficial consolidada son USD 450M/año (`PRESUPUESTO_CONSOLIDADO_BASTA.md:419`, confirmado por `PLANMESA:788`), y este PLAN no reclama ninguna segunda fuente. **Este PLAN no puede ser más grande que la pauta que mata.** El total de quince años se deriva en la Sección 13, con la rampa que lo explica: hasta esa derivación, cualquier total sería una cifra estrenada.
 >
@@ -84,7 +84,7 @@ Marisol tiene veinte años de vida útil por delante, dos hectáreas y ocho hora
 
 El último domingo de cada mes le llega al teléfono un informe.
 
-Es el **Informe Mensual de Extracción Atencional**, y no lo inventó este PLAN: es el quinto dispositivo de la Declaración de Atención de `PLANDIG:886`, que ya está escrito, ya está costeado y ya funciona. El informe le dice a cada ciudadano cuánto tiempo pasó en cada plataforma, cuánta publicidad recibió, cuántas veces fue perfilado y qué decisiones automatizadas lo afectaron. Es un instrumento honesto y es una buena idea.
+Es el **Informe Mensual de Extracción Atencional**, y no lo inventó este PLAN: es el quinto dispositivo de la Declaración de Atención de `PLANDIG:886`, cuya entrega depende de la habilitación y del presupuesto del servicio. El informe le dice a cada ciudadano cuánto tiempo pasó en cada plataforma, cuánta publicidad recibió, cuántas veces fue perfilado y qué decisiones automatizadas lo afectaron. Es un instrumento honesto y es una buena idea.
 
 El de Marisol dice cinco horas y doce minutos por día.
 
@@ -152,7 +152,7 @@ Siete fallas, con la anatomía que `PLANPACTO:96-130` fijó para el corpus: qué
 
 **El dato:** **USD 450M por año**, y el corpus ya se comprometió a gastar una parte: `PRESUPUESTO_CONSOLIDADO_BASTA.md:419` la lista como Fuente 1 de financiamiento del ecosistema entero. **El texto original de `:419`, antes de la nota que este PLAN le agregó el 2026-08-01, decía:** *«Publicidad oficial consolidada: USD 450M/año (eliminable en 40-60%)»* — o sea entre 180 y 270 millones que ¡BASTA! ya contó como ahorro propio. `PLANMESA:788` confirma el orden de magnitud por otra vía: *«el presupuesto de publicidad oficial consolidada del Estado argentino en 2023 fue superior a USD 450M»*, y lo usa como vara para decir que su propio presupuesto es modesto.
 
-Conviene traducir esos 450 millones a algo que se pueda comparar, porque el número solo no dice nada. Es **más que todo el presupuesto anual de régimen pleno de PLANMESA** —USD 420-680M según `PRESUPUESTO_CONSOLIDADO:394`, el órgano entero de deliberación ciudadana del país— y es **la mitad de la operación anual de los cuatro mil Tallers Federales** de `PLANTALLER:655`. La Argentina gasta todos los años, en comprarle espacio a medios privados, aproximadamente lo que costaría gobernarse por Mesas Civiles. Ese es el orden de magnitud de la correa, y hasta este documento nadie lo había puesto al lado de nada.
+Conviene traducir esos 450 millones a algo que se pueda comparar. Caen dentro del rango de operación anual de PLANMESA —USD 420–630M según `PLANMESA:786` y `PRESUPUESTO_CONSOLIDADO:393`— y equivalen a entre 45% y 70% de los USD 640–1.000M al año que proyecta `PLANTALLER:655` para los cuatro mil Tallers Federales. Ese es el orden de magnitud de la correa.
 
 ### 0.2 El derecho que se consagró y no se presupuestó
 
@@ -168,7 +168,7 @@ Conviene traducir esos 450 millones a algo que se pueda comparar, porque el núm
 
 **Por qué persiste:** porque el voluntariado sostiene lo que hay pero no lo rediseña. Una institución voluntaria hace un esfuerzo enorme para no cerrar y no le queda energía para preguntarse si abre en el momento correcto. Cambiar un horario no cuesta plata: cuesta que alguien tenga ese trabajo, y ese trabajo no está inventado.
 
-**El dato:** **es aserción propia de este documento y se declara como tal.** El corpus ¡BASTA! no mide horarios de espacios cívicos ni tiene una sola línea sobre franjas de apertura. Lo que sí aporta es el denominador: `PLANCUL:259` cuenta *«2.000+ bibliotecas populares, miles de clubes de barrio, centenares de centros culturales comunitarios»* ya existentes. La afirmación de que sus horarios están desalineados con la vida laboral actual es un **supuesto de trabajo** de este PLAN, y por eso la Fase 0 lo primero que hace es medirlo — ver `13.2`.
+**El dato:** **es aserción propia de este documento y se declara como tal.** El corpus ¡BASTA! no mide horarios de espacios cívicos ni tiene una sola línea sobre franjas de apertura. Lo que sí aporta es el denominador: `PLANCUL:259` cuenta *«2.000+ bibliotecas populares, miles de clubes de barrio, centenares de centros culturales comunitarios»* ya existentes. La afirmación de que sus horarios están desalineados con la vida laboral actual es un **supuesto de trabajo** de este PLAN, y por eso la Fase 0 lo primero que hace es medirlo — ver la Sección 4.5 y la Fase 0 de la Sección 16.
 
 Se puede acotar, sin embargo, cuánto está en juego, y el corpus da los dos extremos de la pinza. Por un lado `PLANCUIDADO` y `PLANREP` describen un país donde el trabajo dejó de tener una sola forma horaria; por otro `PLANSEG:312` retrata a Yamila Cardozo, diecinueve años, que sale a las seis de la mañana y vuelve a las siete de la tarde seis días por semana. Para Yamila, una biblioteca que abre de nueve a doce y de dieciséis a diecinueve no está subutilizada: **está cerrada.** No hay ninguna hora de la semana en que Yamila pueda entrar. Y Yamila no es un caso de borde del sistema: es el retrato que otro PLAN del corpus eligió para explicar cómo se vive en la Argentina.
 
@@ -194,7 +194,7 @@ Se puede acotar, sin embargo, cuánto está en juego, y el corpus da los dos ext
 
 **Por qué persiste:** porque preservar no da nota y programar da rating. Cada gestión hereda un archivo que no armó, cuyo valor no puede demostrar en un ciclo de gobierno, y cuyo deterioro no le va a explotar a ella. El incentivo apunta entero hacia la producción nueva.
 
-**El dato:** **no hay dato del corpus, y ésta es la falla más desnuda de las siete.** Un censo sobre los veinticuatro documentos del taller da **cero ocurrencias** de «medios públicos», «Radio Nacional», «Televisión Pública», «RTA» y «Contenidos Públicos». El corpus ¡BASTA! nunca escribió una línea sobre los medios del Estado. Todo lo que este documento afirme sobre el acervo audiovisual estatal y sobre la planta que lo produjo es **aserción propia sin fuente en el corpus**, y por eso la Sección 7 arranca por un inventario y no por un dispositivo: no se puede rescatar lo que no se contó.
+**El dato:** **no hay dato del corpus, y ésta es la falla más desnuda de las siete.** Un censo sobre los veinticuatro documentos del taller relevados en 2026 da **cero ocurrencias** de «medios públicos», «Radio Nacional», «Televisión Pública», «RTA» y «Contenidos Públicos». El corpus ¡BASTA! nunca escribió una línea sobre los medios del Estado. Todo lo que este documento afirme sobre el acervo audiovisual estatal y sobre la planta que lo produjo es **aserción propia sin fuente en el corpus**, y por eso la Sección 7 arranca por un inventario y no por un dispositivo: no se puede rescatar lo que no se contó.
 
 Lo que sí se puede afirmar sin inventario, porque es una propiedad del soporte y no del acervo, es que **el material audiovisual analógico se degrada en un plazo conocido y la degradación es irreversible**. Una cinta magnética no se pierde el día que alguien decide tirarla: se pierde el día que nadie decide copiarla, y eso pasa sin que nadie firme nada, exactamente igual que el cartel de Chajarí. La diferencia entre una biblioteca y un archivo audiovisual es que a la biblioteca la salva la inacción y al archivo la inacción lo mata. Por eso el Acervo es el único dispositivo de este PLAN con **plazo de caducidad escrito**: lo que no se digitalice en la ventana de quince años de la Sección 13 no se va a poder digitalizar después, y eso no es una amenaza retórica sino una propiedad física del material.
 
@@ -204,7 +204,7 @@ Lo que sí se puede afirmar sin inventario, porque es una propiedad del soporte 
 
 **Por qué persiste:** porque medir es barato y construir es caro, y porque la métrica satisface la sensación de estar haciendo algo. Un informe mensual que le dice a alguien que perdió ciento cincuenta y seis horas en un mes es información verdadera y perfectamente inútil si esa persona vive en un lugar donde a las tres de la tarde no hay nada abierto.
 
-**El dato:** `PLANDIG:886` define el **Informe Mensual de Extracción Atencional** —*«cuánto tiempo pasó en cada plataforma, cuánta publicidad recibió, cuántas veces fue perfilado»*— como *«autoconocimiento como primer paso de soberanía cognitiva»*. Y `PLANCUL:304` mide el resultado: **5,2 horas de pantalla no laboral por día en la Argentina, contra 3,8 del promedio global**. Los dos instrumentos existen, los dos funcionan, y entre los dos no hay una sola sede.
+**El dato:** `PLANDIG:886` define el **Informe Mensual de Extracción Atencional** como un registro privado para su titular. El ejemplo se apoya en la estimación de `PLANCUL:304` de **5,2 horas de pantalla no laboral por día en la Argentina, contra 3,8 del promedio global**. Recibir el informe no da acceso por sí solo a una sede.
 
 ---
 
@@ -304,7 +304,7 @@ Lo que no se hace, en ningún caso, es dejar la puerta entreabierta «para los m
 
 ### 3.2 El cronograma de extinción
 
-La publicidad oficial consolidada son **USD 450M por año** (`PRESUPUESTO_CONSOLIDADO_BASTA.md:419`, confirmado por `PLANMESA:788`). Se apaga en cinco años, en quintos iguales de 90 millones, con el cronograma completo publicado en el decreto fundacional y no negociable después:
+La publicidad oficial consolidada son **USD 450M por año** (`PRESUPUESTO_CONSOLIDADO_BASTA.md:419`, confirmado por `PLANMESA:788`). Se apaga en cinco años, en quintos iguales de 90 millones, con el cronograma completo publicado en el decreto fundacional y no negociable después. La tabla es un escenario de diseño. Las fechas se corren si se demora el decreto y solo cuentan los ahorros comprobados por jurisdicción.
 
 | Año | Pauta remanente | Liberado |
 |---|---|---|
@@ -496,7 +496,7 @@ La deuda con PLANJUS se escribe de los dos lados: acá y en aquel documento, con
 
 ### 7.1 El inventario primero, porque no se puede rescatar lo que no se contó
 
-**Declaración de procedencia, y va antes que el dispositivo.** Todo lo que esta sección afirma sobre los medios públicos argentinos es **aserción propia de este documento sin fuente en el corpus**. El censo sobre los veinticuatro documentos del taller da **cero ocurrencias** de «medios públicos», «Radio Nacional», «Televisión Pública», «RTA» y «Contenidos Públicos»: ¡BASTA! nunca escribió una línea sobre los medios del Estado, ni para reformarlos, ni para cerrarlos, ni para nombrarlos. Ésta es la sección con menos piso verificado de todo el documento y se escribe con esa advertencia adelante.
+**Declaración de procedencia, y va antes que el dispositivo.** Todo lo que esta sección afirma sobre los medios públicos argentinos es **aserción propia de este documento sin fuente en el corpus**. El censo sobre los veinticuatro documentos del taller relevados en 2026 da **cero ocurrencias** de «medios públicos», «Radio Nacional», «Televisión Pública», «RTA» y «Contenidos Públicos»: ¡BASTA! nunca escribió una línea sobre los medios del Estado, ni para reformarlos, ni para cerrarlos, ni para nombrarlos. Ésta es la sección con menos piso verificado de todo el documento y se escribe con esa advertencia adelante.
 
 Por eso la Fase 0 de este dispositivo **no es un dispositivo: es un inventario.** Antes de digitalizar nada hay que saber cuánto material hay, en qué soportes, en qué estado de deterioro, en qué depósitos, bajo qué titularidad de derechos y con qué catalogación previa. Ese relevamiento se publica entero, incluidas las partes vergonzosas, y es la línea de base contra la cual se mide todo lo demás. Un PLAN que anuncia el rescate de setenta años de audiovisual sin saber cuántas horas son está anunciando una cifra que inventó.
 
@@ -603,7 +603,7 @@ Las cinco preguntas se aplican **con la misma disciplina a las piezas que le gus
 
 La razón de fondo es la restricción del PLAN: una agencia estatal que enseña a los ciudadanos a interpretar mensajes está a un paso de enseñarles cuáles interpretar mal. La escuela también es el Estado, pero la escuela tiene currículum público, consejos federales, sindicatos docentes, editoriales que compiten y padres que reclaman: tiene, en una palabra, **contrapesos que una agencia nueva no tiene ni va a tener en veinte años.**
 
-Y la razón inmediata es que esto **repara una referencia cruzada rota**, que es un hallazgo de este documento y no del brief. `PLANDIG:803` afirma que la Ecología de la Atención *«articula directamente con PLANEDU (alfabetización algorítmica como materia desde secundaria)»*. La palabra «algorítmica» **no aparece ni una sola vez** en las 1.927 líneas de `PLANEDU_Argentina_ES.md`. Lo más cercano es `PLANEDU:162`, una fila de diagnóstico que dice *«Alfabetización digital | Parcial, desactualizada»*, y que describe un problema, no una materia.
+Y la razón inmediata es que esto **repara una referencia cruzada rota**, que es un hallazgo de este documento y no del brief. `PLANDIG:803` afirma que la Ecología de la Atención *«articula directamente con PLANEDU (alfabetización algorítmica como materia desde secundaria)»*. La palabra «algorítmica» **no aparece ni una sola vez** en las 1.927 líneas de `PLANEDU_Argentina_ES.md`. Lo más cercano es `PLANEDU:162`, una fila de diagnóstico que dice *«Alfabetización digital | Parcial, desactualizada»*, y que describe un problema, no una materia. Ese era el diagnóstico antes de la reparación. La nota de PLANDIG y el apartado de PLANEDU sobre el Desmontaje registran la incorporación posterior.
 
 PLANDIG no mintió: escribió lo que suponía que su vecino tenía. Y el vecino no lo tenía. **Una referencia cruzada rota entre dos documentos largos no la encuentra nadie leyendo** —la encuentra un `grep`, y sólo si alguien sospecha—, y mientras tanto los dos documentos son internamente coherentes y el sistema en conjunto afirma algo falso sin que ninguna de sus partes mienta.
 
@@ -653,7 +653,7 @@ El patrón es el mismo en las tres filas y es el mismo de la Pauta Ciega: **el E
 
 ### 10.2 La Beca del Desierto
 
-**Declaración de estreno:** «Beca del Desierto» tiene **cero ocurrencias** en los veinticuatro documentos del taller. Es un nombre nuevo de este documento y el dispositivo es una **decisión de diseño de este PLAN**, sin precedente interno al que remitirse.
+**Declaración de estreno:** «Beca del Desierto» tiene **cero ocurrencias** en los veinticuatro documentos del taller relevados en 2026. Es un nombre nuevo de este documento y el dispositivo es una **decisión de diseño de este PLAN**, sin precedente interno al que remitirse.
 
 En el diseño crudo era un dispositivo nacional: una beca para cubrir «desiertos informativos», otorgada desde arriba, a periodistas, para producir cobertura en lugares donde no la hay. Así diseñada tiene dos problemas fatales. Uno: quien decide dónde está el desierto y quién lo cubre es una agencia nacional eligiendo qué se cuenta de cada pueblo, que es el ministerio de la verdad por otra puerta. Dos: produce cobertura *sobre* un territorio, no *desde* un territorio, y se termina cuando se termina la beca.
 
@@ -741,13 +741,13 @@ Si alguna sección de este documento se lee como si abriera una de estas puertas
 
 **Y qué pasa si un sillón del directorio no se puede llenar** —porque una región no se pone de acuerdo, porque no hay Credenciales suficientes en la materia, porque las bibliotecas federadas no eligen—. El directorio **funciona con los que hay**, con quórum sobre los cargos cubiertos y no sobre los previstos, y la vacante se publica todos los meses en el tablero de la Sección 17 con el motivo. Lo que no pasa nunca es que el Ejecutivo cubra una vacante ajena «en forma interina»: un interinato del Ejecutivo sobre un sillón ciudadano es la forma más común y más barata de capturar un directorio mixto, y este PLAN la cierra por escrito.
 
-**Tranche-2, y la Fase 0 no la necesita.** La Pauta Ciega arranca en 2027 por decreto, ejecutada por el organismo que hoy administra la pauta, sin ANBAC y sin ley. La agencia se crea después, cuando hay algo que administrar. Es la única secuencia que hace que el dispositivo irreversible no dependa de que el Congreso apruebe una agencia.
+**Tranche-2, y la Fase 0 no la necesita.** En 2027 el organismo que administra la pauta prepara el decreto, el inventario y la línea de base. La operación de la Pauta Ciega espera la entrada de tranche-2 y el registro de la reasignación. La agencia se crea después, cuando hay algo que administrar. Es la única secuencia que hace que el dispositivo irreversible no dependa de que el Congreso apruebe una agencia.
 
 ---
 
 ## INTEGRACIÓN CON EL MARCO ¡BASTA!
 
-**El par recíproco FOCO ↔ PREGUNTA queda completo, y ésta es la primera deuda de par que el corpus cobra en el tramo siguiente al que la declaró.** `PLANPREGUNTA:732` lo dejó escrito con la fórmula que `PLANPACTO:721` había usado para PLANARCO: *«PLANFOCO es el par recíproco de este PLAN y todavía tiene una sola mitad escrita»*. La Sección 9.3 escribe la otra mitad y la Sección 7.3 acepta la dependencia entrante del Sello Abierto. De acá en adelante ninguna afirmación de PLANPREGUNTA sobre PLANFOCO queda sin contraparte, y las remisiones con número de línea entre los dos documentos pasan a ser posibles en las dos direcciones.
+**El par recíproco FOCO ↔ PREGUNTA queda completo, y ésta es la primera deuda de par que el corpus cobra en el tramo siguiente al que la declaró.** `PLANPREGUNTA:734` lo dejó escrito con la fórmula que `PLANPACTO:721` había usado para PLANARCO: *«PLANFOCO es el par recíproco de este PLAN y todavía tiene una sola mitad escrita»*. La Sección 9.3 escribe la otra mitad y la Sección 7.3 acepta la dependencia entrante del Sello Abierto. De acá en adelante ninguna afirmación de PLANPREGUNTA sobre PLANFOCO queda sin contraparte, y las remisiones con número de línea entre los dos documentos pasan a ser posibles en las dos direcciones.
 
 **PLANDIG es el vecino más comprometido y la relación es asimétrica en las dos direcciones.** PLANFOCO paga el Commons Atencional que `PLANDIG:788` consagró y su TABLA 20 no presupuestó, y a cambio depende de la nube soberana para el Acervo, de la malla para la conectividad de las sedes y del estadio A para las dotaciones de La Antena. **Cada una de esas dependencias tiene modo degradado declarado y ninguna posterga un dispositivo**: una sede sin fibra abre igual, una dotación sin nube soberana se presta sobre infraestructura contratada con fecha de migración escrita, y el Acervo se digitaliza aunque el catálogo tarde. Y el Presupuesto de Vida no es dispositivo de este PLAN: es `PLANDIG §9.6` (`:867`), instrumento de medición, y así se lo nombra.
 
@@ -797,7 +797,7 @@ Es una pérdida real para el resto del ecosistema y este documento no la maquill
 
 **Tres.** El corpus recibe, a cambio, que alguien pague el Commons Atencional que `PLANDIG:788` consagró y la TABLA 20 de `PLANDIG:1086` —USD 4.700–9.900M a diez años, unos 700M por año— nunca presupuestó. Si ese derecho hubiera que financiarlo con presupuesto nuevo, costaría más que lo que este PLAN le saca a la Fuente 1.
 
-**Y hay un año que hay que decir en voz alta y no dejarlo en la tabla: 2027.** Ese año la extinción libera 90 millones y este PLAN gasta, en el escenario alto, exactamente 90. **El ecosistema recibe cero.** No se redondea y no se promedia con los años siguientes.
+**Y hay un año que hay que decir en voz alta y no dejarlo en la tabla: 2027.** En la simulación, si se liberaran 90 millones y el diseño costara otros 90, se consumiría toda la reasignación. En la etapa preparatoria solo se usan capacidades existentes. Ninguna reasignación se computa como caja disponible antes de aprobarla y registrarla. **El ecosistema recibe cero.** No se redondea y no se promedia con los años siguientes.
 
 ### 13.3 La rampa de quince años
 
@@ -809,13 +809,13 @@ Lo que sí está atado es la banda anual, porque de ella cuelga la restricción 
 
 | Fase | Años | Anual bajo | Anual alto | Subtotal bajo | Subtotal alto |
 |---|---|---|---|---|---|
-| 0 — la pauta se vuelve ciega (2027–2028) | 2 | 60 | 90 | 120 | 180 |
+| 0 — preparación de la Pauta Ciega (2027–2028) | 2 | 60 | 90 | 120 | 180 |
 | 1 — las primeras seiscientas sedes (2029–2031) | 3 | 170 | 260 | 510 | 780 |
 | 2 — la red completa, 1.200–1.500 sedes (2032–2034) | 3 | 270 | 430 | 810 | 1.290 |
 | 3 — régimen y evaluación (2035–2041) | 7 | 300 | 450 | 2.100 | 3.150 |
 | **Total** | **15** | — | — | **3.540** | **5.400** |
 
-**El total de quince años se corrige, entonces, de 3.000–5.000 a USD 3.540–5.400M**, y la corrección es una derivación, no una ambición: sale de multiplicar cada fase por sus años. Ninguna fila gasta por encima de lo que la extinción liberó ese año, y eso es lo que hace que este PLAN no necesite un peso de presupuesto nuevo en ningún momento de los quince años.
+**El total de quince años se corrige, entonces, de 3.000–5.000 a USD 3.540–5.400M**, y la corrección es una derivación, no una ambición: sale de multiplicar cada fase por sus años. Ninguna fila gasta por encima de lo que la extinción liberó ese año, y eso es lo que hace que este PLAN no necesite un peso de presupuesto nuevo en ningún momento de los quince años. La rampa es ilustrativa. La ejecución se desplaza con el comienzo efectivo de cada fase. En particular, los USD 60–90M anuales de la Fase 0 estiman el costo del diseño y solo se imputan cuando hay liberación verificada, partida y autorización en el Libro Mayor.
 
 ### 13.4 El reparto interno del régimen
 
@@ -909,11 +909,11 @@ Este PLAN le saca algo concreto a gente concreta, y la disciplina del corpus es 
 
 > *"Lo irreversible primero, y lo caro después."*
 
-**Fase 0 — la pauta se vuelve ciega (2027–2028).** Decreto de sorteo y cronograma de extinción, publicados juntos el mismo día. Inventario del Acervo (`7.1`). Relevamiento de horarios y de bibliotecas populares dispuestas a firmar convenio. Proyecto de ley de ANBAC y del umbral de medio, enviado al Congreso. **Nada de esto necesita ley, ni agencia, ni plataforma**, y por eso va primero: es el único tramo que no depende de que nadie apruebe nada. USD 60–90M/año.
+**Fase 0 — preparación de la Pauta Ciega (2027–2028).** El organismo existente prepara el decreto de sorteo y el cronograma de extinción. Hace el inventario del Acervo (`7.1`), mide horarios y releva bibliotecas dispuestas a firmar convenio. Se prepara el proyecto de ley de ANBAC y del umbral de medio. El costo estimado de USD 60–90M/año queda condicionado a la reasignación efectiva. En tranche-1 se trabaja exclusivamente con recursos autorizados ya disponibles, sin gasto incremental.
 
 **Fase 1 — las primeras seiscientas sedes (2029–2031).** Convenios con bibliotecas populares bajo la regla de precedencia (`4.2`). Primeros concursos ciegos y sorteos. Formación abierta de mediadores. Arranque de la digitalización del Acervo por criterio de deterioro, no de importancia. Primeras dotaciones de La Antena. Ley de ANBAC sancionada o el PLAN se queda en Fase 1. USD 170–260M/año.
 
-**Fase 2 — la red completa (2032–2034).** De seiscientas a mil doscientas o mil quinientas sedes. La pauta ya es cero desde 2031. Traspaso de las compras a las Mesas Territoriales a medida que se constituyen. Cartelera en todas las sedes. Estándar de Procedencia publicado y en integración con los organismos. USD 270–430M/año.
+**Fase 2 — la red completa (2032–2034).** De seiscientas a mil doscientas o mil quinientas sedes. El objetivo de pauta cero a cinco años se cuenta desde la publicación efectiva del decreto. Traspaso de las compras a las Mesas Territoriales a medida que se constituyen. Cartelera en todas las sedes. Estándar de Procedencia publicado y en integración con los organismos. USD 270–430M/año.
 
 **Fase 3 — régimen y evaluación (2035–2041).** Operación plena y **la evaluación que decide si esto siguió existiendo**: el indicador principal de la Sección 17 medido contra la línea de base de 2027. USD 300–450M/año.
 
@@ -940,10 +940,10 @@ Actualización mensual, publicación abierta, y **la misma prominencia para lo q
 | Balance por origen del corpus de ejemplos del Desmontaje | que la materia no es propaganda con método | se mantiene equilibrado |
 | **Sillones vacantes del directorio, con motivo** | captura por omisión | cero |
 | Vecinos que pidieron explicación de un gasto, y **cuántas se contestaron** | que la transparencia de `PLANSAL:1515` es real | sube la segunda sobre la primera |
+## SECCIÓN 18: CONTROL PÚBLICO DE LOS RESULTADOS
+> *"Si la sala cierra antes de que termine tu turno, las horas de apertura dicen poco."*
 
 **Cuatro indicadores están en negrita porque son los que un tablero complaciente no publicaría**: las horas fuera de la franja tradicional delatan si el cartel se cambió de verdad; la cola de La Antena delata que la escala no alcanza; el porcentaje publicable del Acervo delata el problema de derechos; y las vacantes del directorio delatan una captura que no necesita ninguna maniobra, sólo que nadie llene un sillón.
-
----
 
 ## SECCIÓN 19: DIMENSIÓN FEDERAL
 
@@ -1018,7 +1018,7 @@ La segunda: **con esa plata, que ya existe, abre el lugar.** Mil doscientas a mi
 
 Nada de eso garantiza que Marisol vaya. Este documento lo escribió en la Sección 14 y lo puso en el tablero con fecha de evaluación: puede ser que el teléfono gane igual con la biblioteca abierta al lado, y si en 2038 el número no subió, este PLAN falló y hay que decirlo.
 
-Pero hay una cosa que sí está garantizada, y es la única que hoy no lo está. El último domingo de cada mes le va a seguir llegando a Marisol el informe de `PLANDIG:886` con sus horas de pantalla. Hoy ese informe le dice el número y no le dice a dónde ir.
+En el escenario de Marisol, cuando el servicio esté habilitado, el último domingo de cada mes recibirá el informe privado de `PLANDIG:886` con sus horas de pantalla. El número, por sí solo, no le dice a dónde ir.
 
 **El día que la biblioteca de Chajarí abra de dos de la tarde a diez de la noche, el informe va a seguir diciendo el número. Y va a haber otro lado.**
 

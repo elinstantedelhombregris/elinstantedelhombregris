@@ -9,11 +9,11 @@
 >
 > **Alcance entregable:** estabilización + mando + integridad + presencia comunitaria sin militarización.
 >
-> **Presupuesto canónico:** (tranche-2) (línea PLANSEG del `SOURCE_OF_FUNDS_LEDGER.md`). **Fuentes:** (tranche-2).
+> **Presupuesto de diseño:** USD 21.100–35.750M a quince años. El presupuesto de estabilización requiere partidas aprobadas desde tranche-2. No incorpora ingresos de PLANSUS.
 >
 > **Instrumento legal:** (tranche-2: ley orgánica de fuerzas).
 >
-> **Correcciones específicas aplicadas (Tarea 13.B):** Tranche-2 reentrada — no tranche-1 launch operativo. Fuerza federal de intervención rápida → eliminada de tranche-1. Auditoría externa permanente como gate de entrada a tranche-2. PLANSUS no avanza mientras PLANSEG no esté estabilizado. Narcotest universal y vigilancia masiva → eliminados de cualquier tranche. Captura sindical/policial: rotación + canal denuncia OEA + sanción visible. Sortición ciudadana solo para juntas de control, no para mandos operativos.
+> **Correcciones específicas aplicadas (Tarea 13.B):** Tranche-2 reentrada — no tranche-1 launch operativo. Fuerza federal de intervención rápida → eliminada de tranche-1. Auditoría externa permanente como gate de entrada a tranche-2. El piloto operativo de PLANSUS queda diferido. La estabilización de PLANSEG requiere derivaciones verificables a la justicia ordinaria antes de habilitar el piloto de PLANJUS. Narcotest universal y vigilancia masiva → eliminados de cualquier tranche. Captura sindical/policial: rotación + canal denuncia OEA + sanción visible. Sortición ciudadana solo para juntas de control, no para mandos operativos.
 >
 > **Principios aplicados (no negociables):** sin splits del PLAN; sin future returns en tranche-1; sin nuevas agencias autónomas en tranche-1; sin reformas constitucionales en tranche-1; sin capacidades del estadio B de PLANDIG en tranche-1; visión 2040 preservada como anexo.
 >
@@ -95,9 +95,9 @@ Graciela y Daniel no se conocen. Viven a cien kilómetros de distancia. Pero com
 
 Control territorial para los que mandan. Abandono sistemático para los que no. Policías entrenados como soldados de una guerra que nadie declaró y que nadie puede ganar. Cárceles diseñadas como depósitos de personas que el Estado decidió olvidar. Barrios enteros donde el único presupuesto de seguridad que llega es una bala — la del narco o la del gatillo fácil. Un aparato que gasta miles de millones de dólares al año y produce más miedo del que previene.
 
-Hay una tercera herida que no le pusimos nombre todavía. Es la herida que va a abrirse cuando PLANSUS — el sexto mandato de ¡BASTA! — legalice las sustancias en cascada a lo largo de cinco años. Cuando el mercado negro que hoy emplea a cientos de miles de personas empiece a desaparecer, ¿qué pasa con los territorios? ¿Qué pasa con las bandas que pierden su fuente de ingresos y buscan otras? ¿Qué pasa con los soldaditos de catorce años que ya no tienen "trabajo"? ¿Qué pasa con los sesenta mil efectivos de fuerzas de seguridad cuya función principal era el enforcement de la prohibición?
+Hay una tercera herida que no le pusimos nombre todavía. Es el riesgo que habría que afrontar si un día PLANSUS — el sexto mandato de ¡BASTA! — legalizara las sustancias en cascada a lo largo de cinco años. Cuando el mercado negro que hoy emplea a cientos de miles de personas empiece a desaparecer, ¿qué pasa con los territorios? ¿Qué pasa con las bandas que pierden su fuente de ingresos y buscan otras? ¿Qué pasa con los soldaditos de catorce años que ya no tienen "trabajo"? ¿Qué pasa con los sesenta mil efectivos de fuerzas de seguridad cuya función principal era el enforcement de la prohibición?
 
-PLANSUS le quita el mercado al narco. Pero el vacío de seguridad que eso genera no se llena solo. Se llena con PLANSEG — o se llena con caos.
+La estabilización no puede esperar a que cambie la política de sustancias. PLANSEG arranca con presupuesto propio y los canales judiciales vigentes. La transición que se describe a continuación sólo se evaluaría ante una reforma posterior.
 
 Este plan es el protocolo de seguridad para la transición más ambiciosa de la historia argentina. Y empieza reconociendo que los dos lados de la herida — el que recibe las balas y el que porta el uniforme — necesitan curación.
 
@@ -117,7 +117,7 @@ Todo lo que PLANSEG propone es la *primera mejor alternativa* basada en la mejor
 
 ---
 
-**Tesis Central:** La arquitectura de seguridad de la Argentina está diseñada para fracasar. 340.000 efectivos de fuerzas de seguridad federales y provinciales, un gasto de seguridad que supera el 2% del PBI — USD 8.000–12.000 millones anuales entre Nación, provincias y municipios — y el resultado es una tasa de homicidios de 5,3 cada 100.000 habitantes, una percepción de inseguridad superior al 70%, cárceles con más de 100.000 personas detenidas (el 70% sin sentencia firme), una tasa de reincidencia superior al 60%, y barrios enteros donde el Estado dejó de ser la autoridad hace años. El modelo es reactivo, punitivo y corrupto: policías entrenados para reprimir, no para prevenir; cárceles que funcionan como universidades del delito; un aparato de enforcement de drogas que gasta miles de millones para producir cero resultados mientras financia la corrupción policial. PLANSEG propone cuatro pilares: (1) **Policía Comunitaria** — estaciones barriales modelo koban japonés donde los oficiales viven en la comunidad que protegen, con evaluación por paneles ciudadanos y formación en desescalamiento, mediación y primeros auxilios; (2) **Protocolo de Transición Narco** — sincronizado con la cascada de legalización de PLANSUS en 5 años, con mapeo territorial previo, amnistía inteligente para operadores de bajo nivel via PLANREP, seguridad territorio-por-territorio durante la transición, y enfrentamiento focalizado contra organizaciones que rechacen la transición; (3) **Reforma Carcelaria** — modelo restaurativo que reduce la población carcelaria un 50% en 10 años mediante justicia restaurativa (coordinada con PLANJUS), trabajo y formación intramuros vinculados a PLANREP, eliminación de la prisión preventiva como regla, y transformación de las prisiones en centros de rehabilitación y reinserción; (4) **Infraestructura de Prevención** — diseño CPTED en todas las ciudades de PLAN24CN, iluminación inteligente, redes comunitarias de alerta temprana, y programas de intervención temprana para jóvenes en riesgo. A esto se suma la **Reconversión de Fuerzas de Seguridad** — más de 60.000 efectivos cuya función principal era el enforcement de drogas necesitan nuevos roles: policía comunitaria, ciberseguridad (PLANDIG), enforcement ambiental (PLANAGUA/PLANISV), gestión de fronteras — todos formados a través de la infraestructura de capacitación de PLANREP. Y la **Vigilancia Digital con Derechos** — cámaras corporales obligatorias para todas las interacciones policiales, monitoreo de IA con supervisión judicial (orden judicial requerida para reconocimiento facial), datos almacenados en infraestructura soberana de PLANDIG, y junta civil de supervisión por sorteo democrático. La **ANSEG** (Agencia Nacional de Seguridad Ciudadana) administra todo con el mismo modelo ¡BASTA!: sorteo democrático, paneles ciudadanos, transparencia radical, presupuesto constitucional protegido. El **Tablero Nacional de Seguridad** publica en tiempo real: mapeo de delitos, desempeño policial, satisfacción comunitaria, estado de la transición narco, indicadores carcelarios. PLANSEG es el decimocuarto mandato de ¡BASTA!. Se integra con los otros dieciséis mandatos: con PLANSUS (protocolo de seguridad durante la legalización — LA integración crítica), con PLANJUS (prevención vs. resolución — PLANSEG previene, PLANJUS resuelve), con PLANREP (reconversión de fuerzas y de operadores del mercado negro), con PLAN24CN (ciudades seguras por diseño), con PLANDIG (vigilancia con derechos, datos soberanos), con PLANEB (servicios comunitarios de seguridad), con PLANSAL (seguridad como determinante de salud — trauma, PTSD), con PLANEDU (prevención de violencia en escuelas), con PLANAGUA (enforcement ambiental), con PLANISV (seguridad rural), con PLANMON (seguridad durante transición monetaria), con PLANGEO (cooperación de seguridad con países vecinos), con PLANEN (protección de infraestructura energética). La inversión estimada es de USD 3.000–6.000M en 15 años. El costo de no actuar — en vidas perdidas, productividad destruida, trauma colectivo, corrupción institucional, gasto carcelario inútil, turismo perdido, y el vacío de seguridad que PLANSUS va a crear si no se acompaña con un protocolo de transición — supera los USD 30.000M en el mismo período. Las metas a 2040: tasa de homicidios de menos de 2/100K (desde 5,3), población carcelaria reducida un 50%, reincidencia menor al 25% (desde más de 60%), satisfacción ciudadana con la seguridad superior al 70% (desde menos de 30%), cero casos de gatillo fácil, y 100% de cobertura de cámaras corporales.
+**Tesis Central:** La arquitectura de seguridad de la Argentina está diseñada para fracasar. 340.000 efectivos de fuerzas de seguridad federales y provinciales, un gasto de seguridad que supera el 2% del PBI — USD 8.000–12.000 millones anuales entre Nación, provincias y municipios — y el resultado es una tasa de homicidios de 5,3 cada 100.000 habitantes, una percepción de inseguridad superior al 70%, cárceles con más de 100.000 personas detenidas (el 70% sin sentencia firme), una tasa de reincidencia superior al 60%, y barrios enteros donde el Estado dejó de ser la autoridad hace años. El modelo es reactivo, punitivo y corrupto: policías entrenados para reprimir, no para prevenir; cárceles que funcionan como universidades del delito; un aparato de enforcement de drogas que gasta miles de millones para producir cero resultados mientras financia la corrupción policial. PLANSEG propone cuatro pilares: (1) **Policía Comunitaria** — estaciones barriales modelo koban japonés donde los oficiales viven en la comunidad que protegen, con evaluación por paneles ciudadanos y formación en desescalamiento, mediación y primeros auxilios; (2) **Protocolo de Transición Narco** — previsto sólo para el escenario diferido de PLANSUS, con mapeo territorial previo, amnistía inteligente para operadores de bajo nivel via PLANREP, seguridad territorio-por-territorio durante la transición, y enfrentamiento focalizado contra organizaciones que rechacen la transición; (3) **Reforma Carcelaria** — modelo restaurativo que reduce la población carcelaria un 50% en 10 años mediante justicia restaurativa (coordinada con PLANJUS), trabajo y formación intramuros vinculados a PLANREP, eliminación de la prisión preventiva como regla, y transformación de las prisiones en centros de rehabilitación y reinserción; (4) **Infraestructura de Prevención** — diseño CPTED en todas las ciudades de PLAN24CN, iluminación inteligente, redes comunitarias de alerta temprana, y programas de intervención temprana para jóvenes en riesgo. A esto se suma la **Reconversión de Fuerzas de Seguridad** — más de 60.000 efectivos cuya función principal era el enforcement de drogas necesitan nuevos roles: policía comunitaria, ciberseguridad (PLANDIG), enforcement ambiental (PLANAGUA/PLANISV), gestión de fronteras — todos formados a través de la infraestructura de capacitación de PLANREP. Y la **Vigilancia Digital con Derechos** — cámaras corporales obligatorias para todas las interacciones policiales, monitoreo de IA con supervisión judicial (orden judicial requerida para reconocimiento facial), datos almacenados en infraestructura soberana de PLANDIG, y junta civil de supervisión por sorteo democrático. La **ANSEG** (Agencia Nacional de Seguridad Ciudadana) administra todo con el mismo modelo ¡BASTA!: sorteo democrático, paneles ciudadanos, transparencia radical, partidas auditadas dentro del presupuesto común. El **Tablero Nacional de Seguridad** publica en tiempo real: mapeo de delitos, desempeño policial, satisfacción comunitaria, estado de la transición narco, indicadores carcelarios. PLANSEG es el decimocuarto mandato de ¡BASTA!. Se integra con los demás planes: con PLANSUS (protocolo de seguridad durante la legalización — LA integración crítica), con PLANJUS (prevención vs. resolución — PLANSEG previene, PLANJUS resuelve), con PLANREP (reconversión de fuerzas y de operadores del mercado negro), con PLAN24CN (ciudades seguras por diseño), con PLANDIG (vigilancia con derechos, datos soberanos), con PLANEB (servicios comunitarios de seguridad), con PLANSAL (seguridad como determinante de salud — trauma, PTSD), con PLANEDU (prevención de violencia en escuelas), con PLANAGUA (enforcement ambiental), con PLANISV (seguridad rural), con PLANMON (seguridad durante transición monetaria), con PLANGEO (cooperación de seguridad con países vecinos), con PLANEN (protección de infraestructura energética). La inversión estimada es de USD 21.100–35.750M en 15 años según la tabla 22. Los USD 3.000–6.000M de intervención temprana están incluidos en ese total. El costo de no actuar — en vidas perdidas, productividad destruida, trauma colectivo, corrupción institucional, gasto carcelario inútil, turismo perdido, y el vacío de seguridad que PLANSUS va a crear si no se acompaña con un protocolo de transición — supera los USD 30.000M en el mismo período. Las metas a 2040: tasa de homicidios de menos de 2/100K (desde 5,3), población carcelaria reducida un 50%, reincidencia menor al 25% (desde más de 60%), satisfacción ciudadana con la seguridad superior al 70% (desde menos de 30%), cero casos de gatillo fácil, y 100% de cobertura de cámaras corporales.
 
 ---
 
@@ -282,7 +282,7 @@ Para contexto: la Argentina invierte aproximadamente el 5% de su PBI en educaci�
 
 Cada peso que PLANSEG invierte en prevención es un peso que deja de perderse en reacción. La pregunta no es si podemos permitirnos PLANSEG. La pregunta es si podemos permitirnos seguir sin él.
 
-### 1.8 El Aparato Que PLANSUS Va a Desmantelar
+### 1.8 Reconversión eventual bajo el escenario diferido de PLANSUS
 
 Aquí está el dato que conecta el diagnóstico de seguridad con la cascada de legalización de PLANSUS: **una porción significativa del aparato de enforcement argentino existe para combatir el narcotráfico.** Cuando la legalización avance, esas funciones se vuelven innecesarias. ¿Qué pasa con esas personas?
 
@@ -550,7 +550,7 @@ Esta es la sección más importante de PLANSEG. La que justifica la existencia d
 
 #### 4.2.1 La Cascada PLANSUS y Sus Implicaciones de Seguridad
 
-PLANSUS legaliza en cascada de 5 años:
+El siguiente ejercicio de cinco años sólo describe una eventual modificación futura de la política de sustancias. En los tres tramos vigentes se excluyen la comercialización, los ingresos asociados y cualquier liberación automática de recursos. La hoja de ruta vigente de PLANSEG está en la sección 9.
 
 | Fase PLANSUS | Período | Sustancias | Implicación de seguridad |
 |---|---|---|---|
@@ -628,7 +628,7 @@ El sistema carcelario argentino produce lo opuesto de lo que debería producir. 
 
 #### 4.3.1 Principios de la Reforma
 
-**Principio 1: La prisión es la última opción, no la primera.** Prisión preventiva solo en casos de riesgo probado de fuga o peligro para terceros. La carga de la prueba recae en el fiscal, no en el acusado. Coordinación con PLANJUS: el sistema JUS resuelve conflictos menores sin que lleguen al sistema penal.
+**Principio 1: La prisión es la última opción, no la primera.** Prisión preventiva solo en casos de riesgo probado de fuga o peligro para terceros. La carga de la prueba recae en el fiscal, no en el acusado. Coordinación con PLANJUS para asuntos habilitados de JUS-1. Hasta la apertura del piloto se mantienen las derivaciones a la vía ordinaria.
 
 **Principio 2: Dentro de la prisión, la persona es un ciudadano con derechos limitados, no un animal en una jaula.** Acceso a educación (coordinada con PLANEDU), trabajo remunerado (vinculado a PLANREP), salud (coordinada con PLANSAL), y contacto familiar (visitas dignas, no la humillación actual).
 
@@ -759,7 +759,7 @@ Inversión estimada en programas de intervención temprana: USD 200-400M/año. C
 
 > *"La legalización sin protocolo de seguridad es como una cirugía sin anestesia. El paciente puede sobrevivir, pero el dolor puede matarlo."*
 
-Esta sección detalla año por año la estrategia de seguridad sincronizada con la cascada de legalización de PLANSUS. Es el corazón operativo de PLANSEG — la sección que tiene que funcionar para que PLANSUS funcione.
+La sección 5 conserva una simulación histórica de una transición comercial, fuera de los tres tramos vigentes. Las cantidades de estaciones de las tablas 12 a 15 pertenecen al ejercicio original y se sustituyen por el calendario de la sección 9. Una nueva evaluación exige Gate 2 firmado y 250 estaciones operativas durante doce meses previos. No se presuponen ventas ni fondos para la estabilización.
 
 ### 5.1 Pre-Fase: "Los Ojos" (Meses -12 a 0) — Antes de que la ley se sancione
 
@@ -774,7 +774,7 @@ Esta sección detalla año por año la estrategia de seguridad sincronizada con 
 | -6 a 0 | **Establecimiento de canales de comunicación con operadores Tier 1 y 2.** A través de organizaciones comunitarias, mediadores barriales, y referentes de confianza. Mensaje: El Puente está abierto. La transición viene. Hay lugar para todos los que quieran cruzar | ANSEG + ANSUS + organizaciones comunitarias |
 | -3 a 0 | **Activación de Protocolo VERDE en todo el país. Protocolo AMARILLO en zonas rojas.** Presencia reforzada preventiva. Sin operativos ofensivos — presencia comunitaria, no militarización | ANSEG |
 
-### 5.2 Fase 1: "El Alivio" (Tranche-2 inicial, 2028-2030) — Cannabis legal + despenalización
+### 5.2 Fase 1 hipotética — Año 1 de un escenario sin fecha de inicio
 
 **Contexto PLANSUS:** Cannabis legal para adultos. Despenalización de uso personal de todas las sustancias. Primeras licencias Micro para ex-operadores Tier 1. Liberación de primeros presos por drogas.
 
@@ -784,11 +784,11 @@ Esta sección detalla año por año la estrategia de seguridad sincronizada con 
 - La despenalización del uso reduce la presión policial sobre consumidores (positivo)
 - La liberación de presos genera un flujo de personas al que hay que dar contención (PLANREP)
 
-**TABLA 13: Acciones de Seguridad — Tranche-2 inicial (2028-2030)**
+**TABLA 13: Escenario comercial diferido — Año 1 hipotético**
 
 | Trimestre | Acción | Indicador de éxito | Protocolo de escalamiento |
 |---|---|---|---|
-| Q1 | Despliegue de 200 EB adicionales (total: 250). Monitoreo intensivo de zonas rojas. Protocolo de liberación de presos coordinado con PLANJUS: cada persona liberada tiene plan de reinserción individual | 100% de liberados con plan de reinserción. Cero incidentes en proceso de liberación | Si hay incidentes en liberación → protocolo AMARILLO en zona afectada |
+| Q1 | Se toma la cobertura ya acreditada de Estaciones Barriales y se documentan las derivaciones por la vía judicial competente | Cobertura efectiva y seguimiento verificado | Sin constancias se suspende la evaluación |
 | Q2 | Activación de Primer Puente para soldaditos en zonas de transición cannabis. Seguimiento de primeras licencias Micro — protección de ex-operadores que reciben amenazas | 500 jóvenes en Primer Puente. Cero ataques a operadores legales | Si hay ataques a operadores → protocolo ROJO en zona + protección individual |
 | Q3 | Evaluación de medio término: ¿el mercado negro de cannabis se reduce? ¿Aparecen indicadores de diversificación criminal? | Mercado negro cannabis ↓15-25%. Extorsión y secuestro sin aumento significativo | Si extorsión ↑>10% → ajuste de estrategia: más EB + inteligencia focalizada |
 | Q4 | Informe de seguridad del Año 1 al Panel Ciudadano de ANSEG. Decisión: ¿estamos listos para Fase 2 de PLANSUS (psicodélicos)? | Indicadores VERDE en >80% de zonas. Ninguna zona en ROJO sostenido | Si hay zonas en ROJO sostenido → PLANSUS Fase 2 se pausa en esas zonas |
@@ -805,7 +805,7 @@ Esta sección detalla año por año la estrategia de seguridad sincronizada con 
 | Período | Acción | Indicador de éxito | Protocolo de escalamiento |
 |---|---|---|---|
 | Año 2 Q1-Q2 | **"Amnistía inteligente" activa.** Operadores Tier 1 y Tier 2 que no se sumaron a El Puente en el Año 1 reciben una segunda ventana de transición: últimos 6 meses para cruzar el puente con todos los beneficios. Después, los beneficios se reducen. Mensaje: ahora o nunca | 60%+ de operadores Tier 1 en El Puente. 40%+ de Tier 2 | Si <30% de operadores cruzan → inteligencia focalizada en los que no cruzan |
-| Año 2 Q2-Q4 | **Despliegue masivo de EB.** 500 EB adicionales (total: 750). Prioridad: zonas donde el mercado negro se resiste. Cada EB en zona roja opera en modo AMARILLO permanente | Cobertura EB en 100% de zonas rojas y 50% de zonas amarillas | Si violencia aumenta en zona con EB → refuerzo + evaluación de gestión del EB |
+| Año 2 Q2-Q4 | Revisión de la cobertura efectiva según el calendario propio de PLANSEG | Evaluación pública de las estaciones en servicio | Revisar la escala sin anticipar ingresos de PLANSUS |
 | Año 2-3 | **Inteligencia contra organizaciones recalcitrantes.** Las bandas que NO transicionan se convierten en objetivo de inteligencia criminal focalizada. No enforcement masivo (eso es el modelo viejo que no funciona) — sino investigación de red: identificar líderes, financiamiento, logística, y desmantelar la estructura | 3-5 organizaciones principales desmanteladas por año | Si organizaciones se reagrupan → cooperación con PLANGEO para cortar cadenas internacionales |
 | Año 3 | **Evaluación integral.** ¿La violencia asociada al narco bajó? ¿Las zonas rojas mejoraron? ¿Los operadores de El Puente están seguros? ¿Estamos listos para la regulación completa de Fase 3? | Homicidios vinculados a narco ↓30%. Zonas rojas que pasan a amarillas. Cero ataques fatales a operadores legales | Si homicidios no bajan → pausa de Fase 3. Análisis profundo. Ajuste de estrategia |
 
@@ -1004,7 +1004,7 @@ Mientras la Argentina debate sobre más patrulleros y más cámaras, el delito m
 | Pérdidas por ciberdelito (estimadas) | USD 500M-1.500M/año | Estimación cruzada: reportes bancarios + encuestas empresariales |
 | Ransomware contra instituciones públicas (2020-2024) | 50+ incidentes documentados | Hospitales, municipios, fuerzas de seguridad — todos afectados |
 
-PLANSEG aborda el ciberdelito a través de la reconversión de efectivos de enforcement de drogas hacia ciberseguridad (Sección 6.2: 5.000-10.000 efectivos). Estos efectivos ya tienen habilidades de investigación criminal — lo que necesitan es formación técnica en el dominio digital, que se provee a través de PLANREP y PLANDIG. La infraestructura soberana de PLANDIG incluye un Centro de Operaciones de Ciberseguridad (SOC) nacional que coordina la respuesta a incidentes y provee capacidad forense digital.
+La formación en investigación digital se coordina con PLANREP y PLANDIG dentro de las partidas de personal autorizadas. La eventual reconversión de la Sección 6.3 queda fuera de la dotación base. El Centro de Operaciones de Ciberseguridad (SOC) es una referencia del diseño de largo plazo.
 
 ### 7.6 Lo Que Está Prohibido
 
@@ -1033,7 +1033,7 @@ Para que quede absolutamente claro:
 
 ### 8.1 Naturaleza Jurídica
 
-ANSEG es un ente autárquico con presupuesto constitucional protegido. Mismo modelo que ANSUS, ANJUS, ANAGUA, y todas las agencias ¡BASTA!: blindado contra el ciclo electoral, gobernado por mecanismos de democracia directa, con transparencia radical.
+En el segundo tramo ANSEG funciona como célula de ejecución con control civil y auditoría externa. El directorio y la autarquía que se describen a continuación pertenecen a la visión de largo plazo, sujetos a ley y sin garantía presupuestaria independiente. ANSUS, ANJUS y ANAGUA se citan como antecedentes de diseño institucional.
 
 ### 8.2 Gobernanza
 
@@ -1049,9 +1049,9 @@ ANSEG es un ente autárquico con presupuesto constitucional protegido. Mismo mod
 
 ### 8.3 Presupuesto
 
-Piso constitucional: 1,5% del PBI nacional para ANSEG. Ningún gobierno puede recortar por debajo de ese piso. El presupuesto de ANSEG no compite con educación ni con salud — se financia, en parte, con el ahorro generado por:
-- Reducción de población carcelaria (USD 800M-1.500M en 10 años)
-- Eliminación de enforcement de drogas (USD 1.000-2.000M/año que hoy se gastan en perseguir un mercado que PLANSUS legaliza)
+El piso original de 1,5% del PBI nacional para ANSEG incluía gasto existente. PLANPACTO lo sustituye por el escalón 8, equivalente al 0,10% del PBI en el escenario central. El piloto requiere una partida anual aprobada. Para evaluar el costo neto, separamos tres efectos.
+- El ahorro carcelario estimado en USD 800–1.500M a quince años sólo se computa tras su verificación y reasignación.
+- La eventual reasignación por una reforma de PLANSUS aporta cero al presupuesto base.
 - Reducción de gasto en seguridad privada (efecto indirecto: cuando la seguridad pública funciona, la demanda de seguridad privada cae)
 
 ### 8.4 Tablero Nacional de Seguridad
@@ -1082,8 +1082,8 @@ Mismo modelo que ANSUS (Tablero Nacional de Sustancias), ANJUS, y ANAGUA. Plataf
 
 | Fase | Ventana absoluta | Nombre | Objetivo central |
 |---|---|---|---|
-| Pre-Fase | Pre-tranche-2 (2027-2028) | "Los Ojos" | Mapeo, auditoría externa, piloto de EB, capacitación inicial |
-| Fase 0 | Tranche-2 entrada (2028) | "La Fundación" | Decreto + ley ordinaria, ANSEG execution cell creada, protocolo narco activado, primeras 250 EB |
+| Pre-Fase | Antes del segundo tramo (2027–2028) | "Los Ojos" | Preparación, auditoría externa y formación inicial, sin apertura de estaciones |
+| Fase 0 | Entrada al segundo tramo (desde 2028) | "La Fundación" | ANSEG como célula de ejecución y primeras 250 EB después del Gate 1, con recursos aprobados |
 | Fase 1 | Tranche-2 + Tranche-3 entrada (2028-2032) | "La Transición" | Despliegue comunitario + transición narco coordinada con PLANSUS research + reforma carcelaria piloto |
 | Fase 2 | Tranche-3 maduración (2032-2036) | "La Consolidación" | Modelo comunitario completo + 50% reducción carcelaria + infraestructura digital sobre estadio A de PLANDIG |
 | Fase 3 | Horizonte 2040 (Visión, no compromiso operativo) | "La Madurez" | Consolidación, reconocimiento internacional, metas 2040 — autonomía ANSEG diferida |
@@ -1094,33 +1094,33 @@ Mismo modelo que ANSUS (Tablero Nacional de Sustancias), ANJUS, y ANAGUA. Plataf
 |---|---|---|
 | Mapeo territorial nacional | Meses -12 a -9 | Inteligencia completa del panorama narco: bandas, territorios, rutas, puntos de conflicto |
 | Auditoría de fuerzas | Meses -12 a -6 | Identificación de efectivos comprometidos. Separación funcional (no procesal — eso viene después) |
-| 50 EB piloto | Meses -9 a -6 | Despliegue en los 50 barrios de mayor riesgo |
+| Diseño de 50 EB piloto | Meses -9 a -6 | Convenios y presupuesto previos a la apertura en el segundo tramo |
 | 1.000 oficiales comunitarios formados | Meses -6 a 0 | Primer contingente con programa completo (1.120 horas) |
-| Protocolo VERDE activado | Mes 0 | Todo el país. AMARILLO en zonas rojas |
-| Canales con El Puente | Meses -6 a 0 | Comunicación abierta con operadores que quieren transicionar |
+| Revisión de condiciones de inicio | Mes 0 | El PEO verifica las condiciones del Gate 1 de PLANSEG |
+| Coordinación sanitaria | Meses -6 a 0 | Acordar la derivación a los servicios existentes de PLANSAL |
 
-### 9.2 Fase 0: "La Fundación" (Pre-tranche-2, 2027-2028)
+### 9.2 Fase 0: "La Fundación" (tranche-2, desde 2028)
 
 | Hito | Descripción |
 |---|---|
 | **Ley de Seguridad Ciudadana** | Ley marco: crea ANSEG, establece modelo de policía comunitaria, reforma carcelaria, marco de vigilancia con derechos, protocolo de transición narco |
-| **ANSEG constituida** | Directorio designado, Panel Ciudadano sorteado, presupuesto asignado |
+| **ANSEG constituida** | Responsable de ejecución designado, control civil y presupuesto asignado |
 | **250 EB operativas** | 50 piloto + 200 nuevas. Cobertura: zonas rojas completas + inicio de zonas amarillas |
-| **Protocolo de transición narco activado** | Sincronizado con Pre-Fase de PLANSUS ("Los Cimientos") |
+| **Derivación judicial** | Hasta que opere PLANJUS se verifica la recepción por la justicia ordinaria. Esa constancia permite evaluar el Gate 2 de PLANSEG |
 | **Tablero Nacional de Seguridad online** | Primera versión pública con datos básicos |
 | **Junta Civil de Vigilancia Digital constituida** | 15+5 miembros, primer protocolo de auditoría establecido |
 
 ### 9.3 Fase 1: "La Transición" (Años 1-5)
 
-Esta fase coincide exactamente con la cascada de legalización de PLANSUS. Es la fase más intensa y más riesgosa.
+La expansión se evalúa por sus resultados de seguridad y por la financiación confirmada. PLANSUS continúa como investigación y reducción de daños. La atención sanitaria puede avanzar sin que se autorice la venta.
 
-| Año | Hitos de seguridad | Sincronización PLANSUS | EB acumuladas |
+| Año | Hitos de seguridad | Coordinación con otros planes | EB acumuladas |
 |---|---|---|---|
-| 1 | 500 EB. Primer Puente activo. Liberación de presos por drogas. Body cams al 50% | Cannabis legal. Despenalización total de uso personal | 500 |
-| 2 | 1.000 EB. Amnistía inteligente segunda ventana. Inteligencia focalizada contra organizaciones recalcitrantes | Psicodélicos legales (si Puerta 2 VERDE) | 1.000 |
-| 3 | 1.500 EB. Reforma carcelaria: primeros CRR inaugurados. Segundo Camino activo. Body cams al 80% | Mercado consolidado. Primeras exportaciones | 1.500 |
-| 4 | 2.000 EB. Enforcement residual focalizado. Reconversión de fuerzas: 50% completada | Regulación completa en expansión | 2.000 |
-| 5 | 2.500 EB. Evaluación final de transición narco. Body cams al 100% | Regulación completa. Mercado negro <10% | 2.500 |
+| 1 | 500 EB y primera evaluación pública | Derivaciones a salud y a justicia ordinaria | 500 |
+| 2 | 1.000 EB y revisión de la estabilización | El Gate 2 firmado permite evaluar la entrada de PLANJUS | 1.000 |
+| 3 | 1.500 EB y evaluación de los primeros centros de reinserción | Articulación con PLANREP | 1.500 |
+| 4 | 2.000 EB y revisión de la reconversión de personal | Convenios de formación verificados | 2.000 |
+| 5 | 2.500 EB y evaluación de cobertura | Publicación de resultados sin presumir ventas de PLANSUS | 2.500 |
 
 ### 9.4 Fase 2: "La Consolidación" (Años 5-10)
 
@@ -1145,7 +1145,7 @@ Esta fase coincide exactamente con la cascada de legalización de PLANSUS. Es la
 | Reconocimiento internacional | Argentina como modelo de referencia en seguridad ciudadana para América Latina |
 
 ---
-## INTEGRACIÓN CON EL MARCO ¡BASTA!
+## SECCIÓN 10: INTEGRACIÓN CON EL MARCO ¡BASTA!
 
 Esta sección documenta cómo PLANSEG se acopla al resto del ecosistema de mandatos. Todo vínculo declarado acá tiene su contraparte espejo en el plan referenciado: si acá aparece *"aporta a PLANXXX"*, en PLANXXX aparecerá *"recibe de PLANSEG"*.
 
@@ -1157,8 +1157,8 @@ Esta sección documenta cómo PLANSEG se acopla al resto del ecosistema de manda
 | **PLANSUS** | CRITICAL | INSTITUTIONAL | Protocolo de transición narco sincronizado GREEN/YELLOW/RED |
 | **PLANVIV** | IMPORTANT | INSTITUTIONAL | CPTED (prevención por diseño ambiental) en urbanizaciones |
 | **PLANTER** | CRITICAL | INSTITUTIONAL | Protección de defensores territoriales y Guardacostas ampliada |
-| **PLANDIG** | IMPORTANT | TECHNICAL | Red soberana provee cadena de custodia criptográfica a body cams, video IA y sensores urbanos |
-| **PLANREP** | IMPORTANT | LABOR | Oficiales reconvertidos de fuerzas desmanteladas migran a seguridad comunitaria y enforcement sin violencia |
+| **PLANDIG** | IMPORTANT | TECHNICAL | Requisitos de conservación y acceso a registros bajo control civil, limitados a la etapa autorizada. |
+| **PLANREP** | IMPORTANT | LABOR | Necesidades de formación de personal y vacantes verificadas, sin prever una reasignación automática por PLANSUS. |
 
 ### Lo que PLANSEG necesita de otros
 
@@ -1166,9 +1166,9 @@ Esta sección documenta cómo PLANSEG se acopla al resto del ecosistema de manda
 |---|---|---|---|
 | **PLANDIG** | IMPORTANT | TECHNICAL | Body cams, video IA, sensores urbanos sobre infra soberana |
 | **PLANREP** | IMPORTANT | LABOR | Oficiales de enforcement reconvertidos a seguridad comunitaria |
-| **PLANSUS** | CRITICAL | TEMPORAL | Reforma policial + 250+ EB operativas + protocolo GREEN/YELLOW/RED son precondición para la legalización escalonada: PLANSEG marca el pulso temporal de la transición narco |
-| **PLANVIV** | IMPORTANT | INSTITUTIONAL | Protocolos CPTED (prevención del delito por diseño ambiental) aplicados en urbanizaciones y retrofits |
-| **PLANTER** | CRITICAL | INSTITUTIONAL | PLANSEG extiende protección formal a defensores territoriales y amplía la Guardia Costera para soberanía marítima |
+| **PLANSUS** | IMPORTANT | INSTITUTIONAL | Seguimiento de investigación y articulación sanitaria sin condicionar la estabilización a una futura regulación comercial. |
+| **PLANVIV** | IMPORTANT | INSTITUTIONAL | Calendario de urbanización y necesidades de prevención barrial para incorporar criterios de convivencia al diseño urbano. |
+| **PLANTER** | IMPORTANT | INSTITUTIONAL | Requerimientos comunitarios de resguardo y consulta territorial a coordinar con las autoridades competentes. |
 
 ## SECCIÓN 11: MARCO PRESUPUESTARIO Y ROI
 
@@ -1193,14 +1193,14 @@ Esta sección documenta cómo PLANSEG se acopla al resto del ecosistema de manda
 | Contingencia (15%) | USD 2.750-4.600M | |
 | **TOTAL (15 años)** | **USD 21.100-35.750M** | **Promedio: USD 1.400-2.380M/año** |
 
-### 11.2 Fuentes de Financiamiento
+### 11.2 Fuentes de Financiamiento y brecha de diseño
 
 | Fuente | Monto estimado (15 años) | Mecanismo |
 |---|---|---|
-| Presupuesto nacional (piso 1,5% PBI) | USD 15.000-25.000M | Constitucional — ANSEG |
-| Ahorro por reducción carcelaria | USD 800-1.500M | Menos presos = menos costo operativo |
-| Reasignación de gasto de enforcement de drogas | USD 5.000-10.000M | PLANSUS elimina la necesidad; el presupuesto se reasigna |
-| Recaudación de PLANSUS (porcentaje earmarked) | USD 1.000-3.000M | 5-10% de recaudación de Economía Blanca destinado a seguridad de transición |
+| Presupuesto nacional a verificar | USD 15.000-25.000M | Hipótesis a quince años, sujeta a partidas anuales. El antiguo piso de 1,5% del PBI fue sustituido por PLANPACTO |
+| Menor gasto carcelario | Hasta USD 800-1.500M estimados | Sólo se incorpora después de medirlo y formalizar su destino |
+| Reasignación por eventual legalización | USD 0 en el escenario base | USD 5.000-10.000M del escenario anterior quedan excluidos |
+| Recaudación comercial de PLANSUS | USD 0 en el escenario base | Se excluyen USD 1.000-3.000M de ingresos hipotéticos |
 | Reducción de gasto en seguridad privada (indirecto) | USD 3.000-6.000M | Cuando la seguridad pública funciona, la privada baja. El ahorro privado no financia directamente a PLANSEG, pero libera recursos de la economía |
 
 ### 11.3 Ahorro y Retorno
@@ -1214,7 +1214,7 @@ Esta sección documenta cómo PLANSEG se acopla al resto del ecosistema de manda
 | Ahorro en salud (trauma evitado) | USD 2.000-4.000M | Menos PTSD, menos depresión, menos adicciones derivadas de violencia |
 | **TOTAL BENEFICIO ESTIMADO** | **USD 18.800-35.500M** | |
 
-**ROI estimado: 1:1 a 1,5:1 en 15 años** — pero este cálculo subestima masivamente el beneficio, porque no incluye el valor de la confianza institucional, la cohesión social, la dignidad, y el simple hecho de que una madre pueda mandar a su hijo a la escuela sin miedo.
+La cuenta base deja afuera USD 6.000–13.000M ligados a PLANSUS. Si se autorizara toda la banda nacional estimada, quedarían por justificar USD 6.100M en el escenario bajo y USD 10.750M en el alto, comparando extremos homólogos antes de ahorros. El PEO separa estabilización y expansión. Sin cobertura comprobada, la expansión se posterga. El beneficio estimado mezcla ahorros públicos y privados con valoraciones sociales. Se informa por separado del costo presupuestario. Los escenarios deben emparejar costos, cobertura y beneficios antes de calcular una tasa de retorno.
 
 ---
 
@@ -1268,7 +1268,7 @@ El enfoque no es purga masiva (se intentó varias veces y fracasó siempre, porq
 
 > *"Las leyes que necesitamos no existen. Las leyes que tenemos no funcionan. Hay que crear las primeras y reformar las segundas."*
 
-### 12.1 Lo Que Se Crea
+### 13.1 Lo Que Se Crea
 
 | Instrumento legal | Contenido | Mecanismo |
 |---|---|---|
@@ -1278,7 +1278,7 @@ El enfoque no es purga masiva (se intentó varias veces y fracasó siempre, porq
 | **Protocolo Nacional de Uso de la Fuerza** | Regulación detallada del uso de la fuerza policial: proporcionalidad, desescalamiento obligatorio, body cams, sanciones por incumplimiento | Decreto reglamentario + adhesión provincial |
 | **Ley de Vigilancia con Derechos** | Marco legal de vigilancia digital: prohibiciones explícitas (reconocimiento facial masivo, scoring social), permisos con control judicial, JCVD, datos soberanos | Ley del Congreso |
 
-### 12.2 Lo Que Se Reforma
+### 13.2 Lo Que Se Reforma
 
 | Ley existente | Reforma | Motivo |
 |---|---|---|
@@ -1305,9 +1305,9 @@ El enfoque no es purga masiva (se intentó varias veces y fracasó siempre, porq
 | Mercado negro residual post-legalización | Media | Medio | Precios competitivos del mercado legal (PLANSUS) + enforcement focalizado + alternativas económicas (PLANREP) |
 | Aumento de otros delitos durante transición | Media | Alto | Programas de intervención temprana + alternativas económicas + monitoreo en tiempo real |
 | Backlash social ("mano dura") | Alta | Medio | Comunicación basada en evidencia + resultados verificables + transparencia del tablero + historias humanas |
-| Crisis fiscal que reduzca presupuesto ANSEG | Media | Alto | Piso constitucional 1,5% PBI + financiamiento parcial desde recaudación PLANSUS |
+| Crisis fiscal que reduzca presupuesto ANSEG | Media | Alto | Priorizar estabilización con la partida vigente y elevar la brecha al PEO antes de habilitar expansión. Sin anticipo de PLANSUS |
 
-### 13.1 El Riesgo Más Grande: El Backlash "Mano Dura"
+### 14.1 El Riesgo Más Grande: El Backlash "Mano Dura"
 
 Lo decimos de frente: el mayor riesgo de PLANSEG no es técnico ni operativo. Es político-cultural.
 
@@ -1341,7 +1341,7 @@ No protegemos narcos. Ofrecemos una transición a personas — seres humanos —
 
 **"¿Quién paga todo esto?"**
 
-La legalización. PLANSUS genera USD 2-8B/año en recaudación. Cada peso que el Estado deja de gastar en perseguir drogas es un peso que puede invertir en prevenir delitos reales. El ahorro de enforcement (USD 1-2B/año) más un earmark del 5-10% de la recaudación de PLANSUS (USD 100-800M/año) más la reasignación de gasto carcelario cubren la inversión.
+La primera etapa se paga con partidas aprobadas para seguridad. El gasto carcelario que se ahorre recién se puede reasignar después de verificarlo. La tabla 22 muestra cuánto cuesta el diseño y la sección 11.2 deja a la vista qué parte todavía necesita respaldo. No se cuenta con la legalización para financiar el arranque.
 
 **"¿Funciona la policía comunitaria en barrios peligrosos?"**
 
@@ -1389,7 +1389,7 @@ No. PLANSEG no reemplaza a las fuerzas existentes de un día para el otro. Las E
 
 > *"El futuro no se predice. Se diseña."*
 
-### 15.1 Los Números
+### 16.1 Los Números
 
 | Indicador | 2026 (actual) | 2040 (meta PLANSEG) |
 |---|---|---|
@@ -1402,11 +1402,11 @@ No. PLANSEG no reemplaza a las fuerzas existentes de un día para el otro. Las E
 | Gatillo fácil (muertes por fuerzas) | ~200/año | 0 |
 | Body cams | 0% | 100% |
 | Estaciones Barriales | 0 | 5.000+ |
-| Oficiales comunitarios | 0 | 50.000+ |
+| Oficiales comunitarios formados en todo el período, incluidos reemplazos | 0 | 50.000+ acumulados, distintos de los puestos simultáneos |
 | Mercado negro de sustancias | ~USD 3-8B | <5% del total |
 | Gasto en seguridad privada | USD 2-4B/año | <USD 500M/año |
 
-### 15.2 Las Historias
+### 16.2 Las Historias
 
 **Graciela Ríos, 2040.** Tiene 67 años. Sigue viviendo en Tablada. Pero Tablada cambió. La Estación Barrial de su cuadra — la EB Tablada Norte — lleva doce años funcionando. El oficial que la atiende, Martín, empezó como oficial comunitario en la primera generación de PLANSEG. Vive a cuatro cuadras. Conoce a Graciela por nombre. Le pregunta por Nahuel cada vez que la ve. Nahuel terminó la técnica, estudió en la universidad — becado — y trabaja en uno de los CRR de Rosario como coordinador de reinserción laboral. El kiosco de Sergio reabrió en 2031. Hoy vende café de especialidad y cosas del barrio. Nadie le pide plata. Nadie le rompe la persiana. La bala que se incrustó en la pared del cuarto de Nahuel sigue ahí — Sergio la dejó como recordatorio. Pero ya no le tiene miedo. Es una cicatriz, no una herida.
 
@@ -1451,7 +1451,7 @@ La seguridad no es un privilegio. No es algo que se compra con una alarma y un g
 
 La Argentina gasta miles de millones en un sistema de seguridad que no protege a la gente. Que entrena policías para reprimir en vez de prevenir. Que llena cárceles de personas que no tendrían que estar ahí. Que persigue una guerra contra las drogas que perdió hace décadas mientras los narcos controlan barrios enteros. Que dispara contra los pibes pobres y protege a los poderosos. Que mide su éxito por la cantidad de presos y no por la cantidad de personas que viven tranquilas.
 
-PLANSEG no es una utopía. Es un plan. Con números, con cronogramas, con presupuestos, con métricas verificables. Con precedentes internacionales que funcionan. Con integración milimétrica con los otros quince mandatos del ecosistema ¡BASTA!. Con la cascada de legalización de PLANSUS como eje temporal. Con la infraestructura de reconversión de PLANREP como soporte. Con la justicia restaurativa de PLANJUS como complemento. Con las ciudades de PLAN24CN como laboratorio de diseño seguro. Con la soberanía digital de PLANDIG como infraestructura tecnológica. Con la gobernanza de ANSEG como escudo contra la captura política.
+La estabilización barrial tiene calendario y presupuesto propios. PLANREP aporta formación. Las derivaciones se realizan a los tribunales competentes hasta que se habilite el piloto voluntario de PLANJUS.
 
 Y con una convicción: que Graciela Ríos, Daniel Pereyra, y Yamila Cardozo merecen algo mejor. Que un pibe de 17 años no debería tener una bala incrustada en la pared de su cuarto. Que un policía no debería tener que elegir entre su conciencia y su supervivencia. Que una piba de 19 años no debería tener que aceptar el riesgo de ser violentada para poder ir a trabajar.
 
@@ -1465,7 +1465,7 @@ Hay una imagen que resume todo lo que PLANSEG busca. Es una imagen sencilla. Es 
 
 Nada más. Un pibe en una vereda.
 
-Pero para que esa imagen sea posible en Tablada, en Fiorito, en Empalme Graneros, en González Catán, en cada barrio de la Argentina donde hoy sentarse en la vereda a las nueve de la noche puede costarte la vida — para que esa imagen sea posible, hace falta todo esto. Hacen falta 5.000 Estaciones Barriales y 50.000 oficiales comunitarios. Hace falta una reforma carcelaria que deje de fabricar reincidentes. Hace falta un protocolo de transición narco sincronizado al milímetro con PLANSUS. Hace falta reconvertir 60.000 efectivos de enforcement. Hace falta vigilancia con derechos, body cams, paneles ciudadanos, un tablero que publica todo. Hace falta ANSEG, hace falta PLANJUS, hace falta PLANREP, hacen falta los dieciséis mandatos de ¡BASTA! funcionando juntos.
+La visión a largo plazo combina 5.000 Estaciones Barriales, 50.000 personas formadas a lo largo de la expansión y políticas de reinserción. Los puestos simultáneos se estiman por separado de los reemplazos.
 
 Todo eso — los miles de millones de dólares, los años de trabajo, las leyes, las instituciones, las formaciones, los protocolos — todo eso es para que un pibe pueda sentarse en la vereda de su casa sin que nadie le dispare.
 
@@ -1479,7 +1479,7 @@ Si eso no vale la pena, nada vale la pena.
 **Decimocuarto Mandato del Proyecto ¡BASTA!**
 **Versión 1.0 — Marzo 2026**
 
-*Este plan fue preparado como parte del proyecto ¡BASTA! — un ecosistema de dieciséis mandatos que propone una arquitectura integral de transformación nacional para la República Argentina. PLANSEG es inseparable del ecosistema: su diseño, su cronograma, su presupuesto, y sus metas están entrelazados con los otros quince mandatos. Implementar PLANSEG sin PLANSUS es como poner un motor sin combustible. Implementar PLANSUS sin PLANSEG es como poner combustible sin frenos.*
+*PLANSEG integra los 27 mandatos temáticos coordinados por PLANRUTA. Su estabilización precede al piloto de PLANJUS y debe sostenerse sin ingresos de una eventual comercialización bajo PLANSUS.*
 
 *El pueblo gobierna. El gobierno ejecuta. Y la seguridad es de todos — o no es de nadie.*
 
@@ -1530,7 +1530,7 @@ Ver `READINESS_GATES_ADVERSARIAL.md` sección `PLANSEG`. Cada attack path con mi
 
 ### 6. Dependencias canónicas
 Ver `DEPENDENCY_GRAPH.yml` sección `PLANSEG`. Esta prosa cede ante el grafo en caso de conflicto.
-- Depende de: PLANRUTA, PLANDIG, PLANJUS (piloto).
+- Depende de: PLANRUTA, PLANDIG. Para acreditar la estabilización usa la justicia ordinaria. El piloto de PLANJUS viene después.
 - Provee a: PLANJUS, PLANSUS, PLANTER, PLANMOV, PLANCUIDADO.
 
 ### 7. Privacy Impact Assessment

@@ -3,22 +3,9 @@ import { motion } from 'framer-motion';
 import { DollarSign, TrendingUp, Landmark, Building2 } from 'lucide-react';
 import { PLAN_NODES, ECOSYSTEM_METRICS, type PlanNode } from '@shared/arquitecto-data';
 
-function formatBudget(millions: number): string {
-  if (millions >= 1000) {
-    const b = millions / 1000;
-    return b % 1 === 0 ? `${b}` : `${b.toFixed(1)}`;
-  }
-  return `${millions}`;
-}
-
-function budgetUnit(millions: number): string {
-  return millions >= 1000 ? 'B' : 'M';
-}
-
 function formatRange(low: number, high: number): string {
-  if (low === 0 && high === 0) return 'Sin costo directo';
-  if (low === high) return `USD ${formatBudget(low)}${budgetUnit(low)}`;
-  return `USD ${formatBudget(low)}-${formatBudget(high)}${budgetUnit(high)}`;
+  const amount = (value: number) => value.toLocaleString('es-AR');
+  return `USD ${amount(low)}${low === high ? '' : '–' + amount(high)} M`;
 }
 
 // Calculate a relative area weight for the treemap-style grid
@@ -27,9 +14,6 @@ function getBudgetWeight(plan: PlanNode): number {
   if (avg === 0) return 0;
   return avg;
 }
-
-// Argentina PBI ~640B USD (2025 est.)
-const PBI_USD_M = 640_000;
 
 export default function BudgetFlow() {
   const sortedPlans = useMemo(
@@ -42,16 +26,8 @@ export default function BudgetFlow() {
     [],
   );
 
-  const totalLow = ECOSYSTEM_METRICS.totalBudgetLow;
-  const totalHigh = ECOSYSTEM_METRICS.totalBudgetHigh;
-  const totalAvg = (totalLow + totalHigh) / 2;
-  const horizon = ECOSYSTEM_METRICS.timelineHorizon;
-  const annualAvg = totalAvg / horizon;
-  const pbiPercent = ((annualAvg / PBI_USD_M) * 100).toFixed(1);
-
-  // Max budget for relative bar sizing
-  const maxAvgBudget = useMemo(
-    () => Math.max(...PLAN_NODES.map((p) => (p.budgetLow + p.budgetHigh) / 2)),
+  const maxBudget = useMemo(
+    () => Math.max(...PLAN_NODES.map((p) => p.budgetHigh)),
     [],
   );
 
@@ -68,21 +44,21 @@ export default function BudgetFlow() {
   const summaryStats = [
     {
       icon: DollarSign,
-      label: `Inversión Total (${horizon} años)`,
-      value: `USD ${formatBudget(totalLow)}-${formatBudget(totalHigh)}${budgetUnit(totalHigh)}`,
-      sub: `${ECOSYSTEM_METRICS.totalPlans} mandatos`,
+      label: 'Primeros 24 meses',
+      value: `USD ${ECOSYSTEM_METRICS.firstTrancheGross24m.toLocaleString('es-AR')} M`,
+      sub: 'Bruto de 8 partidas. Falta PLANPACTO',
     },
     {
       icon: TrendingUp,
-      label: 'Promedio Anual',
-      value: `USD ${formatBudget(Math.round(annualAvg))}${budgetUnit(Math.round(annualAvg))}`,
-      sub: `~${pbiPercent}% del PBI`,
+      label: 'Escalera de PLANPACTO',
+      value: '7,5% del gasto primario',
+      sub: '2,40% del PBI si el gasto es 32%',
     },
     {
       icon: Landmark,
-      label: 'Piso Constitucional Bruto',
+      label: 'Pisos originales',
       value: ECOSYSTEM_METRICS.constitutionalFloorGross,
-      sub: 'del PBI garantizado',
+      sub: 'Sustituidos por la Escalera',
     },
     {
       icon: Building2,
@@ -130,7 +106,6 @@ export default function BudgetFlow() {
         {sortedPlans.map((plan, i) => {
           const avg = getBudgetWeight(plan);
           const isZero = avg === 0;
-          const barPercent = isZero ? 0 : (avg / maxAvgBudget) * 100;
 
           return (
             <motion.div
@@ -160,7 +135,7 @@ export default function BudgetFlow() {
                 </div>
                 {plan.constitutionalFloor && (
                   <span className="text-[10px] px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400 font-medium whitespace-nowrap">
-                    {plan.constitutionalFloor}
+                    {plan.id === 'PLANPACTO' ? 'Escenario' : 'Original'} {plan.constitutionalFloor}
                   </span>
                 )}
               </div>
@@ -173,7 +148,7 @@ export default function BudgetFlow() {
               {isZero ? (
                 <div className="flex items-center justify-center py-3">
                   <span className="text-xs text-white/30 italic">
-                    Sin costo directo
+                    Sin partida operativa
                   </span>
                 </div>
               ) : (
@@ -182,6 +157,9 @@ export default function BudgetFlow() {
                   <div className="mb-3">
                     <p className="text-base font-semibold text-white">
                       {formatRange(plan.budgetLow, plan.budgetHigh)}
+                      <span className="block text-xs font-normal text-white/60">
+                        {plan.timelineYears === 1 ? 'Anual en régimen' : plan.timelineYears < 0 ? 'Referencia anual' : `Escenario a ${plan.timelineYears} años`}
+                      </span>
                     </p>
                   </div>
 
@@ -190,7 +168,7 @@ export default function BudgetFlow() {
                     {/* Low range bar */}
                     <motion.div
                       initial={{ width: 0 }}
-                      animate={{ width: `${(plan.budgetLow / maxAvgBudget) * 100}%` }}
+                      animate={{ width: `${(plan.budgetLow / maxBudget) * 100}%` }}
                       transition={{ duration: 0.8, delay: 0.2 + i * 0.03, ease: 'easeOut' }}
                       className="absolute inset-y-0 left-0 rounded-full"
                       style={{ backgroundColor: plan.color, opacity: 0.7 }}
@@ -199,7 +177,7 @@ export default function BudgetFlow() {
                     {plan.budgetHigh > plan.budgetLow && (
                       <motion.div
                         initial={{ width: 0 }}
-                        animate={{ width: `${(plan.budgetHigh / maxAvgBudget) * 100}%` }}
+                        animate={{ width: `${(plan.budgetHigh / maxBudget) * 100}%` }}
                         transition={{ duration: 0.8, delay: 0.2 + i * 0.03, ease: 'easeOut' }}
                         className="absolute inset-y-0 left-0 rounded-full"
                         style={{ backgroundColor: plan.color, opacity: 0.3 }}
@@ -230,8 +208,8 @@ export default function BudgetFlow() {
 
       {/* Footer note */}
       <p className="mt-4 text-[11px] text-white/30 text-center">
-        Presupuestos en USD millones acumulados sobre el horizonte del plan. Fuentes: documentos
-        estratégicos de cada mandato (marzo-abril 2026). PBI estimado: USD 640 mil M.
+        Cada cifra corresponde al horizonte de su plan. Los escenarios incluyen gastos compartidos y
+        propuestas diferidas. La suma de las tarjetas duplicaría partidas.
       </p>
     </motion.div>
   );

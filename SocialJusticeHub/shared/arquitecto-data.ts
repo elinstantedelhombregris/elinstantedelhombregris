@@ -30,7 +30,7 @@ export interface PlanNode {
   budgetHigh: number;
   timelineYears: number; // -1 = permanent/continuous
   legalInstruments: number;
-  constitutionalFloor: string | null; // % PBI
+  constitutionalFloor: string | null; // % PBI declarado originalmente. PLANPACTO lo sustituye en el escenario central.
   mainSource: string;
   color: string; // hex color for visualization
   slug: string; // link to initiative detail page
@@ -82,9 +82,9 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLANJUS', name: 'Plan Nacional de Justicia Popular', ordinal: 1,
     category: 'justicia', agency: 'ANJUS', agencyFull: 'Agencia Nacional de Justicia Popular',
     organMetaphor: 'sistema inmunológico', organLabel: 'Immune System',
-    status: 'PUBLISHED', budgetLow: 3300, budgetHigh: 5700, timelineYears: 15,
+    status: 'PUBLISHED', budgetLow: 3310, budgetHigh: 5650, timelineYears: 10,
     legalInstruments: 6, constitutionalFloor: '0.25-0.30% PBI',
-    mainSource: 'Reasignación presupuesto judicial + tasas comerciales',
+    mainSource: 'Piloto en tranche-3 sujeto a partida y Gate 2 de PLANSEG. Costo de expansión a diez años',
     color: '#f59e0b', slug: 'planjus-justicia-popular',
     missionSlug: 'instituciones-y-futuro', temporalOrder: 'transicion', priority: 'media', state: 'ambar',
   },
@@ -107,7 +107,7 @@ export const PLAN_NODES: PlanNode[] = [
     organMetaphor: 'motor económico', organLabel: 'Economic Engine',
     status: 'PUBLISHED', budgetLow: 500, budgetHigh: 600, timelineYears: -1,
     legalInstruments: 1, constitutionalFloor: '0.10% PBI',
-    mainSource: 'Capitalización ciudadana directa + piso constitucional',
+    mainSource: 'Capital cooperativo verificado y convenios. Sin piso propio',
     color: '#10b981', slug: 'planeb-empresas-bastardas',
     missionSlug: 'produccion-y-suelo-vivo', temporalOrder: 'transicion', priority: 'alta', state: 'verde',
   },
@@ -117,7 +117,7 @@ export const PLAN_NODES: PlanNode[] = [
     organMetaphor: 'sistema circulatorio', organLabel: 'Circulatory System',
     status: 'PUBLISHED', budgetLow: 0, budgetHigh: 0, timelineYears: 15,
     legalInstruments: 5, constitutionalFloor: null,
-    mainSource: 'Regalías energéticas + recaudación PLANSUS + comisiones de red',
+    mainSource: 'Investigación por convenio. Sin presupuesto operativo ni recaudación de PLANSUS',
     color: '#10b981', slug: 'planmon-soberania-monetaria',
     missionSlug: 'instituciones-y-futuro', temporalOrder: 'permanencia', priority: 'diferida', state: 'rojo',
   },
@@ -127,7 +127,7 @@ export const PLAN_NODES: PlanNode[] = [
     organMetaphor: 'sistema nervioso', organLabel: 'Nervous System',
     status: 'PUBLISHED', budgetLow: 4700, budgetHigh: 9900, timelineYears: 10,
     legalInstruments: 1, constitutionalFloor: '0.50-1.0% PBI',
-    mainSource: 'Reasignación gasto cloud + presupuesto CyT + multilaterales',
+    mainSource: 'Estadio A por USD 2.000M en dos años, con F01 asignado y F03 colocado. Rango de diseño a diez años',
     color: '#06b6d4', slug: 'plandig-soberania-digital',
     missionSlug: 'territorio-legible', temporalOrder: 'transicion', priority: 'alta', state: 'ambar',
   },
@@ -135,9 +135,9 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLANSUS', name: 'Plan Nacional de Soberanía sobre Sustancias', ordinal: 6,
     category: 'salud', agency: 'ANSUS', agencyFull: 'Agencia Nacional de Soberanía sobre Sustancias',
     organMetaphor: 'conciencia', organLabel: 'Consciousness',
-    status: 'PUBLISHED', budgetLow: 800, budgetHigh: 2200, timelineYears: 5,
+    status: 'PUBLISHED', budgetLow: 865, budgetHigh: 2060, timelineYears: 5,
     legalInstruments: 3, constitutionalFloor: '0.10% PBI',
-    mainSource: 'Presupuesto nacional + activos decomisados + autofinanciamiento',
+    mainSource: 'Escenario diferido sin autorización comercial. Investigación por convenio y reducción de daños bajo PLANSAL',
     color: '#f43f5e', slug: 'plansus-soberania-sustancias',
     missionSlug: 'instituciones-y-futuro', temporalOrder: 'transicion', priority: 'diferida', state: 'rojo',
   },
@@ -147,7 +147,7 @@ export const PLAN_NODES: PlanNode[] = [
     organMetaphor: 'sistema operativo', organLabel: 'Operating System',
     status: 'PUBLISHED', budgetLow: 80000, budgetHigh: 100000, timelineYears: 20,
     legalInstruments: 6, constitutionalFloor: '0.50% PBI',
-    mainSource: 'Reasignación educativa + PLANREP ahorro (15%) + incremento PBI',
+    mainSource: 'F01 y convenios al inicio. F06 sólo después de verificar y asignar excedentes',
     color: '#3b82f6', slug: 'planedu-refundacion-educativa',
     missionSlug: 'infancia-escuela-cultura', temporalOrder: 'emergencia', priority: 'alta', state: 'verde',
   },
@@ -155,11 +155,10 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLANSAL', name: 'Plan Nacional de Salud Integral y Vitalidad', ordinal: 8,
     category: 'salud', agency: 'ANVIP', agencyFull: 'Agencia Nacional de Vitalidad Popular',
     organMetaphor: 'signos vitales', organLabel: 'Vital Signs',
-    // Inversión concentrada en los primeros 10 años; consolidación (años 11-15)
-    // financiada por los ahorros generados.
-    status: 'PUBLISHED', budgetLow: 6000, budgetHigh: 6000, timelineYears: 15,
+    // Escenario de Vitalidad. La partida de APS se coteja aparte contra el libro mayor.
+    status: 'PUBLISHED', budgetLow: 6000, budgetHigh: 6000, timelineYears: 10,
     legalInstruments: 7, constitutionalFloor: '0.50-1.50% PBI',
-    mainSource: 'Presupuesto nacional (% gasto salud) + reasignación',
+    mainSource: 'Escenario Vitalidad a diez años. APS sujeta a F09 y respaldo F01, sin sumar ambos programas',
     color: '#f43f5e', slug: 'plansal-salud-integral',
     missionSlug: 'la-base-esta', temporalOrder: 'emergencia', priority: 'alta', state: 'verde',
   },
@@ -169,7 +168,7 @@ export const PLAN_NODES: PlanNode[] = [
     organMetaphor: 'cimiento', organLabel: 'Foundation',
     status: 'PUBLISHED', budgetLow: 1000, budgetHigh: 3000, timelineYears: 15,
     legalInstruments: 6, constitutionalFloor: '0.10% PBI',
-    mainSource: 'Retenciones agropecuarias + financiamiento internacional + créditos de carbono',
+    mainSource: 'INTA y cupo F02 autorizado. Retenciones sujetas a asignación efectiva',
     color: '#22c55e', slug: 'planisv-infraestructura-suelo-vivo',
     missionSlug: 'produccion-y-suelo-vivo', temporalOrder: 'transicion', priority: 'alta', state: 'verde',
   },
@@ -177,9 +176,9 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLANAGUA', name: 'Plan Nacional de Soberanía Hídrica', ordinal: 10,
     category: 'medio-ambiente', agency: 'ANAGUA', agencyFull: 'Agencia Nacional del Agua y Resiliencia Climática',
     organMetaphor: 'hidratación', organLabel: 'Hydration',
-    status: 'PUBLISHED', budgetLow: 15000, budgetHigh: 25000, timelineYears: 10,
+    status: 'PUBLISHED', budgetLow: 16300, budgetHigh: 27800, timelineYears: 10,
     legalInstruments: 8, constitutionalFloor: '0.15% PBI',
-    mainSource: 'Piso constitucional + créditos hídricos + financiamiento climático',
+    mainSource: 'Costo total con contingencias. F02 y F03 al inicio, canon sujeto a habilitación posterior',
     color: '#22c55e', slug: 'planagua-soberania-hidrica',
     missionSlug: 'la-base-esta', temporalOrder: 'emergencia', priority: 'alta', state: 'verde',
   },
@@ -187,9 +186,9 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLAN24CN', name: 'Plan Nacional de 24 Ciudades Nuevas', ordinal: 11,
     category: 'infraestructura', agency: 'CNDU', agencyFull: 'Corporación Nacional de Desarrollo Urbano',
     organMetaphor: 'cuerpo', organLabel: 'Body',
-    status: 'PUBLISHED', budgetLow: 26350, budgetHigh: 73000, timelineYears: 20,
+    status: 'PUBLISHED', budgetLow: 26250, budgetHigh: 75500, timelineYears: 15,
     legalInstruments: 5, constitutionalFloor: null,
-    mainSource: 'FGS + presupuesto nacional + bonos de ciudad + valorización de suelo',
+    mainSource: 'Simulación de obra a quince años. Sólo diseño, sin giro aprobado del FGS',
     color: '#64748b', slug: 'plan24cn-24-ciudades-nuevas',
     missionSlug: 'produccion-y-suelo-vivo', secondaryMissionSlug: 'infancia-escuela-cultura', temporalOrder: 'permanencia', priority: 'diferida', state: 'rojo',
   },
@@ -197,21 +196,21 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLANGEO', name: 'Plan Nacional de Posicionamiento Geopolítico', ordinal: 12,
     category: 'geopolitica', agency: 'CNEG', agencyFull: 'Consejo Nacional de Estrategia Geopolítica',
     organMetaphor: 'escudo', organLabel: 'Shield',
-    status: 'PUBLISHED', budgetLow: 14200, budgetHigh: 14200, timelineYears: 15,
+    status: 'PUBLISHED', budgetLow: 14200, budgetHigh: 14200, timelineYears: 10,
     legalInstruments: 1, constitutionalFloor: null,
-    mainSource: 'Presupuesto nacional + YPF + bonos soberanos + inversión mixta',
+    mainSource: 'Escenario de referencia a diez años. Análisis interno sin presupuesto operativo',
     color: '#0ea5e9', slug: 'plangeo-posicionamiento-geopolitico',
     missionSlug: 'instituciones-y-futuro', secondaryMissionSlug: 'produccion-y-suelo-vivo', temporalOrder: 'transicion', priority: 'media', state: 'ambar',
   },
   {
     id: 'PLANEN', name: 'Plan Nacional de Soberanía Energética', ordinal: 13,
-    category: 'infraestructura', agency: 'ANEN', agencyFull: 'Agencia Nacional de Energía y Transición de Matriz',
+    category: 'infraestructura', agency: 'ANEN', agencyFull: 'Agencia Nacional de Energía y Frontera Tecnológica',
     organMetaphor: 'energía', organLabel: 'Energy',
-    status: 'PUBLISHED', budgetLow: 45000, budgetHigh: 76000, timelineYears: 15,
+    status: 'PUBLISHED', budgetLow: 45700, budgetHigh: 76500, timelineYears: 15,
     // 0,70% = ANEN 0,50% (PLANEN:1471) + LANEF 0,20% de I+D (PLANEN:791, :1489).
     // Van sumados en un solo valor: el parser lee dos números como rango bajo-alto.
     legalInstruments: 1, constitutionalFloor: '0.70% PBI',
-    mainSource: 'Inversión privada condicionada (35%) + multilaterales + reasignación subsidios',
+    mainSource: 'USD 28.000–48.000M de fuentes potenciales. El retrofit se contabiliza en PLANVIV',
     color: '#64748b', slug: 'planen-soberania-energetica',
     missionSlug: 'la-base-esta', secondaryMissionSlug: 'produccion-y-suelo-vivo', temporalOrder: 'transicion', priority: 'media', state: 'ambar',
   },
@@ -219,13 +218,10 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLANSEG', name: 'Plan Nacional de Seguridad Ciudadana', ordinal: 14,
     category: 'instituciones', agency: 'ANSEG', agencyFull: 'Agencia Nacional de Seguridad Ciudadana',
     organMetaphor: 'guardián', organLabel: 'Guardian',
-    status: 'PUBLISHED', budgetLow: 3000, budgetHigh: 6000, timelineYears: 15,
-    // 1,50% es el piso que declara PLANSEG:1052. El costo fiscal NUEVO neto es
-    // 0,05-0,10% porque el resto es reasignación de gasto que ya se ejecuta
-    // (PRESUPUESTO_CONSOLIDADO_BASTA.md nota 3). El campo guarda el bruto: es la
-    // obligación legal. El neto se discute en el consolidado, no acá.
+    status: 'PUBLISHED', budgetLow: 21100, budgetHigh: 35750, timelineYears: 15,
+    // Declaración original de PLANSEG. PLANPACTO §4 sustituye los pisos individuales.
     legalInstruments: 1, constitutionalFloor: '1.50% PBI',
-    mainSource: 'Reasignación gasto seguridad (60%) + presupuesto nacional + multilaterales',
+    mainSource: 'Partidas nacionales y ahorros verificados. Se excluyen los ingresos hipotéticos de PLANSUS',
     color: '#6366f1', slug: 'planseg-seguridad-ciudadana',
     missionSlug: 'la-base-esta', secondaryMissionSlug: 'instituciones-y-futuro', temporalOrder: 'emergencia', priority: 'alta', state: 'ambar',
   },
@@ -233,9 +229,9 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLANVIV', name: 'Plan Nacional de Vivienda Digna', ordinal: 15,
     category: 'infraestructura', agency: 'ANVIV', agencyFull: 'Agencia Nacional de Vivienda y Hábitat',
     organMetaphor: 'refugio', organLabel: 'Shelter',
-    status: 'PUBLISHED', budgetLow: 80000, budgetHigh: 120000, timelineYears: 15,
+    status: 'PUBLISHED', budgetLow: 71500, budgetHigh: 112000, timelineYears: 15,
     legalInstruments: 2, constitutionalFloor: '2.00% PBI',
-    mainSource: 'Autofinanciamiento repagos (40%) + inversión privada (25%) + presupuesto (20%)',
+    mainSource: 'Cobros y créditos potenciales, partidas y bonos verificados. Sin anticipo de regalías',
     color: '#64748b', slug: 'planviv-vivienda-digna',
     missionSlug: 'la-base-esta', temporalOrder: 'emergencia', priority: 'alta', state: 'verde',
   },
@@ -253,9 +249,9 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLANMESA', name: 'Plan Nacional de Mesa Civil', ordinal: 17,
     category: 'instituciones', agency: 'AMCC', agencyFull: 'Agencia de Mesa y Cédula Civil',
     organMetaphor: 'corteza deliberativa', organLabel: 'Deliberative Cortex',
-    status: 'PUBLISHED', budgetLow: 4200, budgetHigh: 6800, timelineYears: 15,
+    status: 'PUBLISHED', budgetLow: 420, budgetHigh: 630, timelineYears: 1,
     legalInstruments: 3, constitutionalFloor: '0.07% PBI',
-    mainSource: 'Piso constitucional + dietas de servicio + presupuesto nacional',
+    mainSource: 'Operación anual en régimen por convenios y reasignaciones. Escalón 7 compartido con PLANMEMORIA',
     color: '#8b5cf6', slug: 'planmesa-mesa-civil',
     missionSlug: 'instituciones-y-futuro', temporalOrder: 'transicion', priority: 'alta', state: 'verde',
   },
@@ -277,7 +273,7 @@ export const PLAN_NODES: PlanNode[] = [
     // 0,45% es el piso (PLANCUIDADO:515, :591). El 0,75-1,1% que estaba acá es la
     // inversión estimada de régimen pleno de la tesis: otro número, otro campo.
     legalInstruments: 5, constitutionalFloor: '0.45% PBI',
-    mainSource: 'Piso constitucional + Fondo Federal de Cuidado + jornada 6+2 a empleadores',
+    mainSource: 'Fondo Federal de Cuidado y partidas aprobadas. Jornada 6+2 voluntaria',
     color: '#ec4899', slug: 'plancuidado-cuidado-vinculo',
     missionSlug: 'la-base-esta', secondaryMissionSlug: 'infancia-escuela-cultura', temporalOrder: 'transicion', priority: 'alta', state: 'verde',
   },
@@ -285,9 +281,9 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLANMEMORIA', name: 'Plan Nacional de Memoria Operativa', ordinal: 20,
     category: 'cultura', agency: 'ANM', agencyFull: 'Agencia Nacional de Memoria',
     organMetaphor: 'columna memorial', organLabel: 'Memorial Spine',
-    status: 'PUBLISHED', budgetLow: 6800, budgetHigh: 9200, timelineYears: 15,
+    status: 'PUBLISHED', budgetLow: 792, budgetHigh: 1184, timelineYears: 1,
     legalInstruments: 2, constitutionalFloor: '0.10-0.14% PBI',
-    mainSource: 'Piso constitucional + convenios universidades + Archivo General de la Nación',
+    mainSource: 'Operación anual en régimen por convenios y partidas. Escalón 7 compartido con PLANMESA',
     color: '#a78bfa', slug: 'planmemoria-memoria-operativa',
     missionSlug: 'instituciones-y-futuro', secondaryMissionSlug: 'infancia-escuela-cultura', temporalOrder: 'transicion', priority: 'alta', state: 'verde',
   },
@@ -297,7 +293,7 @@ export const PLAN_NODES: PlanNode[] = [
     organMetaphor: 'raíz territorial', organLabel: 'Territorial Root',
     status: 'PUBLISHED', budgetLow: 18000, budgetHigh: 28000, timelineYears: 15,
     legalInstruments: 6, constitutionalFloor: '0.20% PBI',
-    mainSource: 'Fondo Soberano Ciudadano (regalías extractivas) — autofinancia + genera dividendo',
+    mainSource: 'Regalías auditadas y transferidas al fondo único. Dividendo sujeto al ingreso y la reserva',
     color: '#84cc16', slug: 'planter-tierra-subsuelo-soberania',
     missionSlug: 'la-base-esta', secondaryMissionSlug: 'instituciones-y-futuro', temporalOrder: 'transicion', priority: 'alta', state: 'ambar',
   },
@@ -305,9 +301,9 @@ export const PLAN_NODES: PlanNode[] = [
     id: 'PLANMOV', name: 'Plan Nacional de Movilidad, Logística y Conectividad Territorial (v2.0)', ordinal: 22,
     category: 'infraestructura', agency: 'ANMov', agencyFull: 'Agencia Nacional de Movilidad',
     organMetaphor: 'arterias', organLabel: 'Arteries',
-    status: 'PUBLISHED', budgetLow: 80000, budgetHigh: 104000, timelineYears: 20,
+    status: 'PUBLISHED', budgetLow: 104000, budgetHigh: 104000, timelineYears: 20,
     legalInstruments: 9, constitutionalFloor: '0.50% PBI',
-    mainSource: 'Presupuesto nacional + multilaterales (BID/CAF/BM) + BAMD + BLF + peaje fluvial + Canon de Automatización Logística',
+    mainSource: 'Escenario pleno a veinte años. Las obras requieren partidas o contratos. El ferrocarril no tiene asignación del fondo soberano.',
     color: '#0891b2', slug: 'planmov-movilidad-logistica',
     missionSlug: 'la-base-esta', secondaryMissionSlug: 'produccion-y-suelo-vivo', temporalOrder: 'transicion', priority: 'alta', state: 'ambar',
   },
@@ -337,7 +333,7 @@ export const PLAN_NODES: PlanNode[] = [
     // Sin piso propio: entra como eje intergeneracional DENTRO de la Escalera de
     // PLANPACTO. Dos reglas de reparto paralelas se contradicen en la primera recesión.
     legalInstruments: 7, constitutionalFloor: null,
-    mainSource: 'Sistema previsional (~45% del presupuesto nacional) + FGS con tope del 8% para PLAN24CN + Dote',
+    mainSource: 'Sistema previsional y Dote. El tope del 8% del FGS para ciudades no autoriza desembolsos',
     color: '#a855f7', slug: 'planarco-arco-de-la-vida',
     missionSlug: 'instituciones-y-futuro', secondaryMissionSlug: 'la-base-esta', temporalOrder: 'transicion', priority: 'alta', state: 'ambar',
   },
@@ -361,7 +357,7 @@ export const PLAN_NODES: PlanNode[] = [
     // Sin piso: diferido a Visión 2040+. Su techo lo fija la fuente que extingue —
     // la publicidad oficial consolidada, USD 450M/año.
     legalInstruments: 3, constitutionalFloor: null,
-    mainSource: 'Extinción de la publicidad oficial consolidada (USD 450M/año) en cinco años; el remanente vuelve a la Fuente 1 del ecosistema',
+    mainSource: 'La preparación requiere reasignación efectiva de pauta. USD 450M anuales es el techo potencial',
     color: '#eab308', slug: 'planfoco-palabra-publica-biblioteca-viva',
     missionSlug: 'infancia-escuela-cultura', secondaryMissionSlug: 'instituciones-y-futuro', temporalOrder: 'transicion', priority: 'media', state: 'ambar',
   },
@@ -375,7 +371,7 @@ export const PLAN_NODES: PlanNode[] = [
     // una partida anual, y se rompe hacia el lado seguro — sin plata deja de fichar
     // y de publicar el Tablero, y el año que el Tablero no sale la Ventana no abre.
     legalInstruments: 2, constitutionalFloor: null,
-    mainSource: 'Partida anual de la Escalera de PLANPACTO para ANAR y el Cuerpo de Scouts (USD 30-60M/año); la tierra sale de la valorización de suelo de PLAN24CN y la exención es renuncia fiscal, no partida',
+    mainSource: 'ANAR y Scouts sujetos a partida anual de USD 30–60M. Lotes diferidos con PLAN24CN y exenciones pendientes de costeo',
     color: '#f97316', slug: 'planpuerta-arraigo-talento-poblamiento',
     missionSlug: 'instituciones-y-futuro', secondaryMissionSlug: 'territorio-legible', temporalOrder: 'transicion', priority: 'media', state: 'ambar',
   },
@@ -391,38 +387,38 @@ export const PLAN_NODES: PlanNode[] = [
 
 export const DEPENDENCIES: Dependency[] = [
   // PLANDIG as nervous system (9 dependents)
-  { id: 'd01', source: 'PLANMON', target: 'PLANDIG', nature: 'CRITICAL', type: 'TECHNICAL', description: 'SAPI payment rails — backbone del Pulso' },
-  { id: 'd02', source: 'PLANEB', target: 'PLANDIG', nature: 'CRITICAL', type: 'TECHNICAL', description: 'Protocolo Bastardo requiere infraestructura digital soberana' },
-  { id: 'd03', source: 'PLAN24CN', target: 'PLANDIG', nature: 'CRITICAL', type: 'TECHNICAL', description: 'Ciudades inteligentes necesitan IDS + SAPI + El Mapa' },
-  { id: 'd04', source: 'PLANAGUA', target: 'PLANDIG', nature: 'CRITICAL', type: 'DATA', description: 'Red IoT y Gemelo Digital del Agua sobre nodos soberanos' },
-  { id: 'd05', source: 'PLANJUS', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Plataforma digital de resolución y modelo IA legal' },
+  { id: 'd01', source: 'PLANMON', target: 'PLANDIG', nature: 'CRITICAL', type: 'TECHNICAL', description: 'La prueba del Pulso admite datos de laboratorio. El servicio de pagos completo requiere estadio B y autorización posterior.' },
+  { id: 'd02', source: 'PLANEB', target: 'PLANDIG', nature: 'CRITICAL', type: 'TECHNICAL', description: 'El piloto de la Red usa registros auditables. Los servicios federados y la cadena de bloques son opciones para una etapa posterior.' },
+  { id: 'd03', source: 'PLAN24CN', target: 'PLANDIG', nature: 'CRITICAL', type: 'TECHNICAL', description: 'La conectividad, la identidad digital y los pagos se estudian en el diseño. No hay infraestructura de ciudades comprometida.' },
+  { id: 'd04', source: 'PLANAGUA', target: 'PLANDIG', nature: 'CRITICAL', type: 'DATA', description: 'El Gemelo Digital admite nube convencional con datos anonimizados. La infraestructura soberana pertenece a una fase posterior' },
+  { id: 'd05', source: 'PLANJUS', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Intercambio de expedientes con consentimiento en materias habilitadas. LANIA queda para el estadio B.' },
   { id: 'd06', source: 'PLANSEG', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Body cams, video IA, sensores urbanos sobre infra soberana' },
-  { id: 'd07', source: 'PLANVIV', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Housing OS y títulos digitales de propiedad' },
-  { id: 'd08', source: 'PLANEN', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Smart grid IoT y Tablero Nacional de Energía' },
-  { id: 'd09', source: 'PLANEDU', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Plataforma de Aprendizaje Adaptativo (PAA)' },
+  { id: 'd07', source: 'PLANVIV', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Registro de vivienda y firma con mecanismos transitorios hasta contar con infraestructura habilitada.' },
+  { id: 'd08', source: 'PLANEN', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Interoperabilidad de la telemetría de energía y del tablero en la etapa autorizada.' },
+  { id: 'd09', source: 'PLANEDU', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Los registros de asistencia y el apoyo docente pueden funcionar sin la nube soberana. La plataforma adaptativa requiere evaluación posterior.' },
 
   // PLANJUS as immune system
-  { id: 'd10', source: 'PLANEB', target: 'PLANJUS', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Resolución de disputas de usuarios de cada Bastarda' },
+  { id: 'd10', source: 'PLANEB', target: 'PLANJUS', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'La vía voluntaria de PLANJUS se incorpora sólo en materias habilitadas. Mientras tanto rige la vía ordinaria' },
   { id: 'd11', source: 'PLANMON', target: 'PLANJUS', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Disputas financieras y enforcement on-chain' },
-  { id: 'd12', source: 'PLANSUS', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Conflictos de licencias y zonificación de sustancias' },
-  { id: 'd13', source: 'PLANVIV', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Disputas de propiedad, derechos de inquilinos' },
+  { id: 'd12', source: 'PLANSUS', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Licencias y zonificación en un escenario diferido. Interviene la vía ordinaria salvo habilitación y consentimiento' },
+  { id: 'd13', source: 'PLANVIV', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Alquileres y desalojos en JUS-2 al habilitarse la materia, con 45 días y alternativa habitacional obligatoria' },
 
   // PLANMON ↔ PLANEB bridge
   { id: 'd14', source: 'PLANMON', target: 'PLANEB', nature: 'CRITICAL', type: 'FINANCIAL', description: 'Bastarda Financiera es nodo ancla del Pulso' },
   { id: 'd15', source: 'PLANEB', target: 'PLANMON', nature: 'IMPORTANT', type: 'FINANCIAL', description: 'Red Bastarda provee infraestructura anti-inflacionaria al costo' },
 
   // PLANSEG ↔ PLANSUS (most dangerous)
-  { id: 'd16', source: 'PLANSUS', target: 'PLANSEG', nature: 'CRITICAL', type: 'TEMPORAL', description: 'PLANSEG debe tener 250+ EB operativas 12 meses ANTES de legalización' },
-  { id: 'd17', source: 'PLANSUS', target: 'PLANSEG', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Protocolo de transición narco sincronizado GREEN/YELLOW/RED' },
+  { id: 'd16', source: 'PLANSUS', target: 'PLANSEG', nature: 'CRITICAL', type: 'TEMPORAL', description: 'Revisar el escenario comercial requiere el Gate 2 firmado y al menos 250 estaciones operativas durante doce meses' },
+  { id: 'd17', source: 'PLANSUS', target: 'PLANSEG', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Coordinación institucional para un escenario diferido, sin ingresos para la estabilización' },
 
   // PLANEN
   { id: 'd18', source: 'PLAN24CN', target: 'PLANEN', nature: 'CRITICAL', type: 'TECHNICAL', description: 'Bastarda Energética antes de que la primera ciudad reciba residentes' },
-  { id: 'd19', source: 'PLANMON', target: 'PLANEN', nature: 'CRITICAL', type: 'FINANCIAL', description: 'Regalías energéticas (USD 800M-3500M+/año) capitalizan Fondo Soberano' },
+  { id: 'd19', source: 'PLANMON', target: 'PLANEN', nature: 'CRITICAL', type: 'FINANCIAL', description: 'Las regalías sólo se incorporan al fondo único de PLANTER tras auditoría y giro efectivo. PLANMON aporta el marco monetario' },
 
   // PLANREP as fiscal engine
-  { id: 'd20', source: 'PLANEDU', target: 'PLANREP', nature: 'CRITICAL', type: 'FINANCIAL', description: '15% del ahorro neto de PLANREP financia educación' },
-  { id: 'd21', source: 'PLANVIV', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'Artesanos del Refugio construyen y retrofitean viviendas' },
-  { id: 'd22', source: 'PLANSEG', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'Oficiales de enforcement reconvertidos a seguridad comunitaria' },
+  { id: 'd20', source: 'PLANEDU', target: 'PLANREP', nature: 'CRITICAL', type: 'FINANCIAL', description: 'F06 sólo tras superávit neto sostenido de PLANREP, verificación y asignación. Primera ventana proyectada en 2032–2036' },
+  { id: 'd21', source: 'PLANVIV', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'Disponibilidad de egresados por oficio y región sujeta a verificación. Los instructores no se cuentan como egresados' },
+  { id: 'd22', source: 'PLANSEG', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'La reconversión de personal depende de las plazas y partidas verificadas' },
   { id: 'd23', source: 'PLANEDU', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'Graduados PLANREP se convierten en Maestros de Oficio' },
 
   // PLAN24CN dependencies
@@ -431,14 +427,14 @@ export const DEPENDENCIES: Dependency[] = [
   { id: 'd26', source: 'PLAN24CN', target: 'PLANEB', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Ciudades nacen Bastarda-nativas: todos los servicios al costo' },
 
   // PLANVIV transversal
-  { id: 'd27', source: 'PLANVIV', target: 'PLANMON', nature: 'IMPORTANT', type: 'FINANCIAL', description: 'Crédito Hipotecario Bastardo denominado en peso-canasta (necesario en Fase 1, no en pre-fase de censo)' },
-  { id: 'd28', source: 'PLANVIV', target: 'PLANEB', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Bastarda Inmobiliaria usa Protocolo Bastardo para fideicomiso perpetuo (ambos lanzan Año 0)' },
+  { id: 'd27', source: 'PLANVIV', target: 'PLANMON', nature: 'IMPORTANT', type: 'FINANCIAL', description: 'Canasta-Lite puede mantenerse. En el escenario de peso-canasta, la Bastarda Financiera publica la referencia hipotecaria' },
+  { id: 'd28', source: 'PLANVIV', target: 'PLANEB', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'La Bastarda Inmobiliaria adopta el protocolo de fideicomiso cuando se habilite el servicio' },
   { id: 'd29', source: 'PLANVIV', target: 'PLANAGUA', nature: 'IMPORTANT', type: 'TECHNICAL', description: '1800 urbanizaciones necesitan co-ejecución hídrica con ANAGUA' },
   { id: 'd30', source: 'PLANVIV', target: 'PLANSEG', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'CPTED (prevención por diseño ambiental) en urbanizaciones' },
 
   // PLANGEO exports
-  { id: 'd31', source: 'PLANGEO', target: 'PLANDIG', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'ArgenCloud como producto exportable para Red Soberana' },
-  { id: 'd32', source: 'PLANGEO', target: 'PLANSUS', nature: 'IMPORTANT', type: 'LEGAL', description: 'Cascada diplomática para denuncia de convenciones de drogas' },
+  { id: 'd31', source: 'PLANGEO', target: 'PLANDIG', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'La eventual exportación de ArgenCloud se revisa desde 2040, con estadio B habilitado.' },
+  { id: 'd32', source: 'PLANGEO', target: 'PLANSUS', nature: 'IMPORTANT', type: 'LEGAL', description: 'Estudio de las convenciones internacionales dentro del escenario diferido, sin denuncia ni fecha comprometidas.' },
   { id: 'd33', source: 'PLANGEO', target: 'PLANMON', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Peso-canasta regional para comercio Mercosur' },
   { id: 'd34', source: 'PLANGEO', target: 'PLANEB', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Protocolo Bastardo como estándar internacional open-source' },
 
@@ -450,8 +446,8 @@ export const DEPENDENCIES: Dependency[] = [
 
   // Cross-cutting data flows
   { id: 'd39', source: 'PLANISV', target: 'PLANMON', nature: 'IMPORTANT', type: 'DATA', description: 'Datos de producción agrícola alimentan canasta del peso-canasta' },
-  { id: 'd40', source: 'PLANSUS', target: 'PLANMON', nature: 'IMPORTANT', type: 'FINANCIAL', description: 'Recaudación fiscal de sustancias capitaliza Fondo Soberano' },
-  { id: 'd41', source: 'PLANSAL', target: 'PLANSUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Sustancias como herramienta terapéutica; psicodélicos para salud mental' },
+  { id: 'd40', source: 'PLANSUS', target: 'PLANMON', nature: 'IMPORTANT', type: 'FINANCIAL', description: 'Marco monetario para un escenario diferido. El Fondo Soberano Ciudadano no recibe ingresos de PLANSUS en la cartera vigente' },
+  { id: 'd41', source: 'PLANSAL', target: 'PLANSUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Investigación por convenio y reducción de daños bajo PLANSAL, con partida sanitaria independiente de ventas' },
 
   // PLANMESA (Mesa Civil) — capa deliberativa que alimenta todos los mandatos
   { id: 'd42', source: 'PLANMESA', target: 'PLANDIG', nature: 'CRITICAL', type: 'TECHNICAL', description: 'Plataforma técnica para auto-postulación, Credencial de Materia y Cédula Civil' },
@@ -492,7 +488,7 @@ export const DEPENDENCIES: Dependency[] = [
   { id: 'd69', source: 'PLANMOV', target: 'PLANMESA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Mesas Civiles de Corredor deciden priorización de reactivación ferroviaria' },
   { id: 'd70', source: 'PLANMOV', target: 'PLANMEMORIA', nature: 'IMPORTANT', type: 'DATA', description: 'Archivo Técnico Ferroviario con depósitos de ex-ferroviarios tipo Héctor' },
   { id: 'd71', source: 'PLANMOV', target: 'PLANEN', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Rieles como columna múltiple: tendido eléctrico y fibra sobre misma traza; electrificación masiva de red ferroviaria reactivada' },
-  { id: 'd72', source: 'PLANMOV', target: 'PLANDIG', nature: 'CRITICAL', type: 'TECHNICAL', description: 'Plataforma técnica para gestión de MKC, BLF y Red Federal de Puertos; LNMA (Laboratorio Nacional de Movilidad Autónoma) se monta sobre LANIA como capa vertical con data-logging obligatorio en ArgenCloud' },
+  { id: 'd72', source: 'PLANMOV', target: 'PLANDIG', nature: 'CRITICAL', type: 'TECHNICAL', description: 'Los servicios básicos de movilidad admiten registro local. LANIA y ArgenCloud requieren estadio B y una decisión sobre la línea de autonomía.' },
   { id: 'd73', source: 'PLANMOV', target: 'PLANREP', nature: 'CRITICAL', type: 'LABOR', description: 'Reconversión de cuadros técnicos ferroviarios y portuarios + Ruta "Reconversión Móvil" que absorbe 500.000 transportistas desplazados por automatización (PPM financiada por FRM)' },
   { id: 'd74', source: 'PLANMOV', target: 'PLANEB', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Bastarda Logística Federal y Bastarda Fluvial como canales at-cost + BAMD (Bastarda de Activos Móviles Disponibles) como forma bastarda piloto; Canon de Automatización Logística replicable a otros sectores' },
 
@@ -508,33 +504,33 @@ export const DEPENDENCIES: Dependency[] = [
   // ============================================================================
 
   // Inversas de PLANDIG (sistema nervioso) → consumidores
-  { id: 'd77', kind: 'provides', source: 'PLANDIG', target: 'PLANMON', nature: 'CRITICAL', type: 'TECHNICAL', description: 'IDS provee los nodos soberanos sobre los cuales corren los rieles SAPI y el registro del Pulso monetario' },
-  { id: 'd78', kind: 'provides', source: 'PLANDIG', target: 'PLANEB', nature: 'CRITICAL', type: 'TECHNICAL', description: 'IDS provee el substrato on-chain y los servicios federados que el Protocolo Bastardo necesita para operar sin dependencias extranjeras' },
-  { id: 'd79', kind: 'provides', source: 'PLANDIG', target: 'PLAN24CN', nature: 'CRITICAL', type: 'TECHNICAL', description: 'IDS + SAPI + El Mapa proveen la capa operativa de las ciudades inteligentes antes de que reciban residentes' },
-  { id: 'd80', kind: 'provides', source: 'PLANDIG', target: 'PLANAGUA', nature: 'CRITICAL', type: 'DATA', description: 'ArgenCloud y la Red IoT soberana alojan el Gemelo Digital del Agua y la telemetría de cuencas' },
-  { id: 'd81', kind: 'provides', source: 'PLANDIG', target: 'PLANJUS', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'LANIA y la plataforma de Resolución Popular proveen el modelo IA legal y la traza digital de disputas' },
+  { id: 'd77', kind: 'provides', source: 'PLANDIG', target: 'PLANMON', nature: 'CRITICAL', type: 'TECHNICAL', description: 'La prueba del Pulso admite datos de laboratorio. El servicio de pagos completo requiere estadio B y autorización posterior.' },
+  { id: 'd78', kind: 'provides', source: 'PLANDIG', target: 'PLANEB', nature: 'CRITICAL', type: 'TECHNICAL', description: 'El piloto de la Red usa registros auditables. Los servicios federados y la cadena de bloques son opciones para una etapa posterior.' },
+  { id: 'd79', kind: 'provides', source: 'PLANDIG', target: 'PLAN24CN', nature: 'CRITICAL', type: 'TECHNICAL', description: 'La conectividad, la identidad digital y los pagos se estudian en el diseño. No hay infraestructura de ciudades comprometida.' },
+  { id: 'd80', kind: 'provides', source: 'PLANDIG', target: 'PLANAGUA', nature: 'CRITICAL', type: 'DATA', description: 'El Gemelo Digital admite nube convencional con datos anonimizados. La infraestructura soberana pertenece a una fase posterior' },
+  { id: 'd81', kind: 'provides', source: 'PLANDIG', target: 'PLANJUS', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Intercambio de expedientes con consentimiento en materias habilitadas. LANIA queda para el estadio B.' },
   { id: 'd82', kind: 'provides', source: 'PLANDIG', target: 'PLANSEG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Red soberana provee cadena de custodia criptográfica a body cams, video IA y sensores urbanos' },
-  { id: 'd83', kind: 'provides', source: 'PLANDIG', target: 'PLANVIV', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Housing OS y el registro digital de títulos de propiedad corren sobre nodos IDS con firma criptográfica soberana' },
-  { id: 'd84', kind: 'provides', source: 'PLANDIG', target: 'PLANEN', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'IDS provee Smart Grid IoT y Tablero Nacional de Energía con telemetría en tiempo real sobre nodos federados' },
-  { id: 'd85', kind: 'provides', source: 'PLANDIG', target: 'PLANEDU', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Plataforma de Aprendizaje Adaptativo (PAA) corre sobre ArgenCloud con modelos educativos abiertos y gobernanza pública' },
+  { id: 'd83', kind: 'provides', source: 'PLANDIG', target: 'PLANVIV', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Registro de vivienda y firma con mecanismos transitorios hasta contar con infraestructura habilitada.' },
+  { id: 'd84', kind: 'provides', source: 'PLANDIG', target: 'PLANEN', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Interoperabilidad de la telemetría de energía y del tablero en la etapa autorizada.' },
+  { id: 'd85', kind: 'provides', source: 'PLANDIG', target: 'PLANEDU', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Los registros de asistencia y el apoyo docente pueden funcionar sin la nube soberana. La plataforma adaptativa requiere evaluación posterior.' },
 
   // Inversas de PLANJUS (sistema inmunológico) → demandantes de justicia
-  { id: 'd86', kind: 'provides', source: 'PLANJUS', target: 'PLANEB', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Resolución Popular resuelve disputas de usuarios de cada Bastarda en primera instancia no-jurisdiccional, con apelación a JUS formal' },
+  { id: 'd86', kind: 'provides', source: 'PLANJUS', target: 'PLANEB', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'La vía voluntaria de PLANJUS se incorpora sólo en materias habilitadas. Mientras tanto rige la vía ordinaria' },
   { id: 'd87', kind: 'provides', source: 'PLANJUS', target: 'PLANMON', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Sala Financiera de JUS arbitra disputas on-chain del Pulso y del Fondo Soberano con enforcement automatizado' },
-  { id: 'd88', kind: 'provides', source: 'PLANJUS', target: 'PLANSUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Sala de Sustancias resuelve conflictos de licencias, zonificación y disputas comunitarias sobre uso de sustancias' },
-  { id: 'd89', kind: 'provides', source: 'PLANJUS', target: 'PLANVIV', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Sala de Propiedad resuelve disputas de inquilinos, fideicomisos y títulos digitales de vivienda' },
+  { id: 'd88', kind: 'provides', source: 'PLANJUS', target: 'PLANSUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Licencias y zonificación en un escenario diferido. Interviene la vía ordinaria salvo habilitación y consentimiento' },
+  { id: 'd89', kind: 'provides', source: 'PLANJUS', target: 'PLANVIV', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Alquileres y desalojos en JUS-2 al habilitarse la materia, con 45 días y alternativa habitacional obligatoria' },
 
   // Inversa de PLANSUS→PLANSEG (d16/d17 comparten esta inversa)
-  { id: 'd90', kind: 'provides', source: 'PLANSEG', target: 'PLANSUS', nature: 'CRITICAL', type: 'TEMPORAL', description: 'Reforma policial + 250+ EB operativas + protocolo GREEN/YELLOW/RED son precondición para la legalización escalonada: PLANSEG marca el pulso temporal de la transición narco' },
+  { id: 'd90', kind: 'provides', source: 'PLANSEG', target: 'PLANSUS', nature: 'CRITICAL', type: 'TEMPORAL', description: 'Revisar el escenario comercial requiere el Gate 2 firmado y al menos 250 estaciones operativas durante doce meses' },
 
   // Inversas de PLANEN
   { id: 'd91', kind: 'provides', source: 'PLANEN', target: 'PLAN24CN', nature: 'CRITICAL', type: 'TECHNICAL', description: 'Bastarda Energética y red 100% renovable provistas antes de que cada Ciudad Nueva reciba residentes' },
-  { id: 'd92', kind: 'provides', source: 'PLANEN', target: 'PLANMON', nature: 'CRITICAL', type: 'FINANCIAL', description: 'Regalías energéticas (USD 800M-3500M+/año) por hidrocarburos, minería y renovables capitalizan el Fondo Soberano Ciudadano' },
+  { id: 'd92', kind: 'provides', source: 'PLANEN', target: 'PLANMON', nature: 'CRITICAL', type: 'FINANCIAL', description: 'Las regalías sólo se incorporan al fondo único de PLANTER tras auditoría y giro efectivo. PLANMON aporta el marco monetario' },
 
   // Inversas de PLANREP (motor fiscal)
-  { id: 'd93', kind: 'provides', source: 'PLANREP', target: 'PLANEDU', nature: 'CRITICAL', type: 'FINANCIAL', description: '15% del ahorro neto fiscal de la reconversión financia el lanzamiento de PLANEDU; además los graduados del Camino se convierten en Maestros de Oficio docentes' },
-  { id: 'd94', kind: 'provides', source: 'PLANREP', target: 'PLANVIV', nature: 'IMPORTANT', type: 'LABOR', description: 'Artesanos del Refugio formados por PLANREP construyen y retrofitean las 1800 urbanizaciones planificadas' },
-  { id: 'd95', kind: 'provides', source: 'PLANREP', target: 'PLANSEG', nature: 'IMPORTANT', type: 'LABOR', description: 'Oficiales reconvertidos de fuerzas desmanteladas migran a seguridad comunitaria y enforcement sin violencia' },
+  { id: 'd93', kind: 'provides', source: 'PLANREP', target: 'PLANEDU', nature: 'CRITICAL', type: 'FINANCIAL', description: 'F06 sólo tras superávit neto sostenido de PLANREP, verificación y asignación. Primera ventana proyectada en 2032–2036' },
+  { id: 'd94', kind: 'provides', source: 'PLANREP', target: 'PLANVIV', nature: 'IMPORTANT', type: 'LABOR', description: 'Disponibilidad de egresados por oficio y región sujeta a verificación. Los instructores no se cuentan como egresados' },
+  { id: 'd95', kind: 'provides', source: 'PLANREP', target: 'PLANSEG', nature: 'IMPORTANT', type: 'LABOR', description: 'La reconversión de personal depende de las plazas y partidas verificadas' },
 
   // Inversas de PLAN24CN
   { id: 'd96', kind: 'provides', source: 'PLANISV', target: 'PLAN24CN', nature: 'CRITICAL', type: 'TECHNICAL', description: 'Suelo regenerado y balances agua-suelo-carbono recalibrados se destinan a agricultura urbana y anillos verdes de las Ciudades Nuevas' },
@@ -542,14 +538,14 @@ export const DEPENDENCIES: Dependency[] = [
   { id: 'd98', kind: 'provides', source: 'PLANEB', target: 'PLAN24CN', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Red Bastarda aloja al costo todos los servicios urbanos de las 24 ciudades: energía, agua, telecomunicaciones y transporte' },
 
   // Inversas de PLANVIV (transversal)
-  { id: 'd99', kind: 'provides', source: 'PLANMON', target: 'PLANVIV', nature: 'IMPORTANT', type: 'FINANCIAL', description: 'Peso-canasta denomina el Crédito Hipotecario Bastardo; el Pulso provee liquidez estable a la vivienda familiar' },
-  { id: 'd100', kind: 'provides', source: 'PLANEB', target: 'PLANVIV', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Protocolo Bastardo implementa el fideicomiso perpetuo de la Bastarda Inmobiliaria: propiedad perpetua del ocupante, no especulable' },
+  { id: 'd99', kind: 'provides', source: 'PLANMON', target: 'PLANVIV', nature: 'IMPORTANT', type: 'FINANCIAL', description: 'Canasta-Lite puede mantenerse. En el escenario de peso-canasta, la Bastarda Financiera publica la referencia hipotecaria' },
+  { id: 'd100', kind: 'provides', source: 'PLANEB', target: 'PLANVIV', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'La Bastarda Inmobiliaria adopta el protocolo de fideicomiso cuando se habilite el servicio' },
   { id: 'd101', kind: 'provides', source: 'PLANAGUA', target: 'PLANVIV', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Co-ejecución hídrica con ANAGUA para las 1800 urbanizaciones nuevas: conexión, tratamiento y rehúso' },
   { id: 'd102', kind: 'provides', source: 'PLANSEG', target: 'PLANVIV', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Protocolos CPTED (prevención del delito por diseño ambiental) aplicados en urbanizaciones y retrofits' },
 
   // Inversas de PLANGEO (modelo que se exporta)
-  { id: 'd103', kind: 'provides', source: 'PLANDIG', target: 'PLANGEO', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'IDS produce ArgenCloud como producto exportable que PLANGEO comercializa en la Red Soberana de América Latina' },
-  { id: 'd104', kind: 'provides', source: 'PLANSUS', target: 'PLANGEO', nature: 'IMPORTANT', type: 'LEGAL', description: 'Cuerpo legal de salida de convenciones internacionales de drogas provisto por PLANSUS permite a PLANGEO ejecutar la cascada diplomática' },
+  { id: 'd103', kind: 'provides', source: 'PLANDIG', target: 'PLANGEO', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'La eventual exportación de ArgenCloud se revisa desde 2040, con estadio B habilitado.' },
+  { id: 'd104', kind: 'provides', source: 'PLANSUS', target: 'PLANGEO', nature: 'IMPORTANT', type: 'LEGAL', description: 'Estudio de las convenciones internacionales dentro del escenario diferido, sin denuncia ni fecha comprometidas.' },
   { id: 'd105', kind: 'provides', source: 'PLANMON', target: 'PLANGEO', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Peso-canasta y Pulso son exportables como estándar monetario regional para el comercio Mercosur' },
   { id: 'd106', kind: 'provides', source: 'PLANEB', target: 'PLANGEO', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Protocolo Bastardo open-source es la pieza central del estándar internacional de empresas al costo que PLANGEO promociona' },
 
@@ -561,11 +557,11 @@ export const DEPENDENCIES: Dependency[] = [
 
   // Inversas de data/financial flows transversales
   { id: 'd111', kind: 'provides', source: 'PLANMON', target: 'PLANISV', nature: 'IMPORTANT', type: 'DATA', description: 'El Pulso consume la telemetría de producción agrícola y rendimientos de Suelo Vivo como insumo para la estabilidad del peso-canasta' },
-  { id: 'd112', kind: 'provides', source: 'PLANMON', target: 'PLANSUS', nature: 'IMPORTANT', type: 'FINANCIAL', description: 'El Fondo Soberano Ciudadano absorbe la recaudación fiscal de sustancias legalizadas como uno de sus pilares de capitalización' },
-  { id: 'd113', kind: 'provides', source: 'PLANSUS', target: 'PLANSAL', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'PLANSUS habilita el uso terapéutico de sustancias e incluidos psicodélicos; los protocolos clínicos resultantes alimentan la medicina mental de PLANSAL' },
+  { id: 'd112', kind: 'provides', source: 'PLANMON', target: 'PLANSUS', nature: 'IMPORTANT', type: 'FINANCIAL', description: 'Marco monetario para un escenario diferido. El Fondo Soberano Ciudadano no recibe ingresos de PLANSUS en la cartera vigente' },
+  { id: 'd113', kind: 'provides', source: 'PLANSUS', target: 'PLANSAL', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Investigación por convenio y reducción de daños bajo PLANSAL, con partida sanitaria independiente de ventas' },
 
   // Inversas de PLANMESA (ciclo LDEA)
-  { id: 'd114', kind: 'provides', source: 'PLANDIG', target: 'PLANMESA', nature: 'CRITICAL', type: 'TECHNICAL', description: 'IDS aloja la plataforma de auto-postulación, la Credencial de Materia y la Cédula Civil sobre nodos federados soberanos' },
+  { id: 'd114', kind: 'provides', source: 'PLANDIG', target: 'PLANMESA', nature: 'CRITICAL', type: 'TECHNICAL', description: 'PLANDIG provee infraestructura para la Cédula Civil y la Credencial de Materia conforme a permisos definidos por PLANMESA.' },
   { id: 'd115', kind: 'provides', source: 'PLANEDU', target: 'PLANMESA', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'A partir de Fase 1: PLANEDU construye la Capa de Estudio de la Credencial de Materia — currículum obligatorio y evaluación continua de servidores de Mesa' },
   { id: 'd116', kind: 'provides', source: 'PLANMEMORIA', target: 'PLANMESA', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'PLANMEMORIA opera la Consulta Ancestral obligatoria en Fase APRENDER: el archivo federado responde en cada ciclo LDEA' },
   { id: 'd117', kind: 'provides', source: 'PLANTALLER', target: 'PLANMESA', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Tallers son los ejecutores operativos de Fase EXPERIMENTAR: prototipan, miden y retornan hallazgos a Mesa' },
@@ -574,7 +570,7 @@ export const DEPENDENCIES: Dependency[] = [
 
   // Inversas de PLANTALLER (red productiva)
   { id: 'd120', kind: 'provides', source: 'PLANEB', target: 'PLANTALLER', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Red Bastarda es el canal de distribución at-cost de todo lo que produce la Red Taller: insumos a Bastardas y excedentes al mercado popular' },
-  { id: 'd121', kind: 'provides', source: 'PLANDIG', target: 'PLANTALLER', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Protocolo Taller corre sobre ArgenCloud como plataforma federada de inventario, hallazgos y coordinación inter-Taller' },
+  { id: 'd121', kind: 'provides', source: 'PLANDIG', target: 'PLANTALLER', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'El Protocolo Taller admite operación local y servicios del estadio A. La integración posterior depende de habilitación.' },
   { id: 'd122', kind: 'provides', source: 'PLANREP', target: 'PLANTALLER', nature: 'IMPORTANT', type: 'LABOR', description: 'Empleo público reconvertido se redirige hacia coordinación, mentoría técnica y gestión operativa de los Tallers federales' },
 
   // Inversas de PLANCUIDADO (capa cero del pacto)
@@ -582,17 +578,17 @@ export const DEPENDENCIES: Dependency[] = [
   { id: 'd124', kind: 'provides', source: 'PLANREP', target: 'PLANCUIDADO', nature: 'CRITICAL', type: 'LABOR', description: 'Cuidadoras domiciliarias informales son reconvertidas por PLANREP en Referentes Territoriales con salario, formación y protección' },
   { id: 'd125', kind: 'provides', source: 'PLANEDU', target: 'PLANCUIDADO', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'PLANEDU incluye currículum de cuidado desde primaria y formación inicial diferenciada para cada tipo de Pacto' },
   { id: 'd126', kind: 'provides', source: 'PLANJUS', target: 'PLANCUIDADO', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'JUS provee mediación de disputas de Pactos en primera instancia no-jurisdiccional antes de escalar al sistema formal' },
-  { id: 'd127', kind: 'provides', source: 'PLANDIG', target: 'PLANCUIDADO', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'IDS aloja el Registro Nacional de Vínculos, el Libro de Cuidado y la Alerta de Soledad Total con criptografía y consentimiento granular' },
+  { id: 'd127', kind: 'provides', source: 'PLANDIG', target: 'PLANCUIDADO', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'La plataforma del Libro de Cuidado debe respetar permisos y consentimiento. La identidad sólo autentica.' },
 
   // Inversas de PLANMEMORIA (archivo federado)
-  { id: 'd128', kind: 'provides', source: 'PLANDIG', target: 'PLANMEMORIA', nature: 'CRITICAL', type: 'TECHNICAL', description: 'IDS provee los 7 nodos federados con hash criptográfico resistente a borrado donde vive el archivo distribuido de la Memoria' },
+  { id: 'd128', kind: 'provides', source: 'PLANDIG', target: 'PLANMEMORIA', nature: 'CRITICAL', type: 'TECHNICAL', description: 'La infraestructura de PLANDIG puede alojar los siete nodos del Archivo según los criterios de PLANMEMORIA.' },
   { id: 'd129', kind: 'provides', source: 'PLANEDU', target: 'PLANMEMORIA', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'A partir de Fase 1: la escuela incorpora el rito cívico del Bastón Memorial a los 12 años como ceremonia de ingreso a la memoria activa' },
   { id: 'd130', kind: 'provides', source: 'PLANJUS', target: 'PLANMEMORIA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'JUS coopera con la Inscripción de Captura en investigaciones sin sustituir su función mnémica autónoma' },
 
   // Inversas de PLANTER (soberanía territorial)
   { id: 'd131', kind: 'provides', source: 'PLANSEG', target: 'PLANTER', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'PLANSEG extiende protección formal a defensores territoriales y amplía la Guardia Costera para soberanía marítima' },
   { id: 'd132', kind: 'provides', source: 'PLANJUS', target: 'PLANTER', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'JUS implementa la co-jurisdicción con derecho originario y arbitra disputas territoriales entre pueblos y Estado' },
-  { id: 'd133', kind: 'provides', source: 'PLANDIG', target: 'PLANTER', nature: 'CRITICAL', type: 'TECHNICAL', description: 'IDS provee monitoreo satelital soberano, registro ciudadano territorial y dashboard público del Dividendo del Suelo' },
+  { id: 'd133', kind: 'provides', source: 'PLANDIG', target: 'PLANTER', nature: 'CRITICAL', type: 'TECHNICAL', description: 'Soporte técnico para el registro territorial y el tablero de distribución cuando las líneas estén habilitadas.' },
   { id: 'd134', kind: 'provides', source: 'PLANCUIDADO', target: 'PLANTER', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'La red de Pactos reconoce y formaliza los parentescos interculturales de comunidades originarias como Pactos Interculturales' },
   { id: 'd135', kind: 'provides', source: 'PLANMEMORIA', target: 'PLANTER', nature: 'IMPORTANT', type: 'DATA', description: 'PLANMEMORIA aloja el Archivo Territorial con los depósitos testimoniales y documentales de comunidades originarias' },
   { id: 'd136', kind: 'provides', source: 'PLANTER', target: 'PLANMON', nature: 'IMPORTANT', type: 'FINANCIAL', description: 'El Dividendo del Suelo y el FSC son la palanca territorial que ancla al Fondo Soberano Ciudadano en activos reales' },
@@ -602,12 +598,12 @@ export const DEPENDENCIES: Dependency[] = [
   { id: 'd138', kind: 'provides', source: 'PLANMESA', target: 'PLANMOV', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Mesas Civiles de Corredor son los cuerpos deliberativos que priorizan la reactivación ferroviaria kilómetro por kilómetro' },
   { id: 'd139', kind: 'provides', source: 'PLANMEMORIA', target: 'PLANMOV', nature: 'IMPORTANT', type: 'DATA', description: 'Archivo Técnico Ferroviario (con depósitos de ex-ferroviarios) aloja el conocimiento operativo histórico de los 25.000 km de red' },
   { id: 'd140', kind: 'provides', source: 'PLANEN', target: 'PLANMOV', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Red eléctrica + fibra sobre la misma traza ferroviaria: PLANEN electrifica la red reactivada con energía renovable soberana' },
-  { id: 'd141', kind: 'provides', source: 'PLANDIG', target: 'PLANMOV', nature: 'CRITICAL', type: 'TECHNICAL', description: 'IDS + LANIA alojan la gestión de MKC, BLF, Red Federal de Puertos y el Laboratorio Nacional de Movilidad Autónoma con data-logging obligatorio' },
+  { id: 'd141', kind: 'provides', source: 'PLANDIG', target: 'PLANMOV', nature: 'CRITICAL', type: 'TECHNICAL', description: 'Los servicios básicos de movilidad admiten registro local. LANIA y ArgenCloud requieren estadio B y una decisión sobre la línea de autonomía.' },
   { id: 'd142', kind: 'provides', source: 'PLANREP', target: 'PLANMOV', nature: 'CRITICAL', type: 'LABOR', description: 'Cuadros técnicos ferroviarios y portuarios son reconvertidos por PLANREP; la Ruta "Reconversión Móvil" absorbe 500.000 transportistas desplazados por automatización' },
   { id: 'd143', kind: 'provides', source: 'PLANEB', target: 'PLANMOV', nature: 'CRITICAL', type: 'INSTITUTIONAL', description: 'Bastarda Logística Federal, Bastarda Fluvial y BAMD son las formas bastardas que operan canales at-cost y redistribuyen el Canon de Automatización Logística' },
 
   // Inversas de conexiones nuevas (d75, d76)
-  { id: 'd144', kind: 'provides', source: 'PLANDIG', target: 'PLANSAL', nature: 'CRITICAL', type: 'TECHNICAL', description: 'IDS aloja la Historia Clínica Unificada, telemedicina rural y el Registro de Salud Integral con criptografía y consentimiento explícito del paciente' },
+  { id: 'd144', kind: 'provides', source: 'PLANDIG', target: 'PLANSAL', nature: 'CRITICAL', type: 'TECHNICAL', description: 'La atención admite procedimientos locales. La identidad digital no almacena historias clínicas.' },
   { id: 'd145', kind: 'provides', source: 'PLANTER', target: 'PLANISV', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'PLANTER provee la Licencia Territorial y el marco de co-soberanía indígena donde PLANISV regenera suelo en tierras fiscales y comunidades originarias' },
 
   // ============================================================================
@@ -767,35 +763,31 @@ export const DEPENDENCIES: Dependency[] = [
   { id: 'd214', kind: 'provides', source: 'PLANSUS', target: 'PLANPREGUNTA', nature: 'IMPORTANT', type: 'DATA', description: 'El Registro Nacional de Resultados Terapéuticos es un bien público de conocimiento bajo fideicomiso argentino: legalidad a escala nacional más volumen produce evidencia que ninguna otra jurisdicción puede generar hoy' },
 
   // ── `requires` de PLANPUERTA (27). Seis aristas, tres críticas. ─────────────
-  // El documento las escribe enteras en «INTEGRACIÓN CON EL MARCO ¡BASTA!»
-  // (`PLANPUERTA:780-794`): consume de doce documentos y le devuelve a seis. Acá
-  // entran las seis que el PLAN no puede sustituir por otra vía, y las otras seis
-  // —PLANSAL, PLANEB, PLANVIV, PLANAGUA, PLANCUIDADO, PLANMEMORIA— quedan como
-  // consumo declarado en el documento y no como arista del grafo: ninguna de ellas
-  // frena un dispositivo si falta.
+  // PLANPUERTA recibe aportes de doce planes y devuelve aportes a siete.
+  // Seis de las entradas son requisitos. PLANSAL, PLANEB, PLANVIV, PLANAGUA,
+  // PLANCUIDADO y PLANMEMORIA aportan sin bloquear el inicio (d236 a d241).
   //
   // Ninguna arista sale de la Fase 0: la Fase 0 corre «sin permiso» con dos
   // dispositivos civiles y sin agencia (`PLANPUERTA:938`). Lo que estas seis
   // condicionan es la Fase 2 en adelante.
   { id: 'd215', source: 'PLANPUERTA', target: 'PLANPACTO', nature: 'CRITICAL', type: 'FINANCIAL', description: 'Precondición declarada y no promesa propia: «si la Escalera de Garantías no está en pie, PLANPUERTA no tiene qué ofrecer y su Ventana no debería abrir» (`PLANPUERTA:815`). Y la exención le pide a PLANPACTO el techo de gasto tributario que hoy no tiene — la Escalera son ocho pisos de gasto y una renuncia fiscal no entra ahí. Degradado: no hay; sin macro arreglada este PLAN no tiene oferta y su propio diseño le dice que no abra' },
-  { id: 'd216', source: 'PLANPUERTA', target: 'PLAN24CN', nature: 'CRITICAL', type: 'FINANCIAL', description: 'La tierra del Paquete: los lotes salen de las veinticuatro ciudades, contra la fila de valorización de suelo de `PLAN24CN:1942`, y no abren partida nacional nueva. Degradado escrito y automático: el freno de infraestructura toma el menor de los tres márgenes de la jurisdicción que recibe, y donde la ciudad todavía no está el menor da cero y la ventana no abre ahí (`PLANPUERTA:811`)' },
+  { id: 'd216', source: 'PLANPUERTA', target: 'PLAN24CN', nature: 'CRITICAL', type: 'FINANCIAL', description: 'La Ventana que requiere lotes de PLAN24CN queda cerrada mientras falten suelo y obras habilitados. La etapa de diseño no los financia (`PLANPUERTA:785`, `:811`).' },
   { id: 'd217', source: 'PLANPUERTA', target: 'PLANREP', nature: 'CRITICAL', type: 'LABOR', description: 'El veto de subsidiariedad —no se ficha afuera lo que el país puede formar adentro a tiempo— es veto y no recomendación, y los 3,5 millones de empleados públicos en reconversión de `PLANREP:87` son lo que lo vuelve indispensable. Además su red «Embajador Digital» (`PLANREP:1823`) es donde se monta el primer Cuerpo de Scouts en Fase 0. Sin el veto, la Lista de Faltantes se vuelve un mercado de pases' },
-  { id: 'd218', source: 'PLANPUERTA', target: 'PLANEDU', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Las escuelas de oficios y el dato de cohorte que certifican el veto de subsidiariedad: sin nadie cursando no hay nada que certificar (`PLANPUERTA:787`). Y es la contraparte de la deuda que este PLAN abrió al derogar `PLANVIV:1566`: la brecha de 15.000 se salda atando con fecha el cronograma de escuelas de oficios al de obra. Degradado: la certificación corre más lenta contra los padrones existentes' },
+  { id: 'd218', source: 'PLANPUERTA', target: 'PLANEDU', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'PLANEDU certifica las cohortes para el veto de subsidiariedad y coordina los egresos con cada obra. Aun con industrialización faltarían de 2.400 a 20.400 trabajadores equivalentes (`PLANPUERTA:787`, `:877`).' },
   { id: 'd219', source: 'PLANPUERTA', target: 'PLANMESA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'La Credencial de Materia —que ANAR no puede tocar—, la silla, y el Caso de Mesa que audita la certificación del veto, el Tablero y las dos puntas del Contrato de Puerta (`PLANPUERTA:791`, `:766`). Es el control que impide que la agencia se audite a sí misma; su ausencia no frena un dispositivo, deja a ANAR sin quien la mire' },
   { id: 'd220', source: 'PLANPUERTA', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Infraestructura del Tablero de Arraigo y de la revalidación, y custodia del archivo nominal que el octavo renglón del Marco manda destruir, con los treinta días de `PLANDIG:881-884` (`PLANPUERTA:794`). Degradado: el Tablero se publica igual con el cruce hecho a mano y más lento — lo que no se degrada es la custodia' },
 
   // ── Espejos `provides` de lo que pide PLANPUERTA ───────────────────────────
   { id: 'd221', kind: 'provides', source: 'PLANPACTO', target: 'PLANPUERTA', nature: 'CRITICAL', type: 'FINANCIAL', description: 'Estabilidad fiscal y crédito recuperado, que es la oferta que PLANPUERTA no produce y sin la cual no tiene con qué invitar a nadie' },
-  { id: 'd222', kind: 'provides', source: 'PLAN24CN', target: 'PLANPUERTA', nature: 'CRITICAL', type: 'FINANCIAL', description: 'Los lotes del Paquete, como asignación contra la valorización de suelo y no como partida nueva: el precio lo paga la ciudad que recibe y por eso la obligación de uso es la contraprestación' },
+  { id: 'd222', kind: 'provides', source: 'PLAN24CN', target: 'PLANPUERTA', nature: 'CRITICAL', type: 'FINANCIAL', description: 'Los lotes para el Paquete requieren auditoría, disponibilidad y autorización de suelo y obras. Su asignación futura se imputaría a la valorización del suelo.' },
   { id: 'd223', kind: 'provides', source: 'PLANREP', target: 'PLANPUERTA', nature: 'CRITICAL', type: 'LABOR', description: 'El dato de reconversión contra el que corre el veto de subsidiariedad, y la red «Embajador Digital» sobre la que se monta el primer Cuerpo de Scouts sin ley ni partida' },
   { id: 'd224', kind: 'provides', source: 'PLANEDU', target: 'PLANPUERTA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Escuelas de oficios y dato de cohorte: es lo que convierte el veto de subsidiariedad en algo certificable en vez de una declaración de intenciones' },
   { id: 'd225', kind: 'provides', source: 'PLANMESA', target: 'PLANPUERTA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'La Credencial de Materia y el Caso de Mesa que audita a ANAR en los poderes donde ANAR no puede auditarse: la voz del que llega no la otorga la agencia que lo fichó' },
   { id: 'd226', kind: 'provides', source: 'PLANDIG', target: 'PLANPUERTA', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Infraestructura del Tablero y de la revalidación, y custodia con plazo y certificado del archivo nominal que el Marco manda destruir' },
 
-  // ── `provides` propios de PLANPUERTA (`PLANPUERTA:798-805`) ────────────────
-  // Ninguno de estos cuatro fue pedido por escrito por el PLAN que lo recibe: son
-  // anotaciones del lado proveedor, no reclamos. Por eso van como `provides`.
-  { id: 'd227', kind: 'provides', source: 'PLANPUERTA', target: 'PLAN24CN', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Población para veinticuatro ciudades que no tienen escrito quién las habita. Es el acoplamiento estrella y va en las dos direcciones: PLAN24CN pone el suelo, PLANPUERTA pone la razón por la que alguien se muda ahí' },
+  // PLANPUERTA:800-806. Completan las siete salidas el espejo de PLANSUS
+  // (d232) y los compromisos con PLANJUS y PLANMEMORIA (d246 y d247).
+  { id: 'd227', kind: 'provides', source: 'PLANPUERTA', target: 'PLAN24CN', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'PLANPUERTA identifica demanda potencial de lotes para las veinticuatro ciudades. El diseño y la selección de residentes quedan sujetos a los márgenes de infraestructura.' },
   { id: 'd228', kind: 'provides', source: 'PLANPUERTA', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'La Puerta del Regreso, que le faltaba al PLAN que declaró el riesgo de ser una «fábrica de emigrantes» subsidiada (`PLANREP:2182`): el problema inverso que este PLAN cierra' },
   { id: 'd229', kind: 'provides', source: 'PLANPUERTA', target: 'PLANPREGUNTA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Fichajes contra las Preguntas Nacionales que no tienen quién las conteste: la Lista de Faltantes le da a la ANCON una vía para cubrir una vertical vacía sin fundar un programa de becas propio' },
   { id: 'd230', kind: 'provides', source: 'PLANPUERTA', target: 'PLANGEO', nature: 'MINOR', type: 'INSTITUTIONAL', description: 'El Techo de Origen como módulo exportable —no se recluta donde la falta duele más que acá—, y la no denuncia del MERCOSUR, que le deja en pie la Agencia del Litio del Cono Sur con Bolivia y Chile (`PLANGEO:425`)' },
@@ -806,6 +798,86 @@ export const DEPENDENCIES: Dependency[] = [
   // escrito es PLANSUS.
   { id: 'd231', source: 'PLANSUS', target: 'PLANPUERTA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Régimen migratorio para la visa de investigador, la visa de paciente y el programa de retorno de la Sección 31, con el arraigo como criterio rector: «un investigador que viene tres años, publica y se va dejó papers; uno que se queda deja discípulos» (`PLANSUS:2435`, `:2492`)' },
   { id: 'd232', kind: 'provides', source: 'PLANPUERTA', target: 'PLANSUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Las tres vías migratorias del bloque de atracción de PLANSUS, bajo el criterio de arraigo y no de llegadas, y bajo el mismo Techo de Origen que rige para el resto del fichaje' },
+
+  // Aportes confirmados en ambas tablas de integración. Incluyen devoluciones de datos
+  // y coordinación de etapas posteriores. No intervienen en la simulación de fallas.
+  { id: 'd233', kind: 'provides', source: 'PLANEDU', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'Estándares de formación y registros de cohortes para acreditar egresos sin contar dos veces a la misma persona.' },
+  { id: 'd234', kind: 'provides', source: 'PLANSAL', target: 'PLANSUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'El Puente Sanitario requiere capacidad de atención y partida de PLANSAL. La investigación y la reducción de daños no dependen de ventas.' },
+  { id: 'd235', kind: 'provides', source: 'PLANISV', target: 'PLANTER', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Mediciones de salud del suelo para evaluar proyectos bajo el régimen de Licencia Territorial de PLANTER.' },
+  { id: 'd236', kind: 'provides', source: 'PLANSAL', target: 'PLANPUERTA', nature: 'IMPORTANT', type: 'DATA', description: 'La atención primaria puede informar el indicador de arraigo sólo con autorización y protección de datos.' },
+  { id: 'd237', kind: 'provides', source: 'PLANEB', target: 'PLANPUERTA', nature: 'IMPORTANT', type: 'LABOR', description: 'Los empleadores de la Red pueden participar voluntariamente en la búsqueda civil sin partida estatal.' },
+  { id: 'd238', kind: 'provides', source: 'PLANVIV', target: 'PLANPUERTA', nature: 'IMPORTANT', type: 'DATA', description: 'Margen de vivienda disponible por localidad antes de abrir una Ventana de arraigo.' },
+  { id: 'd239', kind: 'provides', source: 'PLANAGUA', target: 'PLANPUERTA', nature: 'IMPORTANT', type: 'DATA', description: 'Margen de agua disponible por localidad antes de abrir una Ventana de arraigo.' },
+  { id: 'd240', kind: 'provides', source: 'PLANCUIDADO', target: 'PLANPUERTA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'El Pacto de Cuidado ofrece el marco del Compadrazgo de Llegada.' },
+  { id: 'd241', kind: 'provides', source: 'PLANMEMORIA', target: 'PLANPUERTA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'El Archivo registra sanciones y conserva series por cohorte sin nombres.' },
+  { id: 'd242', kind: 'provides', source: 'PLANTALLER', target: 'PLANEB', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Los Talleres informan qué bienes pueden producir y a qué costo para su eventual distribución por la Red Bastarda.' },
+  { id: 'd243', kind: 'provides', source: 'PLANMEMORIA', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Antecedentes y actas del Archivo para la Inscripción de Captura, sujetos a control de acceso.' },
+  { id: 'd244', kind: 'provides', source: 'PLANGEO', target: 'PLANMON', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Evaluación de compatibilidad regional del Peso-canasta y del Pulso como escenarios de investigación.' },
+  { id: 'd245', kind: 'provides', source: 'PLANGEO', target: 'PLANDIG', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Evaluación de demanda y acuerdos externos para una eventual exportación de ArgenCloud desde 2040.' },
+  { id: 'd246', kind: 'provides', source: 'PLANPUERTA', target: 'PLANJUS', nature: 'IMPORTANT', type: 'LEGAL', description: 'El Marco de arraigo recoge la protección del estatus migratorio en el acceso a la justicia.' },
+  { id: 'd247', kind: 'provides', source: 'PLANPUERTA', target: 'PLANMEMORIA', nature: 'IMPORTANT', type: 'LEGAL', description: 'La cláusula anti-4.144 y las series anónimas de arraigo se depositan con su procedencia.' },
+  { id: 'd248', kind: 'provides', source: 'PLANCUL', target: 'PLAN24CN', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Las Dendritas identifican necesidades de espacios de encuentro para el diseño de las ciudades.' },
+  { id: 'd249', kind: 'provides', source: 'PLAN24CN', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos de conectividad y localización en ciudades en diseño, sin encargar obra ni desplegar servicios.' },
+  { id: 'd250', kind: 'provides', source: 'PLAN24CN', target: 'PLANEN', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Escenarios urbanos de consumo y localización para estudiar redes renovables, sin demanda firme.' },
+  { id: 'd251', kind: 'provides', source: 'PLAN24CN', target: 'PLANISV', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Las Ciudades Nuevas proponen usos de suelo y áreas verdes para evaluación técnica antes de autorizar obras.' },
+  { id: 'd252', kind: 'provides', source: 'PLAN24CN', target: 'PLANAGUA', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Proyecciones de población y necesidades de agua para que ANAGUA evalúe la viabilidad de cada emplazamiento.' },
+  { id: 'd253', kind: 'provides', source: 'PLAN24CN', target: 'PLANEB', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Requerimientos de servicios al costo para estudiar adaptadores de la Red Bastarda, sin comprometer inversión.' },
+  { id: 'd254', kind: 'provides', source: 'PLANVIV', target: 'PLANAGUA', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'PLANVIV identifica y prioriza las intervenciones en 1.800 barrios existentes para coordinar con ANAGUA.' },
+  { id: 'd255', kind: 'provides', source: 'PLANAGUA', target: 'PLANDIG', nature: 'IMPORTANT', type: 'DATA', description: 'Mediciones anonimizadas de cuencas para interoperabilidad y pruebas. La simulación admite nube convencional.' },
+  { id: 'd256', kind: 'provides', source: 'PLANMESA', target: 'PLANCUIDADO', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Reglas para acreditar la Capa de Vínculo de la Credencial a partir de actividad verificable de la Red de Cuidado.' },
+  { id: 'd257', kind: 'provides', source: 'PLANTER', target: 'PLANCUIDADO', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Criterios de consulta y reconocimiento de formas de parentesco de las comunidades participantes.' },
+  { id: 'd258', kind: 'provides', source: 'PLANCUIDADO', target: 'PLANSAL', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'La Red de Cuidado canaliza necesidades y derivaciones autorizadas hacia la APS territorial.' },
+  { id: 'd259', kind: 'provides', source: 'PLANCUIDADO', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'Perfiles de referentes y necesidades de formación para la reconversión voluntaria en tareas de cuidado.' },
+  { id: 'd260', kind: 'provides', source: 'PLANCUIDADO', target: 'PLANEDU', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Contenidos y prácticas supervisadas de cuidado para el currículo, sin imponer tareas laborales al alumnado.' },
+  { id: 'd261', kind: 'provides', source: 'PLANCUIDADO', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Los Pactos delimitan controversias que pueden remitirse a mediación voluntaria en materias habilitadas.' },
+  { id: 'd262', kind: 'provides', source: 'PLANCUIDADO', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Permisos de acceso al Libro de Cuidado. La IDS acredita identidad y se mantiene separada de los datos sensibles.' },
+  { id: 'd263', kind: 'provides', source: 'PLANCUL', target: 'PLANREP', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Programación comunitaria y talleres para los espacios culturales de los Centros de la Vida.' },
+  { id: 'd264', kind: 'provides', source: 'PLANCUL', target: 'PLANEDU', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Rondas de Escucha y experiencias de las Dendritas como insumos para actividades escolares.' },
+  { id: 'd265', kind: 'provides', source: 'PLANCUL', target: 'PLANVIV', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Información comunitaria sobre usos y necesidades de espacios de encuentro en barrios en urbanización.' },
+  { id: 'd266', kind: 'provides', source: 'PLANMON', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Supuestos de prueba del Pulso. La IDS acredita identidad y la infraestructura de PLANDIG aloja los servicios habilitados.' },
+  { id: 'd267', kind: 'provides', source: 'PLANEB', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos de publicación de costos y registros auditables del piloto del Protocolo Bastardo.' },
+  { id: 'd268', kind: 'provides', source: 'PLANJUS', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos de expediente y consentimiento del piloto. El uso de LANIA exige estadio B.' },
+  { id: 'd269', kind: 'provides', source: 'PLANSEG', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos de conservación y acceso a registros bajo control civil, limitados a la etapa autorizada.' },
+  { id: 'd270', kind: 'provides', source: 'PLANVIV', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos de Housing OS y firma para registrar títulos, con procedimientos transitorios hasta la integración.' },
+  { id: 'd271', kind: 'provides', source: 'PLANEN', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos de telemetría para el Tablero Nacional de Energía. La IDS sólo acredita identidad.' },
+  { id: 'd272', kind: 'provides', source: 'PLANEDU', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos de conectividad y asistencia escolar. La Plataforma de Aprendizaje Adaptativo se evalúa por separado.' },
+  { id: 'd273', kind: 'provides', source: 'PLANMESA', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Reglas para la Credencial de Materia y la Cédula Civil. La IDS autentica al usuario sin otorgar credenciales cívicas.' },
+  { id: 'd274', kind: 'provides', source: 'PLANTALLER', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'El Protocolo Taller define registros de práctica y requisitos de intercambio compatibles con el estadio A.' },
+  { id: 'd275', kind: 'provides', source: 'PLANMEMORIA', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos de conservación y acceso para los siete nodos del Archivo. La IDS es la credencial de identidad.' },
+  { id: 'd276', kind: 'provides', source: 'PLANTER', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos del registro territorial y de los indicadores de distribución del dividendo.' },
+  { id: 'd277', kind: 'provides', source: 'PLANMOV', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos de datos de movilidad. LANIA y ArgenCloud quedan condicionados al estadio B.' },
+  { id: 'd278', kind: 'provides', source: 'PLANSAL', target: 'PLANDIG', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Requisitos de consentimiento y acceso a los registros de salud. La IDS acredita identidad y no almacena historias clínicas.' },
+  { id: 'd279', kind: 'provides', source: 'PLANVIV', target: 'PLANEB', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'El modelo inmobiliario distingue el suelo en fideicomiso de la propiedad de la vivienda del hogar.' },
+  { id: 'd280', kind: 'provides', source: 'PLANGEO', target: 'PLANEB', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Estudio de convenios y de compatibilidad exterior del Protocolo Bastardo, sin despliegue internacional comprometido.' },
+  { id: 'd281', kind: 'provides', source: 'PLANMOV', target: 'PLANEB', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Los operadores de logística definen costos y requisitos para los adaptadores de transporte de la Red.' },
+  { id: 'd282', kind: 'provides', source: 'PLANEB', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Derivaciones desde la Resolución Popular de la Red sólo en materias habilitadas y con consentimiento.' },
+  { id: 'd283', kind: 'provides', source: 'PLANMESA', target: 'PLANEDU', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Criterios de estudio y acreditación de la Credencial de Materia para orientar los módulos de aprendizaje.' },
+  { id: 'd284', kind: 'provides', source: 'PLANMEMORIA', target: 'PLANEDU', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Materiales del Bastón Memorial para actividades escolares de consulta y transmisión de antecedentes.' },
+  { id: 'd285', kind: 'provides', source: 'PLANMON', target: 'PLANEN', nature: 'IMPORTANT', type: 'DATA', description: 'Escenarios de ponderación energética para investigación, sin condicionar la operación.' },
+  { id: 'd286', kind: 'provides', source: 'PLANMOV', target: 'PLANEN', nature: 'IMPORTANT', type: 'TECHNICAL', description: 'Calendario y demanda estimada de electrificación por corredor, sin dar por disponible capacidad futura.' },
+  { id: 'd287', kind: 'provides', source: 'PLANEN', target: 'PLANTER', nature: 'IMPORTANT', type: 'DATA', description: 'Bases y montos de regalías para conciliación con el fondo único. Sólo se registra el giro efectivo.' },
+  { id: 'd288', kind: 'provides', source: 'PLANGEO', target: 'PLANSUS', nature: 'IMPORTANT', type: 'LEGAL', description: 'Análisis internacional de alternativas legales para el escenario diferido, sin activar cambios en los tratados.' },
+  { id: 'd289', kind: 'provides', source: 'PLANISV', target: 'PLANMON', nature: 'IMPORTANT', type: 'DATA', description: 'Series de producción y rendimiento agrícola para contrastar las ponderaciones del peso-canasta en el laboratorio.' },
+  { id: 'd290', kind: 'provides', source: 'PLANMON', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Hipótesis de disputas monetarias para evaluar una eventual Sala Financiera de JUS fuera del piloto inicial.' },
+  { id: 'd291', kind: 'provides', source: 'PLANSUS', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Casos hipotéticos sobre licencias y zonificación para evaluar competencia futura, sin abrir un fuero nuevo.' },
+  { id: 'd292', kind: 'provides', source: 'PLANVIV', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Requisitos habitacionales para disputas de alquiler en JUS-2, con alternativa habitacional y plazo máximo de 45 días.' },
+  { id: 'd293', kind: 'provides', source: 'PLANMESA', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Las Resoluciones de Mesa y sus antecedentes sirven para evaluar el control de legalidad en materias habilitadas.' },
+  { id: 'd294', kind: 'provides', source: 'PLANTER', target: 'PLANJUS', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Delimitación de asuntos de consulta y jurisdicción territorial para una eventual intervención por convenio.' },
+  { id: 'd295', kind: 'provides', source: 'PLANMESA', target: 'PLANMEMORIA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Actas firmadas y constancias de consulta de antecedentes para el Archivo. Las Mesas conservan copias locales hasta la integración.' },
+  { id: 'd296', kind: 'provides', source: 'PLANTER', target: 'PLANMEMORIA', nature: 'IMPORTANT', type: 'DATA', description: 'El Archivo Territorial reúne los antecedentes de consulta y las decisiones de las comunidades conforme a sus reglas de acceso.' },
+  { id: 'd297', kind: 'provides', source: 'PLANMOV', target: 'PLANMEMORIA', nature: 'IMPORTANT', type: 'DATA', description: 'Depósitos de memoria técnica ferroviaria a cargo de los Síndicos contratados por la ANM.' },
+  { id: 'd298', kind: 'provides', source: 'PLANMOV', target: 'PLANMESA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Propuestas de prioridades y necesidades de accesibilidad para deliberación en las Mesas Civiles de Corredor.' },
+  { id: 'd299', kind: 'provides', source: 'PLANMESA', target: 'PLANTALLER', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Experimentos aprobados y condiciones de evaluación para los Talleres que acepten ejecutar un piloto.' },
+  { id: 'd300', kind: 'provides', source: 'PLANVIV', target: 'PLANMON', nature: 'IMPORTANT', type: 'DATA', description: 'Escenarios agregados de Canasta-Lite para comparar con el peso-canasta sin obligar a migrar los contratos.' },
+  { id: 'd301', kind: 'provides', source: 'PLANSUS', target: 'PLANMON', nature: 'IMPORTANT', type: 'DATA', description: 'Escenario de sensibilidad fiscal sin transferencia al Fondo Soberano Ciudadano.' },
+  { id: 'd302', kind: 'provides', source: 'PLANMON', target: 'PLANTER', nature: 'IMPORTANT', type: 'DATA', description: 'El Fondo Soberano Ciudadano (FSC) es único. El laboratorio contrasta escenarios de distribución sin disponer de su patrimonio.' },
+  { id: 'd303', kind: 'provides', source: 'PLANMOV', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'Demanda de personal técnico por corredor para programar formación ferroviaria y portuaria.' },
+  { id: 'd304', kind: 'provides', source: 'PLANVIV', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'Cronograma de obras y demanda de oficios para contrastar egresos y plazas por jurisdicción.' },
+  { id: 'd305', kind: 'provides', source: 'PLANSEG', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'Necesidades de formación de personal y vacantes verificadas, sin prever una reasignación automática por PLANSUS.' },
+  { id: 'd306', kind: 'provides', source: 'PLANTALLER', target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', description: 'Vacantes de coordinación y mentoría técnica para la reconversión voluntaria hacia los Talleres.' },
+  { id: 'd307', kind: 'provides', source: 'PLANSUS', target: 'PLANSEG', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Seguimiento de investigación y articulación sanitaria sin condicionar la estabilización a una futura regulación comercial.' },
+  { id: 'd308', kind: 'provides', source: 'PLANVIV', target: 'PLANSEG', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Calendario de urbanización y necesidades de prevención barrial para incorporar criterios de convivencia al diseño urbano.' },
+  { id: 'd309', kind: 'provides', source: 'PLANTER', target: 'PLANSEG', nature: 'IMPORTANT', type: 'INSTITUTIONAL', description: 'Requerimientos comunitarios de resguardo y consulta territorial a coordinar con las autoridades competentes.' },
 ];
 
 // === TIMELINE PHASES ===
@@ -837,17 +909,17 @@ export const TIMELINE_PHASES: TimelinePhase[] = [
   { planId: 'PLANEB', name: 'Espectro Completo', startYear: 3, endYear: 5 },
   { planId: 'PLANEB', name: 'Red Madura', startYear: 5, endYear: 15 },
   // PLANMON
-  { planId: 'PLANMON', name: 'Diseño Fundacional — Auditoría BCRA + Marco Legal del Pulso', startYear: -1, endYear: 1 },
-  { planId: 'PLANMON', name: 'Pre-Fase', startYear: 2, endYear: 2 },
-  { planId: 'PLANMON', name: 'Pulso Beta', startYear: 3, endYear: 3 },
-  { planId: 'PLANMON', name: 'Expansión', startYear: 4, endYear: 6 },
-  { planId: 'PLANMON', name: 'Desdolarización', startYear: 7, endYear: 10 },
-  { planId: 'PLANMON', name: 'Pulso Dominante', startYear: 11, endYear: 15 },
+  { planId: 'PLANMON', name: 'Escenario diferido · Diseño Fundacional — Auditoría BCRA + Marco Legal del Pulso', startYear: -1, endYear: 1 },
+  { planId: 'PLANMON', name: 'Escenario diferido · Pre-Fase', startYear: 2, endYear: 2 },
+  { planId: 'PLANMON', name: 'Escenario diferido · Pulso Beta', startYear: 3, endYear: 3 },
+  { planId: 'PLANMON', name: 'Escenario diferido · Expansión', startYear: 4, endYear: 6 },
+  { planId: 'PLANMON', name: 'Escenario diferido · Desdolarización', startYear: 7, endYear: 10 },
+  { planId: 'PLANMON', name: 'Escenario diferido · Pulso Dominante', startYear: 11, endYear: 15 },
   // PLANSUS
-  { planId: 'PLANSUS', name: 'Pre-Fase — Estudios Epidemiológicos y Ley Marco', startYear: -1, endYear: 0 },
-  { planId: 'PLANSUS', name: 'El Alivio', startYear: 1, endYear: 1 },
-  { planId: 'PLANSUS', name: 'La Expansión', startYear: 2, endYear: 3 },
-  { planId: 'PLANSUS', name: 'La Soberanía', startYear: 4, endYear: 5 },
+  { planId: 'PLANSUS', name: 'Escenario diferido · Pre-Fase — Estudios Epidemiológicos y Ley Marco', startYear: -1, endYear: 0 },
+  { planId: 'PLANSUS', name: 'Escenario diferido · El Alivio', startYear: 1, endYear: 1 },
+  { planId: 'PLANSUS', name: 'Escenario diferido · La Expansión', startYear: 2, endYear: 3 },
+  { planId: 'PLANSUS', name: 'Escenario diferido · La Soberanía', startYear: 4, endYear: 5 },
   // PLANEDU
   { planId: 'PLANEDU', name: 'Pre-Fase — Diseño Curricular y Movilización Docente', startYear: -1, endYear: 0 },
   { planId: 'PLANEDU', name: 'Escudo', startYear: 1, endYear: 7 },
@@ -871,12 +943,12 @@ export const TIMELINE_PHASES: TimelinePhase[] = [
   { planId: 'PLANAGUA', name: 'Modernización', startYear: 6, endYear: 8 },
   { planId: 'PLANAGUA', name: 'Excelencia', startYear: 9, endYear: 10 },
   // PLAN24CN
-  { planId: 'PLAN24CN', name: 'Pre-Fase — Censo de Sitios y Diseño Urbano', startYear: -1, endYear: 0 },
-  { planId: 'PLAN24CN', name: 'Cimentar', startYear: 1, endYear: 2 },
-  { planId: 'PLAN24CN', name: 'Escalar', startYear: 2, endYear: 5 },
-  { planId: 'PLAN24CN', name: 'Completar', startYear: 5, endYear: 8 },
-  { planId: 'PLAN24CN', name: 'Transformar', startYear: 9, endYear: 15 },
-  { planId: 'PLAN24CN', name: 'Madurez', startYear: 15, endYear: 20 },
+  { planId: 'PLAN24CN', name: 'Escenario diferido · Pre-Fase — Censo de Sitios y Diseño Urbano', startYear: -1, endYear: 0 },
+  { planId: 'PLAN24CN', name: 'Escenario diferido · Cimentar', startYear: 1, endYear: 2 },
+  { planId: 'PLAN24CN', name: 'Escenario diferido · Escalar', startYear: 2, endYear: 5 },
+  { planId: 'PLAN24CN', name: 'Escenario diferido · Completar', startYear: 5, endYear: 8 },
+  { planId: 'PLAN24CN', name: 'Escenario diferido · Transformar', startYear: 9, endYear: 15 },
+  { planId: 'PLAN24CN', name: 'Escenario diferido · Madurez', startYear: 15, endYear: 20 },
   // PLANGEO
   { planId: 'PLANGEO', name: 'Prueba Doméstica', startYear: 0, endYear: 2 },
   { planId: 'PLANGEO', name: 'Primeros Adoptantes', startYear: 3, endYear: 4 },
@@ -1009,28 +1081,28 @@ export const CRITICAL_CHAINS: CriticalChain[] = [
   {
     id: 'chain-1',
     name: 'Cadena Institucional-Monetaria',
-    description: 'PLANDIG → PLANJUS → PLANEB → PLANREP → PLANMON. La infraestructura digital habilita justicia y Bastardas; sin esa base, el Pulso monetario no tiene rieles ni enforcement. Si PLANDIG se retrasa, todo el sistema monetario se retrasa.',
+    description: 'El estadio A digital permite iniciar servicios y pilotos. PLANJUS se incorpora tras la estabilización de PLANSEG. El Pulso queda en investigación.',
     plans: ['PLANDIG', 'PLANJUS', 'PLANREP', 'PLANEB', 'PLANMON'],
     dangerLevel: 'CRITICAL',
   },
   {
     id: 'chain-2',
     name: 'Cadena Seguridad-Sustancias',
-    description: 'PLANSEG debe tener 250+ EB operativas y reforma policial visible 12 meses ANTES de que PLANSUS legalice. Si PLANSEG falla, PLANSUS genera vacío de seguridad y la transición narco se descontrola.',
+    description: 'La estabilización de PLANSEG debe financiarse sin PLANSUS. Una revisión comercial futura exige Gate 2 y 250 estaciones operativas por al menos doce meses.',
     plans: ['PLANSEG', 'PLANSUS'],
     dangerLevel: 'EXTREME',
   },
   {
     id: 'chain-3',
     name: 'Cadena Vivienda Integrada',
-    description: 'PLANVIV necesita PLANEB (Bastarda Inmobiliaria), PLANMON (crédito en peso-canasta), PLANAGUA (co-ejecución hídrica de 1800 urbanizaciones) y PLANSEG (CPTED) para funcionar.',
-    plans: ['PLANVIV', 'PLANEB', 'PLANMON', 'PLANAGUA', 'PLANSEG'],
+    description: 'PLANVIV coordina infraestructura con PLANAGUA y PLANEN. Puede sostener Canasta-Lite sin esperar la implementación de PLANMON.',
+    plans: ['PLANVIV', 'PLANEB', 'PLANMON', 'PLANAGUA', 'PLANEN', 'PLANSEG'],
     dangerLevel: 'HIGH',
   },
   {
     id: 'chain-4',
     name: 'Cadena Deliberativa LDEA',
-    description: 'PLANMESA depende de PLANDIG (Cédula Civil), PLANEDU (Capa de Estudio desde Fase 1), PLANMEMORIA (Consulta Ancestral) y PLANTALLER (fase EXPERIMENTAR). Si un eslabón falla, el ciclo LDEA queda incompleto y las Resoluciones pierden legitimidad técnica.',
+    description: 'PLANMESA depende de PLANDIG (Cédula Civil), PLANEDU (Capa de Estudio desde Fase 1), PLANMEMORIA (consulta de antecedentes con registro local transitorio) y PLANTALLER (fase EXPERIMENTAR). Si un eslabón falla, el ciclo LDEA queda incompleto y las Resoluciones pierden legitimidad técnica.',
     plans: ['PLANMESA', 'PLANDIG', 'PLANEDU', 'PLANMEMORIA', 'PLANTALLER'],
     dangerLevel: 'CRITICAL',
   },
@@ -1044,35 +1116,35 @@ export const CRITICAL_CHAINS: CriticalChain[] = [
   {
     id: 'chain-6',
     name: 'Cadena Territorial-Soberana',
-    description: 'PLANTER necesita PLANSEG (protección de defensores y Guardacostas), PLANJUS (co-jurisdicción originaria) y PLANDIG (monitoreo satelital). El FSC que produce ancla al Fondo Soberano de PLANMON: si la cadena falla, la soberanía monetaria pierde su respaldo en activos reales.',
+    description: 'PLANTER coordina con PLANSEG, PLANJUS y PLANDIG. Las regalías sólo se distribuyen después del ingreso auditado al Fondo Soberano Ciudadano. PLANMON no puede volver a contarlas como respaldo disponible.',
     plans: ['PLANTER', 'PLANSEG', 'PLANJUS', 'PLANDIG', 'PLANMON'],
     dangerLevel: 'HIGH',
   },
   {
     id: 'chain-7',
     name: 'Cadena de Movilidad',
-    description: 'PLANMOV depende de PLANDIG (MKC/BLF/LNMA sobre ArgenCloud), PLANREP (Reconversión Móvil de 500.000 transportistas), PLANEB (BLF, Bastarda Fluvial, BAMD) y PLANEN (electrificación de la traza). El Doble Desplazamiento sin reconversión laboral es un estallido social programado.',
+    description: 'La movilidad básica admite registros locales. Las funciones avanzadas dependen de infraestructura habilitada y de presupuesto propio, sin anticipar regalías.',
     plans: ['PLANMOV', 'PLANDIG', 'PLANREP', 'PLANEB', 'PLANEN'],
     dangerLevel: 'CRITICAL',
   },
   {
     id: 'chain-8',
     name: 'Cadena Urbano-Productiva y Cultural',
-    description: 'PLAN24CN necesita PLANISV (suelo regenerado), PLANAGUA (red hídrica), PLANEN (Bastarda Energética antes de los primeros residentes) y PLANEB (ciudades Bastarda-nativas). PLANCUL y PLANGEO cosechan esta cadena: las ciudades son lienzo cultural y vidriera exportable del modelo.',
+    description: 'PLAN24CN estudia suelo, agua, energía y servicios con PLANISV, PLANAGUA, PLANEN y PLANEB. PLANCUL y PLANGEO evalúan sus usos futuros. El paso a obras requiere una nueva auditoría y autorización.',
     plans: ['PLAN24CN', 'PLANISV', 'PLANAGUA', 'PLANEN', 'PLANEB', 'PLANCUL', 'PLANGEO'],
     dangerLevel: 'HIGH',
   },
   {
     id: 'chain-9',
     name: 'Cadena del Arco de la Vida',
-    description: 'PLANARCO es el nodo más dependiente del corpus: seis dependencias críticas —PLANCUIDADO (valida las horas del Tramo Ganado), PLANMON (capa previsional), PLANTER (fondo del Tramo Común), PLANDIG (el hecho registrado que viaja solo), PLANSAL (los primeros mil días) y PLANREP (Dividendo de Productividad)— y ninguna capacidad crítica que devolver. Administra el 45-50% del presupuesto nacional con máxima criticidad entrante. Las seis traen modo degradado escrito, y dos ya están corriendo en degradado: el Tramo Común está declarado y no financiado, y la regla de absorción no computa nada hasta que el dividendo exista.',
+    description: 'PLANARCO articula el cuidado, el sistema previsional, el dividendo, el registro de derechos, la salud y la reconversión. El gasto previsional de referencia ya existe. El costo incremental se calcula por separado.',
     plans: ['PLANARCO', 'PLANCUIDADO', 'PLANMON', 'PLANTER', 'PLANDIG', 'PLANSAL', 'PLANREP'],
     dangerLevel: 'CRITICAL',
   },
   {
     id: 'chain-10',
     name: 'Cadena del Fondo Soberano Ciudadano',
-    description: 'PLANTER es dueño del FSC, y de ahí cuelgan dos PLANes nuevos que no se conocen entre sí: el Tramo Común de PLANARCO y los ocho puntos del Fondo de la Pregunta de PLANPREGUNTA. Es la dependencia sin sustituto declarado del corpus — PLANPREGUNTA escribe que para su régimen pleno no hay modo degradado y que inventar una fuente de reemplazo sería menos honesto que decirlo. Si el FSC se demora o se reparte de otro modo, los dos se enteran tarde y por separado.',
+    description: 'PLANTER asigna el 40% al dividendo y el 8% al Fondo de la Pregunta. PLANARCO descuenta del Piso Vital sólo el dividendo cobrado. El Tramo Común sigue sin financiamiento. Si se declara un derrumbe del dividendo, se subordina la asignación de PLANPREGUNTA.',
     plans: ['PLANTER', 'PLANARCO', 'PLANPREGUNTA'],
     dangerLevel: 'HIGH',
   },
@@ -1086,21 +1158,8 @@ export const CRITICAL_CHAINS: CriticalChain[] = [
 export const REQUIRES_DEPENDENCIES = DEPENDENCIES.filter(d => d.kind !== 'provides');
 
 /**
- * Suma los pisos constitucionales BRUTOS declarados por los documentos.
- *
- * Bruto, no neto: varios PLANes se autofinancian en parte (PLANSEG con
- * reasignación de gasto de seguridad, PLANVIV con repagos de la Bastarda
- * Inmobiliaria), y ese descuento se discute en PRESUPUESTO_CONSOLIDADO_BASTA.md.
- * Acá se suma la obligación legal, que es lo que consume Techo.
- */
-/**
- * PLANes cuyo piso **sustituye** a los demás en vez de sumarse a ellos.
- *
- * PLANPACTO declara un piso ÚNICO del 2,40% del PBI (7,5% del gasto primario
- * consolidado) que es **bruto y sustitutivo**: reemplaza los diecisiete pisos que
- * los otros PLANes reclamaban. Sumarlo a ellos da 10,22-11,81% del PBI, que es
- * exactamente la lectura aditiva que ese PLAN existe para impedir — y es el
- * número que este grafo empezó a computar solo el día que se cargó el nodo.
+ * PLANPACTO sustituye los 17 pisos históricos por el 7,5% del gasto primario
+ * consolidado. El equivalente de 2,40% del PBI supone un gasto de 32% del PBI.
  */
 export const PISOS_SUSTITUTIVOS = new Set(['PLANPACTO']);
 
@@ -1146,6 +1205,8 @@ function constitutionalFloorEffective(): string {
 
 export const ECOSYSTEM_METRICS = {
   totalPlans: PLAN_NODES.length,
+  firstTrancheGross24m: 29540, // USD millones, ocho partidas, sin el costeo pendiente de PLANPACTO
+  // Suma descriptiva de escenarios con distintos plazos y solapamientos.
   totalBudgetLow: PLAN_NODES.reduce((sum, p) => sum + p.budgetLow, 0),   // USD millions
   totalBudgetHigh: PLAN_NODES.reduce((sum, p) => sum + p.budgetHigh, 0), // USD millions
   totalLegalInstruments: PLAN_NODES.reduce((sum, p) => sum + p.legalInstruments, 0),

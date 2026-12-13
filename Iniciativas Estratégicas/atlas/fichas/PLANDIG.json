@@ -2,26 +2,35 @@
   "code": "PLANDIG",
   "nombre": "Plan Nacional de Soberanía Digital, Cognitiva y Ecología de la Atención",
   "version": "2.0 — Abril 2026",
-  "tesis": "Argentina es una colonia digital; PLANDIG construye un sistema nervioso soberano (núcleo de datacenters, malla comunitaria, LANIA, datos en tres capas, protocolos públicos) gobernado por ANDIG, más derechos sobre la atención frente a los algoritmos.",
+  "tesis": "PLANDIG desarrolla servicios digitales interoperables. El estadio A cubre ocho servicios básicos. La ampliación a nube soberana, cómputo avanzado, inteligencia artificial y protocolos completos requiere una habilitación posterior.",
   "problema": "Los datos del Estado y de los ciudadanos, el cómputo, los pagos, la identidad, los modelos de IA y las plataformas de vida digital están en manos de corporaciones extranjeras. El Estado no ve su propio territorio porque sus datos están en silos, y los algoritmos de recomendación modelan la atención sin consentimiento.",
-  "resumen": "Propone una infraestructura de dos capas, un núcleo soberano de datacenters reconvertidos y una malla de nodos comunitarios que ganan Créditos de Cómputo Nacional. Suma el LANIA con modelos de IA abiertos, la arquitectura de datos en tres capas con Cofre Digital Ciudadano, y protocolos de identidad, pagos, mensajería, gobernanza y coordinación. Agrega El Mapa de sensores, el Arquitecto de Fuerza Laboral IA, ciberseguridad, reversión de fuga de cerebros, auditoría algorítmica y derechos de atención. ANDIG lo administra.",
+  "resumen": "La Subsecretaría de Datos coordina la primera etapa. Las escuelas pueden trabajar sin conexión, el modelo hídrico procesa datos anonimizados en nube convencional y las empresas piloto registran costos auditables. El proyecto de largo plazo suma centros de datos, nodos comunitarios, el LANIA, protocolos de identidad y pagos, sensores y auditoría algorítmica. La autarquía de ANDIG se evalúa al cierre del estadio A.",
   "horizonte": "Pre-Fase de 18 meses y cascada de 10 años en seis fases (2027 a 2035). La revisión de abril de 2026 limita tranche-1 (estadio A) a ocho servicios; ArgenCloud, LANIA y SAPI completos pasan a un estadio B condicional.",
-  "financiamiento": "Inversión acumulada a 10 años de USD 4.700–9.900M, cubierta por ahorro en cloud y comisiones, ciencia y tecnología, multilaterales, capitalización ciudadana e ingresos propios (USD 3.700–10.000M). El estadio A fija USD 0.4B/año más USD 1.2B de inversión a 24 meses.",
-  "temas": ["digital-datos", "estado-instituciones", "democracia-participacion", "palabra-publica", "soberania-exterior"],
-
+  "financiamiento": "Estadio A de USD 400M anuales de operación y USD 1.200M de inversión en 24 meses. F01 requiere asignación expresa y F03 colocación. A diez años el costo estimado es USD 4.700–9.900M frente a fuentes potenciales de USD 3.200–8.500M.",
+  "temas": [
+    "digital-datos",
+    "estado-instituciones",
+    "democracia-participacion",
+    "palabra-publica",
+    "soberania-exterior"
+  ],
   "conceptos": [
     {
       "nombre": "ANDIG",
-      "alias": ["ANDIG"],
+      "alias": [
+        "ANDIG"
+      ],
       "tipo": "institucion",
-      "que_es": "Agencia Nacional de Infraestructura Digital y Soberanía Tecnológica: ente autárquico con directorio por sorteo y concurso, presupuesto protegido y tope de 500 empleados. Opera núcleo, LANIA, malla y protocolos.",
+      "que_es": "La autarquía de ANDIG requiere evaluación y ley. El estadio A opera bajo la Subsecretaría de Datos. Las asignaciones protegidas se rigen por PLANPACTO.",
       "seccion": "13.1",
-      "linea": 1041,
-      "cita": "ANDIG es un ente autárquico del Estado nacional"
+      "linea": 42,
+      "cita": "**Responsable del estadio A:** Subsecretaría de Datos en Jefatura de Gabinete. Al cierre se evaluará la autarquía de ANDIG. PLANPACTO contempla afectaciones por hasta ocho años renovables por"
     },
     {
       "nombre": "LANIA",
-      "alias": ["LANIA"],
+      "alias": [
+        "LANIA"
+      ],
       "tipo": "institucion",
       "que_es": "Laboratorio Nacional de Inteligencia Artificial: entrena, despliega y audita modelos fundacionales soberanos sobre datos argentinos, con cinco divisiones y modelos por dominio (legal, educativo, salud, territorial, gobernanza).",
       "seccion": "5.1",
@@ -30,7 +39,9 @@
     },
     {
       "nombre": "ArgenCloud",
-      "alias": ["ArgenCloud"],
+      "alias": [
+        "ArgenCloud"
+      ],
       "tipo": "mecanismo",
       "que_es": "Nube soberana del plan: el conjunto de núcleo soberano y malla comunitaria sobre el que corren IDS, SAPI y las plataformas de los demás PLANes. Su fracaso tiene tres escenarios de contingencia.",
       "seccion": "33.1",
@@ -39,7 +50,10 @@
     },
     {
       "nombre": "Núcleo soberano",
-      "alias": ["núcleo soberano", "Núcleo Soberano"],
+      "alias": [
+        "núcleo soberano",
+        "Núcleo Soberano"
+      ],
       "tipo": "mecanismo",
       "que_es": "Capa 1 de infraestructura: 20–31 datacenters reconvertidos desde fábricas, bases militares y edificios públicos, operados por ANDIG o ARSAT, con 80% o más de energía renovable.",
       "seccion": "6.2",
@@ -48,7 +62,11 @@
     },
     {
       "nombre": "Malla comunitaria",
-      "alias": ["malla comunitaria", "Malla Comunitaria", "Nodo Argentino"],
+      "alias": [
+        "malla comunitaria",
+        "Malla Comunitaria",
+        "Nodo Argentino"
+      ],
       "tipo": "mecanismo",
       "que_es": "Capa 2 de infraestructura: nodos certificados por ANDIG (hogar, escuela, cooperativa, municipal, productivo) que aportan cómputo y almacenamiento públicos y ganan créditos. Los datos sensibles no corren en ella.",
       "seccion": "6.3",
@@ -57,7 +75,10 @@
     },
     {
       "nombre": "Créditos de Cómputo Nacional",
-      "alias": ["Créditos de Cómputo Nacional", "CCN"],
+      "alias": [
+        "Créditos de Cómputo Nacional",
+        "CCN"
+      ],
       "tipo": "mecanismo",
       "que_es": "Crédito de servicio emitido por ANDIG a cambio de capacidad verificada de un nodo; se canjea por servicios, crédito fiscal, cómputo del LANIA o pesos vía SAPI. No es criptomoneda.",
       "seccion": "6.3",
@@ -66,16 +87,20 @@
     },
     {
       "nombre": "El Mapa",
-      "alias": ["El Mapa"],
+      "alias": [
+        "El Mapa"
+      ],
       "tipo": "mecanismo",
-      "que_es": "Sistema sensorial nacional que integra imágenes orbitales (SAOCOM), la Red Nacional de Sensores IoT y reportes ciudadanos en una conciencia situacional del territorio y un sistema de alerta temprana.",
+      "que_es": "Integra sensores orbitales, IoT y reportes de Ojos del Territorio. Las declaraciones cívicas de PLANMESA se consultan en una capa separada y agregada por territorio.",
       "seccion": "4.1",
-      "linea": 383,
-      "cita": "**El Mapa** es la integración de todos estos sentidos"
+      "linea": 391,
+      "cita": "**Ciudadana** | Ojos del Territorio recibe reportes geolocalizados de ambiente, emergencias e infraestructura. El Mapa también admite una capa separada de declaraciones cívicas de PLANMESA."
     },
     {
       "nombre": "Arquitectura de Datos en Tres Capas",
-      "alias": ["Arquitectura de Datos en Tres Capas"],
+      "alias": [
+        "Arquitectura de Datos en Tres Capas"
+      ],
       "tipo": "mecanismo",
       "que_es": "Marco de gestión de datos: Capa 1 pública abierta, Capa 2 intergubernamental con protocolo tipo X-Road y registro de accesos, Capa 3 ciudadana cifrada con llave exclusiva del ciudadano.",
       "seccion": "7.1",
@@ -84,7 +109,10 @@
     },
     {
       "nombre": "Cofre Digital Ciudadano",
-      "alias": ["Cofre Digital Ciudadano", "Cofre Digital"],
+      "alias": [
+        "Cofre Digital Ciudadano",
+        "Cofre Digital"
+      ],
       "tipo": "mecanismo",
       "que_es": "Espacio cifrado de extremo a extremo en el núcleo soberano donde cada persona guarda sus datos personales (Capa 3). Solo el ciudadano tiene la llave; excepción: orden judicial bajo PLANJUS.",
       "seccion": "7.4",
@@ -93,7 +121,10 @@
     },
     {
       "nombre": "Identidad Digital Soberana",
-      "alias": ["Identidad Digital Soberana", "IDS"],
+      "alias": [
+        "Identidad Digital Soberana",
+        "IDS"
+      ],
       "tipo": "mecanismo",
       "que_es": "Credencial criptográfica (DNI Digital 2.0) para autenticarse ante el Estado, firmar con validez legal y acceder al Cofre, con divulgación selectiva y modo offline. Basada en estándares W3C.",
       "seccion": "8.2",
@@ -102,7 +133,10 @@
     },
     {
       "nombre": "SAPI",
-      "alias": ["SAPI", "Sistema Argentino de Pagos Instantáneos"],
+      "alias": [
+        "SAPI",
+        "Sistema Argentino de Pagos Instantáneos"
+      ],
       "tipo": "mecanismo",
       "que_es": "Sistema de pagos instantáneos gratuito, 24/7, procesado en el núcleo soberano e inspirado en PIX. Interopera con bancos, fintechs, Bastardas y cooperativas.",
       "seccion": "8.3",
@@ -111,7 +145,9 @@
     },
     {
       "nombre": "Mensajero Nacional",
-      "alias": ["Mensajero Nacional"],
+      "alias": [
+        "Mensajero Nacional"
+      ],
       "tipo": "programa",
       "que_es": "App de referencia del protocolo de mensajería soberana: cifrada de extremo a extremo, de código abierto, preinstalada con la IDS y con metadatos minimizados por diseño.",
       "seccion": "8.4",
@@ -119,17 +155,10 @@
       "cita": "**Mensajero Nacional**"
     },
     {
-      "nombre": "Protocolo Bastardo",
-      "alias": ["Protocolo Bastardo"],
-      "tipo": "mecanismo",
-      "que_es": "Infraestructura técnica de gobernanza descentralizada que PLANDIG define y construye: sorteo digital verificable, votación segura, transparencia radical automática y registro inmutable de decisiones.",
-      "seccion": "8.5",
-      "linea": 712,
-      "cita": "El Protocolo Bastardo — ya mencionado en PLANEB"
-    },
-    {
       "nombre": "La Tribu",
-      "alias": ["La Tribu"],
+      "alias": [
+        "La Tribu"
+      ],
       "tipo": "mecanismo",
       "que_es": "Protocolo de coordinación distribuida sobre el que se montan las herramientas de gobernanza participativa: espacios, deliberación, decisión, ejecución, transparencia e IA asistente.",
       "seccion": "9.1",
@@ -138,7 +167,10 @@
     },
     {
       "nombre": "Arquitecto de Fuerza Laboral IA",
-      "alias": ["Arquitecto de Fuerza Laboral", "Compañero IA"],
+      "alias": [
+        "Arquitecto de Fuerza Laboral",
+        "Compañero IA"
+      ],
       "tipo": "mecanismo",
       "que_es": "Sistema de IA que modela a escala macro qué funciones del Estado automatizar y en qué secuencia, y a escala micro acompaña a cada trabajador con un Compañero IA. Se acopla con PLANREP.",
       "seccion": "11.1",
@@ -147,7 +179,9 @@
     },
     {
       "nombre": "Ecología de la Atención",
-      "alias": ["Ecología de la Atención"],
+      "alias": [
+        "Ecología de la Atención"
+      ],
       "tipo": "termino",
       "que_es": "Marco que trata la atención humana como recurso escaso y protegible; consagra cuatro derechos cognitivos: atención no algorítmica, commons atencional, desconexión y ser no predecible.",
       "seccion": "9.4",
@@ -156,7 +190,10 @@
     },
     {
       "nombre": "Commons Atencional",
-      "alias": ["Commons Atencional", "Commons Atencionales"],
+      "alias": [
+        "Commons Atencional",
+        "Commons Atencionales"
+      ],
       "tipo": "programa",
       "que_es": "Red de 3.000+ espacios públicos de pensamiento, sin perfilado ni publicidad. La rectoría es de ANDIG; el pago de las sedes propias fue asignado a PLANFOCO.",
       "seccion": "9.4",
@@ -165,7 +202,10 @@
     },
     {
       "nombre": "Mesa de Auditoría Algorítmica Pública",
-      "alias": ["Mesa de Auditoría Algorítmica Pública", "MAAP"],
+      "alias": [
+        "Mesa de Auditoría Algorítmica Pública",
+        "MAAP"
+      ],
       "tipo": "institucion",
       "que_es": "Mesa Civil especializada, articulada con ANDIG, que audita sistemas algorítmicos con más de 100.000 usuarios, usados en derechos fundamentales o contratados por el Estado, y los califica Verde, Ámbar o Rojo.",
       "seccion": "9.5",
@@ -174,7 +214,10 @@
     },
     {
       "nombre": "Protocolo Soberano de Atención",
-      "alias": ["Protocolo Soberano de Atención", "PSA"],
+      "alias": [
+        "Protocolo Soberano de Atención",
+        "PSA"
+      ],
       "tipo": "norma",
       "que_es": "Estándar técnico abierto de ANDIG y LANIA para la Declaración de Atención: API que las aplicaciones deben respetar, certificación PSA Compliant y marca de No Conformes con sanciones escalonadas.",
       "seccion": "9.6",
@@ -183,7 +226,9 @@
     },
     {
       "nombre": "Tablero Nacional Digital",
-      "alias": ["Tablero Nacional Digital"],
+      "alias": [
+        "Tablero Nacional Digital"
+      ],
       "tipo": "metrica",
       "que_es": "Panel público de rendición de cuentas de PLANDIG en la Capa 1, con indicadores de infraestructura, IA, adopción, economía, talento, seguridad y sensores a cinco y diez años.",
       "seccion": "19",
@@ -191,11 +236,12 @@
       "cita": "El Tablero Nacional Digital es la herramienta de rendición de cuentas de PLANDIG"
     }
   ],
-
   "usa": [
     {
       "nombre": "Jornada 6+2",
-      "alias": ["Jornada 6+2"],
+      "alias": [
+        "Jornada 6+2"
+      ],
       "origen": "PLANCUIDADO",
       "para_que": "Fija las dos horas de cuidado comunitario como offline por definición y sostiene el derecho a la desconexión.",
       "linea": 790,
@@ -203,7 +249,9 @@
     },
     {
       "nombre": "Bastarda Financiera",
-      "alias": ["Bastarda Financiera"],
+      "alias": [
+        "Bastarda Financiera"
+      ],
       "origen": "PLANEB",
       "para_que": "Es uno de los canjes de los CCN y un riel de SAPI para las Empresas Bastardas.",
       "linea": 581,
@@ -211,15 +259,20 @@
     },
     {
       "nombre": "Credencial de Materia y Cédula Civil",
-      "alias": ["Credencial de Materia", "Cédula Civil"],
+      "alias": [
+        "Credencial de Materia",
+        "Cédula Civil"
+      ],
       "origen": "PLANMESA",
-      "para_que": "PLANDIG aloja estas credenciales y las usa para integrar la MAAP y el informe mensual de extracción atencional.",
-      "linea": 1233,
-      "cita": "Credencial de Materia y Cédula Civil"
+      "para_que": "PLANDIG aloja las credenciales y el perfil cívico. El informe mensual de uso digital es privado y queda fuera de ambos.",
+      "linea": 886,
+      "cita": "El informe se entrega solo a su titular y queda fuera de la Cédula Civil de PLANMESA y de la evaluación de la Credencial de Materia."
     },
     {
       "nombre": "Desmontaje",
-      "alias": ["Desmontaje"],
+      "alias": [
+        "Desmontaje"
+      ],
       "origen": "PLANFOCO",
       "para_que": "Materia de alfabetización algorítmica que PLANFOCO incorpora al currículum y sobre la que se apoya la Ecología de la Atención.",
       "linea": 803,
@@ -227,7 +280,9 @@
     },
     {
       "nombre": "Siete Capacidades",
-      "alias": ["Siete Capacidades"],
+      "alias": [
+        "Siete Capacidades"
+      ],
       "origen": "PLANEDU",
       "para_que": "Currículo sobre el que se ajusta el Modelo Educativo Argentino del LANIA y se incluye formación en soberanía digital.",
       "linea": 490,
@@ -235,23 +290,29 @@
     },
     {
       "nombre": "Portfolio Ciudadano",
-      "alias": ["Portfolio Ciudadano"],
+      "alias": [
+        "Portfolio Ciudadano"
+      ],
       "origen": "PLANEDU",
       "para_que": "Historial educativo que cada persona guarda en su Cofre Digital Ciudadano (Capa 3).",
       "linea": 654,
       "cita": "el Portfolio Ciudadano de PLANEDU"
     },
     {
-      "nombre": "Plataforma de Aprendizaje Adaptativo",
-      "alias": ["Plataforma de Aprendizaje Adaptativo"],
+      "nombre": "Plataforma Argentina de Aprendizaje",
+      "alias": [
+        "Plataforma Argentina de Aprendizaje"
+      ],
       "origen": "PLANEDU",
-      "para_que": "Plataforma educativa con co-tutor de IA que corre sobre ArgenCloud y el Modelo Educativo del LANIA.",
-      "linea": 1253,
-      "cita": "Plataforma de Aprendizaje Adaptativo (PAA) corre sobre ArgenCloud"
+      "para_que": "La PAA de PLANEDU utiliza infraestructura disponible y modo sin conexión durante el estadio A.",
+      "linea": 1231,
+      "cita": "**PLANEDU** | IMPORTANT | TECHNICAL | Asistencia e interoperabilidad del estadio A. La Plataforma Argentina de Aprendizaje (PAA) usa infraestructura disponible y modo sin conexión hasta que se"
     },
     {
       "nombre": "Ocho Ramas",
-      "alias": ["Ocho Ramas"],
+      "alias": [
+        "Ocho Ramas"
+      ],
       "origen": "PLANREP",
       "para_que": "Mapa de destinos laborales contra el que el Arquitecto de Fuerza Laboral cruza las habilidades de cada trabajador.",
       "linea": 972,
@@ -259,7 +320,10 @@
     },
     {
       "nombre": "Centros de la Vida y Centros de Inteligencia",
-      "alias": ["Centros de la Vida", "Centros de Inteligencia"],
+      "alias": [
+        "Centros de la Vida",
+        "Centros de Inteligencia"
+      ],
       "origen": "PLANREP",
       "para_que": "Lugares donde el Compañero IA acompaña la formación de los trabajadores públicos en reconversión.",
       "linea": 982,
@@ -267,15 +331,19 @@
     },
     {
       "nombre": "Casas JUS",
-      "alias": ["Casas JUS"],
+      "alias": [
+        "Casas JUS"
+      ],
       "origen": "PLANJUS",
       "para_que": "Modelo presencial de atención en el que se inspiran los Centros de Acceso Digital Comunitario y que La Tribu complementa.",
       "linea": 744,
       "cita": "Las Casas JUS atienden cara a cara"
     },
     {
-      "nombre": "Dendritas Culturales",
-      "alias": ["Dendritas Culturales"],
+      "nombre": "Dendritas de PLANCUL",
+      "alias": [
+        "Dendritas"
+      ],
       "origen": "PLANCUL",
       "para_que": "Espacios culturales que quedan definidos como Commons Atencionales por diseño.",
       "linea": 803,
@@ -283,7 +351,9 @@
     },
     {
       "nombre": "Archivo de Depósito Ciudadano",
-      "alias": ["Archivo de Depósito Ciudadano"],
+      "alias": [
+        "Archivo de Depósito Ciudadano"
+      ],
       "origen": "PLANMEMORIA",
       "para_que": "Archivo sin publicidad ni recomendación, incluido entre los espacios de atención no algorítmica; también recibe la inscripción de capturas algorítmicas.",
       "linea": 803,
@@ -291,14 +361,25 @@
     },
     {
       "nombre": "Gemelo Digital del Agua",
-      "alias": ["Gemelo Digital del Agua"],
+      "alias": [
+        "Gemelo Digital del Agua"
+      ],
       "origen": "PLANAGUA",
-      "para_que": "Modelo hídrico que se aloja en la red IoT y el núcleo soberano y se alimenta de los sensores de agua de El Mapa.",
-      "linea": 413,
-      "cita": "PLANAGUA — Gemelo Digital del Agua"
+      "para_que": "El modelo hídrico usa datos anonimizados y nube convencional hasta que se habilite ArgenCloud.",
+      "linea": 1226,
+      "cita": "**PLANAGUA** | CRITICAL | DATA | Interoperabilidad de datos de cuenca en estadio A. El gemelo hídrico puede operar en nube convencional con datos anonimizados hasta que se habilite ArgenCloud."
+    },
+    {
+      "nombre": "Protocolo Bastardo",
+      "alias": [
+        "Protocolo Bastardo"
+      ],
+      "origen": "PLANEB",
+      "para_que": "PLANDIG mantiene servicios técnicos comunes para el protocolo de PLANEB. La ANEB conserva el código de aplicación y los adaptadores.",
+      "linea": 712,
+      "cita": "PLANEB define el **Protocolo Bastardo** y la ANEB mantiene su código de aplicación y sus adaptadores sectoriales."
     }
   ],
-
   "cifras": [
     {
       "concepto": "Inversión acumulada a 10 años",
@@ -308,11 +389,11 @@
       "cita": "Promedio: ~USD 7.000M en 10 años = USD 700M/año"
     },
     {
-      "concepto": "Total de fuentes de financiamiento a 10 años",
-      "valor": "USD 3.700–10.000M",
+      "concepto": "Fuentes potenciales de financiamiento a diez años",
+      "valor": "USD 3.200–8.500M",
       "tipo": "fuente",
-      "linea": 1118,
-      "cita": "| **TOTAL** | **3.700–10.000** |"
+      "linea": 1116,
+      "cita": "**TOTAL POTENCIAL** | **3.200–8.500** | Sin duplicar el ahorro que se reinvierte."
     },
     {
       "concepto": "Ahorro por migración de cloud extranjera como fuente",
@@ -336,11 +417,11 @@
       "cita": "un ROI de 2:1 a 7:1 sobre la inversión total"
     },
     {
-      "concepto": "Presupuesto constitucional protegido de ANDIG",
-      "valor": "piso 0,5% del PBI, escalando al 1% en 10 años",
+      "concepto": "Presupuesto del estadio A con dos años de operación e inversión",
+      "valor": "USD 2.000M en 24 meses",
       "tipo": "parametro",
-      "linea": 1056,
-      "cita": "piso del 0,5% del PBI, escalando al 1% en 10 años"
+      "linea": 2169,
+      "cita": "**Costo estadio A:** USD 400M anuales de operación (USD 800M en dos años completos) + USD 1.200M de inversión en 24 meses = USD 2.000M en total, según el libro mayor."
     },
     {
       "concepto": "Tope de empleados directos de ANDIG",
@@ -413,37 +494,36 @@
       "cita": "USD 0.4B operativo/año + USD 1.2B inversión 24m"
     }
   ],
-
   "acoples": [
     {
       "con": "PLANMON",
-      "que": "PLANDIG aloja los rieles SAPI y el registro del Pulso monetario; PLANMON puede operar SAPI sobre infraestructura bancaria como fallback si ArgenCloud no escala.",
+      "que": "Supuestos de prueba del Pulso. La IDS acredita identidad y la infraestructura de PLANDIG aloja los servicios habilitados.",
       "linea": 1245,
-      "cita": "IDS provee los nodos soberanos sobre los cuales corren los rieles SAPI"
+      "cita": "Supuestos de prueba del Pulso. La IDS acredita identidad y la infraestructura de PLANDIG aloja los servicios habilitados."
     },
     {
       "con": "PLANEB",
-      "que": "Provee el substrato técnico del Protocolo Bastardo; las Bastardas operan por SAPI y la Bastarda Financiera es canje de CCN.",
-      "linea": 1246,
-      "cita": "IDS provee el substrato on-chain y los servicios federados que el Protocolo Bastardo necesita"
+      "que": "PLANDIG administra los servicios de sorteo, votación, transparencia y registro. La ANEB mantiene el Protocolo Bastardo y sus adaptadores.",
+      "linea": 712,
+      "cita": "PLANEB define el **Protocolo Bastardo** y la ANEB mantiene su código de aplicación y sus adaptadores sectoriales. PLANDIG desarrolla y mantiene los servicios técnicos comunes de sorteo"
     },
     {
       "con": "PLAN24CN",
-      "que": "Las ciudades nuevas reciben IDS, SAPI y El Mapa como capa operativa, y sus 24 nodos de datacenter son punto de partida del núcleo soberano.",
+      "que": "Requisitos de conectividad y localización en ciudades en diseño, sin encargar obra ni desplegar servicios.",
       "linea": 1247,
-      "cita": "IDS + SAPI + El Mapa proveen la capa operativa de las ciudades inteligentes"
+      "cita": "Requisitos de conectividad y localización en ciudades en diseño, sin encargar obra ni desplegar servicios."
     },
     {
       "con": "PLANAGUA",
-      "que": "Datos: la red IoT y el Gemelo Digital del Agua se alojan en ArgenCloud; los sensores de agua de PLANAGUA alimentan El Mapa y la alerta de inundaciones.",
-      "linea": 1248,
-      "cita": "ArgenCloud y la Red IoT soberana alojan el Gemelo Digital del Agua"
+      "que": "La red hídrica envía telemetría anonimizada. El modelo puede utilizar nube convencional mientras espera el estadio B.",
+      "linea": 1226,
+      "cita": "**PLANAGUA** | CRITICAL | DATA | Interoperabilidad de datos de cuenca en estadio A. El gemelo hídrico puede operar en nube convencional con datos anonimizados hasta que se habilite ArgenCloud."
     },
     {
       "con": "PLANJUS",
-      "que": "El LANIA aporta el Modelo Legal Argentino y la plataforma JUS Digital; PLANJUS aporta orden judicial para acceder al Cofre y el marco de IA que informa sin decidir.",
+      "que": "Requisitos de expediente y consentimiento del piloto. El uso de LANIA exige estadio B.",
       "linea": 1249,
-      "cita": "LANIA y la plataforma de Resolución Popular proveen el modelo IA legal"
+      "cita": "Requisitos de expediente y consentimiento del piloto. El uso de LANIA exige estadio B."
     },
     {
       "con": "PLANREP",
@@ -453,27 +533,27 @@
     },
     {
       "con": "PLANEDU",
-      "que": "Infraestructura, Modelo Educativo y auditoría ética para el co-tutor de IA; PLANEDU aporta currículo y la formación en soberanía digital.",
-      "linea": 1253,
-      "cita": "Plataforma de Aprendizaje Adaptativo (PAA) corre sobre ArgenCloud"
+      "que": "PLANEDU establece estándares de la PAA. El estadio A facilita la interoperabilidad, con apoyo sin conexión antes de ArgenCloud.",
+      "linea": 1231,
+      "cita": "**PLANEDU** | IMPORTANT | TECHNICAL | Asistencia e interoperabilidad del estadio A. La Plataforma Argentina de Aprendizaje (PAA) usa infraestructura disponible y modo sin conexión hasta que se"
     },
     {
       "con": "PLANGEO",
-      "que": "ArgenCloud es el producto exportable que PLANGEO comercializa en la Red Soberana; si ArgenCloud no escala, PLANGEO exporta solo marco regulatorio y modelos.",
+      "que": "Evaluación de demanda y acuerdos externos para una eventual exportación de ArgenCloud desde 2040.",
       "linea": 1254,
-      "cita": "IDS produce ArgenCloud como producto exportable que PLANGEO comercializa"
+      "cita": "Evaluación de demanda y acuerdos externos para una eventual exportación de ArgenCloud desde 2040."
     },
     {
       "con": "PLANMESA",
-      "que": "PLANDIG aloja la auto-postulación, la Credencial de Materia y la Cédula Civil; la MAAP es una Mesa Civil y las salas de Mesa operan sin perfilado.",
+      "que": "Reglas para la Credencial de Materia y la Cédula Civil. La IDS autentica al usuario sin otorgar credenciales cívicas.",
       "linea": 1255,
-      "cita": "IDS aloja la plataforma de auto-postulación, la Credencial de Materia y la Cédula Civil"
+      "cita": "Reglas para la Credencial de Materia y la Cédula Civil. La IDS autentica al usuario sin otorgar credenciales cívicas."
     },
     {
       "con": "PLANSAL",
-      "que": "Aloja la Historia Clínica Unificada y la telemedicina con criptografía y consentimiento del paciente; el Modelo de Salud Argentino del LANIA asiste a PLANSAL.",
+      "que": "Requisitos de consentimiento y acceso a los registros de salud. La IDS acredita identidad y no almacena historias clínicas.",
       "linea": 1261,
-      "cita": "IDS aloja la Historia Clínica Unificada, telemedicina rural"
+      "cita": "Requisitos de consentimiento y acceso a los registros de salud. La IDS acredita identidad y no almacena historias clínicas."
     },
     {
       "con": "PLANFOCO",
@@ -489,51 +569,18 @@
     },
     {
       "con": "PLANMEMORIA",
-      "que": "Provee 7 nodos federados con hash criptográfico donde vive el archivo distribuido; las capturas algorítmicas Rojas se inscriben en PLANMEMORIA.",
+      "que": "Requisitos de conservación y acceso para los siete nodos del Archivo. La IDS es la credencial de identidad.",
       "linea": 1258,
-      "cita": "IDS provee los 7 nodos federados con hash criptográfico resistente a borrado"
+      "cita": "Requisitos de conservación y acceso para los siete nodos del Archivo. La IDS es la credencial de identidad."
     },
     {
       "con": "PLANPREGUNTA",
-      "que": "La fila de reasignación de ciencia y tecnología al 0,39% legal queda en PLANDIG; PLANPREGUNTA declara que no reclama ese incremento.",
-      "linea": 1114,
-      "cita": "**no reclama el incremento hasta el 0,39% legal**"
-    }
-  ],
-
-  "tensiones": [
-    {
-      "con": "interno",
-      "que": "SAPI se expande de dos maneras: Sistema Argentino de Pagos Instantáneos en la sección 8.3 y Sistema Abierto de Pagos e Identidad en la hoja de ruta, donde se lo describe también como identidad.",
-      "linea": 1694,
-      "cita": "Especificación técnica completa del Sistema Abierto de Pagos e Identidad"
-    },
-    {
-      "con": "interno",
-      "que": "La tabla de fuentes declara un total de USD 3.700–10.000M, pero sus seis filas suman USD 3.200–8.500M.",
+      "que": "PLANDIG conserva la reasignación prevista para ciencia y tecnología. PLANPREGUNTA no reclama la misma fuente.",
       "linea": 1118,
-      "cita": "| **TOTAL** | **3.700–10.000** |"
-    },
-    {
-      "con": "interno",
-      "que": "El costo operativo anual del estadio A figura como USD 1.2B en una sección y como USD 0.4B/año en el presupuesto canónico y en la revisión inicial.",
-      "linea": 2169,
-      "cita": "USD 1.2B operativo anual + USD 1.2B inversión 24m"
-    },
-    {
-      "con": "interno",
-      "que": "El estadio A excluye LANIA y El Mapa completos, pero la cascada de 2027–2029 ya programa GPUs del LANIA, el Modelo Argentino y El Mapa v1.",
-      "linea": 2163,
-      "cita": "LANIA, El Mapa completos."
-    },
-    {
-      "con": "interno",
-      "que": "El cierre del documento llama a PLANDIG décimo de dieciséis mandatos, cuando el corpus tiene 27 PLANes más PLANRUTA.",
-      "linea": 2070,
-      "cita": "décimo de los dieciséis mandatos de ¡BASTA!"
+      "cita": "La fila de reasignación del presupuesto de ciencia y tecnología es de PLANDIG y sigue siéndolo."
     }
   ],
-
+  "tensiones": [],
   "sin_resolver": [
     {
       "que": "Quién es dueño del estadio B queda sin asignar: se evalúa al cierre del estadio A y hasta entonces no se asigna recurso.",
@@ -541,9 +588,9 @@
       "cita": "se evalúa al cierre del estadio A. Hasta entonces no se asigna recurso."
     },
     {
-      "que": "ANDIG plena, su presupuesto constitucional protegido y su autarquía quedan sujetos a evaluación al cierre del estadio A.",
+      "que": "La autarquía de ANDIG se evaluará al cierre del estadio A. Las afectaciones temporales se rigen por PLANPACTO.",
       "linea": 42,
-      "cita": "ANDIG plena, presupuesto constitucional protegido y autarquía se evalúan al cierre del estadio A"
+      "cita": "**Responsable del estadio A:** Subsecretaría de Datos en Jefatura de Gabinete. Al cierre se evaluará la autarquía de ANDIG. PLANPACTO contempla afectaciones por hasta ocho años renovables por"
     },
     {
       "que": "Las reformas constitucionales sobre identidad o datos se difieren al horizonte 2040+.",

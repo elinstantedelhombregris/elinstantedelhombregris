@@ -98,7 +98,7 @@ const REQUIRES_SEGUN_EL_TALLER: Record<string, AristaTranscripta[]> = {
    * «INTEGRACIÓN CON EL MARCO ¡BASTA!» (`PLANPUERTA:780-794`), que declara doce
    * documentos consumidos: entran al grafo las seis que **frenan un dispositivo**
    * si faltan, y las otras seis —PLANSAL, PLANEB, PLANVIV, PLANAGUA, PLANCUIDADO,
-   * PLANMEMORIA— quedan como consumo declarado en prosa. Ninguna sale de la Fase 0,
+   * PLANMEMORIA— se registran como aportes sin bloqueo. Ninguna sale de la Fase 0,
    * que corre sin ley, sin agencia y sin un peso (`PLANPUERTA:938`).
    */
   PLANPUERTA: [
@@ -149,15 +149,15 @@ const PROVIDES_PROPIOS_SEGUN_EL_TALLER: Record<string, AristaTranscripta[]> = {
     { target: 'PLANDIG', nature: 'IMPORTANT', type: 'FINANCIAL', domicilio: 'PLANFOCO:752' },
     { target: 'PLANCUL', nature: 'IMPORTANT', type: 'INSTITUTIONAL', domicilio: 'PLANFOCO:754' },
   ],
-  // «Lo que este PLAN aporta» (`PLANPUERTA:798-805`). Seis filas en el documento;
-  // entran las cuatro que son capacidad y no compromiso heredado — las de PLANJUS
-  // y PLANMEMORIA son cláusulas que este PLAN eleva a renglón del Marco, no algo
-  // que le entregue a esos PLANes para que operen.
+  // Los seis aportes propios de PLANPUERTA y el espejo de PLANSUS
+  // (`PLANPUERTA:800-806`) completan las siete entregas del cuadro.
   PLANPUERTA: [
     { target: 'PLAN24CN', nature: 'IMPORTANT', type: 'INSTITUTIONAL', domicilio: 'PLANPUERTA:800' },
     { target: 'PLANREP', nature: 'IMPORTANT', type: 'LABOR', domicilio: 'PLANPUERTA:801' },
     { target: 'PLANPREGUNTA', nature: 'IMPORTANT', type: 'INSTITUTIONAL', domicilio: 'PLANPUERTA:802' },
     { target: 'PLANGEO', nature: 'MINOR', type: 'INSTITUTIONAL', domicilio: 'PLANPUERTA:803' },
+    { target: 'PLANJUS', nature: 'IMPORTANT', type: 'LEGAL', domicilio: 'PLANPUERTA:804' },
+    { target: 'PLANMEMORIA', nature: 'IMPORTANT', type: 'LEGAL', domicilio: 'PLANPUERTA:805' },
   ],
 };
 

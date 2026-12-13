@@ -169,13 +169,22 @@ const vTerm04: ValidationRule = {
     planId: p.id, message: `${p.id} no tiene slug definido` })),
 };
 
+// Estos planes no solicitan un piso sectorial. La prueba de pisos contrasta
+// la clasificación con el canon independiente del taller.
+export const PLANES_SIN_PISO = new Set([
+  'PLANREP', 'PLANMON', 'PLAN24CN', 'PLANGEO', 'PLANCUL',
+  'PLANARCO', 'PLANPREGUNTA', 'PLANFOCO', 'PLANPUERTA',
+]);
+
 const vTerm05: ValidationRule = {
   id: 'V-TERM-05', category: 'TERM', name: 'Piso constitucional documentado',
-  severity: 'WARNING', description: 'Agencias autónomas deberían tener piso constitucional',
+  severity: 'WARNING', description: 'La existencia de un piso debe coincidir con el registro de propuestas sectoriales y la sustitución de PLANPACTO.',
   check: () => PLAN_NODES
-    .filter(p => p.agency && !p.constitutionalFloor && !['PLANREP','PLAN24CN','PLANGEO','PLANMON'].includes(p.id))
+    .filter(p => PLANES_SIN_PISO.has(p.id) === Boolean(p.constitutionalFloor))
     .map(p => ({ ruleId: 'V-TERM-05', severity: 'WARNING' as const, category: 'TERM' as const,
-      planId: p.id, message: `${p.id} tiene agencia (${p.agency}) pero sin piso constitucional documentado` })),
+      planId: p.id, message: p.constitutionalFloor
+        ? `${p.id} figura sin piso propio y declara ${p.constitutionalFloor}`
+        : `Falta la referencia presupuestaria de ${p.id} en el registro de pisos` })),
 };
 
 // === TEMPORAL COHERENCE (V-TIME) ===
@@ -362,18 +371,18 @@ const vFin05: ValidationRule = {
     }
     return floorHighSum > 10 ? [{ ruleId: 'V-FIN-05', severity: 'WARNING', category: 'FIN',
       message: `Pisos RECLAMADOS acumulados: ${floorHighSum.toFixed(2)}% PBI en el extremo alto (máximo recomendado: 10%)`,
-      details: `Es lo que los PLANes piden uno por uno, no lo que el ecosistema debe: después de la sustitución de PLANPACTO el piso efectivo es ${ECOSYSTEM_METRICS.constitutionalFloorEffective}.` }] : [];
+      details: `PLANPACTO reemplaza las propuestas históricas por el 7,5% del gasto primario consolidado. Con un gasto de 32% del PBI equivale a ${ECOSYSTEM_METRICS.constitutionalFloorEffective}.` }] : [];
   },
 };
 
 const vFin06: ValidationRule = {
-  id: 'V-FIN-06', category: 'FIN', name: 'Total presupuestario razonable',
-  severity: 'WARNING', description: 'El total consolidado no debe superar USD 800.000M (≈1,3 PBI) sin revisión',
+  id: 'V-FIN-06', category: 'FIN', name: 'Revisión de escenarios presupuestarios',
+  severity: 'WARNING', description: 'Revisar plazos y solapamientos cuando la suma de escenarios supere USD 800.000M.',
   check: () => {
     const totalLow = PLAN_NODES.reduce((s, p) => s + p.budgetLow, 0);
     const totalHigh = PLAN_NODES.reduce((s, p) => s + p.budgetHigh, 0);
     return totalHigh > 800000 ? [{ ruleId: 'V-FIN-06', severity: 'WARNING', category: 'FIN',
-      message: `Total consolidado USD ${totalLow.toLocaleString()}-${totalHigh.toLocaleString()}M excede umbral de verificación` }] : [];
+      message: `La suma de escenarios de USD ${totalLow.toLocaleString('es-AR')}–${totalHigh.toLocaleString('es-AR')}M mezcla plazos y partidas superpuestas. Revisar antes de consolidar.` }] : [];
   },
 };
 
@@ -533,7 +542,9 @@ const vAdv03: ValidationRule = {
   check: () => PLAN_NODES
     .filter(p => p.constitutionalFloor && parseFloat(p.constitutionalFloor) >= 1.0)
     .map(p => ({ ruleId: 'V-ADV-03', severity: 'WARNING' as const, category: 'ADV' as const,
-      planId: p.id, message: `${p.id}: piso constitucional ${p.constitutionalFloor} — alto riesgo de resistencia política` })),
+      planId: p.id, message: PISOS_SUSTITUTIVOS.has(p.id)
+        ? `${p.id} propone el 7,5% del gasto primario consolidado. Evaluar la viabilidad del piso único.`
+        : `La propuesta histórica de ${p.id} de ${p.constitutionalFloor} fue sustituida por PLANPACTO. Restituirla requeriría revisar el reparto.` })),
 };
 
 // === ALL RULES ===
