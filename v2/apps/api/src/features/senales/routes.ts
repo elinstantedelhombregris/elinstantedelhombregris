@@ -32,7 +32,7 @@ import { Router, type Router as RouterType } from 'express';
 
 import { getConfig } from '../../lib/config.js';
 import { optionalAuthenticate } from '../../middleware/auth.js';
-import { pausaActiva } from '../../middleware/pausa-participacion.js';
+import { demoActiva, pausaActiva } from '../../middleware/pausa-participacion.js';
 import { anonSubmitRateLimit } from '../../middleware/rate-limit.js';
 
 import {
@@ -60,6 +60,7 @@ router.use(optionalAuthenticate);
 router.post('/senales', anonSubmitRateLimit(), async (req, res, next) => {
   try {
     const cuerpo = senalSchema.parse(req.body);
+    if (getConfig().miArgentinaDemo && cuerpo.tipo === 'sueño') throw demoActiva();
 
     /**
      * El actor se resuelve ACÁ y no en un endpoint aparte: un round-trip previo

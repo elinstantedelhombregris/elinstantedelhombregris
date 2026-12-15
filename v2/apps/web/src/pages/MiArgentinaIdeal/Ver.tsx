@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'wouter';
 
 import { Pasos } from './comun/Pasos';
 import { Cabecera } from './ver/Cabecera';
@@ -15,6 +16,7 @@ import type { VisionCampana } from '@v2/shared';
 
 import { BotonAccion, ErrorOperacion } from '~/components/participacion/Elementos';
 import { ApiError } from '~/lib/api';
+import { useEstadoPiloto } from '~/lib/queries/estado-piloto';
 import { useVision } from '~/lib/queries/vision';
 import { useTituloDePagina } from '~/lib/titulo-de-pagina';
 
@@ -67,6 +69,7 @@ function NoLlego({ error, reintentar }: { error: Error; reintentar: () => void }
 export function Ver() {
   useTituloDePagina('Mi Argentina ideal');
   const vision = useVision();
+  const estado = useEstadoPiloto();
   const [ahora, setAhora] = useState(() => Date.now());
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -79,6 +82,15 @@ export function Ver() {
   return (
     <main className="mx-auto flex w-full max-w-[680px] flex-col gap-9 px-4 pb-16 pt-6 min-[961px]:px-0">
       {vision.data && enRecepcion(vision.data, ahora) ? <Pasos actual="ver" /> : null}
+      {estado.data?.demo && !estado.data.pausa && (
+        <aside className="border-violeta bg-papel-crudo border-l-4 p-4 leading-relaxed">
+          <strong>Demo interactiva.</strong> Las tarjetas de ejemplo y tus respuestas de prueba
+          quedan fuera de estos resultados.{' '}
+          <Link className="text-violeta underline" href="/mi-argentina-ideal/mirar">
+            Probar con tres ejemplos
+          </Link>
+        </aside>
+      )}
       {vision.data ? (
         <Vision vision={vision.data} ahora={ahora} />
       ) : vision.isError ? (

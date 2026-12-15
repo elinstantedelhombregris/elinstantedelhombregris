@@ -97,6 +97,7 @@ const ConfigSchema = z.object({
   /** Durante el piloto se pueden guardar borradores, pero no lanzar propuestas nuevas. */
   propuestasPublicas: truthy.default(false),
   pausaParticipacion: truthy.default(false),
+  miArgentinaDemo: z.boolean(),
   /**
    * Ingresar con Google (ADR 0012). Sin client id o sin secreto, el proveedor no se ofrece.
    * Las tres direcciones de Google sólo se pueden cambiar fuera de producción: las pruebas
@@ -126,6 +127,7 @@ export function getConfig(): Config {
   if (cached) return cached;
 
   const enPedido = process.env.EXPORTACIONES_EN_PEDIDO?.trim();
+  const demo = vacioComoAusente(process.env.MI_ARGENTINA_DEMO)?.toLowerCase();
   const parsed = ConfigSchema.safeParse({
     env: process.env.NODE_ENV,
     api: {
@@ -168,6 +170,11 @@ export function getConfig(): Config {
     exportacionesEnPedido: enPedido === '' ? undefined : enPedido,
     propuestasPublicas: process.env.PROPUESTAS_PUBLICAS,
     pausaParticipacion: process.env.PAUSA_PARTICIPACION,
+    // Un valor vacío o mal escrito no puede habilitar envíos reales en un despliegue.
+    miArgentinaDemo:
+      demo === undefined
+        ? process.env.NODE_ENV === 'production' || process.env.VERCEL === '1'
+        : !['0', 'false', 'off', 'no'].includes(demo),
     google: {
       clientId: vacioComoAusente(process.env.GOOGLE_CLIENT_ID),
       clientSecret: vacioComoAusente(process.env.GOOGLE_CLIENT_SECRET),

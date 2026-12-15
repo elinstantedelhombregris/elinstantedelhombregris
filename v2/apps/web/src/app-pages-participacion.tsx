@@ -48,7 +48,7 @@ export const ValidacionEspacial = lazy(async () => ({
 
 /* Mi Argentina ideal (spec 2026-10-19-mi-argentina-ideal-la-pila.md). */
 export const Imaginar = lazy(async () => ({
-  default: (await import('~/pages/MiArgentinaIdeal/Imaginar')).Imaginar,
+  default: (await import('~/pages/MiArgentinaIdeal/EntradaImaginar')).EntradaImaginar,
 }));
 export const Mirar = lazy(async () => ({
   default: (await import('~/pages/MiArgentinaIdeal/AntesDeMirar')).AntesDeMirar,

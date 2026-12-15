@@ -1,9 +1,17 @@
 import { randomBytes } from 'node:crypto';
 
 import { claseDe } from '@v2/civic-core';
-import { ContribucionesRepository, MiEspacioRepository, getDb, temas, eq } from '@v2/db';
+import {
+  ContribucionesRepository,
+  MiEspacioRepository,
+  PilaGestionRepository,
+  getDb,
+  temas,
+  eq,
+} from '@v2/db';
 import {
   NOMBRE_DEL_DATO,
+  SLUG_CAMPANA_NACIONAL,
   buscarDatosPersonales,
   contribucionSchema,
   corregirAporteSchema,
@@ -15,6 +23,7 @@ import { z } from 'zod';
 import { getConfig } from '../../lib/config.js';
 import { optionalAuthenticate } from '../../middleware/auth.js';
 import { HttpError } from '../../middleware/error-handler.js';
+import { demoActiva } from '../../middleware/pausa-participacion.js';
 import { aportarRateLimit } from '../../middleware/rate-limit.js';
 import { acreditarParticipacion } from '../impulso/acreditar.js';
 import { actorDelNavegador, ponerCookieDeActor, resolverActor } from '../senales/actor.js';
@@ -77,6 +86,18 @@ function frenarDatosEn(textos: readonly string[]): void {
 router.post('/', aportarRateLimit(), async (req, res, next) => {
   try {
     const entrada = contribucionSchema.parse(req.body);
+    if (getConfig().miArgentinaDemo) {
+      // Los enlaces viejos pueden enviar un sueño sin campaña. Comprobar también el
+      // identificador nacional sin depender de la etapa, el tipo o la edición.
+      if (entrada.campanaId === null) {
+        if (entrada.senal.tipo === 'sueño') throw demoActiva();
+      } else {
+        const nacional = await new PilaGestionRepository(getDb()).campanaPorSlug(
+          SLUG_CAMPANA_NACIONAL,
+        );
+        if (entrada.campanaId.toLowerCase() === nacional) throw demoActiva();
+      }
+    }
     frenarDatosPersonales(entrada);
     // Los clientes anteriores adjuntaban el borrador de Imaginar sin mostrarlo
     // en la revisión. No conservarlo ni siquiera en la huella de reintento.

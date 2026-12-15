@@ -4,6 +4,7 @@ import { Link } from 'wouter';
 import { BotonAdherir } from './BotonAdherir';
 import { ReportarAporte } from './ReportarAporte';
 
+import { useEstadoPiloto } from '~/lib/queries/estado-piloto';
 import { provinciaRecordada, recordarProvincia, useOpinar, useOpinionDe } from '~/lib/queries/pila';
 import { AvisoPendientes } from '~/pages/MiArgentinaIdeal/mirar/AvisoPendientes';
 import { BotonesRespuesta } from '~/pages/MiArgentinaIdeal/mirar/BotonesRespuesta';
@@ -36,6 +37,7 @@ export function RespuestaAlAporte({
 }: RespuestaAlAporteProps) {
   const q = useOpinionDe(esDeseo ? idPublico : undefined);
   const opinion = useOpinar();
+  const estado = useEstadoPiloto(esDeseo && q.data?.enMirar === true);
   const [provincia, setProvincia] = useState(provinciaRecordada);
 
   const reportar = esDeseo && <ReportarAporte id={idPublico} enMirar={q.data?.enMirar === true} />;
@@ -63,6 +65,18 @@ export function RespuestaAlAporte({
   }
 
   if (q.data?.enMirar) {
+    if (estado.data?.demo)
+      return (
+        <>
+          <p>
+            Mi Argentina ideal está en modo de prueba.{' '}
+            <Link className="text-violeta underline" href="/mi-argentina-ideal/mirar">
+              Opinar sobre ejemplos ficticios
+            </Link>
+          </p>
+          {reportar}
+        </>
+      );
     const contexto = (
       <p className="text-tinta-75 mb-3 max-w-[32rem] text-sm leading-relaxed">
         Mi Argentina ideal · Ensayo con ejemplos ficticios · 18+. Podés pasar o disentir. Tu

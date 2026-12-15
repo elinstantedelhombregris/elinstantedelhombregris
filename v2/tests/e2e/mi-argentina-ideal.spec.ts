@@ -373,6 +373,57 @@ test.describe('Mi Argentina ideal', () => {
     expect(await sinScrollHorizontal(page)).toBe(true);
   });
 
+  test('la demo ensaya la privacidad, el recibo y tres opiniones sin enviar datos', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    const api = await simularApi(page, tandaDe(0, false));
+    await page.route('**/api/v1/pila/estado', (route) =>
+      route.fulfill({ json: { data: { demo: true, pausa: false, hayTarjetas: false } } }),
+    );
+    const texto = 'Que el último colectivo salga a las once de la noche.';
+    const solicitudes: string[] = [];
+    page.on('request', (r) => solicitudes.push(r.url() + ' ' + (r.postData() ?? '')));
+    await page.goto('/');
+    await expect(page.getByText(/Probalo sin publicar/)).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Opinar sobre ideas' })).toBeVisible();
+    await page.getByRole('textbox', { name: PREGUNTA }).fill(texto);
+    await page.getByRole('button', { name: 'Escribir una idea' }).click();
+    await expect(page.getByLabel('Tu aporte', { exact: true })).toHaveValue(texto);
+    await expect(page.getByRole('button', { name: /Buscar aportes parecidos/ })).toHaveCount(0);
+    await page.getByLabel(/De qué provincia sería/).selectOption({ label: 'Prefiero no decirlo' });
+    await page.getByRole('button', { name: 'Seguir' }).click();
+    await page.getByRole('radio', { name: /Reservar mi frase/ }).check();
+    await expect(page.getByText(texto, { exact: false })).toHaveCount(0);
+    await page.getByRole('radio', { name: /Mostrar mi frase/ }).check();
+    await expect(page.getByText(texto, { exact: false })).toBeVisible();
+    await page.getByRole('checkbox', { name: /Tengo 18 años/ }).check();
+    await page.getByRole('button', { name: 'Ver recibo de ejemplo' }).click();
+    await expect(page.getByRole('heading', { name: 'Tu recibo de ejemplo' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Ver el avance' })).toHaveAttribute(
+      'href',
+      '/campanas/mi-argentina-ideal/devolucion?edicion=1',
+    );
+    expect(await sinScrollHorizontal(page)).toBe(true);
+    await page.getByRole('button', { name: 'Borrar mi ejemplo' }).click();
+    await expect(page.getByLabel('Lo que imaginás')).toHaveValue('');
+    await expect(page.getByRole('button', { name: /Guardar borrador/ })).toHaveCount(0);
+    await page.getByRole('link', { name: /probá opinar/ }).click();
+    await page.getByRole('button', { name: /Tengo 18 años o más y quiero mirar/ }).click();
+    for (const name of ['Yo también', 'Yo no', 'Paso']) {
+      await page.getByRole('button', { name, exact: true }).click();
+    }
+    await expect(page.getByRole('heading', { name: 'Tus respuestas de prueba' })).toBeVisible();
+    expect(await sinScrollHorizontal(page)).toBe(true);
+    expect(api.pedidos.filter((p) => p.metodo !== 'GET')).toEqual([]);
+    expect(
+      solicitudes.some((r) => r.includes(texto) || r.includes(encodeURIComponent(texto))),
+    ).toBe(false);
+    await page.getByRole('link', { name: 'Ver los aportes reales' }).click();
+    await expect(page.getByText(/Demo interactiva/)).toBeVisible();
+    await expect(page.getByText(texto, { exact: false })).toHaveCount(0);
+  });
+
   test('la pausa oculta los envíos y no crea una tanda desde enlaces directos', async ({
     page,
   }) => {

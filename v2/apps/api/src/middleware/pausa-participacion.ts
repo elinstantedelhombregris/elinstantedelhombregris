@@ -12,16 +12,38 @@ export function pausaActiva() {
   );
 }
 
+export function demoActiva() {
+  return new HttpError(
+    409,
+    'MI_ARGENTINA_DEMO',
+    'Mi Argentina ideal está en modo demostración. El ejemplo no se guardó ni se publicó. Recargá la página para probarlo.',
+  );
+}
+
 // Antes de campo nativo y de las demás rutas de participación, incluido su control CSRF.
 // Las lecturas de un aporte individual se limitan a su titular en senales/routes.
 export const pausaParticipacion: RequestHandler = (req, res, next) => {
-  if (!getConfig().pausaParticipacion || req.method === 'OPTIONS') {
+  const { pausaParticipacion, miArgentinaDemo } = getConfig();
+  const ruta = req.path.toLowerCase().replace(/\/+$/, '');
+  if (!pausaParticipacion) {
+    // Las tandas también escriben (actor y exposición). Los reportes siguen habilitados.
+    if (
+      miArgentinaDemo &&
+      ((req.method === 'POST' &&
+        ['/v1/pila/tandas', '/v1/vision/parecidos', '/open-data/dreams'].includes(ruta)) ||
+        (req.method === 'PUT' &&
+          (ruta.startsWith('/v1/pila/opiniones/') || ruta === '/v1/pila/duelos')))
+    ) {
+      res.setHeader('Cache-Control', 'no-store');
+      next(demoActiva());
+      return;
+    }
     next();
     return;
   }
-  const ruta = req.path.toLowerCase().replace(/\/+$/, '');
   const lectura = req.method === 'GET' || req.method === 'HEAD';
   if (
+    req.method === 'OPTIONS' ||
     req.method === 'DELETE' ||
     ruta === '/v1/pila/estado' ||
     ruta.startsWith('/v1/pila/reportes/') ||

@@ -6,6 +6,7 @@ import { useSearch } from 'wouter';
 import { DestinoDelAporte } from '../Imaginar/DestinoDelAporte';
 
 import { Pasos } from './comun/Pasos';
+import { RevisionDemo, ReciboDemo } from './demo/EscribirDemo';
 import {
   APORTE_VACIO,
   useEtiquetaDeTema,
@@ -36,7 +37,7 @@ type Pantalla = 'pregunta' | 'linea' | 'publicar' | 'listo';
  * regla de siempre (`useCampanaDeAporte`): sin campaña nombrada, el aporte entra en la
  * nacional. Con `?volver=mirar` el cierre vuelve a Mirar.
  */
-export function Imaginar() {
+export function Imaginar({ demo = false }: { demo?: boolean } = {}) {
   const consulta = new URLSearchParams(useSearch());
   const volverAMirar = consulta.get('volver') === 'mirar';
   const lugar = consulta.get('lugar');
@@ -72,7 +73,7 @@ export function Imaginar() {
       : 'Mi Argentina ideal';
 
   const borrador = useBorradorIdeal({
-    pedido: pedido.borrador,
+    pedido: demo ? undefined : pedido.borrador,
     campanaId: pedido.campana ?? null,
     edicion: explicita && campana ? (campana.edicion ?? campana.revision) : null,
     alCargar: cargarTexto,
@@ -94,9 +95,9 @@ export function Imaginar() {
   // Un `?lugar=` que es una provincia la deja elegida, si la persona todavía no eligió.
   useEffect(() => {
     const id = Number(lugar);
-    if (!lugar || !provincias.data?.some((p) => p.id === id)) return;
+    if (demo || !lugar || !provincias.data?.some((p) => p.id === id)) return;
     setAporte((a) => (a.provincia ? a : { ...a, provincia: String(id) }));
-  }, [lugar, provincias.data]);
+  }, [demo, lugar, provincias.data]);
 
   // Al cambiar de pantalla, el foco va al título y la página vuelve arriba.
   const previa = useRef(pantalla);
@@ -112,6 +113,7 @@ export function Imaginar() {
     setPantalla(p);
   };
   const publicar = () => {
+    if (demo) return;
     envio.publicar(aporte, (p) => {
       despertar();
       borrador.descartar();
@@ -127,6 +129,12 @@ export function Imaginar() {
         {rotulo}
       </Kicker>
       <Pasos actual="imaginar" />
+      {demo && (
+        <p className="border-violeta bg-papel-crudo border-l-4 p-3 text-sm" role="note">
+          <strong>Demo · 18+</strong> Probalo con un ejemplo ficticio. El texto no se envía al sitio
+          ni se suma al mapa.
+        </p>
+      )}
       <motion.div
         ref={raiz}
         key={pantalla}
@@ -137,6 +145,7 @@ export function Imaginar() {
       >
         {pantalla === 'pregunta' ? (
           <PantallaPregunta
+            demo={demo}
             pregunta={pregunta}
             texto={aporte.texto}
             cambiar={(texto) => {
@@ -149,11 +158,12 @@ export function Imaginar() {
             guardar={() => void borrador.guardar(aporte.texto)}
             nota={borrador.nota}
             error={borrador.error}
-            destino={<DestinoDelAporte contexto={campanaCtx} en="inicio" />}
+            destino={demo ? null : <DestinoDelAporte contexto={campanaCtx} en="inicio" />}
           />
         ) : null}
         {pantalla === 'linea' ? (
           <PantallaLinea
+            demo={demo}
             aporte={aporte}
             cambiar={cambiar}
             volver={() => {
@@ -164,7 +174,32 @@ export function Imaginar() {
             }}
           />
         ) : null}
-        {pantalla === 'publicar' ? (
+        {demo && pantalla === 'publicar' && (
+          <RevisionDemo
+            aporte={aporte}
+            cambiar={cambiar}
+            tema={tema}
+            provincia={provincia}
+            volver={() => { irA('linea'); }}
+            confirmar={() => {
+              cambiar({ texto: '' });
+              irA('listo');
+            }}
+          />
+        )}
+        {demo && pantalla === 'listo' && (
+          <ReciboDemo
+            campana={campana ?? null}
+            aporte={aporte}
+            tema={tema}
+            provincia={provincia}
+            borrar={() => {
+              setAporte(APORTE_VACIO);
+              irA('pregunta');
+            }}
+          />
+        )}
+        {!demo && pantalla === 'publicar' ? (
           <PantallaPublicar
             key={JSON.stringify([destino?.id, edicion, provincia, tema])}
             aporte={aporte}
@@ -186,7 +221,7 @@ export function Imaginar() {
             tema={tema}
           />
         ) : null}
-        {pantalla === 'listo' && publicado ? (
+        {!demo && pantalla === 'listo' && publicado ? (
           <Listo
             publicado={publicado}
             volverAMirar={volverAMirar}

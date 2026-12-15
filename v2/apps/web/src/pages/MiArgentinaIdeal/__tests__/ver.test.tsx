@@ -175,6 +175,12 @@ beforeEach(() => {
     'fetch',
     vi.fn((url: string) => {
       llamadas.push(url);
+      if (url === '/api/v1/pila/estado')
+        return Promise.resolve(
+          new Response(JSON.stringify({ data: { pausa: false, hayTarjetas: true, demo: true } }), {
+            headers: { 'Content-Type': 'application/json' },
+          }),
+        );
       return Promise.resolve(
         new Response(JSON.stringify(respuesta.cuerpo), {
           status: respuesta.status,
@@ -215,7 +221,8 @@ describe('Ver durante el piloto', () => {
   it('pide la edición nacional y dice qué representan las cifras', async () => {
     montar();
     await screen.findByRole('heading', { level: 1, name: 'Qué se dijo hasta ahora' });
-    expect(llamadas).toEqual(['/api/v1/vision?campana=mi-argentina-ideal']);
+    expect(llamadas).toEqual(['/api/v1/vision?campana=mi-argentina-ideal', '/api/v1/pila/estado']);
+    expect(await screen.findByText('Demo interactiva.')).toBeInTheDocument();
     const pasos = screen.getByRole('navigation', { name: 'Momentos de Mi Argentina ideal' });
     expect(within(pasos).getByRole('link', { name: /Ver/ })).toHaveAttribute(
       'aria-current',

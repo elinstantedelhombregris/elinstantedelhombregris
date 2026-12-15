@@ -28,7 +28,8 @@ const ACCION =
 
 export function EscribirIdeal({ campana, estado, sinConexion }: EntradaPiloto) {
   const pausa = estado?.pausa === true;
-  const cerrada = campana && !recibeAportes(campana);
+  const demo = estado?.demo === true;
+  const cerrada = !demo && campana && !recibeAportes(campana);
   const avance = campana
     ? `/campanas/${campana.slug}/devolucion?edicion=${campana.edicion ?? campana.revision}`
     : '/mi-argentina-ideal';
@@ -59,7 +60,7 @@ export function EscribirIdeal({ campana, estado, sinConexion }: EntradaPiloto) {
 
   return (
     <form noValidate onSubmit={seguir} aria-labelledby={`${id}-titulo`}>
-      <Kicker className="mb-4">Mi Argentina ideal · Ensayo 18+</Kicker>
+      <Kicker className="mb-4">Mi Argentina ideal · {demo ? 'Demo' : 'Ensayo'} 18+</Kicker>
       <h2
         id={`${id}-titulo`}
         className="font-anton max-w-[450px] text-[clamp(27px,2.7vw,38px)] leading-[1.12]"
@@ -75,7 +76,11 @@ export function EscribirIdeal({ campana, estado, sinConexion }: EntradaPiloto) {
           : cerrada
             ? 'Esta edición ya no recibe aportes.'
             : null}{' '}
-        {campana ? (
+        {demo && !pausa ? (
+          <strong>
+            Probalo sin publicar. Tu ejemplo queda en esta pantalla y no entra al mapa.
+          </strong>
+        ) : campana ? (
           <>
             {campana.contrato.responsable} tiene a cargo la devolución del{' '}
             {fechaCampana(campana.contrato.fechaDevolucion)}. <ProximoAvance campana={campana} />
@@ -96,6 +101,7 @@ export function EscribirIdeal({ campana, estado, sinConexion }: EntradaPiloto) {
           name="ideal"
           rows={3}
           maxLength={LIMITE_APORTE}
+          autoComplete="off"
           placeholder="En mi Argentina ideal…"
           value={texto}
           aria-invalid={aviso || undefined}
@@ -122,18 +128,20 @@ export function EscribirIdeal({ campana, estado, sinConexion }: EntradaPiloto) {
             Escribir una idea
           </button>
         )}
-        {!pausa && estado?.hayTarjetas !== false && (
+        {!pausa && (demo || estado?.hayTarjetas !== false) && (
           <Link href={MIRAR_HREF} className={ACCION}>
             Opinar sobre ideas
           </Link>
         )}
-        {!pausa && !sinConexion && estado?.hayTarjetas === false && (
+        {!pausa && !demo && !sinConexion && estado?.hayTarjetas === false && (
           <p className="self-center text-sm">Todavía no hay ideas disponibles para opinar.</p>
         )}
       </div>
       <p className="font-space text-tinta-75 mt-3 text-xs">No hace falta cuenta.</p>
       <p className="text-tinta-75 mt-2 text-sm">
-        Al mirar ideas se guarda un identificador del navegador para evitar respuestas repetidas.{' '}
+        {demo
+          ? 'Las tarjetas son ficticias. Podés probar las tres respuestas sin que se cuenten.'
+          : 'Al mirar ideas se guarda un identificador del navegador para evitar respuestas repetidas.'}{' '}
         <Link href="/politica-privacidad" className="underline">
           Privacidad
         </Link>

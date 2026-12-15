@@ -24,10 +24,16 @@ import type {
 } from '@v2/shared';
 
 export async function estadoDePila() {
-  if (getConfig().pausaParticipacion) return { pausa: true, hayTarjetas: false };
+  const { pausaParticipacion, miArgentinaDemo } = getConfig();
+  const modo = miArgentinaDemo ? { demo: true } : {};
+  if (pausaParticipacion) return { ...modo, pausa: true, hayTarjetas: false };
   const repo = new PilaRepository(getDb());
   const campana = await repo.campanaParaMirar(SLUG_CAMPANA_NACIONAL);
-  return { pausa: false, hayTarjetas: campana ? await repo.hayTarjetas(campana.id) : false };
+  return {
+    ...modo,
+    pausa: false,
+    hayTarjetas: campana ? await repo.hayTarjetas(campana.id) : false,
+  };
 }
 
 /** Los techos por persona. La IP tiene el suyo, más alto (`pilaRateLimit`). */

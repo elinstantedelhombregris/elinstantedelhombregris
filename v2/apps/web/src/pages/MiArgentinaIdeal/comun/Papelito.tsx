@@ -11,6 +11,7 @@ export interface PapelitoProps {
   tema: string | null;
   /** Sin inclinación: la vista previa de Publicar y las listas. */
   quieto?: boolean;
+  rotulo?: string;
   /** El aporte propio, marcado en violeta. */
   propio?: boolean;
   /** Lo que va al pie a la derecha («Tocá para ver más»). */
@@ -30,6 +31,7 @@ export function Papelito({
   provincia,
   tema,
   quieto,
+  rotulo,
   propio,
   pie,
   children,
@@ -45,9 +47,9 @@ export function Papelito({
       style={{ transform: quieto ? undefined : `rotate(${giroDe(id)}deg)` }}
     >
       <p className="font-space text-tinta-50 text-[11px] font-bold uppercase tracking-[0.12em]">
-        Alguien de {deDonde(provincia)} imagina
+        {rotulo ?? <>Alguien de {deDonde(provincia)} imagina</>}
       </p>
-      <p className="font-archivo text-tinta text-[25px] font-semibold leading-[1.27] [text-wrap:pretty]">
+      <p className="font-archivo text-tinta text-[25px] font-semibold leading-[1.27] [overflow-wrap:anywhere] [text-wrap:pretty]">
         «{texto}»
       </p>
       <p className="font-space text-tinta-50 flex items-center justify-between gap-3 text-[11px] uppercase tracking-[0.08em]">

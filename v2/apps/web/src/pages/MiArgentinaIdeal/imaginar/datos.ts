@@ -97,7 +97,7 @@ export interface ProblemaDeLinea {
 }
 
 /** Por qué todavía no se puede seguir desde la segunda pantalla, o `null` si se puede. */
-export function problemaDeLinea(a: AporteEnCurso): ProblemaDeLinea | null {
+export function problemaDeLinea(a: AporteEnCurso, demo = false): ProblemaDeLinea | null {
   const linea = a.linea.trim();
   const enLaLinea = (mensaje: string): ProblemaDeLinea => ({ en: 'linea', mensaje });
   if (linea.length < LARGO_MINIMO)
@@ -109,7 +109,9 @@ export function problemaDeLinea(a: AporteEnCurso): ProblemaDeLinea | null {
   const [enLinea] = buscarDatosPersonales(linea);
   if (enLinea)
     return enLaLinea(
-      `Sacá ${NOMBRE_DEL_DATO[enLinea.tipo]} antes de seguir: el aporte se ve en público.`,
+      demo
+        ? 'Usá un ejemplo sin datos personales.'
+        : `Sacá ${NOMBRE_DEL_DATO[enLinea.tipo]} antes de seguir: el aporte se ve en público.`,
     );
   if (!a.provincia)
     return { en: 'provincia', mensaje: 'Elegí tu provincia, o «Prefiero no decirlo».' };

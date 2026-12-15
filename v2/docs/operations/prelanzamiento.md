@@ -15,6 +15,14 @@
 
 La idea de que puede haber mucho en común es una hipótesis. Guardar también el desacuerdo y los costos que recaen sobre otros. El ensayo sigue siendo válido si dos personas concluyen que no comparten una solución.
 
+## Modo de la web pública
+
+En producción y en Vercel, la API activa la demo por defecto. Verificar que `GET /api/v1/pila/estado` devuelva `demo: true`. La portada y los enlaces directos ofrecen una práctica local para mayores de 18 años. La revisión, la elección de lectura, el recibo y las tres opiniones son de ejemplo. No hay búsqueda por texto, registro de tarjetas, guardado de borradores, adhesión, publicación ni envío de esas respuestas. El sitio sigue mostrando el estado y la lectura real de la campaña por separado.
+
+La API rechaza también los envíos de clientes antiguos a la campaña nacional, los sueños sin campaña y las escrituras de Mirar. Sigue admitiendo retiros, reportes y otras actividades independientes de la demo. La pausa de emergencia tiene prioridad sobre la demo.
+
+Para probar el circuito completo con persistencia, usar una base de ensayo separada con `MI_ARGENTINA_DEMO=0`. Antes de habilitar datos reales deben resolverse las condiciones pendientes, actualizarse los avisos al público y verificarse la atención y la devolución. No reutilizar los ejemplos como aportes.
+
 ## Antes de abrir una sesión
 
 1. Identificar versión servida, entorno, base, personas de guardia y relevo. Usar una base descartable y correo, integraciones y notificaciones de prueba. Confirmar que no hay conexión con producción. Usar navegadores separados. No mezclar estas entradas con una edición real.

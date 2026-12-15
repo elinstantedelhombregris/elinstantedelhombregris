@@ -25,6 +25,7 @@ export function PantallaPregunta({
   cambiar,
   seguir,
   guardar,
+  demo = false,
   nota,
   error,
   destino,
@@ -34,6 +35,7 @@ export function PantallaPregunta({
   cambiar: (texto: string) => void;
   seguir: () => void;
   guardar: () => void;
+  demo?: boolean;
   /** Lo que pasó con el borrador, si pasó algo. */
   nota: string;
   error: string;
@@ -66,6 +68,7 @@ export function PantallaPregunta({
         </label>
         <textarea
           id="imaginar-texto"
+          autoComplete="off"
           ref={campo}
           rows={5}
           maxLength={LARGO_TEXTO}
@@ -120,24 +123,31 @@ export function PantallaPregunta({
           href="/mi-argentina-ideal/mirar"
           className="text-tinta-75 inline-flex min-h-11 items-center underline underline-offset-4"
         >
-          O empezá mirando lo que imaginan otros
+          {demo ? 'O probá opinar sobre ejemplos' : 'O empezá mirando lo que imaginan otros'}
         </Link>
         <span className="text-tinta-50 text-sm">No hace falta cuenta.</span>
       </div>
-      <div className="border-papel-borde flex flex-col gap-2 border-t pt-4">
-        <BotonAccion type="button" tono="papel" className="self-start px-5 py-3" onClick={guardar}>
-          Guardar borrador en este dispositivo
-        </BotonAccion>
-        <p className="text-tinta-50 text-sm leading-relaxed">
-          Se guarda solo en este navegador: otras personas que lo usen podrían leerlo. Podés
-          borrarlo desde Mi espacio.
-        </p>
-        {nota ? (
-          <p role="status" className="text-verde text-sm">
-            {nota}
+      {!demo && (
+        <div className="border-papel-borde flex flex-col gap-2 border-t pt-4">
+          <BotonAccion
+            type="button"
+            tono="papel"
+            className="self-start px-5 py-3"
+            onClick={guardar}
+          >
+            Guardar borrador en este dispositivo
+          </BotonAccion>
+          <p className="text-tinta-50 text-sm leading-relaxed">
+            Se guarda solo en este navegador: otras personas que lo usen podrían leerlo. Podés
+            borrarlo desde Mi espacio.
           </p>
-        ) : null}
-      </div>
+          {nota ? (
+            <p role="status" className="text-verde text-sm">
+              {nota}
+            </p>
+          ) : null}
+        </div>
+      )}
     </>
   );
 }

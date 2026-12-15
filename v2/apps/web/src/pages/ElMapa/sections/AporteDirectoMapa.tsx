@@ -1,6 +1,7 @@
 import { useQueryClient } from '@tanstack/react-query';
-import { contribucionSchema } from '@v2/shared';
+import { SLUG_CAMPANA_NACIONAL, contribucionSchema } from '@v2/shared';
 import { useRef, useState } from 'react';
+import { Link } from 'wouter';
 
 import { DestinoDelAporte } from '../../Imaginar/DestinoDelAporte';
 
@@ -13,6 +14,7 @@ import type { ContribucionInput } from '@v2/shared';
 
 import { useAuth } from '~/lib/auth/use-auth';
 import { useCampanaDeAporte } from '~/lib/participacion/useCampanaDeAporte';
+import { useEstadoPiloto } from '~/lib/queries/estado-piloto';
 import { usePublicarAporte } from '~/lib/queries/participacion';
 
 interface Intento {
@@ -29,6 +31,7 @@ interface Intento {
 export function AporteDirectoMapa({ contexto }: { contexto?: LugarMapa | null }) {
   const auth = useAuth();
   const campanaCtx = useCampanaDeAporte();
+  const estado = useEstadoPiloto();
   const { destino, bloqueo } = campanaCtx;
   const publicar = usePublicarAporte();
   const qc = useQueryClient();
@@ -80,6 +83,22 @@ export function AporteDirectoMapa({ contexto }: { contexto?: LugarMapa | null })
     (anterior.aporte.cuentaEsperada !== (auth.user?.id ?? null) ||
       anterior.aporte.campanaId !== (destino?.id ?? null) ||
       anterior.aporte.edicion !== (destino?.edicion ?? destino?.revision ?? null));
+  if (estado.data?.pausa || (estado.data?.demo && destino?.slug === SLUG_CAMPANA_NACIONAL))
+    return (
+      <aside className="border-violeta bg-papel-crudo border-l-4 p-5 leading-relaxed">
+        {estado.data.pausa ? (
+          'La participación está en pausa.'
+        ) : (
+          <>
+            <strong>Mi Argentina ideal está en modo de prueba.</strong> Los ejemplos no se publican
+            en el mapa.{' '}
+            <Link className="text-violeta underline" href="/mi-argentina-ideal/imaginar">
+              Probar sin publicar
+            </Link>
+          </>
+        )}
+      </aside>
+    );
   return (
     <>
       <div className="border-tinta/20 mb-5 border-b pb-5 text-sm leading-relaxed">

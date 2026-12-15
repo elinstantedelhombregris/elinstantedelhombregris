@@ -12,6 +12,9 @@ import { useProvincias } from '~/lib/queries/open-data';
 import { useCampana, usePublicarAporte } from '~/lib/queries/participacion';
 
 vi.mock('~/lib/auth/use-auth', () => ({ useAuth: vi.fn() }));
+vi.mock('~/lib/queries/estado-piloto', () => ({
+  useEstadoPiloto: () => ({ data: { pausa: false, hayTarjetas: true } }),
+}));
 vi.mock('~/lib/queries/open-data', () => ({ useProvincias: vi.fn() }));
 vi.mock('~/lib/queries/participacion', () => ({ useCampana: vi.fn(), usePublicarAporte: vi.fn() }));
 
@@ -66,7 +69,13 @@ function montar() {
     </QueryClientProvider>
   );
   const vista = render(dibujar());
-  return { ...vista, qc, volver: () => { vista.rerender(dibujar()); } };
+  return {
+    ...vista,
+    qc,
+    volver: () => {
+      vista.rerender(dibujar());
+    },
+  };
 }
 function completar() {
   fireEvent.click(screen.getByRole('button', { name: 'basta' }));
@@ -125,7 +134,9 @@ describe('Aportar desde el instrumento conserva contexto y autoría', () => {
     expect(primero.senal.idLocal).toMatch(/^[a-f0-9-]{36}$/);
     expect(publicar.mock.calls[1]?.[0]).toEqual(primero);
     expect(screen.getByText(/edición 3\./)).toBeInTheDocument();
-    expect(screen.getByText(/Tu aporte entra en esta campaña cuando lo publiques/)).toBeInTheDocument();
+    expect(
+      screen.getByText(/Tu aporte entra en esta campaña cuando lo publiques/),
+    ).toBeInTheDocument();
   });
 
   it('una campaña cerrada no recibe el primer envío, dice por qué y no pierde el texto', () => {

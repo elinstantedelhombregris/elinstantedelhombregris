@@ -15,7 +15,7 @@ import { randomUUID } from 'node:crypto';
 
 import { clavePar } from '@v2/civic-core';
 import { getDb, sql } from '@v2/db';
-import { COOKIE_IMPULSO } from '@v2/shared';
+import { CONTRATO_SENAL, COOKIE_IMPULSO, SLUG_CAMPANA_NACIONAL } from '@v2/shared';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 
 import { createApp } from '../src/app.js';
@@ -238,6 +238,95 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
     } finally {
       if (previa === undefined) delete process.env.PAUSA_PARTICIPACION;
       else process.env.PAUSA_PARTICIPACION = previa;
+      resetConfig();
+    }
+  });
+
+  it('la demo preserva lecturas y reportes, sin grabar los ejemplos ni crear actor al opinar', async () => {
+    const anterior = process.env.MI_ARGENTINA_DEMO;
+    const pausa = process.env.PAUSA_PARTICIPACION;
+    process.env.MI_ARGENTINA_DEMO = '1';
+    resetConfig();
+    try {
+      // Usar una campaña ya sembrada sólo para confirmar el rechazo, sin crear aportes allí.
+      const [creada] = await filas<{ id: string }>(sql`
+        insert into campanas (creador_id,id_local,slug,contrato,estado)
+        values (${creador}, gen_random_uuid(), ${SLUG_CAMPANA_NACIONAL}, '{}'::jsonb, 'abierta')
+        on conflict (slug) do nothing returning id`);
+      if (creada) campanas.push(creada.id);
+      const [nacional] = await filas<{ id: string }>(sql`
+        select id from campanas where slug = ${SLUG_CAMPANA_NACIONAL}`);
+      if (!nacional) throw new Error('Falta el identificador de la campaña de ensayo.');
+      const nav = new Navegador();
+      const estado = await nav.get('/api/v1/pila/estado');
+      expect(estado.body.data).toEqual({
+        demo: true,
+        pausa: false,
+        hayTarjetas: expect.any(Boolean),
+      });
+      const c = await nuevaCampana();
+      const s = await aporte(c.id);
+      const senal = {
+        contrato: CONTRATO_SENAL,
+        tipo: ' SUEÑO ',
+        idLocal: randomUUID(),
+        texto: 'Que vuelva el colectivo de noche.',
+        cedeLicencia: true,
+        casa: 'no',
+      };
+      const a = {
+        senal,
+        campanaId: null,
+        edicion: null,
+        fragmentos: [],
+        interpretacionConfirmada: true,
+        aceptaPublicar: true,
+      };
+      for (const r of [
+        await nav.post('/api/v1/contribuciones', a),
+        await nav.post('/api/v1/contribuciones', {
+          ...a,
+          campanaId: nacional.id.toUpperCase(),
+          edicion: 1,
+        }),
+        await nav.post('/api/v1/contribuciones', {
+          ...a,
+          campanaId: nacional.id,
+          edicion: 1,
+          senal: { ...senal, tipo: 'basta' },
+        }),
+        await nav.post('/api/v1/civic/senales', senal),
+        await nav.post('/api/open-data/dreams', { body: senal.texto }),
+        await nav.post('/api/v1/vision/parecidos', { texto: senal.texto }),
+        await nav.post('/api/v1/pila/tandas'),
+        await nav.put('/api/v1/pila/duelos', { a: s.idPublico, b: randomUUID(), primero: null }),
+        await nav.opinar(s.idPublico, 'acuerdo'),
+      ]) {
+        expect(r.status).toBe(409);
+        expect(r.body.error.code).toBe('MI_ARGENTINA_DEMO');
+      }
+      expect(
+        await filas(sql`select 1 from senales where id_local = ${senal.idLocal}::uuid`),
+      ).toEqual([]);
+      expect((await nav.get('/api/v1/pila/aportes/' + s.idPublico)).status).toBe(200);
+      expect(nav.galleta).toBe('');
+      expect(
+        (await nav.post('/api/v1/pila/reportes/' + s.idPublico, { motivo: 'datos_personales' }))
+          .status,
+      ).toBe(202);
+      process.env.PAUSA_PARTICIPACION = '1';
+      resetConfig();
+      expect((await nav.post('/api/v1/pila/tandas')).status).toBe(503);
+      expect((await nav.get('/api/v1/pila/estado')).body.data).toEqual({
+        demo: true,
+        pausa: true,
+        hayTarjetas: false,
+      });
+    } finally {
+      if (anterior === undefined) delete process.env.MI_ARGENTINA_DEMO;
+      else process.env.MI_ARGENTINA_DEMO = anterior;
+      if (pausa === undefined) delete process.env.PAUSA_PARTICIPACION;
+      else process.env.PAUSA_PARTICIPACION = pausa;
       resetConfig();
     }
   });

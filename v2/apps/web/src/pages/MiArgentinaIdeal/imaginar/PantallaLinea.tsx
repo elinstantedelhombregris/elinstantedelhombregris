@@ -28,11 +28,13 @@ import { cn } from '~/lib/utils';
  */
 export function PantallaLinea({
   aporte,
+  demo = false,
   cambiar,
   volver,
   seguir,
 }: {
   aporte: AporteEnCurso;
+  demo?: boolean;
   cambiar: (parcial: Partial<AporteEnCurso>) => void;
   volver: () => void;
   seguir: () => void;
@@ -54,7 +56,7 @@ export function PantallaLinea({
   const enLinea = buscarDatosPersonales(aporte.linea)[0];
 
   const alSeguir = () => {
-    const problema = problemaDeLinea(aporte);
+    const problema = problemaDeLinea(aporte, demo);
     if (problema) {
       setError(problema.mensaje);
       (problema.en === 'provincia' ? selector.current : campo.current)?.focus();
@@ -71,8 +73,9 @@ export function PantallaLinea({
       <p className={ROTULO}>Imaginar · 2 de 3</p>
       <TituloDePantalla nivel={2}>Tu aporte, en una frase</TituloDePantalla>
       <p className="text-tinta-75 text-[15.5px] leading-relaxed">
-        Revisá esta frase. Al publicar se envía sólo lo que dejes acá. El resto de tu borrador queda
-        fuera del aporte.
+        {demo
+          ? 'Revisá cómo quedaría tu idea en una tarjeta. Sólo vos podés verla.'
+          : 'Revisá esta frase. Al publicar se envía sólo lo que dejes acá. El resto de tu borrador queda fuera del aporte.'}
       </p>
       <div className="flex flex-col gap-2">
         <label htmlFor="imaginar-linea" className={ROTULO}>
@@ -80,6 +83,7 @@ export function PantallaLinea({
         </label>
         <textarea
           id="imaginar-linea"
+          autoComplete="off"
           ref={campo}
           rows={3}
           maxLength={LARGO_LINEA + 60}
@@ -103,11 +107,13 @@ export function PantallaLinea({
         </p>
         {enLinea ? (
           <AvisoDato dato={enLinea} texto={aporte.linea}>
-            Sacalo antes de publicar: el aporte se ve en público.
+            {demo
+              ? 'Usá un ejemplo sin datos personales.'
+              : 'Sacalo antes de publicar: el aporte se ve en público.'}
           </AvisoDato>
         ) : null}
       </div>
-      {!enLinea && largo <= LARGO_LINEA ? (
+      {!demo && !enLinea && largo <= LARGO_LINEA ? (
         <Parecidos texto={aporte.linea.trim()} provinciaId={provinciaIdDe(aporte.provincia)} />
       ) : null}
       <div className="flex flex-col gap-2">
@@ -149,7 +155,7 @@ export function PantallaLinea({
       </div>
       <div className="flex flex-col gap-2">
         <label htmlFor="imaginar-provincia" className={ROTULO}>
-          ¿De qué provincia sos?
+          {demo ? '¿De qué provincia sería tu ejemplo?' : '¿De qué provincia sos?'}
         </label>
         <select
           id="imaginar-provincia"
@@ -170,8 +176,9 @@ export function PantallaLinea({
           <option value={SIN_PROVINCIA}>Prefiero no decirlo</option>
         </select>
         <p className="text-tinta-50 text-sm leading-relaxed">
-          Se ve en tu aporte («Alguien de Salta imagina»). Sirve para saber si lo que se comparte se
-          comparte en todo el país.
+          {demo
+            ? 'Podés elegir cualquier provincia o dejarla fuera.'
+            : 'Se ve en tu aporte («Alguien de Salta imagina»). Sirve para saber si lo que se comparte se comparte en todo el país.'}
         </p>
         {provincias.isError ? (
           <p className="text-tinta-50 text-sm">
