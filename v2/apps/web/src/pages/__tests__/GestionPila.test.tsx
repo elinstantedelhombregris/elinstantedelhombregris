@@ -7,6 +7,8 @@ import { GestionPila } from '../GestionPila';
 
 import type { AporteEnGestion } from '@v2/shared';
 
+import { CORREO_REPORTES } from '~/lib/contacto';
+
 const modelo = vi.hoisted(() => ({
   auth: { user: null as { id: number; esAdmin: boolean } | null, isLoading: false },
 }));
@@ -33,13 +35,16 @@ function servir(ruta: string, init?: RequestInit): Promise<Response> {
   const cuerpo = typeof init?.body === 'string' ? (JSON.parse(init.body) as unknown) : undefined;
   pedidos.push({ metodo, ruta, cuerpo });
   if (metodo === 'GET' && ruta in paginas) return Promise.resolve(respuesta(200, paginas[ruta]));
-  if (ruta.endsWith('/retencion')) return Promise.resolve(respuesta(204));
+  if (ruta.endsWith('/retencion') || ruta.endsWith('/revision'))
+    return Promise.resolve(respuesta(204));
   return Promise.resolve(respuesta(404));
 }
 
 const ID = '0f5f6b5a-1c2d-4e3f-8a9b-0c1d2e3f4a5b';
 const reportado: AporteEnGestion = {
   id: ID,
+  revision: '173.1234:7',
+  puedeRevisar: true,
   texto: 'Que la salita abra de noche.',
   provincia: 'Salta',
   publicadoEn: '2026-10-10T12:00:00.000Z',
@@ -56,6 +61,7 @@ const retenido: AporteEnGestion = {
   texto: 'Otro aporte.',
   reportes: [{ motivo: 'fuera_de_tema', cuentan: 13, noCuentan: 0 }],
   retenido: {
+    revisada: false,
     origen: 'reportes',
     desde: '2026-10-18T12:00:00.000Z',
     motivo: 'Trece reportes de personas distintas',
@@ -105,10 +111,9 @@ describe('Gestión de Mirar', () => {
     modelo.auth = { user: { id: 2, esAdmin: false }, isLoading: false };
     montar();
     expect(screen.getByText(/Esta página es de la coordinación de ¡BASTA!\./)).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Lo que falta' })).toHaveAttribute(
-      'href',
-      '/lo-que-falta',
-    );
+    expect(
+      screen.getByRole('link', { name: 'escribí en privado a la coordinación' }),
+    ).toHaveAttribute('href', `mailto:${CORREO_REPORTES}`);
     expect(pedidos).toEqual([]);
   });
 
@@ -165,15 +170,52 @@ describe('Gestión de Mirar', () => {
     fireEvent.change(within(fila).getByLabelText('Por qué vuelve a Mirar'), {
       target: { value: 'No insulta a nadie' },
     });
+    expect(within(fila).getByRole('button', { name: 'Devolver' })).toHaveAttribute(
+      'aria-disabled',
+      'true',
+    );
+    fireEvent.click(within(fila).getByRole('checkbox', { name: /No intervine/ }));
     fireEvent.click(within(fila).getByRole('button', { name: 'Devolver' }));
     await waitFor(() => {
       expect(pedidos.filter((p) => p.metodo === 'DELETE')).toEqual([
         {
           metodo: 'DELETE',
           ruta: `/api/v1/gestion/pila/${retenido.id}/retencion`,
-          cuerpo: { motivo: 'No insulta a nadie' },
+          cuerpo: { motivo: 'No insulta a nadie', revision: retenido.revision, sinConflicto: true },
         },
       ]);
+    });
+  });
+
+  it('deja el caso pendiente para otra persona si quien entró tiene un conflicto', async () => {
+    modelo.auth = { user: { id: 1, esAdmin: true }, isLoading: false };
+    paginas = { '/api/v1/gestion/pila': [{ ...retenido, puedeRevisar: false }] };
+    montar();
+    expect(await screen.findByText('Otra persona debe resolver este caso.')).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Devolver' })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Confirmar retención' })).toBeNull();
+  });
+
+  it('confirma una medida preventiva con motivos y la revisión que se vio', async () => {
+    modelo.auth = { user: { id: 1, esAdmin: true }, isLoading: false };
+    montar();
+    fireEvent.click(await screen.findByRole('button', { name: 'Confirmar retención' }));
+    fireEvent.change(screen.getByLabelText('Por qué debe seguir fuera de circulación'), {
+      target: { value: 'Expone datos de contacto.' },
+    });
+    fireEvent.click(screen.getByRole('checkbox', { name: /No intervine/ }));
+    fireEvent.click(screen.getByRole('button', { name: 'Confirmar retención' }));
+    await waitFor(() => {
+      expect(pedidos).toContainEqual({
+        metodo: 'POST',
+        ruta: `/api/v1/gestion/pila/${retenido.id}/revision`,
+        cuerpo: {
+          motivo: 'Expone datos de contacto.',
+          revision: retenido.revision,
+          sinConflicto: true,
+          decision: 'confirmar',
+        },
+      });
     });
   });
 

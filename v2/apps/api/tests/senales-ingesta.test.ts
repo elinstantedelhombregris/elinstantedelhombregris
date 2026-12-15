@@ -29,12 +29,12 @@ if (DESCARTABLE !== undefined && DESCARTABLE !== '') {
 }
 
 import { CONTRATO_SENAL } from '@v2/shared';
-import supertest from 'supertest';
 import { afterAll, describe, expect, it } from 'vitest';
 
 import { createApp } from '../src/app.js';
 
 import { hasDatabaseUrl } from './helpers/index.js';
+import { clienteHttp } from './setup/cliente-http.js';
 
 /**
  * **Este archivo se NIEGA a correr contra producción.**
@@ -76,7 +76,7 @@ function cuerpo(over: Record<string, unknown> = {}) {
 }
 
 dsuite('Ingesta de señales', () => {
-  const request = supertest(createApp());
+  const request = clienteHttp(createApp());
   const creadas: string[] = [];
 
   const soltar = async (body: Record<string, unknown>, esperado = 201) => {
@@ -229,6 +229,7 @@ dsuite('Ingesta de señales', () => {
         cuerpo({ casa: 'propia', direccionLibre: 'Av. Rivadavia 1450, timbre 3' }),
       );
       const leida = await request.get(`${RUTA}/${res.body.data.idPublico}`);
+      expect(leida.status, JSON.stringify(leida.body.error)).toBe(200);
       const texto = leida.body.data.senal.direccionTexto as string | null;
       if (texto !== null) {
         expect(texto).not.toContain('1450');

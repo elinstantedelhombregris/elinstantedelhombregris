@@ -5,21 +5,29 @@ const Bienvenida = lazy(async () => {
   return { default: module.BienvenidaInstante };
 });
 
-// Each document load may welcome the visitor once. Closing the welcome or
-// reading its source keeps it closed during subsequent client navigation.
-let cerradaEnEstaCarga = false;
-
 export function EntradaInstante() {
-  const [open, setOpen] = useState(() => !cerradaEnEstaCarga);
-  if (!open) return null;
+  const [open, setOpen] = useState(false);
   return (
-    <Suspense fallback={null}>
-      <Bienvenida
-        onClose={() => {
-          cerradaEnEstaCarga = true;
-          setOpen(false);
+    <>
+      <button
+        type="button"
+        aria-haspopup="dialog"
+        className="font-space text-violeta inline-flex min-h-11 items-center text-sm underline underline-offset-4"
+        onClick={() => {
+          setOpen(true);
         }}
-      />
-    </Suspense>
+      >
+        Abrir el espejo
+      </button>
+      {open && (
+        <Suspense fallback={<span role="status">Abriendo…</span>}>
+          <Bienvenida
+            onClose={() => {
+              setOpen(false);
+            }}
+          />
+        </Suspense>
+      )}
+    </>
   );
 }

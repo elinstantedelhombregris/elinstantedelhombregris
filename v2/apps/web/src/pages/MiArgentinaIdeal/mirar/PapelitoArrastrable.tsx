@@ -76,7 +76,7 @@ export function PapelitoArrastrable({
       data-foco
       role="button"
       tabIndex={0}
-      aria-label={`Alguien de ${deDonde(tarjeta.provincia?.nombre)} imagina: «${tarjeta.texto}». Enter para verlo entero o reportarlo.`}
+      aria-label={`Alguien de ${deDonde(tarjeta.provincia?.nombre)} imagina: «${tarjeta.texto}». Enter o Espacio para verlo entero o reportarlo.`}
       aria-describedby={ayuda}
       data-vuelo={saliendo ? (reducido ? 'desvanece' : 'vuela') : undefined}
       drag={saliendo === null}

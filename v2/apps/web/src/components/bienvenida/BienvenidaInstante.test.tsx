@@ -133,6 +133,8 @@ describe('BienvenidaInstante', () => {
         <EntradaInstante />
       </StrictMode>,
     );
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Abrir el espejo' }));
     await screen.findByRole('dialog');
     fireEvent.click(screen.getByRole('button', { name: 'Cerrar e ir a la landing' }));
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument();

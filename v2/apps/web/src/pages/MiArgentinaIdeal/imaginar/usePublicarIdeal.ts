@@ -36,11 +36,9 @@ const OTRO_ENVIO = ' Tocá «Publicar mi aporte» otra vez para mandarlo como un
 export function usePublicarIdeal({
   destino,
   bloqueo,
-  pregunta,
 }: {
   destino: CampanaPublica | null;
   bloqueo: string | null;
-  pregunta: string;
 }) {
   const auth = useAuth();
   const qc = useQueryClient();
@@ -56,13 +54,11 @@ export function usePublicarIdeal({
       armarAporteIdeal({
         idLocal,
         linea: aporte.linea,
-        texto: aporte.texto,
         cedeLicencia: cedio,
         tema: aporte.tema,
         provinciaId: provinciaIdDe(aporte.provincia),
         cuentaEsperada: cuenta,
         destino,
-        pregunta,
       });
     const contenido = JSON.stringify(armar('', null));
     if (intento.current?.contenido !== contenido)

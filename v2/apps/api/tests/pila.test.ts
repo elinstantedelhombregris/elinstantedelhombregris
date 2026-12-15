@@ -28,18 +28,19 @@ import { clienteHttp } from './setup/cliente-http.js';
 import type { Response } from 'supertest';
 
 type SQL = ReturnType<typeof sql>;
-const habilitada = Boolean(process.env['DATABASE_URL_DESCARTABLE']);
+const habilitada = Boolean(process.env.DATABASE_URL_DESCARTABLE);
 
 describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
   const previos = {
-    admins: process.env['ADMIN_USERNAMES'],
-    limite: process.env['RATE_LIMIT_MAX_REQUESTS'],
+    admins: process.env.ADMIN_USERNAMES,
+    limite: process.env.RATE_LIMIT_MAX_REQUESTS,
   };
-  process.env['RATE_LIMIT_MAX_REQUESTS'] = '100000';
+  process.env.RATE_LIMIT_MAX_REQUESTS = '100000';
   resetConfig();
   const request = clienteHttp(createApp());
   const marca = randomUUID().slice(0, 8);
 
+  const textos = new Map<string, string>();
   const senales: number[] = [];
   const campanas: string[] = [];
   const actores: number[] = [];
@@ -91,7 +92,11 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
       return this.post('/api/v1/pila/tandas', { campana: slug, ...extra });
     }
     opinar(id: string, valor: string, provinciaId: number | null = null) {
-      return this.put(`/api/v1/pila/opiniones/${id}`, { valor, provinciaId });
+      return this.put(`/api/v1/pila/opiniones/${id}`, {
+        valor,
+        provinciaId,
+        textoVisto: textos.get(id) ?? 'Aporte de prueba',
+      });
     }
     /** El id del actor detrás de la cookie, para escribir fixtures a su nombre. */
     async actorId(): Promise<number> {
@@ -127,13 +132,15 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
     o: { actorId?: number; texto?: string } = {},
   ): Promise<{ id: number; idPublico: string }> => {
     orden += 1;
+    const texto = o.texto ?? `Que el turno en la salita no tarde tres meses (${String(orden)}).`;
     const [f] = await filas<{ id: number; id_publico: string }>(sql`
       insert into senales (tipo, clase, origen, id_local, texto, cesion_licencia, cesion_en,
         cesion_version, actor_id, publicada_en)
       values ('sueño', 'deseo', 'web', gen_random_uuid(),
-        ${o.texto ?? `Que el turno en la salita no tarde tres meses (${String(orden)}).`}, true, now(), 1,
+        ${texto}, true, now(), 1,
         ${o.actorId ?? (await autor())}::bigint, now() - make_interval(secs => ${10_000 - orden}))
       returning id::int as id, id_publico`);
+    textos.set(f!.id_publico, texto);
     senales.push(f!.id);
     if (campanaId !== null)
       await getDb().execute(sql`
@@ -154,7 +161,7 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
       returning id, username`);
     [creador, admin1, admin2, persona] = us.map((u) => u.id) as [number, number, number, number];
     usuarios.push(creador, admin1, admin2, persona);
-    process.env['ADMIN_USERNAMES'] = `${us[1]!.username},${us[2]!.username}`;
+    process.env.ADMIN_USERNAMES = `${us[1]!.username},${us[2]!.username}`;
     resetConfig();
     const prov = await filas<{ id: number; iso: string }>(sql`
       select id, iso_code as iso from geographic_locations
@@ -166,10 +173,10 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
   });
 
   afterAll(async () => {
-    if (previos.admins === undefined) delete process.env['ADMIN_USERNAMES'];
-    else process.env['ADMIN_USERNAMES'] = previos.admins;
-    if (previos.limite === undefined) delete process.env['RATE_LIMIT_MAX_REQUESTS'];
-    else process.env['RATE_LIMIT_MAX_REQUESTS'] = previos.limite;
+    if (previos.admins === undefined) delete process.env.ADMIN_USERNAMES;
+    else process.env.ADMIN_USERNAMES = previos.admins;
+    if (previos.limite === undefined) delete process.env.RATE_LIMIT_MAX_REQUESTS;
+    else process.env.RATE_LIMIT_MAX_REQUESTS = previos.limite;
     resetConfig();
     const db = getDb();
     for (const n of navegadores) if (n.galleta) actores.push(await n.actorId().catch(() => 0));
@@ -182,6 +189,57 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
     await db.execute(sql`delete from actores where id = any(${lista(actores, 'bigint')})
       or user_id = any(${lista(usuarios, 'int')})`);
     await db.execute(sql`delete from users where id = any(${lista(usuarios, 'int')})`);
+  });
+
+  it('la portada consulta disponibilidad sin actor y la pausa permite reportes y retiro', async () => {
+    const nav = new Navegador();
+    const estado = await nav.get('/api/v1/pila/estado');
+    expect(estado.body.data).toEqual({ pausa: false, hayTarjetas: expect.any(Boolean) });
+    expect(nav.galleta).toBe('');
+    const previa = process.env.PAUSA_PARTICIPACION;
+    process.env.PAUSA_PARTICIPACION = '1';
+    resetConfig();
+    try {
+      const id = randomUUID();
+      expect((await nav.get('/api/v1/pila/estado')).body.data).toEqual({
+        pausa: true,
+        hayTarjetas: false,
+      });
+      for (const ruta of [
+        '/api/v1/vision',
+        '/api/v1/exportaciones/publica',
+        '/api/v1/exportaciones/trabajos/1',
+        '/api/v1/civic/map/luz',
+        '/api/campo-nativo/tareas',
+        '/api/v1/civic/senales/' + id,
+        '/api/analytics/voces-recientes',
+      ]) {
+        expect((await nav.get(ruta)).body.error.code).toBe('PARTICIPACION_EN_PAUSA');
+      }
+      for (const ruta of [
+        '/api/v1/contribuciones',
+        '/api/v1/civic/senales',
+        '/api/v1/pila/tandas',
+        '/api/open-data/dreams',
+      ]) {
+        expect((await nav.post(ruta)).status).toBe(503);
+      }
+      expect((await nav.put('/api/v1/pila/opiniones/' + id, {})).status).toBe(503);
+      expect(nav.galleta).toBe('');
+      expect((await nav.post('/api/v1/pila/reportes/' + id, {})).status).not.toBe(503);
+      expect(
+        (
+          await request
+            .delete('/api/v1/contribuciones/' + id)
+            .set('Cookie', nav.cookies())
+            .set('X-CSRF-Token', csrf)
+        ).status,
+      ).not.toBe(503);
+    } finally {
+      if (previa === undefined) delete process.env.PAUSA_PARTICIPACION;
+      else process.env.PAUSA_PARTICIPACION = previa;
+      resetConfig();
+    }
   });
 
   describe('la tanda', () => {
@@ -300,15 +358,15 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
   });
 
   describe('opinar', () => {
-    it('opinar actualiza, coinciden cuenta a los otros y paso no muestra nada', async () => {
+    it('opinar actualiza sin revelar a los demás', async () => {
       const c = await nuevaCampana();
       const s = await aporte(c.id);
       const [a, b, x] = [new Navegador(), new Navegador(), new Navegador()];
       const primera = await a.opinar(s.idPublico, 'acuerdo', salta);
       expect(primera.status).toBe(200);
-      expect(primera.body.data).toEqual({ coinciden: 0, regionCompleta: null });
-      expect((await b.opinar(s.idPublico, 'acuerdo')).body.data.coinciden).toBe(1);
-      expect((await b.opinar(s.idPublico, 'desacuerdo')).body.data.coinciden).toBe(0);
+      expect(primera.body.data).toEqual({ coinciden: null, regionCompleta: null });
+      expect((await b.opinar(s.idPublico, 'acuerdo')).body.data.coinciden).toBeNull();
+      expect((await b.opinar(s.idPublico, 'desacuerdo')).body.data.coinciden).toBeNull();
       expect((await x.opinar(s.idPublico, 'paso')).body.data).toEqual({
         coinciden: null,
         regionCompleta: null,
@@ -317,6 +375,34 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
         sql`select count(*)::int as n from pila_respuestas where senal_id = ${s.id}`,
       );
       expect(n?.n).toBe(3);
+    });
+
+    it('exige releer una frase modificada y respeta omitir la provincia conocida', async () => {
+      const c = await nuevaCampana();
+      const a = await aporte(c.id);
+      const b = await aporte(c.id);
+      const nav = new Navegador();
+      await nav.opinar(a.idPublico, 'acuerdo', salta);
+      const url = `/api/v1/pila/opiniones/${b.idPublico}`;
+      expect((await nav.put(url, { valor: 'acuerdo', provinciaId: null })).status).toBe(400);
+      await getDb().execute(sql`update senales set texto='Frase nueva' where id=${b.id}`);
+      expect((await nav.opinar(b.idPublico, 'acuerdo')).status).toBe(404);
+      expect(
+        await filas(
+          sql`select valor from pila_respuestas where senal_id=${b.id} and valor is not null`,
+        ),
+      ).toEqual([]);
+      expect(
+        (await nav.put(url, { valor: 'desacuerdo', provinciaId: null, textoVisto: 'Frase nueva' }))
+          .status,
+      ).toBe(200);
+      expect(
+        await filas(sql`select region, provincia_id from pila_respuestas where senal_id=${b.id}`),
+      ).toEqual([{ region: null, provincia_id: null }]);
+      expect((await nav.tanda(c.slug)).body.data.estado.provincia).toBeNull();
+      expect((await nav.get(`/api/v1/pila/aportes/${b.idPublico}`)).body.data.sabeProvincia).toBe(
+        false,
+      );
     });
 
     it('la provincia se valida, y lo que no está en Mirar responde 404', async () => {
@@ -334,7 +420,7 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
       ).toBe(400);
     });
 
-    it('la quinta opinión de una región devuelve regionCompleta', async () => {
+    it('la quinta opinión tampoco revela la llegada de otra persona', async () => {
       const c = await nuevaCampana();
       const s = await aporte(c.id);
       const respuestas = [];
@@ -343,7 +429,7 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
           (await new Navegador().opinar(s.idPublico, i % 2 ? 'acuerdo' : 'desacuerdo', jujuy)).body
             .data.regionCompleta,
         );
-      expect(respuestas).toEqual([null, null, null, null, { region: 'NOA' }]);
+      expect(respuestas).toEqual([null, null, null, null, null]);
     });
 
     it('preguntarProvincia vale verdadero la primera vez y falso después de una respuesta', async () => {
@@ -425,7 +511,7 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
       expect(idsDe(await observador.tanda(c.slug))).toContain(objetivo.idPublico);
       for (let i = 0; i < 13; i++) {
         const nav = new Navegador();
-        for (const s of base) await nav.opinar(s.idPublico, 'paso');
+        for (const s of base) expect((await nav.opinar(s.idPublico, 'paso')).status).toBe(200);
         const r = await nav.post(`/api/v1/pila/reportes/${objetivo.idPublico}`, {
           motivo: i === 0 ? 'datos_personales' : 'insulta',
         });
@@ -482,11 +568,72 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
   });
 
   describe('gestión', () => {
-    const admin = () => `${sesion(admin1)}; eihg_csrf=${csrf}`;
+    const admin = (id = admin1) => `${sesion(id)}; eihg_csrf=${csrf}`;
 
     it('sin sesión responde 401 y sin ser admin 403', async () => {
       await request.get('/api/v1/gestion/pila').expect(401);
       await request.get('/api/v1/gestion/pila').set('Cookie', sesion(persona)).expect(403);
+    });
+
+    it('un reporte de datos tras cerrar el caso vuelve a avisar y otra persona puede confirmar la retención', async () => {
+      const c = await nuevaCampana();
+      const s = await aporte(c.id);
+      const reportar = () =>
+        new Navegador().post(`/api/v1/pila/reportes/${s.idPublico}`, {
+          motivo: 'datos_personales',
+        });
+      const ruta = `/api/v1/gestion/pila/${s.idPublico}`;
+      const caso = async () =>
+        (
+          await request
+            .get(`/api/v1/gestion/pila?campana=${c.slug}`)
+            .set('Cookie', admin(admin2))
+            .expect(200)
+        ).body.data.aportes[0];
+      expect((await reportar()).status).toBe(202);
+      const descartar = {
+        decision: 'descartar',
+        revision: (await caso()).revision,
+        motivo: 'Es una crítica al proyecto.',
+        sinConflicto: true,
+      };
+      await request
+        .post(`${ruta}/revision`)
+        .set('Cookie', admin())
+        .set('X-CSRF-Token', csrf)
+        .send(descartar)
+        .expect(200);
+      expect(await caso()).toBeUndefined();
+      expect((await reportar()).status).toBe(202);
+      const avisos = await filas<{ clave: string }>(
+        sql`select clave from eventos_civicos where user_id=${admin2} and clave like ${'pila:datos:' + s.idPublico + '%'}`,
+      );
+      expect(avisos).toHaveLength(2);
+      await request
+        .post(`${ruta}/retencion`)
+        .set('Cookie', admin())
+        .set('X-CSRF-Token', csrf)
+        .send({ motivo: 'Posible exposición.' })
+        .expect(200);
+      const confirmar = {
+        decision: 'confirmar',
+        revision: (await caso()).revision,
+        motivo: 'Hay información identificable.',
+        sinConflicto: true,
+      };
+      await request
+        .post(`${ruta}/revision`)
+        .set('Cookie', admin())
+        .set('X-CSRF-Token', csrf)
+        .send(confirmar)
+        .expect(403);
+      await request
+        .post(`${ruta}/revision`)
+        .set('Cookie', admin(admin2))
+        .set('X-CSRF-Token', csrf)
+        .send(confirmar)
+        .expect(200);
+      expect(await caso()).toMatchObject({ puedeRevisar: false, retenido: { revisada: true } });
     });
 
     it('retener lo saca de la tanda, devolver lo vuelve a poner, y cada decisión queda con quien la tomó', async () => {
@@ -513,31 +660,34 @@ describe.skipIf(!habilitada)('Mirar por HTTP: la pila y su gestión', () => {
           {
             id: s.idPublico,
             reportes: [],
-            retenido: { origen: 'gestion', motivo: 'Tiene el nombre de una vecina.' },
+            retenido: {
+              origen: 'gestion',
+              motivo: 'Tiene el nombre de una vecina.',
+              revisada: false,
+            },
+            puedeRevisar: false,
             ultimaDecision: { decision: 'retener' },
           },
         ],
       });
 
-      const devolver = await request
-        .delete(url)
-        .set('Cookie', admin())
-        .set('X-CSRF-Token', csrf)
-        .send({ motivo: 'Lo revisé y no tiene datos de nadie.' });
-      expect(devolver.status).toBe(200);
+      const motivo = 'Lo revisé y no tiene datos de nadie.';
+      const revision = lista.body.data.aportes[0].revision;
+      const resolver = (id: number, cuerpo: object) =>
+        request.delete(url).set('Cookie', admin(id)).set('X-CSRF-Token', csrf).send(cuerpo);
+      const cuerpo = { motivo, revision, sinConflicto: true };
+      await resolver(admin1, cuerpo).expect(403);
+      await resolver(admin2, { ...cuerpo, sinConflicto: false }).expect(400);
+      await resolver(admin2, { ...cuerpo, revision: 'anterior' }).expect(409);
+      await resolver(admin2, cuerpo).expect(200);
       expect(idsDe(await observador.tanda(c.slug))).toContain(s.idPublico);
-      const otra = await request
-        .delete(url)
-        .set('Cookie', admin())
-        .set('X-CSRF-Token', csrf)
-        .send({ motivo: 'Otra vez lo mismo.' });
-      expect(otra.body.error.code).toBe('NO_RETENIDO');
+      expect((await resolver(admin2, cuerpo)).body.error.code).toBe('CASO_DESACTUALIZADO');
       const decisiones = await filas<{ decision: string; origen: string; admin: number }>(sql`
         select decision, origen, admin_id as admin from pila_decisiones where senal_id = ${s.id}
         order by creada_en`);
       expect(decisiones).toEqual([
         { decision: 'retener', origen: 'gestion', admin: admin1 },
-        { decision: 'devolver', origen: 'gestion', admin: admin1 },
+        { decision: 'devolver', origen: 'gestion', admin: admin2 },
       ]);
       const ajeno = await request
         .post(`/api/v1/gestion/pila/${randomUUID()}/retencion`)

@@ -25,7 +25,13 @@ function motivoDelEstado(c: Pick<CampanaPublica, 'estado' | 'historial'>) {
 export function avisoDeEstado(
   c: Pick<
     CampanaPublica,
-    'estado' | 'historial' | 'contrato' | 'puedoEditar' | 'puedoEditarContrato' | 'slug'
+    | 'estado'
+    | 'historial'
+    | 'contrato'
+    | 'puedoEditar'
+    | 'puedoEditarContrato'
+    | 'slug'
+    | 'admitePropuestas'
   >,
   { esAdmin }: { esAdmin: boolean },
 ): AvisoDeEstado | null {
@@ -44,9 +50,11 @@ export function avisoDeEstado(
         // la abre la coordinación.
         detalle: esAdmin
           ? 'Cuando esté lista, abrila desde “Cuidar el recorrido”.'
-          : c.puedoEditar
-            ? 'Cuando esté lista, presentala para empezar a juntar gente.'
-            : 'Cuando esté lista, la abre la coordinación de ¡BASTA!',
+          : c.admitePropuestas === false
+            ? 'Durante el piloto podés editarla. Las nuevas presentaciones están en pausa.'
+            : c.puedoEditar
+              ? 'Cuando esté lista, presentala para empezar a juntar gente.'
+              : 'Cuando esté lista, la abre la coordinación de ¡BASTA!',
       };
     case 'reuniendo':
       return {
@@ -76,7 +84,7 @@ export function avisoDeEstado(
     case 'en_devolucion':
       return {
         titular: 'Esta campaña ya no recibe aportes: el equipo está preparando la devolución.',
-        detalle: `Está prevista para el ${fechaCampana(c.contrato.fechaDevolucion)}.`,
+        detalle: `Fecha acordada para la devolución: ${fechaCampana(c.contrato.fechaDevolucion)}.`,
       };
     case 'cerrada':
       return {

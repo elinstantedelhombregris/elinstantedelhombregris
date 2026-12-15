@@ -1,17 +1,13 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 import { Pasos } from './comun/Pasos';
 import { Cabecera } from './ver/Cabecera';
 import { CompartirVision } from './ver/CompartirVision';
-import { DondeNoCoincidimos } from './ver/DondeNoCoincidimos';
 import { ElPaisQueFalta } from './ver/ElPaisQueFalta';
-import { EnCadaTema } from './ver/EnCadaTema';
-import { HayAportesEsperando } from './ver/esperando';
-import { LoQueNosUne } from './ver/LoQueNosUne';
-import { LoQueRecienLlega } from './ver/LoQueRecienLlega';
-import { LoQueVaPrimero } from './ver/LoQueVaPrimero';
+import { diasHasta } from './ver/formato';
 import { PieHonesto } from './ver/PieHonesto';
 import { Vacio } from './ver/piezas';
+import { Resultados } from './ver/Resultados';
 import { SeguirAfuera } from './ver/SeguirAfuera';
 import { TuAporte } from './ver/TuAporte';
 
@@ -22,31 +18,31 @@ import { ApiError } from '~/lib/api';
 import { useVision } from '~/lib/queries/vision';
 import { useTituloDePagina } from '~/lib/titulo-de-pagina';
 
-/**
- * La visión, en el orden de la spec §5. Cada sección se explica sola en cero: dice qué
- * falta para que aparezca algo y ofrece sumar el aporte propio o, si ya hay aportes
- * esperando opiniones, opinar.
- */
+function enRecepcion(v: VisionCampana, ahora: number) {
+  return v.campana.recibeAportes && diasHasta(v.campana.recibeHasta, ahora) !== 0;
+}
+
+/** La síntesis de participantes se mantiene separada de la respuesta de la campaña. */
 export function Vision({ vision: v, ahora }: { vision: VisionCampana; ahora: number }) {
+  const abierta = enRecepcion(v, ahora);
   return (
-    <HayAportesEsperando.Provider value={v.recien.length > 0}>
-      <Cabecera campana={v.campana} cifras={v.cifras} ahora={ahora} />
+    <>
+      <Cabecera campana={v.campana} cifras={v.cifras} calculadaEn={v.calculadaEn} ahora={ahora} />
+      <SeguirAfuera campana={v.campana} />
       {v.tuyo ? <TuAporte tuyo={v.tuyo} /> : null}
-      <LoQueNosUne une={v.une} enDiscusion={v.enDiscusion} />
-      <LoQueVaPrimero primero={v.primero} />
-      <DondeNoCoincidimos divide={v.divide} enDiscusion={v.enDiscusion} />
-      <EnCadaTema temas={v.temas} />
-      <CompartirVision primero={v.une[0]?.texto ?? null} />
+      <Resultados vision={v} abierta={abierta} />
       <ElPaisQueFalta
         regiones={v.regiones}
         provincias={v.provincias}
         enDiscusion={v.enDiscusion}
         miRegion={v.miRegion}
+        abierta={
+          abierta && (v.recien.length > 0 || v.enDiscusion > 0 || (v.locales?.length ?? 0) > 0)
+        }
       />
-      <LoQueRecienLlega recien={v.recien} />
-      <SeguirAfuera campanaId={v.campana.id} />
       <PieHonesto />
-    </HayAportesEsperando.Provider>
+      {abierta ? <CompartirVision /> : null}
+    </>
   );
 }
 
@@ -54,8 +50,7 @@ function NoLlego({ error, reintentar }: { error: Error; reintentar: () => void }
   if (error instanceof ApiError && error.status === 404)
     return (
       <Vacio>
-        Mi Argentina ideal todavía no abrió su primera edición. Mientras tanto, podés escribir lo
-        que imaginás.
+        Mi Argentina ideal todavía no abrió su primera edición. Volvé cuando abra la campaña.
       </Vacio>
     );
   return (
@@ -72,10 +67,18 @@ function NoLlego({ error, reintentar }: { error: Error; reintentar: () => void }
 export function Ver() {
   useTituloDePagina('Mi Argentina ideal');
   const vision = useVision();
-  const [ahora] = useState(() => Date.now());
+  const [ahora, setAhora] = useState(() => Date.now());
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setAhora(Date.now());
+    }, 60_000);
+    return () => {
+      window.clearInterval(timer);
+    };
+  }, []);
   return (
     <main className="mx-auto flex w-full max-w-[680px] flex-col gap-9 px-4 pb-16 pt-6 min-[961px]:px-0">
-      <Pasos actual="ver" />
+      {vision.data && enRecepcion(vision.data, ahora) ? <Pasos actual="ver" /> : null}
       {vision.data ? (
         <Vision vision={vision.data} ahora={ahora} />
       ) : vision.isError ? (

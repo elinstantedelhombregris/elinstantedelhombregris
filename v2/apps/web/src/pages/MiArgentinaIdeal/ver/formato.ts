@@ -2,68 +2,16 @@
  * Cómo se dicen los números de Ver. Todo lo que se calcula llega hecho del servidor
  * (`GET /api/v1/vision`); acá sólo se lo pone en palabras.
  */
-import { REGIONES, REGION_CON_ARTICULO, esRegion, regionDe, type Region } from '@v2/civic-core';
+import { REGION_CON_ARTICULO, esRegion, regionDe } from '@v2/civic-core';
 
 import { nombreCorto } from '../comun/lugar';
 
-import type { AporteEnVision, ProvinciaEnVision, RegionEnAporte, ValorDeOpinion } from '@v2/shared';
+import type { AporteEnVision, ProvinciaEnVision, ValorDeOpinion, VisionCampana } from '@v2/shared';
 
 export const IMAGINAR_HREF = '/mi-argentina-ideal/imaginar';
 export const MIRAR_HREF = '/mi-argentina-ideal/mirar';
 
-/** «8 de cada 10»: un acuerdo de 0 a 1, redondeado a décimos. */
-export const deCadaDiez = (x: number) => Math.round(x * 10);
-
 export const numero = (n: number) => n.toLocaleString('es-AR');
-
-/** Para las columnas angostas de «Donde no coincidimos». */
-export const REGION_CORTA: Readonly<Record<Region, string>> = {
-  NOA: 'NOA',
-  NEA: 'NEA',
-  Cuyo: 'Cuyo',
-  Centro: 'Centro',
-  'Buenos Aires': 'Bs. As.',
-  Patagonia: 'Patag.',
-};
-
-export const conArticulo = (region: string) =>
-  esRegion(region) ? REGION_CON_ARTICULO[region] : region;
-
-/** Las seis regiones de un aporte, siempre en el mismo orden. La que no vino, falta. */
-export function regionesDe(a: AporteEnVision): (RegionEnAporte & { region: Region })[] {
-  return REGIONES.map((region) => {
-    const r = a.regiones.find((x) => x.region === region);
-    return { region, acuerdo: r?.cuenta ? r.acuerdo : null, cuenta: r?.cuenta ?? false };
-  });
-}
-
-/** «NOA: 8 de cada 10; NEA: faltan opiniones; …», para lectores de pantalla. */
-export function lecturaDeRegiones(a: AporteEnVision): string {
-  return regionesDe(a)
-    .map(
-      (r) =>
-        `${r.region}: ${r.acuerdo === null ? 'faltan opiniones' : `${deCadaDiez(r.acuerdo)} de cada 10`}`,
-    )
-    .join('; ');
-}
-
-/** La región que más quiere un aporte y la que menos, entre las que cuentan. */
-export function extremos(
-  a: AporteEnVision,
-): { alto: { region: Region; acuerdo: number }; bajo: { region: Region; acuerdo: number } } | null {
-  const con = regionesDe(a).flatMap((r) =>
-    r.acuerdo === null ? [] : [{ region: r.region, acuerdo: r.acuerdo }],
-  );
-  const [primera] = con;
-  if (!primera || con.length < 2) return null;
-  let alto = primera;
-  let bajo = primera;
-  for (const r of con) {
-    if (r.acuerdo > alto.acuerdo) alto = r;
-    if (r.acuerdo < bajo.acuerdo) bajo = r;
-  }
-  return { alto, bajo };
-}
 
 const DIA = 86_400_000;
 const DIA_SUELTO = /^(\d{4})-(\d{2})-(\d{2})$/;
@@ -94,7 +42,7 @@ export function diasHasta(fecha: string | null, ahora: number): number | null {
   if (!fecha) return null;
   const fin = finDe(fecha);
   if (Number.isNaN(fin)) return null;
-  return Math.max(0, Math.ceil((fin - ahora) / DIA));
+  return Math.max(0, Math.ceil((fin + 1 - ahora) / DIA));
 }
 
 /** «faltan 132 días», «falta 1 día», «ya no recibe aportes»; `null` si la edición no tiene fecha. */
@@ -113,51 +61,35 @@ const MI_OPINION: Readonly<Record<ValorDeOpinion, string>> = {
 export const fraseMiOpinion = (v: ValorDeOpinion | null | undefined) =>
   v ? `Vos: ${MI_OPINION[v]}` : null;
 
-/** «29 de 41 que opinaron también lo quieren · 5 pasaron». */
-export function fraseDeTuAporte(t: { opiniones: number; acuerdos: number; pasos: number }): string {
-  if (t.opiniones === 0 && t.pasos === 0)
-    return 'Todavía nadie lo vio en Mirar. Los aportes con menos opiniones aparecen antes en la pila de los demás.';
+export function fraseDeTuAporte(t: NonNullable<VisionCampana['tuyo']>): string {
   const partes: string[] = [];
-  if (t.opiniones > 0)
-    partes.push(
-      `${numero(t.acuerdos)} de ${numero(t.opiniones)} que ${t.opiniones === 1 ? 'opinó' : 'opinaron'} también lo ${t.acuerdos === 1 ? 'quiere' : 'quieren'}`,
-    );
-  if (t.pasos > 0) partes.push(t.pasos === 1 ? '1 pasó' : `${numero(t.pasos)} pasaron`);
+  if (t.opiniones === null) partes.push('Opiniones sin detalle público');
+  else if (t.acuerdos === null || t.opiniones === 0)
+    partes.push(`${numero(t.opiniones)} opiniones`);
+  else partes.push(`${numero(t.acuerdos)} de ${numero(t.opiniones)} opiniones a favor`);
+  partes.push(t.pasos === null ? 'Pases sin detalle público' : `${numero(t.pasos)} pases`);
   return partes.join(' · ');
 }
 
-/** «23 personas», «menos de cinco», «todavía nadie». */
 export function frasePersonas(personas: number | null): string {
-  if (personas === null) return 'menos de cinco personas';
-  if (personas === 0) return 'todavía nadie';
-  return personas === 1 ? '1 persona' : `${numero(personas)} personas`;
+  return personas === null || personas < 5
+    ? 'sin cifra pública'
+    : `${numero(personas)} navegadores`;
 }
 
-/** «En el NEA, 8 de cada 10. En Buenos Aires, 4.» */
-export function fraseDeDistancia(a: AporteEnVision): string {
-  const e = extremos(a);
-  if (!e) return `En total, ${deCadaDiez(a.acuerdo)} de cada 10.`;
-  return `En ${conArticulo(e.alto.region)}, ${deCadaDiez(e.alto.acuerdo)} de cada 10. En ${conArticulo(e.bajo.region)}, ${deCadaDiez(e.bajo.acuerdo)}.`;
-}
-
-/**
- * Qué parte de las opiniones no la pidió el reparto de Mirar (D-168): cuentan igual, y
- * esto lo dice para que se vea si un aporte llegó acá empujado por quienes lo compartieron.
- * `null` si no hay ninguna o si el aporte todavía no entra en la visión.
- */
-export function fraseFueraDeMirar(a: AporteEnVision): string | null {
-  const x = a.fueraDeMirar;
-  if (x === null || x <= 0) return null;
-  const pct = Math.round(x * 100);
-  const cuanto = pct < 1 ? 'Menos del 1 %' : pct >= 100 ? 'Todas' : `El ${pct} %`;
-  return `${cuanto} de estas opiniones ${pct >= 100 ? 'llegaron' : 'llegó'} por un enlace compartido o desde la página del aporte, no por Mirar.`;
+export function fraseFueraDeMirar(a: AporteEnVision): string {
+  if (a.fueraDeMirar === null || a.opiniones === null) return 'Origen sin desglose público.';
+  const otras = Math.round(a.fueraDeMirar * a.opiniones);
+  if (otras === a.opiniones)
+    return 'Todas quedaron registradas fuera de Mirar. Falta contrastar con una tanda.';
+  return `${numero(a.opiniones - otras)} en Mirar · ${numero(otras)} fuera de Mirar`;
 }
 
 /** Mirar con la prioridad puesta en una región: el servidor sólo la honra si es la de quien mira. */
 export const completarHref = (region: string) =>
   `${MIRAR_HREF}?${new URLSearchParams({ region }).toString()}`;
 
-/** Lo que dice una provincia del mapa al tocarla: cuánta gente y de qué región. */
+/** No distinguimos ausencia de participación de una base menor a cinco. */
 export function fraseDeProvincia(
   nombre: string,
   iso: string,
@@ -166,6 +98,5 @@ export function fraseDeProvincia(
   const personas = p ? p.personas : 0;
   const region = p?.region ?? regionDe(iso);
   const donde = region && esRegion(region) ? `, en ${REGION_CON_ARTICULO[region]}` : '';
-  const silencio = personas === 0 ? ' El silencio también es un dato.' : '';
-  return `${nombreCorto(nombre)}${donde}: ${frasePersonas(personas)}.${silencio}`;
+  return `${nombreCorto(nombre)}${donde} · ${frasePersonas(personas)}.`;
 }

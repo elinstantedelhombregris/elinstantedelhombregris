@@ -60,7 +60,7 @@ async function main(argv: readonly string[]): Promise<number> {
   escribir(`Modo:          ${opciones.aplicar ? 'APLICAR (escribe)' : 'en seco (solo lee)'}`);
 
   // `getDb()` lee `DATABASE_URL`; acá se fija a mano, sin pasar por ningún .env.
-  process.env['DATABASE_URL'] = opciones.url.href;
+  process.env.DATABASE_URL = opciones.url.href;
   const cerrar =
     destino.tipo === 'local' ? puentearNeonAPostgresLocal(opciones.url.href) : undefined;
   try {
@@ -71,7 +71,7 @@ async function main(argv: readonly string[]): Promise<number> {
     });
     if (r.resultado === 'ya_existe') {
       escribir(
-        `La campaña ya existe (${r.campanaId}, edición ${String(r.revision)}, ${r.estado}) y es de ${opciones.username}. No se cambió nada.`,
+        `La campaña ya existe (${r.campanaId}, edición ${String(r.edicion)}, ${r.estado}) y es de ${opciones.username}. No se cambió nada.`,
       );
     } else if (r.resultado === 'a_crear') {
       escribir('\nEn seco: la campaña no existe y esto es lo que se crearía.\n');

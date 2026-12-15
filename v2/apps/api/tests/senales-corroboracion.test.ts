@@ -18,12 +18,12 @@ if (DESCARTABLE !== undefined && DESCARTABLE !== '') {
 }
 
 import { CONTRATO_SENAL } from '@v2/shared';
-import supertest from 'supertest';
 import { afterAll, describe, expect, it } from 'vitest';
 
 import { createApp } from '../src/app.js';
 
 import { hasDatabaseUrl } from './helpers/index.js';
+import { clienteHttp } from './setup/cliente-http.js';
 
 const dsuite =
   DESCARTABLE !== undefined && DESCARTABLE !== '' && hasDatabaseUrl ? describe : describe.skip;
@@ -49,7 +49,7 @@ const galletaDe = (res: { headers: Record<string, unknown> }): string => {
 };
 
 dsuite('La corroboración', () => {
-  const request = supertest(createApp());
+  const request = clienteHttp(createApp());
   const creadas: string[] = [];
 
   /** Carga una señal con un actor nuevo y devuelve su id y su galleta. */
@@ -139,7 +139,7 @@ dsuite('La corroboración', () => {
     const { id } = await soltar({ punto: { lat: -31.42, lng: -64.18 }, precisionPedida: 'exact' });
 
     const res = await confirmar(id, '', { veredicto: 'confirm', metodo: 'know_place' });
-    expect(res.status).toBe(201);
+    expect(res.status, JSON.stringify(res.body.error)).toBe(201);
     // Se registró —aparece en la ficha con su procedencia— pero no cuenta:
     // saber cómo es el barrio no es lo mismo que haber ido a mirar.
     expect(res.body.data.cuentan).toBe(0);

@@ -137,13 +137,18 @@ export class MiEspacioRepository {
     uid?: number,
     actorId?: number | null,
   ) {
-    const r = await this.db.execute<{ id: string }>(sql`with cambio as (
+    // Serializar con la primera opinión. La segunda sentencia ve las respuestas
+    // confirmadas mientras esperábamos el bloqueo (READ COMMITTED).
+    const [, r] = await this.db.batch([
+      this.db.execute(sql`select id from ${senales} where id_publico=${id}::uuid for update`),
+      this.db.execute<{ id: string }>(sql`with cambio as (
       update ${senales} set texto=${texto},cesion_licencia=${cede},cesion_en=${cede ? new Date() : null},cesion_version=${cede ? versionCesion : null},actualizada_en=greatest(date_trunc('milliseconds',clock_timestamp()),date_trunc('milliseconds',actualizada_en)+interval '1 millisecond')
       where id_publico=${id}::uuid and date_trunc('milliseconds',actualizada_en)=${new Date(revision).toISOString()}::timestamptz and estado<>'retirada'
         and (texto=${texto} or (clase in('deseo','meta') and not exists(select 1 from adhesiones a where a.senal_id=senales.id) and not exists(select 1 from pila_respuestas r where r.senal_id=senales.id and r.valor is not null)))
         and (user_id=${uid ?? null} or (user_id is null and actor_id=${actorId ?? null})) returning id_publico
     ), origen as (update ${contribuciones} set fragmentos='[]'::jsonb where senal_id in (select id_publico from cambio) returning senal_id), vectores as (delete from analisis_vectores where fuente='senales' and fuente_id in (select id_publico::text from cambio) returning fuente_id)
-    select id_publico as id from cambio`);
+    select id_publico as id from cambio`),
+    ]);
     return r.rows.length === 1;
   }
   async retirar(id: string, uid?: number, actorId?: number | null) {

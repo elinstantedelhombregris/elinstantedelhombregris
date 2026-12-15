@@ -89,9 +89,13 @@ export function CampanaDetail() {
       {/* Quien la impulsa ya tiene arriba su forma de compartirla, con la imagen. */}
       {propuesta && c.impulsadaPorMi ? null : (
         <div className="mt-9">
-          {/* Mientras junta gente cada paso cambia la edición: se comparte la vigente. */}
+          {/* Las propuestas todavía no tienen una edición abierta. */}
           <CompartirProceso
-            href={propuesta ? `/campanas/${c.slug}` : `/campanas/${c.slug}?edicion=${c.revision}`}
+            href={
+              propuesta
+                ? `/campanas/${c.slug}`
+                : `/campanas/${c.slug}?edicion=${c.edicion ?? c.revision}`
+            }
             titulo="Compartir esta campaña"
           />
         </div>

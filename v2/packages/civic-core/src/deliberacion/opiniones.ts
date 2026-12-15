@@ -7,8 +7,8 @@ export interface RespuestaParaAnalisis {
 export interface AnalisisOpiniones {
   estado: 'insuficiente' | 'sin_estructura' | 'exploratorio';
   motivo: string;
-  participantes: number;
-  incluidos: number;
+  participantes: number | null;
+  incluidos: number | null;
   afirmaciones: number;
   grupos: { nombre: string; cuentas: number }[];
   condiciones: {
@@ -18,8 +18,9 @@ export interface AnalisisOpiniones {
   }[];
   metodo: string;
 }
+const pequeno = (n: number) => n > 0 && n < 5;
 const METODO =
-  'PCA centrada con imputación de medias solo para proyección; K-means determinista K=2; grupos de al menos cinco cuentas. Hipótesis exploratoria, sin representación poblacional.';
+  'Sólo acuerdos y desacuerdos explícitos. PCA centrada con imputación de medias solo para proyección. K-means determinista K=2 con grupos de al menos cinco cuentas. Hipótesis exploratoria, sin representación poblacional.';
 const norma = (v: number[]) => Math.sqrt(v.reduce((s, x) => s + x * x, 0));
 const punto = (a: number[], b: number[]) => a.reduce((s, v, i) => s + v * (b[i] ?? 0), 0);
 const distancia = (a: number[], b: number[]) =>
@@ -53,7 +54,7 @@ export function analizarOpiniones(respuestas: readonly RespuestaParaAnalisis[]):
   const base: AnalisisOpiniones = {
     estado: 'insuficiente',
     motivo: 'Hace falta más conversación explícita antes de buscar grupos.',
-    participantes: personas.length,
+    participantes: pequeno(personas.length) ? null : personas.length,
     incluidos: 0,
     afirmaciones: frases.length,
     grupos: [],
@@ -70,18 +71,19 @@ export function analizarOpiniones(respuestas: readonly RespuestaParaAnalisis[]):
     };
   const indice = new Map(
     respuestas
-      .filter((r) => r.valor !== null)
+      .filter((r) => r.valor === 'acuerdo' || r.valor === 'desacuerdo')
       .map((r) => [`${r.participante}:${r.afirmacion}`, r.valor]),
   );
   const participantes = personas.filter(
     (p) => frases.filter((f) => indice.has(`${p}:${f}`)).length >= 3,
   );
-  base.incluidos = participantes.length;
+  base.incluidos = pequeno(participantes.length) ? null : participantes.length;
+  if (pequeno(personas.length - participantes.length)) base.participantes = null;
   if (participantes.length < 10) return base;
   const originales: (number | null)[][] = participantes.map((p) =>
     frases.map((f) => {
       const v = indice.get(`${p}:${f}`);
-      return v === undefined ? null : v === 'acuerdo' ? 1 : v === 'desacuerdo' ? -1 : 0;
+      return v === 'acuerdo' ? 1 : v === 'desacuerdo' ? -1 : null;
     }),
   );
   const medias = frases.map((_, j) => {
@@ -154,16 +156,34 @@ export function analizarOpiniones(respuestas: readonly RespuestaParaAnalisis[]):
           .map((f) => f[j])
           .filter((v): v is number => v !== null && v !== undefined);
         const acuerdos = valores.filter((v) => v === 1).length;
+        // No exponer disenso ni falta de respuesta por resta sobre el tamaño del grupo.
+        const publicable =
+          valores.length >= 5 &&
+          !pequeno(acuerdos) &&
+          !pequeno(valores.length - acuerdos) &&
+          !pequeno((tamanos[g] ?? 0) - valores.length);
         return {
           nombre: nombres[g] ?? 'Grupo',
-          acuerdos: valores.length >= 5 ? acuerdos : null,
-          respuestas: valores.length >= 5 ? valores.length : null,
+          acuerdos: publicable ? acuerdos : null,
+          respuestas: publicable ? valores.length : null,
         };
       });
+      // El total de la afirmación no debe completar una celda suprimida ni
+      // revelar cuántas respuestas quedaron afuera del análisis.
+      const general = respuestas.filter((r) => r.afirmacion === afirmacion);
+      const incluidos = new Set(participantes);
+      const resto = general.filter((r) => !incluidos.has(r.participante));
+      const protegido =
+        grupos.some((g) => g.respuestas === null) ||
+        ['acuerdo', 'desacuerdo'].some((valor) =>
+          pequeno(resto.filter((r) => r.valor === valor).length),
+        );
       return {
         afirmacion,
-        grupos,
-        apoyo: grupos.every((g) => g.respuestas !== null)
+        grupos: protegido
+          ? grupos.map(({ nombre }) => ({ nombre, acuerdos: null, respuestas: null }))
+          : grupos,
+        apoyo: !protegido
           ? grupos.reduce((s, g) => (s * ((g.acuerdos ?? 0) + 1)) / ((g.respuestas ?? 0) + 2), 1)
           : null,
       };

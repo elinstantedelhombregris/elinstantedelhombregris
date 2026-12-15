@@ -62,18 +62,22 @@ export function Imaginar() {
   const nombreCampana =
     destino && !nacional(destino.slug)
       ? `la campaña «${destino.contrato.titulo}»`
+      : destino
+        ? 'Mi Argentina ideal'
+        : 'el sitio';
+  const edicion = destino?.edicion ?? destino?.revision;
+  const rotulo =
+    destino && edicion !== undefined
+      ? `${nacional(destino.slug) ? 'Mi Argentina ideal' : destino.contrato.titulo} · edición ${edicion}`
       : 'Mi Argentina ideal';
-  const rotulo = destino
-    ? `${nacional(destino.slug) ? 'Mi Argentina ideal' : destino.contrato.titulo} · edición ${destino.revision}`
-    : 'Mi Argentina ideal';
 
   const borrador = useBorradorIdeal({
     pedido: pedido.borrador,
     campanaId: pedido.campana ?? null,
-    edicion: explicita && campana ? campana.revision : null,
+    edicion: explicita && campana ? (campana.edicion ?? campana.revision) : null,
     alCargar: cargarTexto,
   });
-  const envio = usePublicarIdeal({ destino, bloqueo, pregunta });
+  const envio = usePublicarIdeal({ destino, bloqueo });
   const provincias = useProvincias();
   const provincia = useNombreDeProvincia(aporte.provincia);
   const tema = useEtiquetaDeTema(aporte.tema);
@@ -111,6 +115,7 @@ export function Imaginar() {
     envio.publicar(aporte, (p) => {
       despertar();
       borrador.descartar();
+      setAporte((a) => ({ ...a, texto: '' }));
       setPublicado(p);
       setPantalla('listo');
     });
@@ -135,7 +140,7 @@ export function Imaginar() {
             pregunta={pregunta}
             texto={aporte.texto}
             cambiar={(texto) => {
-              cambiar({ texto });
+              cambiar({ texto, lineaTocada: false });
             }}
             seguir={() => {
               setAporte((a) => (a.lineaTocada ? a : { ...a, linea: lineaSugerida(a.texto) }));
@@ -161,6 +166,7 @@ export function Imaginar() {
         ) : null}
         {pantalla === 'publicar' ? (
           <PantallaPublicar
+            key={JSON.stringify([destino?.id, edicion, provincia, tema])}
             aporte={aporte}
             cambiar={(parcial) => {
               envio.limpiarError();

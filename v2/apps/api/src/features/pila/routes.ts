@@ -35,6 +35,7 @@ import { actorSiExiste, ponerCookieDeActor, resolverActor } from '../senales/act
 
 import {
   campanaParaMirar,
+  estadoDePila,
   comparar,
   opinar,
   pedirTanda,
@@ -44,6 +45,14 @@ import {
 
 const router: RouterType = Router();
 router.use(pilaRateLimit());
+router.get('/estado', async (_req, res, next) => {
+  try {
+    res.setHeader('Cache-Control', 'no-store');
+    res.json({ data: await estadoDePila() });
+  } catch (err) {
+    next(err);
+  }
+});
 router.use(optionalAuthenticate);
 
 const uuid = z.string().uuid();
@@ -90,7 +99,7 @@ router.put('/opiniones/:idPublico', async (req, res, next) => {
     const id = idDelAporte(req);
     const v = opinionSchema.parse(req.body);
     const quien = await quienMira(req, res);
-    const r = await opinar(id, quien, v.valor, v.provinciaId);
+    const r = await opinar(id, quien, v.valor, v.provinciaId, v.textoVisto);
     // Con la quinta respuesta, la persona participa: si llegó desde una campaña
     // que junta gente, cuenta para ella (spec §11). Nunca hace fallar la opinión.
     if (r.respuestasDelActor === OPINIONES_PARA_PARTICIPAR)

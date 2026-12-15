@@ -1,3 +1,4 @@
+import { TEXTO_RESERVADO } from '@v2/shared';
 import { useState } from 'react';
 
 import { Papelito } from '../comun/Papelito';
@@ -9,6 +10,7 @@ import type { ErrorDePublicar } from './usePublicarIdeal';
 import type { ReactNode } from 'react';
 
 import { BotonAccion, ErrorOperacion } from '~/components/participacion/Elementos';
+import { useAuth } from '~/lib/auth/use-auth';
 
 /**
  * La tercera pantalla: la vista previa, quién puede leerlo, un solo consentimiento y un
@@ -47,13 +49,19 @@ export function PantallaPublicar({
   tema: string | null;
 }) {
   const [falta, setFalta] = useState('');
+  // Al volver atrás o cambiar de campaña la vista previa se monta de nuevo.
+  const [aceptacion, setAceptacion] = useState<number | null | undefined>(undefined);
+  const reservado = aporte.lectura === 'reservado';
+  const auth = useAuth();
+  const cuenta = auth.user?.id ?? null;
+  const acepta = aceptacion === cuenta;
 
   const alPublicar = () => {
     if (aporte.lectura === null) {
       setFalta('Elegí quién puede leerlo. Las dos opciones publican tu aporte.');
       return;
     }
-    if (!aporte.acepta) {
+    if (!acepta) {
       setFalta('Marcá que querés publicarlo.');
       return;
     }
@@ -76,20 +84,33 @@ export function PantallaPublicar({
 
   return (
     <>
-      <button type="button" className={ENLACE_VOLVER} onClick={volver}>
+      <button type="button" className={ENLACE_VOLVER} disabled={enviando} onClick={volver}>
         ← Volver a tu aporte
       </button>
       <p className={ROTULO}>Imaginar · 3 de 3</p>
       <TituloDePantalla nivel={2}>Así lo van a ver</TituloDePantalla>
+      <p aria-live="polite" className="text-tinta-75 text-[15px] leading-relaxed">
+        {reservado
+          ? 'Tu aporte cuenta. El tema y la provincia que elegiste pueden verse, pero tu frase queda reservada.'
+          : aporte.lectura === 'libre'
+            ? 'Esta es la frase que se va a publicar y que otras personas podrán copiar.'
+            : 'Si elegís que cualquiera pueda leerlo, se verá esta frase. Podés reservar el texto.'}
+      </p>
       <Papelito
         id="propio"
-        texto={aporte.linea.trim()}
+        texto={reservado ? TEXTO_RESERVADO : aporte.linea.trim()}
         provincia={provincia}
         tema={tema}
         quieto
         propio
       />
-      <fieldset className="m-0 flex flex-col gap-2.5 border-0 p-0">
+      {reservado ? (
+        <p className="text-tinta-75 break-words text-sm leading-relaxed">
+          <strong>Frase que se guardará en el servidor, fuera de la vista pública</strong>
+          <br />«{aporte.linea.trim()}»
+        </p>
+      ) : null}
+      <fieldset disabled={enviando} className="m-0 flex flex-col gap-2.5 border-0 p-0">
         <legend className={`${ROTULO} mb-2.5`}>¿Quién puede leerlo?</legend>
         {OPCIONES.map((o) => (
           <label
@@ -103,6 +124,7 @@ export function PantallaPublicar({
               checked={aporte.lectura === o.valor}
               onChange={() => {
                 cambiar({ lectura: o.valor });
+                setAceptacion(undefined);
                 setFalta('');
               }}
               className="accent-violeta mt-0.5 h-[18px] w-[18px]"
@@ -113,35 +135,55 @@ export function PantallaPublicar({
             </span>
           </label>
         ))}
-        <details className="group">
-          <summary className="text-tinta-75 inline-flex min-h-11 cursor-pointer items-center text-[14.5px] underline underline-offset-4">
-            Qué quiere decir citar
-          </summary>
-          <p className="text-tinta-75 text-[13.5px] leading-relaxed">
-            Que cualquiera pueda copiar tu frase en otro lado, por ejemplo en un informe o en una
-            nota, diciendo que salió de Mi Argentina ideal. Es la licencia CC BY 4.0. Tu nombre
-            nunca aparece.
+        {!reservado && (
+          <p className="text-tinta-75 text-sm leading-relaxed">
+            Si permitís que se lea y cite, cualquiera puede copiar y adaptar la frase, incluso para
+            usos comerciales, con atribución según la licencia{' '}
+            <a
+              className="underline"
+              href="https://creativecommons.org/licenses/by/4.0/deed.es"
+              target="_blank"
+              rel="noreferrer"
+            >
+              CC BY 4.0
+            </a>
+            . Si retirás el aporte, no podemos recuperar copias que ya circulan.
           </p>
-        </details>
+        )}
       </fieldset>
+      <p className="text-tinta-75 text-sm leading-relaxed">
+        {auth.user
+          ? 'Podés consultar y retirar el aporte desde Mi espacio con tu cuenta.'
+          : 'Sin cuenta, una cookie conserva el acceso hasta un año en este navegador. Si compartís el dispositivo, otras personas podrían leerlo y retirarlo, aunque reserves la frase. Si borrás los datos del navegador, perdés ese acceso.'}
+      </p>
+      <p className="text-tinta-75 text-sm leading-relaxed">
+        El servidor guarda la frase, incluso si la reservás. Usamos servicios en Estados Unidos.{' '}
+        <a className="underline" href="/politica-privacidad" target="_blank" rel="noreferrer">
+          Leer la política de privacidad
+        </a>
+      </p>
       <label className="grid cursor-pointer grid-cols-[22px_1fr] items-start gap-2.5 text-[15px]">
         <input
           type="checkbox"
-          checked={aporte.acepta}
+          disabled={enviando}
+          checked={acepta}
           onChange={(e) => {
-            cambiar({ acepta: e.target.checked });
+            setAceptacion(e.target.checked ? cuenta : undefined);
             setFalta('');
           }}
           className="accent-violeta mt-0.5 h-[18px] w-[18px]"
         />
         <span>
-          Publicá mi aporte en {nombreCampana}. Se ve sin mi nombre
+          Tengo 18 años o más y participo voluntariamente con un ejemplo ficticio. Publicá mi aporte
+          en {nombreCampana}
+          {reservado ? ' con la frase reservada' : ''}. Se ve sin mi nombre
           {provincia ? ', con mi provincia.' : ' y sin mi provincia.'}
         </span>
       </label>
       {destino}
       <p className="text-tinta-50 text-[13.5px] leading-relaxed">
-        Podés corregir o retirar tu aporte cuando quieras, mientras nadie lo haya contestado.
+        Podés retirar tu aporte cuando quieras. Una vez que alguien lo responda o apoye, ya no
+        podrás cambiar la frase.
       </p>
       <ErrorOperacion mensaje={falta || error?.mensaje} className="my-0" />
       {error?.codigo === 'DATOS_PERSONALES' ? (

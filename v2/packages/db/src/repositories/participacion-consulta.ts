@@ -7,6 +7,14 @@ import { senales } from '../schema/senales.js';
 import type { ConsultaParticipacion, ContratoCampana, EstadoCampana } from '@v2/shared';
 import type { SQL } from 'drizzle-orm';
 
+/** Un enlace anterior a 0045 puede citar cualquier revisión de la misma edición. */
+export function edicionDelEnlace(campanaId: string, numero: number) {
+  return sql<number>`coalesce((select h.edicion from campana_ediciones h
+      join campanas k on k.id=h.campana_id
+      where h.campana_id=${campanaId}::uuid and h.revision=${numero}
+      and h.revision<=k.ultima_revision_anterior),${numero})`;
+}
+
 /** Alcance compartido de lectura: nunca se calcula a partir del dibujo. */
 export function condicionesParticipacion(q: Partial<ConsultaParticipacion>, corte?: Date): SQL[] {
   const c: SQL[] = [sql`${senales.retenidaEn} is null`, sql`${senales.estado}<>'retirada'`];
@@ -22,7 +30,7 @@ export function condicionesParticipacion(q: Partial<ConsultaParticipacion>, cort
   if (q.hasta) c.push(lte(senales.creadaEn, new Date(q.hasta)));
   if (q.campana)
     c.push(
-      sql`exists(select 1 from contribuciones c where c.senal_id=${senales.idPublico} and c.campana_id=${q.campana}::uuid ${q.edicion ? sql`and c.edicion=${q.edicion}` : sql``})`,
+      sql`exists(select 1 from contribuciones c where c.senal_id=${senales.idPublico} and c.campana_id=${q.campana}::uuid ${q.edicion ? sql`and c.edicion=${edicionDelEnlace(q.campana, q.edicion)}` : sql``})`,
     );
   return c;
 }
@@ -45,4 +53,7 @@ const EDICION_PUBLICADA = sql.raw(
 export const campanaPublicada = sql`(${campanas.estado}<>'borrador' or exists(select 1 from campana_ediciones h where ${EDICION_PUBLICADA}))`;
 export const contratoPublicoCampana = sql<ContratoCampana>`case when ${campanas.estado}='borrador' then (select h.contrato from campana_ediciones h where ${EDICION_PUBLICADA} order by revision desc limit 1) else ${campanas.contrato} end`;
 export const revisionPublicaCampana = sql<number>`case when ${campanas.estado}='borrador' then (select h.revision from campana_ediciones h where ${EDICION_PUBLICADA} order by revision desc limit 1) else ${campanas.revision} end`;
-export const estadoPublicoCampana = sql<EstadoCampana>`case when ${campanas.estado}='borrador' then 'pausada' else ${campanas.estado} end`;
+export const edicionPublicaCampana = sql<number>`case when ${campanas.estado}='borrador' then (select h.edicion from campana_ediciones h where ${EDICION_PUBLICADA} order by revision desc limit 1) else ${campanas.edicion} end`;
+export const estadoPublicoCampana = sql<EstadoCampana>`case when ${campanas.estado}='borrador' then
+  case when (select h.estado from campana_ediciones h where ${EDICION_PUBLICADA} order by revision desc limit 1)='cerrada'
+  then 'cerrada' else 'pausada' end else ${campanas.estado} end`;

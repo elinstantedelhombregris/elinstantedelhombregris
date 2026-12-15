@@ -94,6 +94,9 @@ const ConfigSchema = z.object({
    * preparación sólo al cron diario y al CLI `exportaciones:once`.
    */
   exportacionesEnPedido: truthy.default(true),
+  /** Durante el piloto se pueden guardar borradores, pero no lanzar propuestas nuevas. */
+  propuestasPublicas: truthy.default(false),
+  pausaParticipacion: truthy.default(false),
   /**
    * Ingresar con Google (ADR 0012). Sin client id o sin secreto, el proveedor no se ofrece.
    * Las tres direcciones de Google sólo se pueden cambiar fuera de producción: las pruebas
@@ -163,6 +166,8 @@ export function getConfig(): Config {
     // Vacío (`EXPORTACIONES_EN_PEDIDO=`) es «sin definir», no «apagado»:
     // sólo un valor explícito como `0` lo apaga.
     exportacionesEnPedido: enPedido === '' ? undefined : enPedido,
+    propuestasPublicas: process.env.PROPUESTAS_PUBLICAS,
+    pausaParticipacion: process.env.PAUSA_PARTICIPACION,
     google: {
       clientId: vacioComoAusente(process.env.GOOGLE_CLIENT_ID),
       clientSecret: vacioComoAusente(process.env.GOOGLE_CLIENT_SECRET),

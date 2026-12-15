@@ -105,12 +105,13 @@ export function OpcionesCuenta({ salir }: { salir: () => void }) {
             <ul className="mt-3 list-disc space-y-2 pl-5">
               <li>
                 Se borran tu contraseña, tu perfil, lo que seguís, tus análisis guardados, tus
-                avisos y tus respuestas individuales.
+                avisos y tus opiniones sobre afirmaciones de fichas.
               </li>
               <li>
-                Se conservan tus aportes, fichas, campañas y firmas públicas, y el archivo de
-                actividad anterior. Si no querés que queden, retiralos antes. Las campañas abiertas
-                a tu cargo se pausan y queda constancia.
+                Pueden quedar tus aportes, incluso las frases reservadas, tus respuestas de Mirar,
+                fichas, campañas y firmas públicas vinculados a identificadores internos. Retirá los
+                aportes que no quieras conservar antes de cerrar. Las campañas abiertas a tu cargo
+                se pausan y queda constancia.
               </li>
               <li>
                 Los borradores de este navegador siguen acá, y los archivos que otras personas ya

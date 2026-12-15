@@ -1,3 +1,5 @@
+import { SLUG_CAMPANA_NACIONAL } from '@v2/shared';
+
 import { CtaBand } from './Home/sections/CtaBand';
 import { EntradaIdeal } from './Home/sections/EntradaIdeal';
 import { HeroBasta } from './Home/sections/HeroBasta';
@@ -5,7 +7,8 @@ import { HombreGrisBand } from './Home/sections/HombreGrisBand';
 import { PlanesTeaser } from './Home/sections/PlanesTeaser';
 import { VocesTicker } from './Home/sections/VocesTicker';
 
-import { EntradaInstante } from '~/components/bienvenida/EntradaInstante';
+import { useEstadoPiloto } from '~/lib/queries/estado-piloto';
+import { useCampana } from '~/lib/queries/participacion';
 import { useTituloDePagina } from '~/lib/titulo-de-pagina';
 
 /**
@@ -15,10 +18,15 @@ import { useTituloDePagina } from '~/lib/titulo-de-pagina';
  */
 export function Home() {
   useTituloDePagina('Inicio');
+  const campana = useCampana(SLUG_CAMPANA_NACIONAL);
+  const estado = useEstadoPiloto();
   return (
     <main>
-      <EntradaInstante />
-      <HeroBasta />
+      <HeroBasta
+        campana={campana.data}
+        estado={estado.data}
+        sinConexion={campana.isError || estado.isError}
+      />
       <VocesTicker />
       <EntradaIdeal />
       <HombreGrisBand />

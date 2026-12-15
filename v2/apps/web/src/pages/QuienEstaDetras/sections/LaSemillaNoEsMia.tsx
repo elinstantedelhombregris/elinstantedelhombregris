@@ -1,17 +1,10 @@
 import { Link } from 'wouter';
 
-import { CITA_BAJADA, CITA_LA_IDEA, PROHIBICIONES, PROHIBICIONES_CIERRE } from '../quien-data';
+import { CITA_BAJADA, CITA_LA_IDEA, FACULTADES, FACULTADES_CIERRE } from '../quien-data';
 
 import { Kicker, Sello } from '~/components/papel/primitives';
+import { CORREO_REPORTES } from '~/lib/contacto';
 
-/**
- * § 5 — El corazón de la página: la tensión con «sin líder» resuelta de
- * frente. No es una declaración de modestia (no se puede verificar): son
- * cinco cosas que Juan NO puede hacer, y cada una se puede auditar.
- *
- * Abre citando textualmente a `/la-idea` — el sitio ya se había comprometido
- * a esto antes de que existiera esta página, y acá lo firma alguien.
- */
 export function LaSemillaNoEsMia() {
   return (
     <section className="bg-papel-crudo border-papel-borde border-y">
@@ -30,13 +23,21 @@ export function LaSemillaNoEsMia() {
             </Link>
           </cite>
         </blockquote>
+        <p className="mb-6 max-w-[680px] leading-relaxed">
+          Para reportar, disentir con la lectura o apelar sin cuenta, escribí a{' '}
+          <a className="text-violeta break-words underline" href={`mailto:${CORREO_REPORTES}`}>
+            {CORREO_REPORTES}
+          </a>
+          . Indicá el enlace y el motivo sin copiar información personal. Si no hay otra persona
+          disponible para revisar, la apelación queda pendiente.
+        </p>
 
         <p className="text-tinta-75 mb-10 max-w-[640px] text-pretty text-[19px] leading-[1.7]">
           {CITA_BAJADA}
         </p>
 
-        <ol className="m-0 grid list-none grid-cols-2 gap-px bg-papel-borde p-0 max-[760px]:grid-cols-1">
-          {PROHIBICIONES.map((item) => (
+        <ol className="bg-papel-borde m-0 grid list-none grid-cols-2 gap-px p-0 max-[760px]:grid-cols-1">
+          {FACULTADES.map((item) => (
             <li key={item.num} className="bg-papel-crudo p-7">
               <div className="mb-4 flex items-center gap-4">
                 <span className="font-space text-tinta-30 text-sm">{item.num}</span>
@@ -49,13 +50,13 @@ export function LaSemillaNoEsMia() {
               </p>
             </li>
           ))}
-          {/* La grilla es de dos columnas y las prohibiciones son cinco: el
+          {/* La grilla es de dos columnas y las facultades son cinco: el
               hueco final se deja vacío a propósito (§ el vacío como pieza). */}
           <li aria-hidden className="bg-papel-crudo max-[760px]:hidden" />
         </ol>
 
         <p className="text-tinta mt-10 max-w-[640px] text-pretty text-[17px] leading-relaxed">
-          {PROHIBICIONES_CIERRE}
+          {FACULTADES_CIERRE}
         </p>
       </div>
     </section>

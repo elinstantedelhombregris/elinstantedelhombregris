@@ -1,17 +1,35 @@
+import { fechaCampana } from '../../Campanas/presentacion';
+
 import { EnlaceVer } from './piezas';
 
-/**
- * Hacia dónde sigue la visión (spec §7): la lupa de la Radiografía para esta campaña, la
- * devolución que el equipo firma a partir de Ver y las campañas que juntan gente para abrir.
- */
-export function SeguirAfuera({ campanaId }: { campanaId: string }) {
+import type { VisionCampana } from '@v2/shared';
+
+export function SeguirAfuera({ campana }: Pick<VisionCampana, 'campana'>) {
+  const edicion = String(campana.edicion);
+  const enlace = `/campanas/${encodeURIComponent(campana.slug)}/devolucion?edicion=${edicion}`;
   return (
-    <nav aria-label="Más allá de la visión" className="border-tinta flex flex-col border-t-2 pt-4">
-      <EnlaceVer href={`/la-radiografia?${new URLSearchParams({ campana: campanaId }).toString()}`}>
-        Mirarlo con lupa →
+    <nav
+      aria-label="Seguimiento de la edición"
+      className="border-tinta flex flex-col border-t-2 pt-3"
+    >
+      <EnlaceVer href={enlace} className="text-violeta font-bold">
+        Devolución de la campaña · edición {edicion} →
       </EnlaceVer>
-      <EnlaceVer href="/sintesis-nacional">La devolución firmada de cada edición →</EnlaceVer>
-      <EnlaceVer href="/campanas">Campañas que quieren abrir →</EnlaceVer>
+      {campana.devolucion ? (
+        <p className="text-tinta-75 text-sm">
+          Fecha anunciada para la lectura del equipo · {fechaCampana(campana.devolucion)}. Una
+          respuesta oficial se acredita por separado.
+        </p>
+      ) : null}
+      <div className="flex flex-wrap gap-x-5">
+        <EnlaceVer
+          href={`/la-radiografia?${new URLSearchParams({ campana: campana.id, edicion }).toString()}`}
+        >
+          Mirarlo con lupa →
+        </EnlaceVer>
+        <EnlaceVer href="/sintesis-nacional">Síntesis nacional →</EnlaceVer>
+        <EnlaceVer href="/campanas">Ver campañas →</EnlaceVer>
+      </div>
     </nav>
   );
 }

@@ -188,59 +188,54 @@ export const NOMBRES = {
 // ─── § 5 · La semilla no es mía ─────────────────────────────────────────────
 
 export const CITA_LA_IDEA = {
-  texto: 'Si mañana desaparece el que escribió todo esto, no cambia nada. Esa es la idea.',
+  texto: 'Queremos que otro equipo pueda continuar sin pedirle permiso a Juan.',
   fuente: 'La idea — Capítulo III',
   href: '/la-idea',
 } as const;
 
 export const CITA_BAJADA =
-  'Esa frase la escribí yo, y me obliga. Así que acá está en concreto: cinco cosas que no puedo hacer, aunque quisiera.';
+  'Quién puede decidir hoy y qué falta comprobar antes de abrir la campaña.';
 
-export interface Prohibicion {
-  num: string;
-  sello: string;
-  cuerpo: string;
-}
-
-export const PROHIBICIONES: readonly Prohibicion[] = [
+export const FACULTADES = [
   {
     num: '01',
-    sello: 'No puedo vetar',
+    sello: 'Coordinación',
     cuerpo:
-      'No hay una sola voz que yo pueda borrar del mapa porque no me guste. Si me molesta lo que dice alguien, mi único recurso es el mismo que el tuyo: sembrar la mía al lado.',
+      'Juan Bravin inició y sostiene el proyecto. La coordinación puede elegir preguntas y editar una devolución. Tiene que mostrar cómo llegó a cada conclusión, qué objeciones recibió y qué sigue en duda. No representa al país.',
   },
   {
     num: '02',
-    sello: 'No puedo decidir',
+    sello: 'Administración',
     cuerpo:
-      'El mandato sale de lo que converge entre miles de voces, no de lo que yo interprete que quisieron decir. Mi voz vale exactamente una voz, y la cuenta la hace el método, no yo.',
+      'Quienes administran pueden apartar aportes, pausar la recepción y revisar reportes. Una crítica al equipo tiene el mismo lugar que cualquier otra opinión. Para apelar, pedí una revisión privada. La debe resolver otra persona sin conflicto de interés.',
   },
   {
     num: '03',
-    sello: 'No puedo cerrar',
+    sello: 'Equipo técnico',
     cuerpo:
-      'Lo que se siembra acá es de quien lo sembró y es público. Si yo me cansara, me enfermara o me comprara alguien, el mapa se levanta en otro lado sin mí y no se pierde nada.',
+      'Quien controla el alojamiento puede cambiar el código o interrumpir el sitio. Tenemos pendiente demostrar que otro equipo pueda restaurarlo, respetar retiros y continuar sin depender del fundador.',
   },
   {
     num: '04',
-    sello: 'No puedo cobrar',
+    sello: 'Participantes',
     cuerpo:
-      'No vivo de esto ni voy a vivir de esto. Vivo de mi trabajo, que es otro y está a la vista. Acá no hay sueldos, y el día que los haya dejo de ser yo el que decide.',
+      'Podés retirar tu aporte. El sistema bloquea la corrección de una frase que ya recibió una respuesta. Participar no da permiso para firmar un pedido por vos ni para mostrar tu nombre.',
   },
   {
     num: '05',
-    sello: 'No puedo candidatearme',
+    sello: 'Compromisos',
     cuerpo:
-      'No hay ningún cargo al que este proyecto me lleve. En el momento en que yo te pidiera un voto, esto dejaría de ser un método para pasar a ser una campaña. Son dos cosas distintas y no se mezclan.',
+      'La independencia partidaria, la rotación y la revisión externa dependen de personas. Faltan publicar gastos, conflictos de interés, responsables de revisión y suplentes antes de convocar.',
   },
-];
+] as const;
 
-export const PROHIBICIONES_CIERRE =
-  'Ninguna de las cinco es una promesa de buena persona. Son reglas, y las reglas se pueden auditar. Si todo esto dependiera de que yo sea confiable, ya sería el mismo sistema de siempre con una cara nueva.';
+export const FACULTADES_CIERRE =
+  'Reglas del piloto · versión 1 · 15 de diciembre de 2026. Separamos opinar de firmar y dejamos de mostrar rankings para evitar confundir a quienes participaron con toda la Argentina.';
 
 // ─── § 6 · Quién paga esto ──────────────────────────────────────────────────
 
-export const PLATA_TITULO = 'Lo primero que sospecha un argentino, contestado antes de que lo preguntes.';
+export const PLATA_TITULO =
+  'Lo primero que sospecha un argentino, contestado antes de que lo preguntes.';
 
 export interface ColumnaPlata {
   titulo: string;
@@ -256,7 +251,7 @@ export const PLATA: readonly ColumnaPlata[] = [
       'De horas mías, de noche y de fin de semana.',
       'De horas de la gente que se fue sumando y no cobra.',
     ],
-    nota: `Sostener el sitio cuesta algo de dinero por mes. Donde me gustaría ir es a tener infraestructura propia del movimiento para alojar la información en suelo argentino y en servidores que puedan correr la plataforma y procesar toda la información que espereo podamos generar.`,
+    nota: `Sostener el sitio cuesta algo de dinero por mes. Donde me gustaría ir es a tener infraestructura propia del movimiento para alojar la información en suelo argentino y en servidores que puedan correr la plataforma y procesar toda la información que espero podamos generar.`,
   },
   {
     titulo: 'Quién no lo financia',

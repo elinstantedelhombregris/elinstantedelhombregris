@@ -24,11 +24,11 @@ const campana = (cambios: Partial<CampanaPublica> = {}): CampanaPublica =>
     id,
     slug: 'una-campana',
     revision: 2,
-    estado: 'abierta',
+    estado: 'en_devolucion',
     puedoEditar: true,
     devoluciones: [],
     historial: [],
-    contrato: { fechaDevolucion: '2026-11-10' },
+    contrato: { fechaDevolucion: '2099-11-10' },
     ...cambios,
   }) as CampanaPublica;
 const montar = (ui: React.ReactNode) =>
@@ -55,9 +55,39 @@ describe('Publicar la devolución', () => {
     expect(screen.getByRole('heading', { name: 'La devolución' })).toBeInTheDocument();
     expect(
       screen.getByText(
-        'La devolución está prevista para el 10 de noviembre de 2026. Todavía no fue publicada.',
+        'La devolución está prevista para el 10 de noviembre de 2099. Todavía no fue publicada.',
       ),
     ).toBeInTheDocument();
+  });
+  it('marca una fecha vencida y reserva el formulario para la etapa de devolución', () => {
+    const c = campana({ estado: 'abierta' });
+    c.contrato.fechaDevolucion = '2020-01-02';
+    montar(<Devolucion campana={c} />);
+    expect(screen.getByText(/El plazo venció el 2 de enero de 2020/)).toBeVisible();
+    expect(screen.queryByRole('button', { name: 'Publicar devolución' })).toBeNull();
+  });
+  it('puede comunicar una demora sin que el aviso cuente como devolución', async () => {
+    const c = campana({ estado: 'en_devolucion', edicion: 2 });
+    c.contrato.fechaDevolucion = '2020-01-02';
+    c.contrato.responsable = 'Equipo local';
+    montar(<Devolucion campana={c} />);
+    expect(screen.getByText(/a cargo de Equipo local/)).toBeVisible();
+    fireEvent.click(screen.getByText('Informar una demora'));
+    const motivo = 'Todavía estamos revisando los horarios.';
+    fireEvent.change(screen.getByLabelText('Motivo público de la demora'), {
+      target: { value: motivo },
+    });
+    fireEvent.change(screen.getByLabelText('Nueva fecha de devolución'), {
+      target: { value: '2099-01-10' },
+    });
+    fireEvent.click(screen.getByRole('button', { name: 'Publicar aviso de demora' }));
+    expect(await screen.findByText('El aviso de demora quedó publicado.')).toBeVisible();
+    expect(modelo.escribir).toHaveBeenCalledWith('post', `/api/v1/campanas/${id}/demora`, {
+      revision: 2,
+      motivo,
+      nuevaFecha: '2099-01-10',
+    });
+    expect(screen.getByText(/Devolución pendiente/)).toBeVisible();
   });
   it('el botón dice qué falta en el texto antes de poder publicar', () => {
     montar(<Devolucion campana={campana()} />);

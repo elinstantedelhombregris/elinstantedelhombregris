@@ -173,7 +173,7 @@ viva('VisionRepository', () => {
 
   it('sin aportes ni opiniones devuelve todo vacío, con las provincias y los trece temas', async () => {
     const nadie: QuienMira = { actorId: null, userId: null };
-    const d = await repo.leer(campanaId, nadie);
+    const d = await repo.leer({ id: campanaId, edicion: 1 }, nadie);
     expect(d.aportes).toEqual([]);
     expect(d.conteos).toEqual([]);
     expect(d.duelos).toEqual([]);
@@ -228,8 +228,22 @@ viva('VisionRepository', () => {
         (${a.sid}, ${b.sid}, ${autora}, null, null)`);
     });
 
+    it('no arrastra aportes, respuestas ni antecedentes de la edición anterior', async () => {
+      const d = await repo.leer({ id: campanaId, edicion: 2 }, { actorId: autora, userId: null });
+      expect(d.aportes).toEqual([]);
+      expect(d.conteos).toEqual([]);
+      expect(d.personas).toEqual([]);
+      expect(d.duelos).toEqual([]);
+      expect(d.propia).toEqual({
+        regionDeOpinion: null,
+        isoDeAporte: null,
+        tuyo: null,
+        opiniones: [],
+      });
+    });
+
     it('sólo trae los aportes que entran en Mirar', async () => {
-      const d = await repo.leer(campanaId, { actorId: null, userId: null });
+      const d = await repo.leer({ id: campanaId, edicion: 1 }, { actorId: null, userId: null });
       expect(d.aportes.map((a) => a.id).sort()).toEqual([elegible.id, otro.id].sort());
       const a = d.aportes.find((x) => x.id === elegible.id);
       expect(a).toMatchObject({ provincia: 'Mendoza', tema: 'salud' });
@@ -237,7 +251,7 @@ viva('VisionRepository', () => {
     });
 
     it('cuenta por región, con los pasos aparte y lo que no tiene región en su propia fila', async () => {
-      const d = await repo.leer(campanaId, { actorId: null, userId: null });
+      const d = await repo.leer({ id: campanaId, edicion: 1 }, { actorId: null, userId: null });
       const de = (region: string | null) =>
         d.conteos.find((c) => c.id === elegible.id && c.region === region);
       expect(de('NOA')).toMatchObject({ opiniones: 6, acuerdos: 5, pasos: 0 });
@@ -247,7 +261,7 @@ viva('VisionRepository', () => {
     });
 
     it('cuenta los duelos de los dos lados, con «los dos por igual» como comparación', async () => {
-      const d = await repo.leer(campanaId, { actorId: null, userId: null });
+      const d = await repo.leer({ id: campanaId, edicion: 1 }, { actorId: null, userId: null });
       expect(d.duelos.find((x) => x.id === elegible.id)).toEqual({
         id: elegible.id,
         comparaciones: 2,
@@ -261,7 +275,7 @@ viva('VisionRepository', () => {
     });
 
     it('cuenta personas por provincia: la última opinión manda, si no, el aporte', async () => {
-      const d = await repo.leer(campanaId, { actorId: null, userId: null });
+      const d = await repo.leer({ id: campanaId, edicion: 1 }, { actorId: null, userId: null });
       const en = (iso: string | null) =>
         d.personas.find((p) => p.provinciaId === (iso === null ? null : provincia[iso]))?.personas;
       // La autora no opinó: cuenta en Mendoza por su aporte.
@@ -279,7 +293,10 @@ viva('VisionRepository', () => {
     });
 
     it('lo propio: el aporte, sus conteos, la región y las opiniones de quien mira', async () => {
-      const deLaAutora = await repo.leer(campanaId, { actorId: autora, userId: null });
+      const deLaAutora = await repo.leer(
+        { id: campanaId, edicion: 1 },
+        { actorId: autora, userId: null },
+      );
       expect(deLaAutora.propia.tuyo).toEqual({
         id: elegible.id,
         texto: `Que un turno con el médico no tarde tres meses ${marca}`,
@@ -292,7 +309,10 @@ viva('VisionRepository', () => {
       expect(deLaAutora.propia.isoDeAporte).toBe('AR-M');
       expect(deLaAutora.propia.regionDeOpinion).toBeNull();
 
-      const deQuienOpina = await repo.leer(campanaId, { actorId: quienOpina, userId: null });
+      const deQuienOpina = await repo.leer(
+        { id: campanaId, edicion: 1 },
+        { actorId: quienOpina, userId: null },
+      );
       expect(deQuienOpina.propia.tuyo).toBeNull();
       expect(deQuienOpina.propia.regionDeOpinion).toBe('NOA');
       expect(deQuienOpina.propia.opiniones.sort((x, y) => x.id.localeCompare(y.id))).toEqual(

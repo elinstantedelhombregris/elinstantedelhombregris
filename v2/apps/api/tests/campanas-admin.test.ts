@@ -15,10 +15,10 @@
 import { randomUUID } from 'node:crypto';
 
 import { getDb, sql } from '@v2/db';
+import { limpiarFixturesIdeales } from '@v2/db/testing/limpiar-fixtures-ideales';
 import supertest from 'supertest';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 
-import { limpiarFixturesIdeales } from '@v2/db/testing/limpiar-fixtures-ideales';
 import { createApp } from '../src/app.js';
 import { signAccessToken } from '../src/features/auth/tokens.js';
 import { resetConfig } from '../src/lib/config.js';
@@ -40,14 +40,14 @@ const contrato = {
   ],
 };
 
-describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
+describe.skipIf(!process.env.DATABASE_URL_DESCARTABLE)(
   'Campañas: solo la administración las abre',
   () => {
     const request = supertest(createApp());
     const marca = randomUUID();
     const marcaOtra = randomUUID();
     const usuariosFixture: number[] = [];
-    const previo = process.env['ADMIN_USERNAMES'];
+    const previo = process.env.ADMIN_USERNAMES;
     let admin = 0;
     let comun = 0;
     let otraAdmin = 0;
@@ -84,7 +84,7 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
         returning id`);
       otraAdmin = c.rows[0]?.id ?? 0;
       usuariosFixture.push(otraAdmin);
-      process.env['ADMIN_USERNAMES'] = lista;
+      process.env.ADMIN_USERNAMES = lista;
       resetConfig();
       cookieAdmin = sesion(admin, 'nombre-viejo-del-token');
       cookieComun = sesion(comun, 'comun');
@@ -94,8 +94,8 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
     });
 
     afterAll(async () => {
-      if (previo === undefined) delete process.env['ADMIN_USERNAMES'];
-      else process.env['ADMIN_USERNAMES'] = previo;
+      if (previo === undefined) delete process.env.ADMIN_USERNAMES;
+      else process.env.ADMIN_USERNAMES = previo;
       resetConfig();
       await limpiarFixturesIdeales(getDb(), usuariosFixture);
     });
@@ -195,7 +195,7 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
     });
 
     it('quitarle el nombre de la lista le quita el permiso de abrir en la próxima pedida', async () => {
-      process.env['ADMIN_USERNAMES'] = marcaOtra;
+      process.env.ADMIN_USERNAMES = marcaOtra;
       resetConfig();
       try {
         // Sin figurar en la lista, propone como cualquiera: nace en borrador y no la abre.
@@ -216,7 +216,7 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
         expect(r.status).toBe(403);
         expect(r.body.error.code).toBe('NOT_ADMIN');
       } finally {
-        process.env['ADMIN_USERNAMES'] = lista;
+        process.env.ADMIN_USERNAMES = lista;
         resetConfig();
       }
     });
@@ -225,6 +225,61 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
       const una = await request.get(`/api/v1/campanas/${campana}`).expect(200);
       expect(una.body.data).toMatchObject({ id: campana, estado: 'abierta', puedoEditar: false });
       await request.get('/api/v1/campanas').expect(200);
+    });
+    it('una demora deja constancia de la fecha original sin permitir el cierre', async () => {
+      const tarde = {
+        ...contrato,
+        fechaDevolucion: '2020-01-15',
+        fases: contrato.fases.map((f) => ({ ...f, fecha: '2020-01-01' })),
+      };
+      const [c] = (
+        await getDb().execute<{ id: string }>(sql`
+        insert into campanas(creador_id,id_local,slug,contrato,estado)
+        values (${admin},gen_random_uuid(),${'tarde-' + randomUUID()},${JSON.stringify(tarde)}::jsonb,'abierta') returning id
+      `)
+      ).rows;
+      if (!c) throw new Error('No se creó la campaña de prueba.');
+      const url = `/api/v1/campanas/${c.id}`;
+      await enviar(cookieAdmin, '/api/v1/contribuciones', {
+        senal: {
+          contrato: 'basta-senal/v1',
+          idLocal: randomUUID(),
+          tipo: 'sueño',
+          texto: 'Aprender sin alejarme de mi casa.',
+          cedeLicencia: true,
+          casa: 'no',
+        },
+        campanaId: c.id,
+        edicion: 1,
+        fragmentos: [],
+        interpretacionConfirmada: true,
+        aceptaPublicar: true,
+      }).expect(409);
+      await enviar(cookieAdmin, `${url}/estado`, {
+        revision: 1,
+        estado: 'en_devolucion',
+        motivo: 'La recepción terminó.',
+      }).expect(200);
+      const aviso = {
+        revision: 2,
+        nuevaFecha: '2099-01-01',
+        motivo: 'Falta contrastar las fuentes.',
+      };
+      await enviar(cookieOtraAdmin, `${url}/demora`, aviso).expect(403);
+      await enviar(cookieAdmin, `${url}/demora`, aviso).expect(201);
+      await enviar(cookieAdmin, `${url}/demora`, aviso).expect(409);
+      const detalle = await request.get(url).expect(200);
+      expect(detalle.body.data.contrato.fechaDevolucion).toBe('2020-01-15');
+      expect(detalle.body.data.historial[0]).toMatchObject({
+        edicion: 1,
+        nuevaFechaDevolucion: aviso.nuevaFecha,
+        motivo: aviso.motivo,
+      });
+      await enviar(cookieAdmin, `${url}/estado`, {
+        revision: 3,
+        estado: 'cerrada',
+        motivo: 'No alcanza con avisar la demora.',
+      }).expect(409);
     });
   },
 );

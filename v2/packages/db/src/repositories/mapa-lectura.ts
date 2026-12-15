@@ -6,6 +6,7 @@ import { territoryMandates } from '../schema/mandato.js';
 import { proposals, pulseSignals } from '../schema/pulso.js';
 import { senales } from '../schema/senales.js';
 
+import { edicionDelEnlace } from './participacion-consulta.js';
 import { textoDeSenalPublica } from './senal-publicacion.js';
 
 import type { Db } from '../client.js';
@@ -108,7 +109,7 @@ export class MapaLecturaRepository {
     ))`);
     if (q.campana)
       filtros.push(
-        sql`exists(select 1 from contribuciones c where 'voz:'||c.senal_id::text=fuentes.id and c.campana_id=${q.campana}::uuid ${q.edicion ? sql`and c.edicion=${q.edicion}` : sql``})`,
+        sql`exists(select 1 from contribuciones c where 'voz:'||c.senal_id::text=fuentes.id and c.campana_id=${q.campana}::uuid ${q.edicion ? sql`and c.edicion=${edicionDelEnlace(q.campana, q.edicion)}` : sql``})`,
       );
     if (q.tipo) filtros.push(sql`tipo = ${q.tipo}`);
     if (q.clase) filtros.push(sql`clase = ${q.clase}`);

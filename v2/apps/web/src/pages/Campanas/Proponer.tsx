@@ -33,7 +33,7 @@ export function ProponerCampana() {
   return (
     <MarcoParticipacion
       titulo="Proponer una campaña"
-      entrada="Una campaña es una pregunta para tu lugar o para todo el país, con alguien que se compromete a devolver lo que escuche. Cualquiera con cuenta puede proponer una."
+      entrada="Una campaña es una pregunta para tu lugar o para todo el país, con alguien que se compromete a devolver lo que escuche. Con una cuenta verificada podés preparar un borrador. Durante el piloto, las nuevas presentaciones públicas están en pausa."
     >
       {auth.isLoading ? (
         <p role="status">Un momento…</p>
@@ -86,7 +86,7 @@ function ConCuenta() {
             nota={
               <Nota>
                 Proponer una campaña es comprometerse a devolver lo que se escuche. Guardar crea un
-                borrador que sólo ves vos; después la presentás para empezar a juntar gente.
+                borrador privado. Podrás presentarlo cuando se habiliten nuevas campañas.
               </Nota>
             }
             alGuardar={setGuardada}

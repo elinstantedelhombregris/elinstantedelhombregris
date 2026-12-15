@@ -46,6 +46,6 @@ describe('LaIdea (página papel 2.1)', () => {
     expect(capitulos).toHaveLength(3);
     expect(capitulos[0]).toHaveTextContent('El instante del hombre gris');
     expect(capitulos[1]).toHaveTextContent('El método: tres roles que no se mezclan');
-    expect(capitulos[2]).toHaveTextContent('Nadie viene a salvarte.');
+    expect(capitulos[2]).toHaveTextContent('¿Quién puede seguir si mañana falta quien empezó?');
   });
 });

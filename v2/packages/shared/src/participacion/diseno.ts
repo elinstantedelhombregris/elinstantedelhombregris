@@ -9,7 +9,6 @@ import {
 
 import type { EjecucionPrueba } from './ejecucion';
 
-
 export const afirmarSchema = z
   .object({
     texto: z
@@ -116,7 +115,7 @@ export interface DisenoFicha {
     acuerdo: number | null;
     desacuerdo: number | null;
     paso: number | null;
-    respuestas: number;
+    respuestas: number | null;
     miRespuesta: string | null;
     miExpuesta: boolean;
     puedoRetirar: boolean;

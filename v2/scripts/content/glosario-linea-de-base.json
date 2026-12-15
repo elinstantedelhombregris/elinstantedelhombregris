@@ -105,9 +105,6 @@
   "apps/web/src/pages/InsightDashboard.tsx": {
     "señal": 1
   },
-  "apps/web/src/pages/LaIdea/la-idea-data.ts": {
-    "voz": 2
-  },
   "apps/web/src/pages/LaIdea/sections/CapituloSinLider.tsx": {
     "voz": 1
   },
@@ -145,7 +142,7 @@
     "señal": 2
   },
   "apps/web/src/pages/QuienEstaDetras/quien-data.ts": {
-    "voz": 5
+    "voz": 1
   },
   "apps/web/src/pages/Senal/PanelConfirmar.tsx": {
     "mirada": 3,

@@ -75,13 +75,13 @@ function campana(cambios: Partial<CampanaPublica> = {}): CampanaPublica {
       canales: ['web'],
       responsable: 'Equipo declarado',
       devolucion: 'Una lectura pública revisable por quienes participaron.',
-      fechaDevolucion: '2026-11-10',
+      fechaDevolucion: '2099-11-10',
       efecto: 'Diseño compartido sin compromiso institucional.',
       usoDatos: 'Se publican sólo textos elegidos y autorizados por sus autores.',
       metodoLectura: 'Se contrastan condiciones y diferencias antes de proponer alternativas.',
       institucion: '',
       fases: [
-        { nombre: 'Imaginar', salida: 'Relatos revisados por sus autores.', fecha: '2026-10-15' },
+        { nombre: 'Imaginar', salida: 'Relatos revisados por sus autores.', fecha: '2099-10-15' },
       ],
     },
     ...cambios,
@@ -152,8 +152,8 @@ describe('Campañas como campañas concretas', () => {
     expect(titulos[0]).toBe('Mi Argentina ideal');
     expect(lista.getByText('Campaña nacional · Pausada')).toBeInTheDocument();
     expect(
-      lista.getByText(/Si no elegís otra campaña, tu aporte entra en esta/),
-    ).toBeInTheDocument();
+      lista.queryByText(/Si no elegís otra campaña, tu aporte entra en esta/),
+    ).not.toBeInTheDocument();
   });
   it('sin la campaña nacional, las abiertas van antes que las cerradas', () => {
     modelo.lista = [
@@ -281,7 +281,7 @@ describe('El detalle de una campaña', () => {
     return montar(<CampanaDetail />);
   };
   it('lleva al mapa con la edición vigente y conserva el mismo alcance en análisis y descarga', () => {
-    abrir(campana());
+    abrir(campana({ edicion: 2, revision: 9 }));
     const id = '3718dc73-9774-4d3b-b23d-8bf290ffec30';
     expect(screen.getByRole('link', { name: 'Sumar mi aporte' })).toHaveAttribute(
       'href',
@@ -338,8 +338,8 @@ describe('El detalle de una campaña', () => {
   });
   it('las fechas van en palabras y nunca en ISO', () => {
     abrir(campana());
-    expect(screen.getByText(/Fecha prevista: 10 de noviembre de 2026/)).toBeInTheDocument();
-    expect(screen.getByText('Para el 15 de octubre de 2026')).toBeInTheDocument();
+    expect(screen.getByText(/Fecha prevista: 10 de noviembre de 2099/)).toBeInTheDocument();
+    expect(screen.getByText('Para el 15 de octubre de 2099')).toBeInTheDocument();
     expect(document.body).not.toHaveTextContent(/\d{4}-\d{2}-\d{2}/);
   });
   it('una campaña en pausa dice en qué estado está y no ofrece sumar un aporte', () => {
@@ -425,9 +425,8 @@ describe('El detalle de una campaña', () => {
     const c = campana({ puedoEditar: true, puedoInvitar: true, puedoEditarContrato: true });
     const sinAdmin = abrir(c);
     expect(screen.queryByText(/Tomar esta configuración/)).not.toBeInTheDocument();
-    // Quien edita las reglas las sigue pudiendo revisar, pero no cambia la etapa: eso es de la
-    // administración y de quien impulsa la campaña (que la coordina una vez abierta).
-    expect(screen.getByRole('link', { name: 'Revisar las reglas' })).toBeInTheDocument();
+    // El contrato no cambia mientras recibe aportes.
+    expect(screen.queryByRole('link', { name: 'Revisar las reglas' })).not.toBeInTheDocument();
     expect(screen.queryByLabelText('Próxima etapa')).not.toBeInTheDocument();
     sinAdmin.unmount();
     modelo.user = usuario(false);

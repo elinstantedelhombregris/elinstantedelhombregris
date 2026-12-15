@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import {
   contratoCampanaSchema,
   diaArgentino,
+  recibeAportes,
   USO_DATOS_CONTRATO_ANTERIOR,
   METODO_LECTURA_CONTRATO_ANTERIOR,
 } from '../campanas.js';
@@ -149,6 +150,12 @@ describe('El tope de temas de una campaña es el catálogo entero', () => {
 });
 
 describe('diaArgentino', () => {
+  it('recibe hasta que termina la primera etapa en Argentina y no durante la lectura', () => {
+    const c = { estado: 'abierta' as const, contrato: anterior };
+    expect(recibeAportes(c, diaArgentino(new Date('2099-12-02T02:59:59Z')))).toBe(true);
+    expect(recibeAportes(c, diaArgentino(new Date('2099-12-02T03:00:00Z')))).toBe(false);
+    expect(recibeAportes({ ...c, estado: 'pausada' }, '2099-12-01')).toBe(false);
+  });
   it('a las 22:00 de la Argentina todavía es hoy, aunque en UTC ya sea mañana (D-172)', () => {
     // 15/3/2027 22:00 en Buenos Aires = 16/3/2027 01:00 UTC.
     const noche = new Date('2027-03-16T01:00:00.000Z');

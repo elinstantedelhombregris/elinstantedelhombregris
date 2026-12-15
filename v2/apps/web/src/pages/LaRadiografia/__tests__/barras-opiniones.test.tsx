@@ -72,9 +72,7 @@ describe('cómo respondieron a cada afirmación', () => {
     );
     fireEvent.click(screen.getByRole('button', { name: 'Ordenar por porcentaje de acuerdo' }));
     expect(screen.queryByRole('img')).toBeNull();
-    expect(
-      screen.getByText('3 respuestas; el desglose público espera al menos cinco.'),
-    ).toBeInTheDocument();
+    expect(screen.getByText('Recuento protegido por grupos chicos.')).toBeInTheDocument();
   });
 
   it('ordenar por acuerdo deja primero la afirmación con más acuerdo y avisa que no la vuelve cierta', () => {

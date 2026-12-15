@@ -77,9 +77,7 @@ describe('Procesos públicos del mandato', () => {
       'href',
       '/fichas/f1',
     );
-    expect(
-      screen.getByText(/3 respuestas; el desglose público espera al menos cinco/),
-    ).toBeInTheDocument();
+    expect(screen.getByText(/Recuento protegido por grupos chicos/)).toBeInTheDocument();
     expect(screen.getByText('Diseño alternativo: Aulas de cercanía.')).toBeInTheDocument();
     expect(screen.getByText(/Una semana de talleres · Resultado observado/)).toBeInTheDocument();
     expect(screen.queryByText(/0 acuerdos/)).not.toBeInTheDocument();

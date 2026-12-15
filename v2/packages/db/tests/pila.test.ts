@@ -11,6 +11,8 @@ import { sql, type SQL } from 'drizzle-orm';
 import { drizzle } from 'drizzle-orm/neon-http';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 
+import { ContribucionesRepository } from '../src/repositories/contribuciones.js';
+import { DatosParticipacionRepository } from '../src/repositories/datos-participacion.js';
 import { ImpulsoRepository } from '../src/repositories/impulso.js';
 import { MiEspacioRepository } from '../src/repositories/mi-espacio.js';
 import { PilaGestionRepository } from '../src/repositories/pila-gestion.js';
@@ -19,7 +21,7 @@ import * as schema from '../src/schema/index.js';
 
 import type { Db } from '../src/client.js';
 
-const DSN = process.env['DATABASE_URL_DESCARTABLE'];
+const DSN = process.env.DATABASE_URL_DESCARTABLE;
 const viva = DSN ? describe : describe.skip;
 
 viva('PilaRepository', () => {
@@ -32,6 +34,7 @@ viva('PilaRepository', () => {
   const usuariosCreados: number[] = [];
   let creador = 0;
   let cuenta = 0;
+  let revisor = 0;
   let salta = 0; // AR-A, NOA
   let jujuy = 0; // AR-Y, NOA
   let caba = 0; // AR-C, Buenos Aires
@@ -115,18 +118,20 @@ viva('PilaRepository', () => {
   const ids = (c: { id: string }[]) => c.map((x) => x.id);
 
   beforeAll(async () => {
-    db = drizzle(neon(DSN ?? ''), { schema }) as unknown as Db;
+    db = drizzle(neon(DSN ?? ''), { schema });
     pila = new PilaRepository(db);
     gestion = new PilaGestionRepository(db);
     const marca = crypto.randomUUID();
     const us = await filas<{ id: number }>(sql`
       insert into users (username, email, name, password_hash)
       values (${'pila-c-' + marca.slice(0, 20)}, ${marca + '-c@test.local'}, 'Creadora', 'x'),
-             (${'pila-u-' + marca.slice(0, 20)}, ${marca + '-u@test.local'}, 'Cuenta', 'x')
+             (${'pila-u-' + marca.slice(0, 20)}, ${marca + '-u@test.local'}, 'Cuenta', 'x'),
+             (${'pila-r-' + marca.slice(0, 20)}, ${marca + '-r@test.local'}, 'Revisión', 'x')
       returning id`);
     creador = us[0]!.id;
     cuenta = us[1]!.id;
-    usuariosCreados.push(creador, cuenta);
+    revisor = us[2]!.id;
+    usuariosCreados.push(creador, cuenta, revisor);
     const prov = await filas<{ id: number; iso: string }>(sql`
       select id, iso_code as iso from geographic_locations
       where level = 'province' and iso_code in ('AR-A', 'AR-Y', 'AR-C')`);
@@ -265,13 +270,22 @@ viva('PilaRepository', () => {
       expect(ids(await pedir(true)).at(-1)).toBe(discutido.idPublico);
     });
 
-    it('trae lo que escribió completo sólo si es la respuesta a la pregunta y difiere de la línea', async () => {
+    it('protege también borradores históricos aunque la frase publicada se pueda citar', async () => {
       const campana = await nuevaCampana();
       const [yo] = await actores(1);
-      const { PREGUNTA_MI_ARGENTINA_IDEAL } = await import('@v2/shared');
+      const { PREGUNTA_MI_ARGENTINA_IDEAL, consultaParticipacionSchema } =
+        await import('@v2/shared');
       const largo = await aporte(campana, {
+        texto: 'La frase que sí aprobé.',
         fragmentos: [
           { pregunta: PREGUNTA_MI_ARGENTINA_IDEAL, respuesta: 'Todo lo que escribí, más largo.' },
+        ],
+      });
+      const reservado = await aporte(campana, {
+        texto: 'Una frase que reservé.',
+        cede: false,
+        fragmentos: [
+          { pregunta: PREGUNTA_MI_ARGENTINA_IDEAL, respuesta: 'El otro borrador histórico.' },
         ],
       });
       const c = await pila.candidatos({
@@ -280,9 +294,32 @@ viva('PilaRepository', () => {
         userId: null,
         region: null,
       });
-      expect(c.find((x) => x.id === largo.idPublico)?.origen).toBe(
-        'Todo lo que escribí, más largo.',
+      expect(c.find((x) => x.id === largo.idPublico)?.origen).toBeNull();
+      expect(JSON.stringify(c)).not.toContain('Todo lo que escribí, más largo.');
+      expect(ids(c)).not.toContain(reservado.idPublico);
+      const repo = new ContribucionesRepository(db);
+      const [publico, privado, datos] = await Promise.all([
+        repo.contexto(largo.idPublico),
+        repo.contexto(reservado.idPublico),
+        new DatosParticipacionRepository(db).pagina(
+          consultaParticipacionSchema.parse({ campana }),
+          new Date(Date.now() + 60_000),
+        ),
+      ]);
+      expect(publico?.fragmentos).toEqual([]);
+      expect(privado?.fragmentos).toEqual([]);
+      expect(datos.registros.find((a) => a.id === largo.idPublico)?.texto).toBe(
+        'La frase que sí aprobé.',
       );
+      expect(datos.registros.find((a) => a.id === reservado.idPublico)?.texto).toBeNull();
+      expect(JSON.stringify(datos)).not.toMatch(
+        /Todo lo que escribí|frase que reservé|borrador histórico/u,
+      );
+      const conservado = await db.execute<{
+        n: number;
+      }>(sql`select jsonb_array_length(fragmentos) as n
+        from contribuciones where senal_id = ${largo.idPublico}::uuid`);
+      expect(conservado.rows[0]?.n).toBe(1);
     });
   });
 
@@ -293,10 +330,25 @@ viva('PilaRepository', () => {
       const s = await aporte(campana);
       const base = { idPublico: s.idPublico, userId: null, provinciaId: null, region: null };
       await pila.registrarExposicion([s.idPublico], enMirar!, null);
-      await pila.opinar({ ...base, actorId: enMirar!, valor: 'acuerdo' });
-      await pila.opinar({ ...base, actorId: porEnlace!, valor: 'acuerdo' });
+      await pila.opinar({
+        textoVisto: 'Que el turno en la salita no tarde tres meses.',
+        ...base,
+        actorId: enMirar!,
+        valor: 'acuerdo',
+      });
+      await pila.opinar({
+        textoVisto: 'Que el turno en la salita no tarde tres meses.',
+        ...base,
+        actorId: porEnlace!,
+        valor: 'acuerdo',
+      });
       // Cambiarla no le borra la marca.
-      await pila.opinar({ ...base, actorId: porEnlace!, valor: 'desacuerdo' });
+      await pila.opinar({
+        textoVisto: 'Que el turno en la salita no tarde tres meses.',
+        ...base,
+        actorId: porEnlace!,
+        valor: 'desacuerdo',
+      });
       const filas = await db.execute<{ actor_id: string; fuera_de_mirar: boolean }>(sql`
         select actor_id::text, fuera_de_mirar from pila_respuestas where senal_id = ${s.id}
         order by actor_id`);
@@ -317,9 +369,27 @@ viva('PilaRepository', () => {
         provinciaId: null,
         region: null,
       };
-      expect(await pila.opinar({ ...base, valor: 'acuerdo' })).toMatchObject({ coinciden: 0 });
-      expect(await pila.opinar({ ...base, valor: 'desacuerdo' })).toMatchObject({ coinciden: 1 });
-      expect(await pila.opinar({ ...base, valor: 'paso' })).toMatchObject({ coinciden: null });
+      expect(
+        await pila.opinar({
+          textoVisto: 'Que el turno en la salita no tarde tres meses.',
+          ...base,
+          valor: 'acuerdo',
+        }),
+      ).toMatchObject({ coinciden: 0 });
+      expect(
+        await pila.opinar({
+          textoVisto: 'Que el turno en la salita no tarde tres meses.',
+          ...base,
+          valor: 'desacuerdo',
+        }),
+      ).toMatchObject({ coinciden: 1 });
+      expect(
+        await pila.opinar({
+          textoVisto: 'Que el turno en la salita no tarde tres meses.',
+          ...base,
+          valor: 'paso',
+        }),
+      ).toMatchObject({ coinciden: null });
       const [n] = await filas<{ n: number; valor: string }>(sql`
         select count(*)::int as n, max(valor) as valor from pila_respuestas
         where senal_id = ${s.id} and actor_id = ${yo!}::bigint`);
@@ -331,8 +401,18 @@ viva('PilaRepository', () => {
       const [chrome, telefono] = await actores(2);
       const s = await aporte(campana);
       const base = { idPublico: s.idPublico, userId: cuenta, provinciaId: null, region: null };
-      await pila.opinar({ ...base, actorId: chrome!, valor: 'acuerdo' });
-      await pila.opinar({ ...base, actorId: telefono!, valor: 'desacuerdo' });
+      await pila.opinar({
+        textoVisto: 'Que el turno en la salita no tarde tres meses.',
+        ...base,
+        actorId: chrome!,
+        valor: 'acuerdo',
+      });
+      await pila.opinar({
+        textoVisto: 'Que el turno en la salita no tarde tres meses.',
+        ...base,
+        actorId: telefono!,
+        valor: 'desacuerdo',
+      });
       const r = await filas<{ valor: string }>(sql`
         select valor from pila_respuestas where senal_id = ${s.id}`);
       expect(r).toEqual([{ valor: 'desacuerdo' }]);
@@ -353,6 +433,7 @@ viva('PilaRepository', () => {
       const resultados: boolean[] = [];
       for (const a of opinantes) {
         const r = await pila.opinar({
+          textoVisto: 'Que el turno en la salita no tarde tres meses.',
           idPublico: s.idPublico,
           actorId: a,
           userId: null,
@@ -365,6 +446,7 @@ viva('PilaRepository', () => {
       expect(resultados).toEqual([false, false, false, false, true, false]);
       // Cambiar la quinta no vuelve a completar la región.
       const cambio = await pila.opinar({
+        textoVisto: 'Que el turno en la salita no tarde tres meses.',
         idPublico: s.idPublico,
         actorId: opinantes[4]!,
         userId: null,
@@ -383,6 +465,7 @@ viva('PilaRepository', () => {
       for (const s of [propio, fuera])
         expect(
           await pila.opinar({
+            textoVisto: 'Que el turno en la salita no tarde tres meses.',
             idPublico: s.idPublico,
             actorId: yo!,
             userId: null,
@@ -500,7 +583,7 @@ viva('PilaRepository', () => {
           userId: null,
           motivo: 'insulta',
         }),
-      ).toEqual({ retenido: false, primerReporteDeDatos: false });
+      ).toEqual({ retenido: false, primerReporteDeDatos: false, ultimaDevolucion: null });
       const [r] = await filas<{ cuenta: boolean }>(
         sql`select cuenta from pila_reportes where senal_id = ${s.id}`,
       );
@@ -529,9 +612,11 @@ viva('PilaRepository', () => {
         from senales where id = ${s.id}`);
       expect(retenida).toEqual({ motivo: 'reportes', decisiones: 1 });
 
-      expect(await gestion.devolver(s.idPublico, creador, 'Revisado: no insulta a nadie.')).toBe(
-        'ok',
-      );
+      const revision =
+        (await gestion.paraGestion({ campanaId: campana })).aportes[0]?.revision ?? '';
+      expect(
+        await gestion.revisar(s.idPublico, revisor, 'No insulta a nadie.', 'devolver', revision),
+      ).toBe('ok');
       for (const a of gente.slice(13, 25)) expect((await reportar(a))?.retenido).toBe(false);
       expect((await reportar(gente[25]!))?.retenido).toBe(true);
     });
@@ -572,6 +657,62 @@ viva('PilaRepository', () => {
   });
 
   describe('gestión', () => {
+    it('prioriza la privacidad sin esconder críticas y permite resolver reportes sin retener', async () => {
+      const campanaId = await nuevaCampana();
+      const critica = await aporte(campanaId, {
+        texto: 'El fundador debería publicar los gastos.',
+      });
+      const datos = await aporte(campanaId);
+      const [uno, dos] = await actores(2);
+      if (!uno || !dos) throw new Error('Faltan actores');
+      await gestion.reportar({
+        idPublico: critica.idPublico,
+        actorId: uno,
+        userId: null,
+        motivo: 'insulta',
+      });
+      await gestion.reportar({
+        idPublico: datos.idPublico,
+        actorId: dos,
+        userId: null,
+        motivo: 'datos_personales',
+      });
+      const pendientes = await gestion.paraGestion({ campanaId, adminId: revisor });
+      expect(ids(pendientes.aportes)).toEqual([datos.idPublico, critica.idPublico]);
+      const revision = pendientes.aportes[1]?.revision ?? '';
+      expect(
+        await gestion.revisar(
+          critica.idPublico,
+          revisor,
+          'Es una crítica legítima.',
+          'descartar',
+          revision,
+        ),
+      ).toBe('ok');
+      expect(ids((await gestion.paraGestion({ campanaId })).aportes)).toEqual([datos.idPublico]);
+      expect((await pila.opinionDe(critica.idPublico, null, null)).enMirar).toBe(true);
+    });
+
+    it('separa contención y revisión, aun si dos revisiones llegan juntas', async () => {
+      const campanaId = await nuevaCampana();
+      const s = await aporte(campanaId);
+      await gestion.retener(s.idPublico, creador, 'Posibles datos de contacto.');
+      const [fila] = (await gestion.paraGestion({ campanaId, adminId: revisor })).aportes;
+      expect(fila?.puedeRevisar).toBe(true);
+      expect(fila?.retenido?.revisada).toBe(false);
+      const revision = fila?.revision ?? '';
+      const resultados = await Promise.all(
+        [revisor, cuenta].map((id) =>
+          gestion.revisar(s.idPublico, id, 'Expone información privada.', 'confirmar', revision),
+        ),
+      );
+      expect(resultados.sort()).toEqual(['desactualizado', 'ok']);
+      const [despues] = (await gestion.paraGestion({ campanaId, adminId: creador })).aportes;
+      expect(despues?.retenido?.revisada).toBe(true);
+      expect(despues?.puedeRevisar).toBe(false);
+      expect((await pila.opinionDe(s.idPublico, null, null)).enMirar).toBe(false);
+    });
+
     it('retener y devolver dejan la decisión con quien la tomó, y la gestión lo lista', async () => {
       const campana = await nuevaCampana();
       const [yo, autor] = await actores(2);
@@ -610,8 +751,13 @@ viva('PilaRepository', () => {
         origen: 'gestion',
       });
 
-      expect(await gestion.devolver(conCesion.idPublico, creador, 'Ya lo corrigió.')).toBe('ok');
-      expect(await gestion.devolver(conCesion.idPublico, creador, 'Otra vez.')).toBe('sin_cambio');
+      const revision = lista.aportes.find((a) => a.id === conCesion.idPublico)?.revision ?? '';
+      const devolver = (adminId: number) =>
+        gestion.revisar(conCesion.idPublico, adminId, 'Ya lo corrigió.', 'devolver', revision);
+      expect(await devolver(creador)).toBe('conflicto');
+      expect(await devolver(cuenta)).toBe('conflicto');
+      expect(await devolver(revisor)).toBe('ok');
+      expect(await devolver(revisor)).toBe('desactualizado');
       const vuelta = await pila.candidatos({
         campanaId: campana,
         actorId: yo!,
@@ -623,7 +769,7 @@ viva('PilaRepository', () => {
         select decision, admin_id as admin from pila_decisiones where senal_id = ${conCesion.id} order by creada_en`);
       expect(decisiones).toEqual([
         { decision: 'retener', admin: creador },
-        { decision: 'devolver', admin: creador },
+        { decision: 'devolver', admin: revisor },
       ]);
       expect(
         (await espacio.propios(cuenta)).aportes.find((a) => a.id === conCesion.idPublico)?.retenido,
@@ -635,16 +781,16 @@ viva('PilaRepository', () => {
       const [autor, otra] = await actores(2);
       const s = await aporte(campana, { actorId: autor! });
       const espacio = new MiEspacioRepository(db);
-      expect((await espacio.aportePrivado(s.idPublico, undefined, autor!))?.textoProtegido).toBe(
+      expect((await espacio.aportePrivado(s.idPublico, undefined, autor))?.textoProtegido).toBe(
         false,
       );
       await pila.registrarExposicion([s.idPublico], otra!, null);
-      expect((await espacio.aportePrivado(s.idPublico, undefined, autor!))?.textoProtegido).toBe(
+      expect((await espacio.aportePrivado(s.idPublico, undefined, autor))?.textoProtegido).toBe(
         false,
       );
       await db.execute(sql`update pila_respuestas set valor = 'paso', respondida_en = now()
         where senal_id = ${s.id} and actor_id = ${otra!}::bigint`);
-      expect((await espacio.aportePrivado(s.idPublico, undefined, autor!))?.textoProtegido).toBe(
+      expect((await espacio.aportePrivado(s.idPublico, undefined, autor))?.textoProtegido).toBe(
         true,
       );
     });

@@ -40,13 +40,8 @@ export function BotonesRespuesta({
   className,
 }: BotonesRespuestaProps) {
   return (
-    <div
-      role="group"
-      aria-label="Tu respuesta"
-      className={cn('grid grid-cols-[1fr_0.8fr_1.25fr] gap-2', className)}
-    >
+    <div role="group" aria-label="Tu respuesta" className={cn('grid grid-cols-3 gap-2', className)}>
       {BOTONES.map((b) => {
-        const principal = b.valor === 'acuerdo';
         const elegida = marcada === b.valor;
         return (
           <button
@@ -54,7 +49,7 @@ export function BotonesRespuesta({
             type="button"
             aria-pressed={marcada === undefined ? undefined : elegida}
             aria-keyshortcuts={conAtajos ? b.atajo : undefined}
-            aria-disabled={ocupado || undefined}
+            disabled={ocupado}
             onClick={() => {
               if (!ocupado) onResponder(b.valor);
             }}
@@ -62,9 +57,7 @@ export function BotonesRespuesta({
               'font-space min-h-11 border px-1.5 py-2.5 text-[12.5px] font-bold uppercase tracking-[0.06em] transition-colors',
               elegida
                 ? 'bg-tinta border-tinta text-papel'
-                : principal
-                  ? 'bg-violeta border-violeta text-papel hover:bg-tinta hover:border-tinta'
-                  : 'border-tinta text-tinta hover:bg-papel-presionado',
+                : 'border-tinta text-tinta hover:bg-papel-presionado',
             )}
           >
             <span aria-hidden className="mr-1.5">

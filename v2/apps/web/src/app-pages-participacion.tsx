@@ -51,7 +51,7 @@ export const Imaginar = lazy(async () => ({
   default: (await import('~/pages/MiArgentinaIdeal/Imaginar')).Imaginar,
 }));
 export const Mirar = lazy(async () => ({
-  default: (await import('~/pages/MiArgentinaIdeal/Mirar')).Mirar,
+  default: (await import('~/pages/MiArgentinaIdeal/AntesDeMirar')).AntesDeMirar,
 }));
 export const Ver = lazy(async () => ({
   default: (await import('~/pages/MiArgentinaIdeal/Ver')).Ver,

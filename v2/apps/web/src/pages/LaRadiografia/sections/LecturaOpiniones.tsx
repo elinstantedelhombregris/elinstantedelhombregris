@@ -137,9 +137,14 @@ function Conversacion({ id }: { id: string }) {
       </p>
       <p className="mt-3 leading-relaxed">{a.motivo}</p>
       <p className="text-tinta-50 mt-3 text-sm">
-        Vieron o respondieron: {cuantos(a.participantes, 'cuenta', 'cuentas', true)}. Entraron en el
-        cálculo de grupos: {cuantos(a.incluidos, 'cuenta', 'cuentas', true)}. Afirmaciones
-        publicadas: {cuantos(d.afirmaciones.length, 'afirmación', 'afirmaciones', true)}.
+        Cuentas con exposición o respuesta ·{' '}
+        {a.participantes === null
+          ? 'cifra protegida'
+          : cuantos(a.participantes, 'cuenta', 'cuentas', true)}
+        . Entraron en el cálculo de grupos:{' '}
+        {a.incluidos === null ? 'cifra protegida' : cuantos(a.incluidos, 'cuenta', 'cuentas', true)}
+        . Afirmaciones publicadas:{' '}
+        {cuantos(d.afirmaciones.length, 'afirmación', 'afirmaciones', true)}.
       </p>
       {d.afirmaciones.length ? <BarrasOpiniones afirmaciones={d.afirmaciones} /> : null}
       {!d.afirmaciones.length ? (
@@ -175,7 +180,7 @@ function Conversacion({ id }: { id: string }) {
           Lo que esta lectura no dice
         </h3>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-relaxed">
-          <li>El pase es una respuesta; un faltante no es acuerdo.</li>
+          <li>Los pases y las ausencias quedan fuera del cálculo de acuerdo por grupo.</li>
           <li>Las cuentas no acreditan personas únicas.</li>
           <li>No representa a la población ni autoriza una política.</li>
         </ul>

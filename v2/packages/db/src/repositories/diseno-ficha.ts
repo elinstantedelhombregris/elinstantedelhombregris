@@ -135,14 +135,21 @@ export class DisenoFichaRepository {
       afirmaciones: afirmaciones.map((a) => {
         const r = totales.find((v) => v.afirmacion === a.id);
         const respuestas = r?.respuestas ?? 0;
+        const protege = [
+          respuestas,
+          r?.acuerdo ?? 0,
+          r?.desacuerdo ?? 0,
+          r?.paso ?? 0,
+          cantidad - respuestas,
+        ].some((n) => n > 0 && n < 5);
         const propio = propios.find((v) => v.afirmacion === a.id);
         return {
           id: a.id,
           texto: a.texto,
-          respuestas,
-          acuerdo: respuestas >= 5 ? (r?.acuerdo ?? 0) : null,
-          desacuerdo: respuestas >= 5 ? (r?.desacuerdo ?? 0) : null,
-          paso: respuestas >= 5 ? (r?.paso ?? 0) : null,
+          respuestas: protege && respuestas > 0 ? null : respuestas,
+          acuerdo: !protege && respuestas >= 5 ? (r?.acuerdo ?? 0) : null,
+          desacuerdo: !protege && respuestas >= 5 ? (r?.desacuerdo ?? 0) : null,
+          paso: !protege && respuestas >= 5 ? (r?.paso ?? 0) : null,
           miRespuesta: propio?.valor ?? null,
           miExpuesta: Boolean(propio),
           puedoRetirar: a.creadorId === uid,

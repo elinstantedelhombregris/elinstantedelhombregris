@@ -70,7 +70,7 @@ export function PantallaPregunta({
           rows={5}
           maxLength={LARGO_TEXTO}
           placeholder="En mi Argentina ideal…"
-          aria-describedby="imaginar-pista"
+          aria-describedby="imaginar-borrador imaginar-pista"
           className={cn(CAMPO_PAPEL, 'min-h-[150px] resize-none text-lg')}
           value={texto}
           onChange={(e) => {
@@ -78,6 +78,10 @@ export function PantallaPregunta({
             setFalta('');
           }}
         />
+        <p id="imaginar-borrador" className="text-tinta-75 text-sm leading-relaxed">
+          Ensayo voluntario para personas de 18 años o más. Usá un ejemplo ficticio, sin nombres,
+          datos de salud ni información que identifique a alguien. Al seguir vas a revisar la frase.
+        </p>
       </div>
       <div className="flex flex-col gap-2">
         <p id="imaginar-puntas" className={ROTULO}>

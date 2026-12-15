@@ -10,7 +10,12 @@ import {
 } from '~/lib/queries/pila';
 
 const ok: ResultadoOpinion = { coinciden: 2, regionCompleta: null };
-const opinion = (id: string): OpinionPendiente => ({ id, valor: 'acuerdo', provinciaId: 17 });
+const opinion = (id: string): OpinionPendiente => ({
+  id,
+  valor: 'acuerdo',
+  provinciaId: 17,
+  textoVisto: 'Ejemplo',
+});
 const sinRed = () => new TypeError('Failed to fetch');
 /** Las esperas se registran y no se esperan: la prueba no tarda nueve segundos. */
 const reloj = () => {
@@ -73,12 +78,13 @@ describe('la cola de opiniones', () => {
     expect(cola.estado().pendientes).toBe(0);
   });
 
-  it('un 404 se descarta sin avisar: el aporte ya salió de Mirar', async () => {
-    const cola = crearColaDeOpiniones(() =>
-      Promise.reject(new ApiError(404, 'NO_ENCONTRADO', 'No está.')),
-    );
-    await expect(cola.opinar(opinion('a'))).resolves.toBeNull();
-    expect(cola.estado()).toEqual({ pendientes: 0, perdidas: [] });
+  it('una tarjeta desactualizada exige releer y nunca se reintenta sola', async () => {
+    const enviar = vi.fn(() => Promise.reject(new ApiError(404, 'NO_ESTA', 'No está.')));
+    const cola = crearColaDeOpiniones(enviar);
+    await cola.opinar(opinion('a'));
+    expect(cola.estado().perdidas).toMatchObject([{ id: 'a', desactualizada: true }]);
+    await cola.reintentar();
+    expect(enviar).toHaveBeenCalledTimes(1);
   });
 
   it('otro 4xx no se reintenta solo, pero se avisa', async () => {
@@ -98,7 +104,12 @@ describe('la cola de opiniones', () => {
     const cola = crearColaDeOpiniones(enviar, {
       esperar: (ms) =>
         r.esperar(ms).then(() => {
-          void cola.opinar({ id: 'a', valor: 'desacuerdo', provinciaId: 17 });
+          void cola.opinar({
+            id: 'a',
+            valor: 'desacuerdo',
+            provinciaId: 17,
+            textoVisto: 'Ejemplo',
+          });
         }),
     });
     await expect(cola.opinar(opinion('a'))).resolves.toBeNull();
@@ -113,6 +124,8 @@ describe('la cola de opiniones', () => {
 describe('la página de gestión', () => {
   const aporte = {
     id: 'x',
+    revision: '123.123:0',
+    puedeRevisar: false,
     texto: 't',
     provincia: null,
     publicadoEn: '2026-10-20T00:00:00.000Z',

@@ -6,9 +6,15 @@ import { EditarAporte } from '../Senal/EditarAporte';
 
 import type { AportePropio } from '@v2/shared';
 
-import { BotonAccion, EnlaceAccion, ErrorOperacion, Nota } from '~/components/participacion/Elementos';
+import {
+  BotonAccion,
+  EnlaceAccion,
+  ErrorOperacion,
+  Nota,
+} from '~/components/participacion/Elementos';
 import { api } from '~/lib/api';
 import { useAuth } from '~/lib/auth/use-auth';
+import { CORREO_REPORTES } from '~/lib/contacto';
 import { APORTAR_HREF } from '~/lib/participacion/aportar';
 import { useOperacionPersonal } from '~/lib/queries/participacion';
 import { ESTADO_EN_CASTELLANO, leerTipoSenal } from '~/lib/vocabulario';
@@ -31,7 +37,7 @@ interface Retencion {
 type AporteConRetencion = AportePropio & { retenido?: Retencion | null };
 
 /** Quien escribió el aporte se entera acá de por qué salió, y de que no se borró. */
-function AvisoDeRetencion({ retenido }: { retenido: Retencion }) {
+function AvisoDeRetencion({ retenido, id }: { retenido: Retencion; id: string }) {
   const cuando = new Date(retenido.desde).toLocaleDateString('es-AR', {
     day: 'numeric',
     month: 'long',
@@ -45,12 +51,15 @@ function AvisoDeRetencion({ retenido }: { retenido: Retencion }) {
             ? 'Salió de Mirar por reportes de otras personas'
             : 'Lo retuvo la coordinación'}
         </strong>{' '}
-        el {cuando}. No se borró: sigue siendo tuyo y la coordinación lo puede devolver. Si te
-        parece un error, contalo en{' '}
-        <Link href="/lo-que-falta" className="text-violeta underline underline-offset-4">
-          Lo que falta
-        </Link>
-        .
+        el {cuando}. El aporte sigue siendo tuyo. Podés{' '}
+        <a
+          href={`mailto:${CORREO_REPORTES}?subject=${encodeURIComponent('Apelación del aporte ' + id)}`}
+          className="text-violeta underline underline-offset-4"
+        >
+          apelar en privado
+        </a>
+        . Otra persona debe revisar la decisión. Usá la referencia del asunto sin repetir datos
+        personales.
       </p>
     </Nota>
   );
@@ -104,7 +113,7 @@ export function MisAportes({ aportes, total }: { aportes: AporteConRetencion[]; 
                 {a.estado === 'retirada' ? 'El texto fue retirado.' : a.texto}
               </p>
               {a.retenido && a.estado !== 'retirada' ? (
-                <AvisoDeRetencion retenido={a.retenido} />
+                <AvisoDeRetencion retenido={a.retenido} id={a.id} />
               ) : null}
               <p className="text-tinta-50 mt-3 text-sm">
                 {a.cedeLicencia

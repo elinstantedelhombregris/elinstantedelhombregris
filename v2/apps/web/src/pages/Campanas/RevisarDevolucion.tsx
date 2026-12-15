@@ -15,7 +15,16 @@ const MINIMO_RESPUESTA = 15;
 
 const caracteres = (n: number) => `${n} ${n === 1 ? 'carácter' : 'caracteres'}`;
 
-export function RevisarDevolucion({ id, responsable }: { id: string; responsable: boolean }) {
+export function RevisarDevolucion({
+  id,
+  edicion,
+  responsable,
+}: {
+  id: string;
+  edicion?: number;
+  responsable: boolean;
+}) {
+  const ruta = `/api/v1/equipo/campanas/${id}/revisiones${edicion ? `?edicion=${edicion}` : ''}`;
   const auth = useAuth();
   const qc = useQueryClient();
   const envio = useRef(crypto.randomUUID());
@@ -24,17 +33,15 @@ export function RevisarDevolucion({ id, responsable }: { id: string; responsable
   const [error, setError] = useState('');
   const [publicada, setPublicada] = useState(false);
   const q = useQuery({
-    queryKey: ['devolucion-revisiones', id],
+    queryKey: ['devolucion-revisiones', id, edicion],
     queryFn: () =>
-      api.get<{ id: string; texto: string; respuesta: string | null; fecha: string }[]>(
-        `/api/v1/equipo/campanas/${id}/revisiones`,
-      ),
+      api.get<{ id: string; texto: string; respuesta: string | null; fecha: string }[]>(ruta),
   });
   const publicar = async () => {
     setError('');
     setPublicada(false);
     try {
-      await escribir('post', `/api/v1/equipo/campanas/${id}/revisiones`, {
+      await escribir('post', ruta, {
         idLocal: envio.current,
         texto,
         aceptaPublicar: true,

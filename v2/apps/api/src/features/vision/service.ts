@@ -1,19 +1,4 @@
-/**
- * Ver — arma la visión de una campaña a partir de los conteos agregados del
- * repositorio (spec 2026-10-19-mi-argentina-ideal-la-pila.md §5).
- *
- * Las reglas de cada sección son las de `leerVision` (`@v2/civic-core`). Acá se
- * hace lo que esas reglas no hacen: **suprimir los números chicos antes de
- * calcular nada** (D-088).
- *   - Una provincia o una región con menos de cinco personas no dice cuántas son
- *     (`personas: null`), y su luz es 1 fijo, sin gradiente, si hay al menos una.
- *   - Un aporte que todavía no entra en la visión no muestra ningún porcentaje:
- *     ni el general, ni el de la región donde anda peor, ni el de cada región.
- *   - Una región con menos de cinco opiniones en un aporte no muestra porcentaje
- *     (eso ya lo hace `leerAporte`).
- *
- * Función pura: recibe la hora de afuera, no mira el reloj.
- */
+/** Lectura descriptiva del piloto. La supresión se aplica antes de servir la API. */
 import {
   esRegion,
   leerVision,
@@ -21,17 +6,18 @@ import {
   PROVINCIAS_CANONICAS,
   PROVINCIAS_REF,
   REGIONES,
+  REGLAS_DE_VISION,
   regionDe,
   type ConteoDeAporte,
   type ConteoRegional,
   type LecturaDeAporte,
   type Region,
 } from '@v2/civic-core';
+import { diaArgentino, recibeAportes } from '@v2/shared';
 
 import type { CampanaDeVision, DatosDeVision } from '@v2/db';
 import type {
   AporteEnVision,
-  PrioridadEnVision,
   ProvinciaEnVision,
   RegionEnVision,
   ValorDeOpinion,
@@ -40,18 +26,27 @@ import type {
 
 /** Debajo de esto, una cantidad de personas no se muestra (D-088). */
 export const MINIMO_PERSONAS = 5;
-/** «Lo que recién llega»: los que todavía no entran, con menos opiniones primero. */
+/** «Lo que recién llega»: los que todavía no entran, en orden de publicación inverso. */
 export const TOPE_RECIEN = 10;
 
 const ISO_POR_NOMBRE = new Map(PROVINCIAS_CANONICAS.map((p) => [p.name, p.isoCode] as const));
 
-const suprimir = (personas: number): number | null =>
-  personas >= MINIMO_PERSONAS ? personas : null;
+const chico = (n: number) => n > 0 && n < MINIMO_PERSONAS;
+const suprimir = (n: number) => (chico(n) ? null : n);
+
+// Si una sola celda quedó oculta, el total exacto permitiría recuperarla por resta.
+function totalProtegido(valores: number[]): number | null {
+  if (valores.some(chico)) return null;
+  return valores.reduce((s, n) => s + n, 0);
+}
+
+function parPublicable(n: number, parte: number): boolean {
+  return n >= MINIMO_PERSONAS && !chico(parte) && !chico(n - parte);
+}
 
 /** La luz de una provincia, calculada sobre el número ya suprimido. */
 function nivelDeProvincia(personas: number, nombre: string): number {
-  if (personas <= 0) return 0;
-  if (personas < MINIMO_PERSONAS) return 1;
+  if (personas < MINIMO_PERSONAS) return 0;
   const ref = PROVINCIAS_REF[nombre];
   return ref ? nivelDeLuzPorHabitante(personas, ref.pob * 1000) : 1;
 }
@@ -97,30 +92,27 @@ function provinciasYRegiones(
   cuentaPorRegion: Readonly<Record<Region, number>>,
 ): { provincias: ProvinciaEnVision[]; regiones: RegionEnVision[]; conAlguien: number } {
   const personas = new Map(datos.personas.map((p) => [p.provinciaId, p.personas] as const));
-  const enRegion = new Map<Region, number>();
+  const enRegion = new Map<Region, number[]>();
   const provincias: ProvinciaEnVision[] = [];
   for (const p of datos.provincias) {
     const iso = p.iso ?? ISO_POR_NOMBRE.get(p.nombre) ?? null;
     const region = regionDe(iso);
     if (iso === null || region === null) continue;
     const n = personas.get(p.id) ?? 0;
-    enRegion.set(region, (enRegion.get(region) ?? 0) + n);
+    enRegion.set(region, [...(enRegion.get(region) ?? []), n]);
     provincias.push({
       id: p.id,
       nombre: p.nombre,
       iso,
       region,
       nivel: nivelDeProvincia(n, p.nombre),
-      personas: suprimir(n),
+      personas: n >= MINIMO_PERSONAS ? n : null,
     });
   }
-  const regiones = REGIONES.map(
-    (region): RegionEnVision => ({
-      region,
-      personas: suprimir(enRegion.get(region) ?? 0),
-      cuentaEn: cuentaPorRegion[region],
-    }),
-  );
+  const regiones = REGIONES.map((region): RegionEnVision => {
+    const total = totalProtegido(enRegion.get(region) ?? []);
+    return { region, personas: total === 0 ? null : total, cuentaEn: cuentaPorRegion[region] };
+  });
   const conAlguien = provincias.filter((p) => p.nivel > 0).length;
   return { provincias, regiones, conAlguien };
 }
@@ -134,7 +126,6 @@ export function armarVision(
   const vision = leerVision(conteos);
   const temas = new Map(datos.temas.map((t) => [t.clave, t] as const));
   const aportes = new Map(datos.aportes.map((a) => [a.id, a] as const));
-  const comparaciones = new Map(conteos.map((c) => [c.id, c.comparaciones] as const));
   const misOpiniones = new Map<string, ValorDeOpinion>(
     datos.propia.opiniones.map((o) => [o.id, o.valor] as const),
   );
@@ -143,23 +134,21 @@ export function armarVision(
     const a = aportes.get(id);
     const l: LecturaDeAporte | undefined = vision.lecturas.get(id);
     if (!a || !l) return null;
+    const conBase = l.opiniones >= REGLAS_DE_VISION.MINIMO_OPINIONES;
     const tema = a.tema === null ? undefined : temas.get(a.tema);
     return {
       id,
       texto: a.texto,
       provincia: a.provincia,
       tema: tema ? { clave: tema.clave, etiqueta: tema.etiqueta } : null,
-      opiniones: l.opiniones,
-      pasos: l.pasos,
-      acuerdo: l.enDiscusion ? l.acuerdo : 0,
-      peor: l.enDiscusion ? l.peor : null,
-      // Como los otros porcentajes: sólo cuando el aporte entra en la visión (D-088).
-      fueraDeMirar: l.enDiscusion && l.opiniones > 0 ? l.fueraDeMirar / l.opiniones : null,
-      regiones: l.regiones.map((r) => ({
-        region: r.region,
-        acuerdo: l.enDiscusion ? r.acuerdo : null,
-        cuenta: r.cuenta,
-      })),
+      opiniones: suprimir(l.opiniones),
+      pasos: suprimir(l.pasos),
+      acuerdo: conBase && parPublicable(l.opiniones, l.acuerdos) ? l.acuerdo : null,
+      // No se publica la matriz local por aporte ni sus extremos durante el piloto.
+      peor: null,
+      fueraDeMirar:
+        conBase && parPublicable(l.opiniones, l.fueraDeMirar) ? l.fueraDeMirar / l.opiniones : null,
+      regiones: [],
       miOpinion: misOpiniones.get(id) ?? null,
     };
   };
@@ -168,13 +157,28 @@ export function armarVision(
       const a = enVision(id);
       return a ? [a] : [];
     });
-  const primero = lista(vision.primero).map(
-    (a): PrioridadEnVision => ({
-      ...a,
-      comparaciones: comparaciones.get(a.id) ?? 0,
-      puntaje: vision.lecturas.get(a.id)?.prioridad ?? 0,
-    }),
+  // Evitar revelar por el orden quién tuvo más apoyo o cuántos respondieron a un grupo pequeño.
+  const recientes = [...datos.aportes].sort(
+    (a, b) => b.publicadaEn.localeCompare(a.publicadaEn) || a.id.localeCompare(b.id),
   );
+  const conBase: string[] = [],
+    diferencias: string[] = [],
+    locales: string[] = [],
+    esperando: string[] = [];
+  for (const a of recientes) {
+    const l = vision.lecturas.get(a.id);
+    if (!l || l.opiniones < REGLAS_DE_VISION.MINIMO_OPINIONES) esperando.push(a.id);
+    else if (!l.enDiscusion) locales.push(a.id);
+    else if (l.divide && parPublicable(l.opiniones, l.acuerdos)) diferencias.push(a.id);
+    else conBase.push(a.id);
+  }
+  const propio = datos.propia.tuyo;
+  const tuyo = propio && {
+    ...propio,
+    opiniones: suprimir(propio.opiniones),
+    acuerdos: parPublicable(propio.opiniones, propio.acuerdos) ? propio.acuerdos : null,
+    pasos: suprimir(propio.pasos),
+  };
 
   const { provincias, regiones, conAlguien } = provinciasYRegiones(datos, vision.cuentaPorRegion);
   const regionPropia = datos.propia.regionDeOpinion;
@@ -186,30 +190,28 @@ export function armarVision(
       slug: campana.slug,
       titulo: campana.contrato.titulo,
       edicion: campana.edicion,
-      recibeHasta: fases[0]?.fecha ?? null,
+      recibeHasta: fases[0]?.fecha ?? campana.contrato.fechaDevolucion,
+      recibeAportes: recibeAportes(campana, diaArgentino(ahora)),
       devolucion: campana.contrato.fechaDevolucion,
     },
     cifras: {
-      personas: datos.personas.reduce((s, p) => s + p.personas, 0),
-      opiniones: [...vision.lecturas.values()].reduce((s, l) => s + l.opiniones, 0),
+      personas: totalProtegido(datos.personas.map((p) => p.personas)),
+      opiniones: totalProtegido([...vision.lecturas.values()].map((l) => l.opiniones)),
+      pasos: totalProtegido([...vision.lecturas.values()].map((l) => l.pasos)),
       provincias: conAlguien,
     },
     enDiscusion: vision.enDiscusion,
-    une: lista(vision.une),
-    primero,
-    divide: lista(vision.divide),
-    temas: datos.temas.map((t) => {
-      const id = vision.porTema.get(t.clave);
-      return {
-        clave: t.clave,
-        etiqueta: t.etiqueta,
-        aporte: id === undefined ? null : enVision(id),
-      };
-    }),
+    enLectura: lista(conBase),
+    locales: lista(locales),
+    // Clientes viejos no deben volver a armar una placa de consenso ni un podio.
+    une: [],
+    primero: [],
+    divide: lista(diferencias),
+    temas: datos.temas.map((t) => ({ clave: t.clave, etiqueta: t.etiqueta, aporte: null })),
     regiones,
     provincias,
-    recien: lista(vision.recien.slice(0, TOPE_RECIEN)),
-    tuyo: datos.propia.tuyo,
+    recien: lista(esperando.slice(0, TOPE_RECIEN)),
+    tuyo,
     miRegion: esRegion(regionPropia) ? regionPropia : regionDe(datos.propia.isoDeAporte),
     calculadaEn: ahora.toISOString(),
   };

@@ -31,8 +31,12 @@ export function BarrasOpiniones({ afirmaciones }: { afirmaciones: DisenoFicha['a
   const filas = ordenar
     ? [...afirmaciones].sort(
         (a, b) =>
-          (b.acuerdo === null ? -1 : b.acuerdo / Math.max(1, b.respuestas)) -
-          (a.acuerdo === null ? -1 : a.acuerdo / Math.max(1, a.respuestas)),
+          (b.acuerdo === null || b.desacuerdo === null || b.acuerdo + b.desacuerdo === 0
+            ? -1
+            : b.acuerdo / (b.acuerdo + b.desacuerdo)) -
+          (a.acuerdo === null || a.desacuerdo === null || a.acuerdo + a.desacuerdo === 0
+            ? -1
+            : a.acuerdo / (a.acuerdo + a.desacuerdo)),
       )
     : afirmaciones;
   return (
@@ -57,19 +61,29 @@ export function BarrasOpiniones({ afirmaciones }: { afirmaciones: DisenoFicha['a
         >
           {ordenar ? 'Volver al orden de la conversación' : 'Ordenar por porcentaje de acuerdo'}
         </button>
-        <p className="text-tinta-50">Se cuentan respuestas, no personas verificadas.</p>
+        <p className="text-tinta-50">
+          La barra incluye pases. El orden por acuerdo usa solo quienes eligieron sí o no.
+        </p>
       </div>
       <ul className="divide-papel-borde divide-y border-t">
         {filas.map((f) => {
+          if (f.respuestas === null || (f.respuestas > 0 && f.respuestas < 5))
+            return (
+              <li key={f.id} className="p-5">
+                <p className="leading-relaxed">{f.texto}</p>
+                <p className="text-tinta-50 mt-3 text-sm">Recuento protegido por grupos chicos.</p>
+              </li>
+            );
+          const respuestas = f.respuestas;
           const partes = desglose(f);
-          const pocas = f.respuestas < RESPUESTAS_MINIMAS_PARA_DECIMALES;
+          const pocas = respuestas < RESPUESTAS_MINIMAS_PARA_DECIMALES;
           return (
             <li key={f.id} className="p-5">
               <p className="leading-relaxed">{f.texto}</p>
               {partes === null ? (
                 <p className="text-tinta-50 mt-3 text-sm">
-                  {cuantos(f.respuestas, 'respuesta', 'respuestas', true)}; el desglose público
-                  espera al menos cinco.
+                  {cuantos(respuestas, 'respuesta', 'respuestas', true)}; el desglose público espera
+                  al menos cinco.
                 </p>
               ) : (
                 <>
@@ -79,7 +93,7 @@ export function BarrasOpiniones({ afirmaciones }: { afirmaciones: DisenoFicha['a
                     aria-label={`${partes
                       .map(
                         (p) =>
-                          `${p.rotulo}: ${String(p.n)} de ${String(f.respuestas)} (${porcentajeDe(p.n, f.respuestas)})`,
+                          `${p.rotulo}: ${String(p.n)} de ${String(respuestas)} (${porcentajeDe(p.n, respuestas)})`,
                       )
                       .join('. ')}.`}
                   >
@@ -87,7 +101,7 @@ export function BarrasOpiniones({ afirmaciones }: { afirmaciones: DisenoFicha['a
                       <div
                         key={p.clave}
                         className={`${p.relleno} h-full transition-[width] duration-300 motion-reduce:transition-none`}
-                        style={{ width: `${String((p.n * 100) / Math.max(1, f.respuestas))}%` }}
+                        style={{ width: `${String((p.n * 100) / Math.max(1, respuestas))}%` }}
                       />
                     ))}
                   </div>
@@ -97,13 +111,13 @@ export function BarrasOpiniones({ afirmaciones }: { afirmaciones: DisenoFicha['a
                         <span aria-hidden className={`${p.relleno} inline-block h-3 w-3`} />
                         <dt className="text-tinta-75">{p.rotulo}</dt>
                         <dd className="font-space">
-                          {p.n} · {porcentajeDe(p.n, f.respuestas)}
+                          {p.n} · {porcentajeDe(p.n, respuestas)}
                         </dd>
                       </div>
                     ))}
                   </dl>
                   <p className="text-tinta-50 mt-2 text-sm">
-                    {cuantos(f.respuestas, 'respuesta', 'respuestas', true)}
+                    {cuantos(respuestas, 'respuesta', 'respuestas', true)}
                     {pocas ? ' · pocas respuestas: leé estos números con cuidado' : ''}.
                   </p>
                 </>

@@ -40,7 +40,10 @@ export function useCampanas(mias = false) {
     enabled: !auth.isLoading && (!mias || Boolean(auth.user)),
     queryFn: () =>
       api.get<
-        Pick<CampanaPublica, 'id' | 'slug' | 'revision' | 'estado' | 'contrato' | 'actualizadaEn'>[]
+        Pick<
+          CampanaPublica,
+          'id' | 'slug' | 'revision' | 'edicion' | 'estado' | 'contrato' | 'actualizadaEn'
+        >[]
       >(`/api/v1/campanas${mias ? '?mias=1' : ''}`),
   });
 }

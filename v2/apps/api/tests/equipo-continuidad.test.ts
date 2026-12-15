@@ -1,13 +1,15 @@
 import { randomUUID } from 'node:crypto';
+
 import { getDb, sql } from '@v2/db';
+import { limpiarFixturesIdeales } from '@v2/db/testing/limpiar-fixtures-ideales';
 import supertest from 'supertest';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { limpiarFixturesIdeales } from '@v2/db/testing/limpiar-fixtures-ideales';
+
 import { createApp } from '../src/app';
+import { hashPassword } from '../src/features/auth/password';
 import { signAccessToken } from '../src/features/auth/tokens';
 import { resetConfig } from '../src/lib/config';
-import { hashPassword } from '../src/features/auth/password';
-describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])('Equipo, revisión y cuenta', () => {
+describe.skipIf(!process.env.DATABASE_URL_DESCARTABLE)('Equipo, revisión y cuenta', () => {
   const r = supertest(createApp());
   const usuariosFixture: number[] = [];
   const idLocalesFixture: string[] = [];
@@ -20,7 +22,7 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])('Equipo, revisión y c
   let codigo = '';
   let revision = '';
   const password = 'una-frase-larga-para-pruebas-ideal';
-  const adminPrevio = process.env['ADMIN_USERNAMES'];
+  const adminPrevio = process.env.ADMIN_USERNAMES;
   const enviar = (
     method: 'post' | 'put' | 'delete',
     url: string,
@@ -28,8 +30,8 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])('Equipo, revisión y c
     cookie = cuenta,
   ) => r[method](url).set('Cookie', cookie).set('X-CSRF-Token', 'equipo').send(body);
   afterAll(async () => {
-    if (adminPrevio === undefined) delete process.env['ADMIN_USERNAMES'];
-    else process.env['ADMIN_USERNAMES'] = adminPrevio;
+    if (adminPrevio === undefined) delete process.env.ADMIN_USERNAMES;
+    else process.env.ADMIN_USERNAMES = adminPrevio;
     resetConfig();
     await limpiarFixturesIdeales(getDb(), usuariosFixture, idLocalesFixture);
   });
@@ -43,7 +45,7 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])('Equipo, revisión y c
     uid = us.rows[0]!.id;
     // Solo la administración abre campañas: la cuenta que convoca figura en `ADMIN_USERNAMES`
     // por su nombre en la base (`m`). El token firma otro nombre a propósito.
-    process.env['ADMIN_USERNAMES'] = m;
+    process.env.ADMIN_USERNAMES = m;
     resetConfig();
     const cookie = (id: number) =>
       `eihg_access=${signAccessToken({ sub: id, username: 'equipo', email: 'equipo@test.local' })}; eihg_csrf=equipo`;
@@ -89,7 +91,7 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])('Equipo, revisión y c
     }).expect(200);
     const idLocalAporte = randomUUID();
     idLocalesFixture.push(idLocalAporte);
-    await enviar('post', '/api/v1/contribuciones', {
+    const aporte = await enviar('post', '/api/v1/contribuciones', {
       senal: {
         contrato: 'basta-senal/v1',
         idLocal: idLocalAporte,
@@ -99,10 +101,22 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])('Equipo, revisión y c
         cedeLicencia: true,
       },
       campanaId: campana,
-      edicion: 2,
+      edicion: 1,
       fragmentos: [],
       interpretacionConfirmada: true,
       aceptaPublicar: true,
+    }).expect(201);
+    await enviar('post', `/api/v1/campanas/${campana}/estado`, {
+      revision: 2,
+      estado: 'en_devolucion',
+      motivo: 'Leemos lo que se recibió en esta edición.',
+    }).expect(200);
+    await enviar('post', `/api/v1/campanas/${campana}/devoluciones`, {
+      revision: 3,
+      idLocal: randomUUID(),
+      texto: 'Se pidió poder seguir aprendiendo sin tener que irse del barrio.',
+      limites: 'Es una sola experiencia.',
+      senales: [aporte.body.data.idPublico],
     }).expect(201);
   });
   it('la invitación solo la crea y consulta el propietario; el código no se publica', async () => {
@@ -191,9 +205,14 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])('Equipo, revisión y c
     ).toBe(true);
     await enviar('put', '/api/v1/mi-espacio/preferencias', { avisos: false }).expect(200);
     await enviar('post', `/api/v1/campanas/${campana}/estado`, {
-      revision: 2,
-      estado: 'pausada',
-      motivo: 'Pausamos esta prueba de avisos.',
+      revision: 3,
+      estado: 'abierta',
+      motivo: 'No se reabre una edición ya devuelta.',
+    }).expect(409);
+    await enviar('post', `/api/v1/campanas/${campana}/estado`, {
+      revision: 3,
+      estado: 'cerrada',
+      motivo: 'La devolución está disponible.',
     }).expect(200);
     expect((await r.get('/api/v1/mi-espacio/avisos').set('Cookie', cuenta)).body.data).toHaveLength(
       0,
@@ -204,10 +223,15 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])('Equipo, revisión y c
       password: 'equivocada',
       confirma: 'CERRAR MI CUENTA',
     }).expect(403);
+    const detalle = await r.get(`/api/v1/campanas/${campana}`).expect(200);
+    await enviar('put', `/api/v1/campanas/${campana}`, {
+      revision: 4,
+      contrato: detalle.body.data.contrato,
+    }).expect(200);
     await enviar('post', `/api/v1/campanas/${campana}/estado`, {
-      revision: 3,
+      revision: 5,
       estado: 'abierta',
-      motivo: 'Abrimos para comprobar el cierre responsable.',
+      motivo: 'Abrimos otra edición para comprobar el cierre responsable.',
     }).expect(200);
     await enviar('post', '/api/v1/mi-espacio/cerrar-cuenta', {
       password,
@@ -221,6 +245,8 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])('Equipo, revisión y c
       )
     ).rows;
     expect(u).toMatchObject({ name: 'Cuenta cerrada', is_active: false });
+    const pausada = await r.get(`/api/v1/campanas/${campana}`).expect(200);
+    expect(pausada.body.data).toMatchObject({ estado: 'pausada', edicion: 2 });
     const publico = await r.get(`/api/v1/fichas/${ficha}`).expect(200);
     expect(publico.body.data.contenido.titulo).toContain('aprender');
   });

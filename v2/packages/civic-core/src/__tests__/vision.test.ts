@@ -73,6 +73,38 @@ describe('leerAporte', () => {
     );
   });
 
+  it('incluye a quien omitió provincia antes de atribuir una coincidencia', () => {
+    const zonas = { Cuyo: { opiniones: 5, acuerdos: 4 }, Centro: { opiniones: 5, acuerdos: 4 } };
+    const lectura = (acuerdos: number) =>
+      leerAporte(
+        conteo('a', zonas, {
+          sinRegion: { opiniones: 10, acuerdos },
+        }),
+      );
+    expect(lectura(0)).toMatchObject({ acuerdo: 0.4, enDiscusion: true, une: false, divide: true });
+    expect(lectura(5).une).toBe(false);
+    expect(lectura(6).une).toBe(true);
+  });
+
+  it('conserva la diferencia exacta de treinta puntos con el 70 % global', () => {
+    const l = leerAporte(
+      conteo(
+        'a',
+        { Cuyo: { opiniones: 5, acuerdos: 3 }, Centro: { opiniones: 10, acuerdos: 9 } },
+        { sinRegion: { opiniones: 5, acuerdos: 2 } },
+      ),
+    );
+    expect(l).toMatchObject({ acuerdo: 0.7, une: false, divide: true });
+    const exacto = leerAporte(
+      conteo(
+        'b',
+        { Cuyo: { opiniones: 10, acuerdos: 4 }, Centro: { opiniones: 20, acuerdos: 14 } },
+        { sinRegion: { opiniones: 10, acuerdos: 10 } },
+      ),
+    );
+    expect(exacto).toMatchObject({ acuerdo: 0.7, une: false, divide: true });
+  });
+
   it('los pasos no entran en el denominador', () => {
     const l = leerAporte(
       conteo(

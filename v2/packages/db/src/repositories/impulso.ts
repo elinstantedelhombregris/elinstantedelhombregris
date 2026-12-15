@@ -93,8 +93,8 @@ export class ImpulsoRepository {
         returning *
       ),
       historia as (
-        insert into ${campanaEdiciones} (campana_id, revision, contrato, estado, motivo)
-        select id, revision, contrato, estado, ${`Trajo ${String(umbral)} personas nuevas: pasa a revisión.`} from cambio
+        insert into ${campanaEdiciones} (campana_id, revision, edicion, contrato, estado, motivo)
+        select id, revision, edicion, contrato, estado, ${`Trajo ${String(umbral)} personas nuevas: pasa a revisión.`} from cambio
         returning id
       )
       select c.id, c.slug, c.creador_id, exists (select 1 from cambio) as paso
@@ -128,8 +128,8 @@ export class ImpulsoRepository {
         returning *
       ),
       historia as (
-        insert into ${campanaEdiciones} (campana_id, revision, contrato, estado, motivo)
-        select id, revision, contrato, estado, ${`Trajo ${String(umbral)} personas nuevas: pasa a revisión.`} from cambio
+        insert into ${campanaEdiciones} (campana_id, revision, edicion, contrato, estado, motivo)
+        select id, revision, edicion, contrato, estado, ${`Trajo ${String(umbral)} personas nuevas: pasa a revisión.`} from cambio
         returning id
       )
       select id, slug, creador_id from cambio`);

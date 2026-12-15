@@ -182,9 +182,11 @@ function DisenoPublico({ id }: { id: string }) {
       {d.afirmaciones.slice(0, 2).map((a) => (
         <p key={a.id}>
           «{a.texto}» —{' '}
-          {a.acuerdo === null
-            ? `${cuantos(a.respuestas, 'respuesta', 'respuestas', true)}; el desglose público espera al menos cinco.`
-            : `${cuantos(a.acuerdo, 'acuerdo', 'acuerdos')}, ${cuantos(a.desacuerdo ?? 0, 'desacuerdo', 'desacuerdos')} y ${cuantos(a.paso ?? 0, 'pase', 'pases')}.`}
+          {a.respuestas === null || (a.respuestas > 0 && a.respuestas < 5)
+            ? 'Recuento protegido por grupos chicos.'
+            : a.acuerdo === null
+              ? `${cuantos(a.respuestas, 'respuesta', 'respuestas', true)}; el desglose público espera al menos cinco.`
+              : `${cuantos(a.acuerdo, 'acuerdo', 'acuerdos')}, ${cuantos(a.desacuerdo ?? 0, 'desacuerdo', 'desacuerdos')} y ${cuantos(a.paso ?? 0, 'pase', 'pases')}.`}
         </p>
       ))}
       {d.alternativas.slice(0, 2).map((a) => (

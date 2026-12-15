@@ -49,6 +49,7 @@ import { visionRouter } from './features/vision/routes.js';
 import { logger } from './lib/logger.js';
 import { csrfProtect } from './middleware/csrf.js';
 import { errorHandler, notFoundHandler } from './middleware/error-handler.js';
+import { pausaParticipacion } from './middleware/pausa-participacion.js';
 import { generalRateLimit } from './middleware/rate-limit.js';
 import { requestId } from './middleware/request-id.js';
 import { corsMiddleware, securityHeaders } from './middleware/security.js';
@@ -77,6 +78,7 @@ export function createApp(): Express {
 
   // Routes
   app.use('/api/health', healthRouter);
+  app.use('/api', pausaParticipacion);
 
   // CSRF guard runs before all feature routers. Safe methods
   // (GET/HEAD/OPTIONS) and a small allow-list of public mutations

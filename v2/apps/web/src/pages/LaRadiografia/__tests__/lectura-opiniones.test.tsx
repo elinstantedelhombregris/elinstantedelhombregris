@@ -103,13 +103,11 @@ describe('Acuerdos y diferencias en Radiografía', () => {
   it('respeta supresión de grupos pequeños y no publica mi respuesta ni permisos de gestión', () => {
     render(<LecturaOpiniones filtros={{}} />);
     expect(screen.getByText('Todavía no alcanza para distinguir grupos')).toBeInTheDocument();
-    expect(
-      screen.getByText(/3 respuestas; el desglose público espera al menos cinco/),
-    ).toBeInTheDocument();
+    expect(screen.getByText(/Recuento protegido por grupos chicos/)).toBeInTheDocument();
     expect(screen.queryByText('desacuerdo')).not.toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /Retirar/ })).not.toBeInTheDocument();
     // Los límites están a la vista, no escondidos en un «Método y límites».
-    expect(screen.getByText(/un faltante no es acuerdo/)).toBeVisible();
+    expect(screen.getByText(/Los pases y las ausencias quedan fuera/)).toBeVisible();
     expect(screen.getByText(/Las cuentas no acreditan personas únicas/)).toBeVisible();
     expect(screen.getByText(/No representa a la población ni autoriza una política/)).toBeVisible();
   });

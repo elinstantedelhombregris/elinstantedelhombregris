@@ -1,5 +1,6 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { contribucionSchema, type CampanaPublica, type ContribucionInput } from '@v2/shared';
+
 import { resolveCivicApiUrl } from './config';
 import { fetchWithTimeout } from './http';
 
@@ -166,10 +167,13 @@ export async function leerIdeal<T>(ruta: string): Promise<T> {
  * falla —la campaña nacional puede no estar sembrada en este servidor—, y cualquier otra cosa
  * (sin conexión, un 5xx) es una falla que la persona tiene que poder reintentar.
  */
-export async function leerCampanaIdeal(clave: string): Promise<LecturaCampana> {
+export async function leerCampanaIdeal(
+  clave: string,
+  edicion?: number | null,
+): Promise<LecturaCampana> {
   try {
     const campana = await leerIdeal<CampanaPublica>(
-      '/api/v1/campanas/' + encodeURIComponent(clave),
+      '/api/v1/campanas/' + encodeURIComponent(clave) + (edicion ? `?edicion=${edicion}` : ''),
     );
     return { tipo: 'ok', campana };
   } catch (e) {
@@ -218,6 +222,7 @@ export async function publicarIdeal(b: BorradorIdeal): Promise<BorradorIdeal> {
       'La cuenta cambió desde que autorizaste el envío. Ingresá con esa cuenta para reintentar; el borrador sigue guardado.',
     );
   const envio = contribucionSchema.parse(b.envio);
+  if (!IDEAL_API) throw new ErrorIdeal(MENSAJE_SIN_CONFIGURAR);
   const contexto = await leerIdeal<{ csrfToken: string }>('/api/v1/contribuciones/contexto');
   const respuesta = await fetchWithTimeout(IDEAL_API + '/api/v1/contribuciones', {
     method: 'POST',

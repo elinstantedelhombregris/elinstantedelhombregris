@@ -20,6 +20,7 @@ import {
   ESTADOS_SIN_PUBLICAR,
   campanaPublicada,
   contratoPublicoCampana,
+  edicionPublicaCampana,
   estadoPublicoCampana,
   revisionPublicaCampana,
 } from './participacion-consulta.js';
@@ -47,6 +48,7 @@ export interface CampanaParaCambiar {
   revision: number;
   creadorId: number;
   fechaDevolucion: string;
+  recibeHasta: string;
   devoluciones: number;
 }
 
@@ -68,6 +70,7 @@ export class CampanasRepository {
         id: campanas.id,
         slug: campanas.slug,
         revision: propias ? campanas.revision : revisionPublicaCampana,
+        edicion: propias ? campanas.edicion : edicionPublicaCampana,
         estado: propias ? campanas.estado : estadoPublicoCampana,
         contrato: propias ? campanas.contrato : contratoPublicoCampana,
         actualizadaEn: campanas.actualizadaEn,
@@ -112,12 +115,22 @@ export class CampanasRepository {
       )
       .limit(1);
     if (!fila) return null;
+    // Los enlaces antiguos nombraban la revisión técnica de una misma edición.
+    // Nunca volver a usar esos números para una edición distinta.
+    if (edicion !== undefined && edicion <= fila.ultimaRevisionAnterior) {
+      const [anterior] = await this.db
+        .select({ edicion: campanaEdiciones.edicion })
+        .from(campanaEdiciones)
+        .where(and(eq(campanaEdiciones.campanaId, fila.id), eq(campanaEdiciones.revision, edicion)))
+        .limit(1);
+      edicion = anterior?.edicion ?? edicion;
+    }
     const editable =
       usuario !== undefined &&
       (await new ColaboracionRepository(this.db).puedeEditar('campana', fila.id, usuario));
     if (
       (fila.estado === 'borrador' && !editable) ||
-      (edicion !== undefined && edicion !== fila.revision)
+      (edicion !== undefined && edicion !== fila.edicion)
     ) {
       const [publicada] = await this.db
         .select()
@@ -126,7 +139,7 @@ export class CampanasRepository {
           and(
             eq(campanaEdiciones.campanaId, fila.id),
             notInArray(campanaEdiciones.estado, ESTADOS_SIN_PUBLICAR),
-            ...(edicion === undefined ? [] : [eq(campanaEdiciones.revision, edicion)]),
+            ...(edicion === undefined ? [] : [eq(campanaEdiciones.edicion, edicion)]),
           ),
         )
         .orderBy(desc(campanaEdiciones.revision))
@@ -136,7 +149,8 @@ export class CampanasRepository {
         ...fila,
         contrato: publicada.contrato,
         revision: publicada.revision,
-        estado: 'pausada',
+        edicion: publicada.edicion,
+        estado: publicada.estado === 'cerrada' ? 'cerrada' : 'pausada',
       };
     }
     const [devoluciones, historial, cuenta, personas] = await Promise.all([
@@ -146,17 +160,29 @@ export class CampanasRepository {
           edicion: campanaDevoluciones.edicion,
           texto: campanaDevoluciones.texto,
           limites: campanaDevoluciones.limites,
-          senales: campanaDevoluciones.senalIds,
+          senales: sql<string[]>`coalesce((select jsonb_agg(f.valor order by f.orden)
+            from jsonb_array_elements_text("campana_devoluciones"."senal_ids") with ordinality as f(valor, orden)
+            join senales s on s.id_publico::text=f.valor
+            join contribuciones co on co.senal_id=s.id_publico
+            where co.campana_id=${fila.id}::uuid and co.edicion=${fila.edicion}
+              and s.estado<>'retirada' and s.retenida_en is null and s.cesion_licencia), '[]'::jsonb)`,
           fecha: campanaDevoluciones.fecha,
         })
         .from(campanaDevoluciones)
-        .where(eq(campanaDevoluciones.campanaId, fila.id))
+        .where(
+          and(
+            eq(campanaDevoluciones.campanaId, fila.id),
+            eq(campanaDevoluciones.edicion, fila.edicion),
+          ),
+        )
         .orderBy(desc(campanaDevoluciones.fecha)),
       this.db
         .select({
           revision: campanaEdiciones.revision,
+          edicion: campanaEdiciones.edicion,
           estado: campanaEdiciones.estado,
           motivo: campanaEdiciones.motivo,
+          nuevaFechaDevolucion: campanaEdiciones.nuevaFechaDevolucion,
           fecha: campanaEdiciones.fecha,
         })
         .from(campanaEdiciones)
@@ -164,7 +190,7 @@ export class CampanasRepository {
         .orderBy(desc(campanaEdiciones.revision))
         .limit(100),
       this.db.execute<{ n: number }>(
-        sql`select count(*)::int n from ${contribuciones} c join ${senales} s on s.id_publico=c.senal_id where c.campana_id=${fila.id}::uuid and s.estado<>'retirada' and s.retenida_en is null`,
+        sql`select count(*)::int n from ${contribuciones} c join ${senales} s on s.id_publico=c.senal_id where c.campana_id=${fila.id}::uuid and c.edicion=${fila.edicion} and s.estado<>'retirada' and s.retenida_en is null`,
       ),
       conImpulso(fila.estado) ? new ImpulsoRepository(this.db).personas(fila.id) : null,
     ]);
@@ -172,6 +198,7 @@ export class CampanasRepository {
       id: fila.id,
       slug: fila.slug,
       revision: fila.revision,
+      edicion: fila.edicion,
       estado: fila.estado,
       contrato: fila.contrato,
       puedoEditar: fila.creadorId === usuario,
@@ -181,7 +208,9 @@ export class CampanasRepository {
       actualizadaEn: fila.actualizadaEn.toISOString(),
       aportes: cuenta.rows[0]?.n ?? 0,
       devoluciones: devoluciones.map((d) => ({ ...d, fecha: d.fecha.toISOString() })),
-      historial: historial.map((h) => ({ ...h, fecha: h.fecha.toISOString() })),
+      historial: historial
+        .filter((h) => editable || h.estado !== 'borrador')
+        .map((h) => ({ ...h, fecha: h.fecha.toISOString() })),
       impulso: personas === null ? null : { personas, umbral: UMBRAL_IMPULSO },
       impulsadaPorMi: fila.creadorId === usuario,
     };
@@ -197,7 +226,8 @@ export class CampanasRepository {
         revision: campanas.revision,
         creadorId: campanas.creadorId,
         fechaDevolucion: sql<string>`${campanas.contrato}->>'fechaDevolucion'`,
-        devoluciones: sql<number>`(select count(*)::int from campana_devoluciones d where d.campana_id=${CAMPANA_ID})`,
+        recibeHasta: sql<string>`coalesce(${campanas.contrato}#>>'{fases,0,fecha}',${campanas.contrato}->>'fechaDevolucion')`,
+        devoluciones: sql<number>`(select count(*)::int from campana_devoluciones d where d.campana_id=${CAMPANA_ID} and d.edicion="campanas"."edicion")`,
       })
       .from(campanas)
       .where(esId ? eq(campanas.id, idOSlug) : eq(campanas.slug, idOSlug))
@@ -226,9 +256,12 @@ export class CampanasRepository {
     contrato: ContratoCampana,
   ): Promise<boolean> {
     const r = await this.db.execute<{ id: string }>(sql`with cambio as (
-      update ${campanas} set contrato=${JSON.stringify(contrato)}::jsonb,revision=revision+1,estado='borrador',actualizada_en=now()
-      where id=${id}::uuid and (creador_id=${uid} or exists(select 1 from colaboraciones col where col.tipo='campana' and col.objeto=${id}::uuid and col.usuario_id=${uid} and col.aceptada_en is not null and col.revocada_en is null and col.rol='editor')) and revision=${revision} returning *
-    ), historia as (insert into ${campanaEdiciones} (campana_id,revision,contrato,estado,motivo) select id,revision,contrato,estado,'Nueva edición: cambió la pregunta o su contrato.' from cambio returning id)
+      update ${campanas} set contrato=${JSON.stringify(contrato)}::jsonb,revision=revision+1,
+        edicion=case when estado='cerrada' then greatest(edicion,ultima_revision_anterior)+1 else edicion end,
+        estado='borrador',actualizada_en=now()
+      where id=${id}::uuid and (creador_id=${uid} or exists(select 1 from colaboraciones col where col.tipo='campana' and col.objeto=${id}::uuid and col.usuario_id=${uid} and col.aceptada_en is not null and col.revocada_en is null and col.rol='editor')) and revision=${revision}
+        and estado in ('borrador','cerrada','reuniendo','por_revisar') returning *
+    ), historia as (insert into ${campanaEdiciones} (campana_id,revision,edicion,contrato,estado,motivo) select id,revision,edicion,contrato,estado,'Se revisaron las reglas antes de abrir la edición.' from cambio returning id)
     select id from cambio`);
     return r.rows.length === 1;
   }
@@ -239,8 +272,12 @@ export class CampanasRepository {
     revision: number,
     estado: EstadoCampana,
     motivo: string,
+    nuevaFecha?: string,
   ): Promise<boolean> {
-    return (await this.cambiar(id, sql`creador_id=${uid}`, revision, estado, motivo)) !== null;
+    return (
+      (await this.cambiar(id, sql`creador_id=${uid}`, revision, estado, motivo, nuevaFecha)) !==
+      null
+    );
   }
   /**
    * La administración decide sobre una campaña ajena: sólo una propuesta revisada o una
@@ -261,6 +298,7 @@ export class CampanasRepository {
     revision: number,
     estado: EstadoCampana,
     motivo: string,
+    nuevaFecha?: string,
   ): Promise<{ slug: string; creadorId: number; revision: number } | null> {
     const r = await this.db.execute<{
       slug: string;
@@ -268,10 +306,21 @@ export class CampanasRepository {
       revision: number;
     }>(sql`with cambio as (
       update ${campanas} set estado=${estado},revision=revision+1,actualizada_en=now()
-      where id=${id}::uuid and ${quien} and revision=${revision} returning *
-    ), historia as (insert into ${campanaEdiciones} (campana_id,revision,contrato,estado,motivo) select id,revision,contrato,estado,${motivo} from cambio returning id),
+      where id=${id}::uuid and ${quien} and revision=${revision}
+        and (${nuevaFecha ?? null}::date is null or (estado='en_devolucion' and not exists (
+          select 1 from campana_devoluciones d where d.campana_id=campanas.id and d.edicion=campanas.edicion
+        )))
+        and (${estado}::text <> 'abierta' or not exists (
+          select 1 from campana_devoluciones d where d.campana_id=campanas.id and d.edicion=campanas.edicion
+        ))
+        and (${estado}::text <> 'cerrada' or exists (
+          select 1 from campana_devoluciones d where d.campana_id=campanas.id and d.edicion=campanas.edicion
+        )) returning *
+    ), historia as (insert into ${campanaEdiciones} (campana_id,revision,edicion,contrato,estado,motivo,nueva_fecha_devolucion) select id,revision,edicion,contrato,estado,${motivo},${nuevaFecha ?? null}::date from cambio returning id),
     avisos as (insert into eventos_civicos(user_id,clave,titulo,href)
-      select s.user_id,'campana:'||c.id||':'||c.revision,'La campaña que seguís cambió de etapa.','/campanas/'||c.slug
+      select s.user_id,'campana:'||c.id||':'||c.revision,
+        case when ${nuevaFecha ?? null}::date is null then 'La campaña que seguís cambió de etapa.' else 'El equipo informó una demora en la devolución.' end,
+        '/campanas/'||c.slug||case when ${nuevaFecha ?? null}::date is null then '' else '/devolucion?edicion='||c.edicion end
       from cambio c join seguimientos s on s.tipo='campana' and s.objeto=c.id::text where not exists(select 1 from preferencias_civicas pref where pref.user_id=s.user_id and not pref.avisos) on conflict do nothing returning id)
     select slug, creador_id, revision from cambio`);
     const fila = r.rows[0];
@@ -286,17 +335,27 @@ export class CampanasRepository {
     limites: string,
     ids: string[],
   ): Promise<boolean> {
-    const r = await this.db.execute<{ id: string }>(sql`with nueva as (
+    const r = await this.db.execute<{ id: string }>(sql`with actual as (
+      select id, edicion, revision, estado from campanas
+      where id=${id}::uuid and creador_id=${uid} for share
+    ), fuentes as (
+      select c.senal_id from contribuciones c join actual a on a.id=c.campana_id and a.edicion=c.edicion
+      join senales s on s.id_publico=c.senal_id where s.estado<>'retirada' and s.retenida_en is null
+        and s.cesion_licencia
+    ), nueva as (
       insert into ${campanaDevoluciones} (id,campana_id,edicion,texto,limites,senal_ids)
-      select ${idLocal}::uuid,id,${revision},${texto},${limites},${JSON.stringify(ids)}::jsonb from ${campanas}
-      where id=${id}::uuid and creador_id=${uid} and (
-        (revision=${revision} and estado<>'borrador' and not exists(select 1 from jsonb_array_elements_text(${JSON.stringify(ids)}::jsonb) fuente where not exists(select 1 from contribuciones c where c.campana_id=${id}::uuid and c.senal_id=fuente::uuid)))
-        or exists(select 1 from ${campanaDevoluciones} d where d.id=${idLocal}::uuid and d.campana_id=${id}::uuid)
+      select ${idLocal}::uuid,a.id,coalesce(previa.edicion,a.edicion),${texto},${limites},${JSON.stringify(ids)}::jsonb
+      from actual a left join campana_devoluciones previa on previa.campana_id=a.id and previa.id=${idLocal}::uuid
+      where previa.id is not null or (
+        a.revision=${revision} and a.estado='en_devolucion'
+        and (${ids.length}::int > 0 or not exists(select 1 from fuentes))
+        and not exists(select 1 from jsonb_array_elements_text(${JSON.stringify(ids)}::jsonb) fuente
+          where not exists(select 1 from fuentes f where f.senal_id=fuente::uuid))
       )
       on conflict(id) do update set id=excluded.id where campana_devoluciones.campana_id=excluded.campana_id and campana_devoluciones.edicion=excluded.edicion and campana_devoluciones.texto=excluded.texto and campana_devoluciones.limites=excluded.limites and campana_devoluciones.senal_ids=excluded.senal_ids
       returning *
     ), avisos as (insert into eventos_civicos(user_id,clave,titulo,href)
-      select s.user_id,'devolucion:'||d.id,'Hay una devolución para la campaña que seguís.','/campanas/'||c.slug||'/devolucion'
+      select s.user_id,'devolucion:'||d.id,'Hay una devolución para la campaña que seguís.','/campanas/'||c.slug||'/devolucion?edicion='||d.edicion
       from nueva d join ${campanas} c on c.id=d.campana_id join seguimientos s on s.tipo='campana' and s.objeto=c.id::text where not exists(select 1 from preferencias_civicas pref where pref.user_id=s.user_id and not pref.avisos) on conflict do nothing returning id)
     select id from nueva`);
     return r.rows.length === 1;

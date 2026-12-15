@@ -154,10 +154,26 @@ export const consultaParticipacionSchema = z
 export type ContratoCampana = z.infer<typeof contratoCampanaSchema>;
 export type DevolucionCampanaInput = z.infer<typeof devolucionCampanaSchema>;
 export type EstadoCampana = z.infer<typeof estadoCampanaSchema>;
+/** La fecha de cierre de recepción incluye el día entero en Argentina. */
+export function recibeAportes(
+  campana: {
+    estado: EstadoCampana;
+    contrato: Pick<ContratoCampana, 'fechaDevolucion'> & Partial<Pick<ContratoCampana, 'fases'>>;
+  },
+  hoy = diaArgentino(),
+): boolean {
+  const cierre = campana.contrato.fases?.[0]?.fecha ?? campana.contrato.fechaDevolucion;
+  return campana.estado === 'abierta' && (!cierre || cierre >= hoy);
+}
 export type ConsultaParticipacion = z.infer<typeof consultaParticipacionSchema>;
 export interface CampanaPublica {
   id: string;
   slug: string;
+  /** Número de contrato estable. En respuestas anteriores a 0045 se usaba revision. */
+  edicion?: number;
+  /** Permiso operativo temporal. Sólo habilita presentar una propuesta, no abrirla. */
+  admitePropuestas?: boolean;
+  /** Control de concurrencia. Cambia con cada transición, incluso sin cambiar el contrato. */
   revision: number;
   estado: EstadoCampana;
   contrato: ContratoCampana;
@@ -175,7 +191,14 @@ export interface CampanaPublica {
     senales: string[];
     fecha: string;
   }[];
-  historial: { revision: number; estado: string; motivo: string; fecha: string }[];
+  historial: {
+    revision: number;
+    edicion?: number;
+    estado: string;
+    motivo: string;
+    fecha: string;
+    nuevaFechaDevolucion?: string | null;
+  }[];
   /** Sólo mientras junta gente o espera revisión: cuántas personas nuevas trajo. */
   impulso?: { personas: number; umbral: number } | null;
   /** Quien la propuso es quien mira. */
@@ -190,6 +213,7 @@ export type CampanaEnCatalogo = Pick<
   | 'id'
   | 'slug'
   | 'revision'
+  | 'edicion'
   | 'estado'
   | 'contrato'
   | 'actualizadaEn'

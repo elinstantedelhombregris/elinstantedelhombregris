@@ -23,7 +23,20 @@ export function GestionFase({
   esAdmin?: boolean;
 }) {
   const pasos = esAdmin
-    ? PASOS_CAMPANA[campana.estado]
+    ? PASOS_CAMPANA[campana.estado].filter(
+        (p) =>
+          p !== 'programada' &&
+          !(
+            p === 'abierta' &&
+            Array.isArray(campana.devoluciones) &&
+            campana.devoluciones.length > 0
+          ) &&
+          !(
+            campana.estado === 'borrador' &&
+            p === 'reuniendo' &&
+            campana.admitePropuestas === false
+          ),
+      )
     : (PASOS_DE_QUIEN_IMPULSA[campana.estado] ?? []).filter(
         (p) => p !== 'reuniendo' && p !== 'borrador',
       );
@@ -74,6 +87,9 @@ export function GestionFase({
               }}
             />
           </label>
+          <p className="mt-2 text-sm">
+            El motivo se publica en el historial. Evitá incluir datos personales.
+          </p>
           <ErrorOperacion mensaje={op.error?.message} />
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <BotonConMotivo

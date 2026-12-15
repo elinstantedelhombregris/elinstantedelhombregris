@@ -28,7 +28,7 @@ beforeEach(() => {
 });
 describe('Cambiar la campaña de etapa', () => {
   it.each([
-    ['borrador', ['reuniendo', 'programada', 'abierta']],
+    ['borrador', ['reuniendo', 'abierta']],
     ['programada', ['abierta', 'pausada']],
     ['abierta', ['pausada', 'en_devolucion']],
     ['pausada', ['abierta', 'en_devolucion']],
@@ -44,6 +44,26 @@ describe('Cambiar la campaña de etapa', () => {
       screen.getByText(/ya está cerrada y no admite más cambios de etapa/),
     ).toBeInTheDocument();
     expect(screen.queryByRole('button', { name: 'Registrar el cambio' })).not.toBeInTheDocument();
+  });
+  it('con la devolución publicada sólo se puede cerrar', () => {
+    render(
+      <GestionFase
+        campana={{
+          ...campana('en_devolucion'),
+          devoluciones: [
+            {
+              id: 'd1',
+              texto: 'Lectura pública',
+              limites: 'Prueba',
+              edicion: 1,
+              fecha: '',
+              senales: [],
+            },
+          ],
+        }}
+      />,
+    );
+    expect(opciones()).toEqual(['cerrada']);
   });
   it('el botón dice por qué no anda hasta que el motivo alcanza', () => {
     render(<GestionFase campana={campana('abierta')} />);

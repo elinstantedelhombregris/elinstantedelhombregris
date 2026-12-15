@@ -76,8 +76,14 @@ function frenarDatosEn(textos: readonly string[]): void {
 }
 router.post('/', aportarRateLimit(), async (req, res, next) => {
   try {
-    const v = contribucionSchema.parse(req.body);
-    frenarDatosPersonales(v);
+    const entrada = contribucionSchema.parse(req.body);
+    frenarDatosPersonales(entrada);
+    // Los clientes anteriores adjuntaban el borrador de Imaginar sin mostrarlo
+    // en la revisión. No conservarlo ni siquiera en la huella de reintento.
+    const v =
+      entrada.modo === 'personal' && entrada.senal.tipo === 'sueño'
+        ? { ...entrada, fragmentos: [] }
+        : entrada;
     if (v.senal.tema) {
       const [tema] = await getDb()
         .select({ clave: temas.clave })

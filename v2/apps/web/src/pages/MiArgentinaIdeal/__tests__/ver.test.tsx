@@ -83,10 +83,12 @@ function conDatos(): VisionCampana {
       edicion: 1,
       // Un día suelto, como lo manda la API: es la fecha de la primera fase del contrato (D-158).
       recibeHasta: '2027-02-28',
-      devolucion: null,
+      recibeAportes: true,
+      devolucion: '2027-03-15',
     },
-    cifras: { personas: 1234, opiniones: 5678, provincias: 18 },
+    cifras: { personas: 1234, opiniones: 5678, pasos: 410, provincias: 18 },
     enDiscusion: 40,
+    enLectura: [queNosUne],
     une: [queNosUne],
     primero: [{ ...queNosUne, comparaciones: 23, puntaje: 0.72 }],
     divide: [queDivide],
@@ -111,7 +113,15 @@ function conDatos(): VisionCampana {
       nivel: p.name === 'Santa Cruz' ? 0 : p.name === 'Tierra del Fuego' ? 1 : 3,
       personas: p.name === 'Santa Cruz' ? 0 : p.name === 'Tierra del Fuego' ? null : 23,
     })),
-    recien: [aporte({ id: 'r1', texto: 'Que el agua de la canilla se pueda tomar', opiniones: 3 })],
+    recien: [
+      aporte({
+        id: 'r1',
+        texto: 'Que el agua de la canilla se pueda tomar',
+        opiniones: null,
+        acuerdo: null,
+        pasos: null,
+      }),
+    ],
     tuyo: {
       id: TUYO,
       texto: 'Que mi hija pueda estudiar sin irse',
@@ -130,8 +140,9 @@ function enCero(): VisionCampana {
   const v = conDatos();
   return {
     ...v,
-    cifras: { personas: 0, opiniones: 0, provincias: 0 },
+    cifras: { personas: 0, opiniones: 0, pasos: 0, provincias: 0 },
     enDiscusion: 0,
+    enLectura: [],
     une: [],
     primero: [],
     divide: [],
@@ -194,106 +205,85 @@ const seccion = (nombre: string) => {
   if (!s) throw new Error(`falta la sección «${nombre}»`);
   return s;
 };
-/** Las tres cifras de la cabecera: la primera lista de definiciones de la página. */
 const cifras = () =>
   screen
     .getAllByRole('definition')
-    .slice(0, 3)
+    .slice(0, 4)
     .map((d) => d.textContent);
 
-describe('Ver: la visión con datos', () => {
-  it('pide la visión de la campaña nacional', async () => {
+describe('Ver durante el piloto', () => {
+  it('pide la edición nacional y dice qué representan las cifras', async () => {
     montar();
-    await screen.findByRole('heading', { level: 1 });
+    await screen.findByRole('heading', { level: 1, name: 'Qué se dijo hasta ahora' });
     expect(llamadas).toEqual(['/api/v1/vision?campana=mi-argentina-ideal']);
-  });
-
-  it('muestra las secciones en el orden de la spec, con Pasos arriba', async () => {
-    montar();
-    await screen.findByRole('heading', { level: 1, name: 'La Argentina que estamos imaginando' });
     const pasos = screen.getByRole('navigation', { name: 'Momentos de Mi Argentina ideal' });
     expect(within(pasos).getByRole('link', { name: /Ver/ })).toHaveAttribute(
       'aria-current',
       'step',
     );
-    const orden = screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent);
-    expect(orden).toEqual([
+    expect(screen.getByText('Mi Argentina ideal · edición 1 · faltan 132 días')).toBeVisible();
+    expect(screen.getByText(/No es una encuesta del país/)).toBeVisible();
+    expect(screen.getByText(/Una persona puede usar varios/)).toBeVisible();
+    expect(screen.getByText(/Corte del/)).toHaveTextContent('hora argentina');
+    expect(cifras()).toEqual(['1.234', '5.678', '410', '18 de 24']);
+  });
+
+  it('muestra disensos, otras voces y necesidades locales sin podios ni destacados', async () => {
+    montar();
+    await screen.findByRole('heading', { level: 1 });
+    expect(screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent)).toEqual([
       'Tu aporte',
-      'Lo que nos une',
-      'Lo que va primero',
       'Donde no coincidimos',
-      'En cada tema',
-      'El país que falta',
-      'Lo que recién llega',
+      'Otros aportes en discusión',
+      'Aportes sin suficiente cobertura',
+      'Cobertura por región',
     ]);
+    const disenso = seccion('Donde no coincidimos');
+    expect(disenso).toHaveTextContent('Que el tren vuelva a cada pueblo');
+    expect(disenso).toHaveTextContent('120 opiniones · 66 a favor · 54 en contra · 5 pases');
+    const otros = seccion('Otros aportes en discusión');
+    expect(otros).toHaveTextContent('78 en Mirar · 42 fuera de Mirar');
+    expect(otros).toHaveTextContent('yo también');
+    expect(seccion('Aportes sin suficiente cobertura')).toHaveTextContent(
+      'Opiniones sin cifra pública · pases sin cifra pública',
+    );
+    expect(screen.queryByText(/Lo que nos une|Lo que va primero/)).not.toBeInTheDocument();
+    expect(screen.getByText('Compartir un deseo no significa apoyar una solución.')).toBeVisible();
+    fireEvent.click(screen.getByText('Cómo se cuenta'));
+    expect(screen.getByText(/El origen es aproximado/)).toBeVisible();
   });
 
-  it('la cabecera dice la edición, los días que faltan y las tres cifras', async () => {
-    montar();
-    expect(
-      await screen.findByText('Mi Argentina ideal · edición 1 · faltan 132 días'),
-    ).toBeInTheDocument();
-    expect(cifras()).toEqual(['1.234', '5.678', '18 de 24']);
-  });
-
-  it('el aporte propio lleva sus números y es privado', async () => {
-    montar();
-    const tuyo = (await screen.findByRole('heading', { name: 'Tu aporte' })).closest('section');
-    if (!tuyo) throw new Error('falta la sección');
-    expect(within(tuyo).getByText('«Que mi hija pueda estudiar sin irse»')).toBeInTheDocument();
-    expect(
-      within(tuyo).getByText('29 de 41 que opinaron también lo quieren · 5 pasaron'),
-    ).toBeInTheDocument();
-    expect(within(tuyo).getByText('Esto lo ves sólo vos.')).toBeInTheDocument();
-  });
-
-  it('lo que nos une: barra, regla, puntitos por región y la opinión propia', async () => {
+  it('distingue un total protegido del cero y separa Mirar de los enlaces', async () => {
+    const v = conDatos();
+    v.cifras.pasos = null;
+    v.locales = [{ ...queNosUne, fueraDeMirar: 1 }];
+    v.enLectura = [];
+    responder({ status: 200, cuerpo: { data: v } });
     montar();
     await screen.findByRole('heading', { level: 1 });
-    const une = seccion('Lo que nos une');
+    expect(cifras()[2]).toBe('—');
+    expect(screen.getByText(/El guion protege/)).toBeVisible();
     expect(
-      within(une).getByText('8 de cada 10 que opinaron · en la región donde menos, 7'),
-    ).toBeInTheDocument();
-    expect(
-      within(une).getByRole('img', {
-        name: 'NOA: 9 de cada 10; NEA: 8 de cada 10; Cuyo: 8 de cada 10; Centro: 7 de cada 10; Buenos Aires: 9 de cada 10; Patagonia: faltan opiniones',
-      }),
-    ).toBeInTheDocument();
-    expect(within(une).getByText('Vos: yo también')).toBeInTheDocument();
-    expect(
-      within(une).getByText(/al menos 7 de cada 10 «yo también» en cada región/),
+      within(seccion('Sin contraste entre regiones')).getByText(
+        /Todas quedaron registradas fuera de Mirar/,
+      ),
     ).toBeVisible();
-    expect(within(une).getByText('faltan opiniones')).toBeInTheDocument();
-    expect(
-      within(une).getByText(
-        'El 35 % de estas opiniones llegó por un enlace compartido o desde la página del aporte, no por Mirar.',
-      ),
-    ).toBeInTheDocument();
   });
 
-  it('lo que va primero, donde no coincidimos y en cada tema', async () => {
+  it('el aporte propio se abre a pedido en este dispositivo', async () => {
     montar();
     await screen.findByRole('heading', { level: 1 });
-    expect(
-      screen.getByText(
-        /Cuando se compara con otro que también se quiere, va primero 7 de cada 10 veces · 23 comparaciones/,
-      ),
-    ).toBeInTheDocument();
-    expect(screen.getByText('En el NEA, 8 de cada 10. En Buenos Aires, 4.')).toBeInTheDocument();
-    const temas = seccion('En cada tema');
-    expect(within(temas).getAllByRole('term')).toHaveLength(13);
-    expect(
-      within(temas).getByText('Todavía ningún aporte de vivienda se comparte en todo el país.'),
-    ).toBeInTheDocument();
-    expect(
-      within(temas).getByText('«Que un turno en el hospital no tarde tres meses»'),
-    ).toBeInTheDocument();
+    const propio = within(seccion('Tu aporte'));
+    expect(propio.getByText(/29 de 41 opiniones a favor/)).not.toBeVisible();
+    fireEvent.click(propio.getByText(/Ver mi aporte/));
+    expect(propio.getByText(/29 de 41 opiniones a favor/)).toBeVisible();
+    expect(propio.getByText(/Si compartís el navegador/)).toBeVisible();
   });
 
   it('la región de quien mira tiene su botón para completar, y sólo ella', async () => {
     montar();
     await screen.findByRole('heading', { level: 1 });
-    const falta = seccion('El país que falta');
+    const falta = seccion('Cobertura por región');
     expect(within(falta).getByText('· tu región')).toBeInTheDocument();
     const completar = within(falta).getAllByRole('link', { name: /^Completar los/ });
     expect(completar).toHaveLength(1);
@@ -302,7 +292,7 @@ describe('Ver: la visión con datos', () => {
     expect(
       within(falta).getByText('Ya cuenta en 12 de los 40 aportes que se están discutiendo.'),
     ).toBeInTheDocument();
-    expect(within(falta).getByText('menos de cinco personas')).toBeInTheDocument();
+    expect(within(falta).getByText('sin cifra pública')).toBeInTheDocument();
   });
 
   it('sin región conocida, invita a decirla en Mirar y no ofrece completar', async () => {
@@ -315,161 +305,129 @@ describe('Ver: la visión con datos', () => {
     ).toHaveAttribute('href', '/mi-argentina-ideal/mirar?provincia=elegir');
   });
 
-  it('cada aporte que nos une ofrece el paso siguiente', async () => {
+  it.each([
+    ['Donde no coincidimos', DIVIDE],
+    ['Otros aportes en discusión', UNE],
+    ['Aportes sin suficiente cobertura', 'r1'],
+  ])('permite investigar y armar una propuesta desde %s', async (nombre, id) => {
     montar();
     await screen.findByRole('heading', { level: 1 });
-    expect(screen.getByText('Seguí construyendo')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Contá cómo está hoy en tu lugar' })).toHaveAttribute(
+    const bloque = within(seccion(nombre));
+    fireEvent.click(bloque.getByText('Investigar esto'));
+    expect(bloque.getByRole('link', { name: 'Contá cómo está hoy en tu lugar' })).toHaveAttribute(
       'href',
       '/el-mapa?participar=directo#instrumento',
     );
     expect(
-      screen.getByRole('link', { name: 'Armá una propuesta con otras personas' }),
-    ).toHaveAttribute('href', `/fichas/nueva?senal=${UNE}`);
-    expect(screen.getByRole('link', { name: '¿Quién ya lo hace?' })).toHaveAttribute(
+      bloque.getByRole('link', { name: 'Armá una propuesta con otras personas' }),
+    ).toHaveAttribute('href', `/fichas/nueva?senal=${id}`);
+    expect(bloque.getByRole('link', { name: '¿Quién ya lo hace?' })).toHaveAttribute(
       'href',
       '/capacidades',
     );
   });
 
-  it('lo que recién llega lleva a Mirar, y el pie es honesto y enlaza afuera', async () => {
+  it('enlaza la devolución de esa edición por separado de la síntesis nacional', async () => {
     montar();
     await screen.findByRole('heading', { level: 1 });
-    expect(screen.getByText('3 opiniones')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Mirarlos' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: /Devolución de la campaña/ })).toHaveAttribute(
       'href',
-      '/mi-argentina-ideal/mirar',
+      '/campanas/mi-argentina-ideal/devolucion?edicion=1',
     );
-    expect(
-      screen.getByText('Esto es lo que dijeron quienes participaron. No es una encuesta del país.'),
-    ).toBeVisible();
-    expect(
-      screen.getByText(/Una persona decidida puede responder desde dos teléfonos/),
-    ).toBeVisible();
-    expect(screen.getByText('Cómo se cuenta')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /Mirarlo con lupa/ })).toHaveAttribute(
-      'href',
-      `/la-radiografia?campana=${CAMPANA}`,
-    );
-    expect(screen.getByRole('link', { name: /devolución firmada/ })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: /Síntesis nacional/ })).toHaveAttribute(
       'href',
       '/sintesis-nacional',
     );
-    expect(screen.getByRole('link', { name: /Campañas que quieren abrir/ })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: /Mirarlo con lupa/ })).toHaveAttribute(
       'href',
-      '/campanas',
+      `/la-radiografia?campana=${CAMPANA}&edicion=1`,
     );
+    expect(screen.getByText(/Una respuesta oficial se acredita por separado/)).toBeVisible();
   });
 
-  it('se comparte con el aporte que más nos une', async () => {
+  it('solo comparte la pregunta, incluso si una API anterior trae destacados', async () => {
     montar();
-    expect(await screen.findByRole('button', { name: 'Compartir esta visión' })).toBeVisible();
-    await waitFor(() => {
-      expect(dibujarPapelito).toHaveBeenCalled();
-    });
-    expect(vi.mocked(dibujarPapelito).mock.calls[0]?.[1]).toEqual({
-      kicker: 'La Argentina que estamos imaginando',
-      texto: 'Que un turno en el hospital no tarde tres meses',
-      pie: 'Mi Argentina ideal',
-      llamado: '¿Y vos?',
-      bajada: 'Sumá el tuyo',
-    });
-  });
-});
-
-describe('Ver: el mapa', () => {
-  it('tiene las 24 provincias y cada una se elige con el teclado', async () => {
-    montar();
-    const mapa = await screen.findByRole('group', { name: /Mapa de la Argentina/ });
-    const estado = () => within(seccion('El país que falta')).getByRole('status');
-    const provincias = within(mapa).getAllByRole('button');
-    expect(provincias).toHaveLength(24);
-    for (const p of provincias) expect(p).toHaveAttribute('tabindex', '0');
-
-    const santaCruz = within(mapa).getByRole('button', { name: /^Santa Cruz/ });
-    expect(santaCruz).toHaveAttribute('stroke-dasharray', '2 2');
-    fireEvent.keyDown(santaCruz, { key: 'Enter' });
-    expect(estado()).toHaveTextContent(
-      'Santa Cruz, en la Patagonia: todavía nadie. El silencio también es un dato.',
-    );
-    expect(santaCruz).toHaveAttribute('aria-pressed', 'true');
-
-    fireEvent.keyDown(within(mapa).getByRole('button', { name: /^Tierra del Fuego/ }), {
-      key: ' ',
-    });
-    expect(estado()).toHaveTextContent(
-      'Tierra del Fuego, en la Patagonia: menos de cinco personas.',
-    );
-
-    fireEvent.click(within(mapa).getByRole('button', { name: /^Salta/ }));
-    expect(estado()).toHaveTextContent('Salta, en el NOA: 23 personas.');
-  });
-});
-
-describe('Ver: la base en cero', () => {
-  it('con aportes esperando opiniones, los vacíos mandan a opinar y no a escribir (D-171)', async () => {
-    const esperando = {
-      ...enCero(),
-      cifras: { personas: 4, opiniones: 9, provincias: 2 },
-      recien: conDatos().recien,
-    };
-    responder({ status: 200, cuerpo: { data: esperando } });
-    montar();
-    await screen.findByRole('heading', { level: 1 });
-    expect(screen.queryByRole('link', { name: /Sumá el tuyo/ })).not.toBeInTheDocument();
-    const opinar = screen.getAllByRole('link', { name: /Opiná sobre los que ya llegaron/ });
-    expect(opinar.length).toBeGreaterThanOrEqual(5);
-    for (const o of opinar) expect(o).toHaveAttribute('href', '/mi-argentina-ideal/mirar');
-    // Cada sección conserva su propia frase: sólo cambia adónde lleva.
-    expect(
-      screen.getByText(/Todavía ningún aporte llegó: hace falta que uno junte 20/),
-    ).toBeVisible();
-  });
-
-  it('dice cero, no muestra porcentajes y cada sección dice qué falta', async () => {
-    responder({ status: 200, cuerpo: { data: enCero() } });
-    montar();
-    await screen.findByRole('heading', { level: 1 });
-    const texto = document.body.textContent;
-    expect(texto).not.toMatch(/%/);
-    expect(texto).not.toMatch(/de cada 10 que opinaron/);
-    expect(texto).not.toMatch(/Ya cuenta en/);
-    expect(texto).not.toMatch(/no hay datos/i);
-    expect(texto).not.toMatch(/disponible/i);
-    expect(screen.queryByRole('heading', { name: 'Tu aporte' })).not.toBeInTheDocument();
-    expect(cifras()).toEqual(['0', '0', '0 de 24']);
-    expect(
-      screen.getByText(/Todavía ningún aporte llegó: hace falta que uno junte 20/),
-    ).toBeVisible();
-    expect(screen.getByText(/Para ordenar hace falta comparar/)).toBeVisible();
-    const sumar = screen.getAllByRole('link', { name: /Sumá el tuyo/ });
-    expect(sumar.length).toBeGreaterThanOrEqual(6);
-    for (const s of sumar) expect(s).toHaveAttribute('href', '/mi-argentina-ideal/imaginar');
-    expect(screen.queryByRole('link', { name: 'Mirarlos' })).not.toBeInTheDocument();
-  });
-
-  it('sin aportes que nos unan, comparte la pregunta de la campaña', async () => {
-    responder({ status: 200, cuerpo: { data: enCero() } });
-    montar();
-    await screen.findByRole('button', { name: 'Compartir esta visión' });
+    await screen.findByRole('button', { name: 'Compartir la pregunta' });
     await waitFor(() => {
       expect(dibujarPapelito).toHaveBeenCalled();
     });
     expect(vi.mocked(dibujarPapelito).mock.calls[0]?.[1]).toMatchObject({
       texto: PREGUNTA_MI_ARGENTINA_IDEAL,
+      pie: 'Participación voluntaria',
     });
   });
+
+  it('tiene 24 provincias accesibles y protege territorios sin cifra pública', async () => {
+    montar();
+    const mapa = await screen.findByRole('group', { name: /Mapa de la Argentina/ });
+    const provincias = within(mapa).getAllByRole('button');
+    expect(provincias).toHaveLength(24);
+    for (const p of provincias) expect(p).toHaveAttribute('tabindex', '0');
+    const santaCruz = within(mapa).getByRole('button', { name: /^Santa Cruz/ });
+    expect(santaCruz).toHaveAttribute('stroke-dasharray', '2 2');
+    fireEvent.keyDown(santaCruz, { key: 'Enter' });
+    const cobertura = within(seccion('Cobertura por región'));
+    expect(cobertura.getByRole('status')).toHaveTextContent('sin cifra pública');
+    expect(santaCruz).toHaveAttribute('aria-pressed', 'true');
+    fireEvent.keyDown(within(mapa).getByRole('button', { name: /^Salta/ }), { key: ' ' });
+    expect(cobertura.getByRole('status')).toHaveTextContent('23 navegadores');
+  });
+
+  it('con aportes esperando opiniones invita a opinar', async () => {
+    const v = enCero();
+    v.recien = conDatos().recien;
+    responder({ status: 200, cuerpo: { data: v } });
+    montar();
+    expect(await screen.findByRole('link', { name: /Opinar sobre otras ideas/ })).toHaveAttribute(
+      'href',
+      '/mi-argentina-ideal/mirar',
+    );
+    expect(screen.queryByRole('link', { name: /Escribir una idea/ })).not.toBeInTheDocument();
+  });
+
+  it('con la campaña recién abierta dice cero y ofrece escribir', async () => {
+    responder({ status: 200, cuerpo: { data: enCero() } });
+    montar();
+    expect(await screen.findByRole('link', { name: /Escribir una idea/ })).toHaveAttribute(
+      'href',
+      '/mi-argentina-ideal/imaginar',
+    );
+    expect(cifras()).toEqual(['0', '0', '0', '0 de 24']);
+    expect(screen.getByText(/Todavía no hay ideas públicas/)).toBeVisible();
+  });
+
+  it.each([true, false])(
+    'con recepción cerrada o vencida no invita a participar (API abierta %s)',
+    async (recibeAportes) => {
+      const v = conDatos();
+      v.campana.recibeAportes = recibeAportes;
+      if (recibeAportes) vi.setSystemTime(new Date('2027-03-01T03:00:00Z'));
+      responder({ status: 200, cuerpo: { data: v } });
+      montar();
+      await screen.findByRole('heading', { level: 1 });
+      expect(screen.queryByRole('navigation', { name: /Momentos/ })).not.toBeInTheDocument();
+      expect(
+        screen.queryByRole('link', {
+          name: /Completar los|Opinar sobre otras ideas|Escribir una idea/,
+        }),
+      ).not.toBeInTheDocument();
+      expect(
+        screen.queryByRole('button', { name: /Compartir la pregunta/ }),
+      ).not.toBeInTheDocument();
+      expect(screen.getByRole('link', { name: /Devolución de la campaña/ })).toBeVisible();
+    },
+  );
 });
 
 describe('Ver: cuando la visión no llega', () => {
-  it('si la campaña no existe, invita a escribir sin pedir perdón', async () => {
+  it('si la campaña no existe, no invita a escribir', async () => {
     responder({
       status: 404,
       cuerpo: { error: { code: 'NOT_FOUND', message: 'No existe esa campaña.' } },
     });
     montar();
     expect(await screen.findByText(/todavía no abrió su primera edición/)).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /Sumá el tuyo/ })).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: /Escribir una idea/ })).not.toBeInTheDocument();
   });
 
   it('si falla la red, dice qué pasó y deja reintentar', async () => {
@@ -479,7 +437,7 @@ describe('Ver: cuando la visión no llega', () => {
     responder({ status: 200, cuerpo: { data: conDatos() } });
     fireEvent.click(screen.getByRole('button', { name: 'Reintentar' }));
     expect(
-      await screen.findByRole('heading', { level: 1, name: 'La Argentina que estamos imaginando' }),
+      await screen.findByRole('heading', { level: 1, name: 'Qué se dijo hasta ahora' }),
     ).toBeInTheDocument();
   });
 });

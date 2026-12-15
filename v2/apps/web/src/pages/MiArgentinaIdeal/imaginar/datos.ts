@@ -13,7 +13,7 @@ export interface AporteEnCurso {
   texto: string;
   /** La versión corta, la que ven los demás. */
   linea: string;
-  /** Si ya la editó, volver a la primera pantalla no la pisa con otra sugerencia. */
+  /** Al volver atrás se respeta la frase editada hasta que se cambie el borrador. */
   lineaTocada: boolean;
   /** La clave del tema que confirmó; `null` lo deja abierto. */
   tema: string | null;
@@ -21,7 +21,6 @@ export interface AporteEnCurso {
   provincia: string;
   /** La elección de quién puede leerlo, sin opción marcada de antemano (P1). */
   lectura: 'libre' | 'reservado' | null;
-  acepta: boolean;
 }
 
 export const APORTE_VACIO: AporteEnCurso = {
@@ -31,7 +30,6 @@ export const APORTE_VACIO: AporteEnCurso = {
   tema: null,
   provincia: '',
   lectura: null,
-  acepta: false,
 };
 
 /** Menos que esto no alcanza para una frase. */
@@ -112,11 +110,6 @@ export function problemaDeLinea(a: AporteEnCurso): ProblemaDeLinea | null {
   if (enLinea)
     return enLaLinea(
       `Sacá ${NOMBRE_DEL_DATO[enLinea.tipo]} antes de seguir: el aporte se ve en público.`,
-    );
-  const [enTexto] = buscarDatosPersonales(a.texto);
-  if (enTexto)
-    return enLaLinea(
-      `Lo que escribiste primero tiene ${NOMBRE_DEL_DATO[enTexto.tipo]}, y también se publica. Volvé y sacalo ahí.`,
     );
   if (!a.provincia)
     return { en: 'provincia', mensaje: 'Elegí tu provincia, o «Prefiero no decirlo».' };

@@ -72,7 +72,10 @@ export function ElPaisQueFalta({
   provincias,
   enDiscusion,
   miRegion,
-}: Pick<VisionCampana, 'regiones' | 'provincias' | 'enDiscusion' | 'miRegion'>) {
+  abierta,
+}: Pick<VisionCampana, 'regiones' | 'provincias' | 'enDiscusion' | 'miRegion'> & {
+  abierta: boolean;
+}) {
   const R = REGLAS_DE_VISION;
   const ordenadas = REGIONES.map(
     (nombre): RegionEnVision =>
@@ -80,18 +83,22 @@ export function ElPaisQueFalta({
   );
   return (
     <Seccion
-      titulo="El país que falta"
+      titulo="Cobertura por región"
       bajada={
         enDiscusion > 0
           ? `Una región cuenta en un aporte cuando tiene cinco opiniones de ahí. Se están discutiendo ${numero(enDiscusion)} ${enDiscusion === 1 ? 'aporte' : 'aportes'}.`
           : 'Una región cuenta en un aporte cuando tiene cinco opiniones de ahí.'
       }
     >
+      <p className="text-tinta-75 text-sm">
+        El mapa muestra provincias con al menos cinco identificadores. El resto puede tener menos o
+        ninguno.
+      </p>
       <MapaPais provincias={provincias} />
       {enDiscusion === 0 ? (
         <Vacio>
-          Un aporte se empieza a discutir cuando junta {R.MINIMO_OPINIONES} opiniones. Cuando el
-          primero llegue, acá vas a ver en cuántos cuenta cada región.
+          Para comparar entre regiones hacen falta {R.MINIMO_OPINIONES} opiniones y al menos dos
+          regiones con cinco cada una. Una necesidad local se puede investigar desde ahora.
         </Vacio>
       ) : null}
       <ul>
@@ -100,11 +107,11 @@ export function ElPaisQueFalta({
             key={r.region}
             region={r}
             enDiscusion={enDiscusion}
-            tuya={miRegion === r.region}
+            tuya={abierta && miRegion === r.region}
           />
         ))}
       </ul>
-      {miRegion === null ? (
+      {abierta && miRegion === null ? (
         <EnlaceVer href={`${MIRAR_HREF}?provincia=elegir`}>
           Contá de qué provincia sos en Mirar, para ver dónde falta tu respuesta →
         </EnlaceVer>

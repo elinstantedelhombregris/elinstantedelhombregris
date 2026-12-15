@@ -33,7 +33,7 @@ const router: RouterType = Router();
 router.use(optionalAuthenticate);
 
 /**
- * Los parecidos se piden mientras alguien escribe, así que el techo es más
+ * Los parecidos se buscan a pedido. El techo es más
  * holgado que el de publicar (`anonSubmitRateLimit`, 30 por hora): una escuela
  * entera detrás de una misma conexión tiene que poder usarlo. Si se pasa, la
  * pantalla sigue sin parecidos; no se pierde nada.
@@ -67,7 +67,7 @@ router.get('/', async (req, res, next) => {
         'No encontramos esa campaña. Puede que todavía no esté abierta.',
       );
     }
-    const datos = await repo.leer(campana.id, await quienMira(req));
+    const datos = await repo.leer(campana, await quienMira(req));
     const vision: VisionCampana = armarVision(campana, datos, new Date());
     res.set('Cache-Control', 'no-store').json({ data: vision });
   } catch (e) {

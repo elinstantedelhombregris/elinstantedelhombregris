@@ -75,12 +75,18 @@ router.delete('/invitaciones/:id', authenticate, async (req, res, next) => {
     next(e);
   }
 });
+async function edicionDeRevision(id: string, numero: unknown) {
+  const pedida = z.coerce.number().int().positive().optional().parse(numero);
+  const c = await new CampanasRepository(getDb()).porId(id, undefined, pedida);
+  if (!c?.edicion)
+    throw new HttpError(404, 'CAMPANA_NO_DISPONIBLE', 'No encontramos esa edición pública.');
+  return c.edicion;
+}
 router.get('/campanas/:id/revisiones', async (req, res, next) => {
   try {
     const id = z.string().uuid().parse(req.params.id);
-    if (!(await new CampanasRepository(getDb()).porId(id)))
-      throw new HttpError(404, 'CAMPANA_NO_DISPONIBLE', 'No encontramos esa campaña pública.');
-    res.set('Cache-Control', 'no-store').json({ data: await repo().correcciones(id) });
+    const edicion = await edicionDeRevision(id, req.query.edicion);
+    res.set('Cache-Control', 'no-store').json({ data: await repo().correcciones(id, edicion) });
   } catch (e) {
     next(e);
   }
@@ -89,12 +95,19 @@ router.post('/campanas/:id/revisiones', authenticate, async (req, res, next) => 
   try {
     const id = z.string().uuid().parse(req.params.id);
     const v = revisionDevolucionSchema.parse(req.body);
-    const revision = await repo().corregir(id, usuarioAutenticado(req).id, v.idLocal, v.texto);
+    const edicion = await edicionDeRevision(id, req.query.edicion);
+    const revision = await repo().corregir(
+      id,
+      usuarioAutenticado(req).id,
+      v.idLocal,
+      v.texto,
+      edicion,
+    );
     if (!revision)
       throw new HttpError(
         403,
         'PARTICIPACION_REQUERIDA',
-        'Asociá tu aporte a la cuenta antes de pedir una revisión de esta devolución.',
+        'Para revisar una devolución publicada necesitás un aporte de esa edición asociado a tu cuenta.',
       );
     res.status(201).json({ data: { id: revision } });
   } catch (e) {

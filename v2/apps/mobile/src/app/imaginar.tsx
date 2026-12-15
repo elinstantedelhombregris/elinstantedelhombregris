@@ -1,7 +1,3 @@
-import { TemaIdeal } from '@/components/civic/TemaIdeal';
-import { GestionAporteIdeal } from '@/components/civic/GestionAporteIdeal';
-import { CabeceraIdeal } from '@/components/civic/CabeceraIdeal';
-import { Eleccion } from '@/components/civic/EleccionIdeal';
 import {
   CONTRATO_SENAL,
   TEXTO_CESION_LICENCIA,
@@ -15,7 +11,7 @@ import * as WebBrowser from 'expo-web-browser';
 import { useEffect, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Platform, ScrollView, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { BotonTinta, GranoPapel, PapelCard, TituloAnton } from '@/components/papel';
+
 import {
   IDEAL_API,
   borradoresIdeales,
@@ -41,6 +37,11 @@ import {
   type LecturaCampana,
 } from '@/civic/ideal-aporte';
 import { bloqueDeExito, esCampanaNacional, leyendaDelContador } from '@/civic/ideal-textos';
+import { CabeceraIdeal } from '@/components/civic/CabeceraIdeal';
+import { Eleccion } from '@/components/civic/EleccionIdeal';
+import { GestionAporteIdeal } from '@/components/civic/GestionAporteIdeal';
+import { TemaIdeal } from '@/components/civic/TemaIdeal';
+import { BotonTinta, GranoPapel, PapelCard, TituloAnton } from '@/components/papel';
 import { TINTA_50 } from '@/theme/tokens';
 
 const CARGANDO: LecturaCampana = { tipo: 'cargando' };
@@ -88,23 +89,30 @@ export default function ImaginarIdeal() {
 
   // La campaña que corresponde a este borrador: la elegida, la del envío ya confirmado, o la nacional.
   const aLeer = campanaALeer(b);
+  const edicionEnviada = b.envio?.edicion;
+  const enlaceDevolucion =
+    aLeer && edicionEnviada && IDEAL_API
+      ? `${IDEAL_API}/campanas/${encodeURIComponent(aLeer)}/devolucion?edicion=${edicionEnviada}`
+      : null;
   useEffect(() => {
     if (aLeer === null) return;
     let vivo = true;
-    void leerCampanaIdeal(aLeer).then((resultado) => {
+    void leerCampanaIdeal(aLeer, edicionEnviada).then((resultado) => {
       if (!vivo) return;
       setLeida({ pedida: aLeer, lectura: resultado });
       // Una campaña elegida a mano recuerda la edición con la que se empezó a escribir. La nacional
       // no: su edición se lee siempre de la campaña al publicar y nunca se guarda en el teléfono.
       if (resultado.tipo === 'ok' && !esCampanaNacional(resultado.campana))
         setB((x) =>
-          x.envio || x.edicion !== null ? x : { ...x, edicion: resultado.campana.revision },
+          x.envio || x.edicion !== null
+            ? x
+            : { ...x, edicion: resultado.campana.edicion ?? resultado.campana.revision },
         );
     });
     return () => {
       vivo = false;
     };
-  }, [aLeer, intento]);
+  }, [aLeer, edicionEnviada, intento]);
   const lectura =
     aLeer !== null && (leida.pedida === aLeer || lecturaCoincide(aLeer, leida.lectura))
       ? leida.lectura
@@ -267,6 +275,15 @@ export default function ImaginarIdeal() {
                   }}
                 />
               )}
+              {enlaceDevolucion ? (
+                <BotonTinta
+                  etiqueta="Ver el avance y la devolución"
+                  variante="fantasma"
+                  onPress={() => {
+                    void WebBrowser.openBrowserAsync(enlaceDevolucion);
+                  }}
+                />
+              ) : null}
               <BotonTinta etiqueta="Sumar otro aporte" variante="fantasma" onPress={sumarOtro} />
             </PapelCard>
           )}
@@ -298,7 +315,9 @@ export default function ImaginarIdeal() {
                     <BotonTinta
                       etiqueta="Seguir con la edición actual"
                       variante="fantasma"
-                      onPress={() => setB((x) => ({ ...x, edicion: null }))}
+                      onPress={() => {
+                        setB((x) => ({ ...x, edicion: null }));
+                      }}
                     />
                   )}
                 </View>
@@ -329,14 +348,21 @@ export default function ImaginarIdeal() {
               {leyendaDelContador(b.texto.length, b)}
             </Text>
             {!b.envio && (
-              <TemaIdeal valor={b.tema} cambiar={(tema) => setB((x) => ({ ...x, tema }))} />
+              <TemaIdeal
+                valor={b.tema}
+                cambiar={(tema) => {
+                  setB((x) => ({ ...x, tema }));
+                }}
+              />
             )}
             {!b.envio && (
               <>
                 <Eleccion
                   texto="Estoy ayudando a otra persona a aportar"
                   valor={b.modo === 'asistido'}
-                  cambiar={(x) => setB((v) => ({ ...v, modo: x ? 'asistido' : 'personal' }))}
+                  cambiar={(x) => {
+                    setB((v) => ({ ...v, modo: x ? 'asistido' : 'personal' }));
+                  }}
                 />
                 {b.modo === 'asistido' && (
                   <Eleccion

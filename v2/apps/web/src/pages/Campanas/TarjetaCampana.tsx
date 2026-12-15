@@ -1,3 +1,4 @@
+import { recibeAportes } from '@v2/shared';
 import { ArrowUpRight, CalendarDays } from 'lucide-react';
 import { Link } from 'wouter';
 
@@ -23,8 +24,12 @@ export function TarjetaCampana({
 }) {
   const ejemplo = esEjemploLocal(c);
   const nacional = esCampanaNacional(c);
-  const abierta = c.estado === 'abierta';
-  const estado = ejemplo ? 'Ejemplo local' : rotuloDeEstado(c.estado);
+  const abierta = recibeAportes(c);
+  const estado = ejemplo
+    ? 'Ejemplo local'
+    : c.estado === 'abierta' && !abierta
+      ? 'Recepción finalizada'
+      : rotuloDeEstado(c.estado);
   return (
     <article
       className={`border-tinta relative flex min-w-0 flex-col border ${destacada ? 'bg-papel-crudo px-6 py-8 sm:px-9 sm:py-10' : 'bg-papel p-6'}`}
@@ -53,7 +58,7 @@ export function TarjetaCampana({
           >
             {c.contrato.pregunta}
           </p>
-          {nacional ? (
+          {nacional && abierta ? (
             <p className="text-tinta-75 mt-4 max-w-[720px] text-sm leading-relaxed">
               Si no elegís otra campaña, tu aporte entra en esta.
             </p>

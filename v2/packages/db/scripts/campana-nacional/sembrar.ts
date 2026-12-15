@@ -15,7 +15,7 @@
  *
  * Nace en `revision 1` y `abierta`, sin pasar por borrador: la edición 1 que se
  * escribe es la que ya recibe aportes (un aporte entra solo si su edición es la
- * revisión vigente y la campaña está abierta).
+ * edición vigente y la campaña está abierta).
  */
 import { sql } from 'drizzle-orm';
 
@@ -56,7 +56,9 @@ export async function resolverResponsable(db: Db, username: string): Promise<Res
   }
   const cuenta = r.rows[0];
   if (r.rows.length > 1 || !cuenta) {
-    throw new ErrorDeSiembra(`Hay más de una cuenta con el usuario «${username}». No se eligió ninguna.`);
+    throw new ErrorDeSiembra(
+      `Hay más de una cuenta con el usuario «${username}». No se eligió ninguna.`,
+    );
   }
   if (!cuenta.is_active) {
     throw new ErrorDeSiembra(`La cuenta «${username}» no está activa.`);
@@ -73,12 +75,13 @@ type CampanaExistente = {
   id: string;
   creador_id: number;
   revision: number;
+  edicion: number;
   estado: string;
 };
 
 async function leerCampana(db: Db, slug: string): Promise<CampanaExistente | undefined> {
   const r = await db.execute<CampanaExistente>(
-    sql`select id, creador_id, revision, estado from campanas where slug = ${slug}`,
+    sql`select id, creador_id, revision, edicion, estado from campanas where slug = ${slug}`,
   );
   return r.rows[0];
 }
@@ -86,7 +89,13 @@ async function leerCampana(db: Db, slug: string): Promise<CampanaExistente | und
 export type ResultadoSiembra =
   | { resultado: 'a_crear'; contrato: ContratoCampana }
   | { resultado: 'creada'; campanaId: string; contrato: ContratoCampana }
-  | { resultado: 'ya_existe'; campanaId: string; revision: number; estado: string };
+  | {
+      resultado: 'ya_existe';
+      campanaId: string;
+      revision: number;
+      edicion: number;
+      estado: string;
+    };
 
 export interface OpcionesSiembra {
   username: string;
@@ -112,6 +121,7 @@ function resultadoDeExistente(
     resultado: 'ya_existe',
     campanaId: existente.id,
     revision: existente.revision,
+    edicion: existente.edicion,
     estado: existente.estado,
   };
 }
@@ -155,11 +165,15 @@ export async function sembrarCampanaNacional(
   // Se vuelve a leer siempre: si otra corrida ganó la carrera, esta no creó nada.
   const final = await leerCampana(db, slug);
   if (!final) {
-    throw new ErrorDeSiembra('La campaña no quedó en la base después de escribirla. Revisá antes de volver a correr.');
+    throw new ErrorDeSiembra(
+      'La campaña no quedó en la base después de escribirla. Revisá antes de volver a correr.',
+    );
   }
   if (creada) {
     if (final.id !== creada.campana_id || final.creador_id !== responsable.id) {
-      throw new ErrorDeSiembra('La campaña que quedó en la base no es la que se escribió. Revisá antes de volver a correr.');
+      throw new ErrorDeSiembra(
+        'La campaña que quedó en la base no es la que se escribió. Revisá antes de volver a correr.',
+      );
     }
     return { resultado: 'creada', campanaId: final.id, contrato };
   }

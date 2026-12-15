@@ -11,13 +11,15 @@
 import { REGIONES, type Region } from '../regiones.js';
 
 export const REGLAS_DE_VISION = {
+  /** Versión 2 exige el mismo piso de acuerdo en el total que en cada región. */
+  VERSION: 2,
   /** Opiniones («Yo también» + «Yo no») para que un aporte entre en la visión. */
   MINIMO_OPINIONES: 20,
   /** Opiniones de una región para que la región «cuente» en un aporte. */
   OPINIONES_POR_REGION: 5,
   /** Regiones que tienen que contar para que un aporte entre en la visión. */
   MINIMO_REGIONES: 2,
-  /** Acuerdo que exige «Lo que nos une» en cada región que cuenta. */
+  /** Piso de acuerdo en el conjunto y en cada región que cuenta. */
   ACUERDO_QUE_UNE: 0.7,
   /** «Donde no coincidimos»: partido al medio… */
   DIVIDE_DESDE: 0.4,
@@ -100,18 +102,18 @@ export function leerAporte(c: ConteoDeAporte): LecturaDeAporte {
   const peor = validas.length ? Math.min(...validas) : null;
   const mejor = validas.length ? Math.max(...validas) : null;
   const enDiscusion = opiniones >= R.MINIMO_OPINIONES && validas.length >= R.MINIMO_REGIONES;
-  const une = enDiscusion && validas.every((a) => a >= R.ACUERDO_QUE_UNE);
+  // Quienes omiten provincia siguen contando en el acuerdo general.
+  const une =
+    enDiscusion && acuerdo >= R.ACUERDO_QUE_UNE && validas.every((a) => a >= R.ACUERDO_QUE_UNE);
   const divide =
     enDiscusion &&
     !une &&
     ((acuerdo >= R.DIVIDE_DESDE && acuerdo <= R.DIVIDE_HASTA) ||
-      (peor !== null && mejor !== null && mejor - peor >= R.DIVIDE_DISTANCIA));
+      (peor !== null && mejor !== null && mejor - peor + Number.EPSILON >= R.DIVIDE_DISTANCIA));
   // Los umbrales de la visión valen para todas sus secciones (spec §5): diez
   // comparaciones no alcanzan si el aporte todavía no tiene veinte opiniones.
   const prioridad =
-    enDiscusion &&
-    acuerdo >= R.ACUERDO_PARA_PRIORIDAD &&
-    c.comparaciones >= R.MINIMO_COMPARACIONES
+    enDiscusion && acuerdo >= R.ACUERDO_PARA_PRIORIDAD && c.comparaciones >= R.MINIMO_COMPARACIONES
       ? (c.primero + 1) / (c.comparaciones + 2)
       : null;
   return {

@@ -116,9 +116,11 @@ export function Mirar() {
     turno.current += 1;
     const mio = turno.current;
     setAviso(null);
-    void opinion.opinar({ id: actual.tarjeta.id, valor, provinciaId }).then((r) => {
-      if (r && mio === turno.current) setAviso({ valor, ...r });
-    });
+    void opinion
+      .opinar({ id: actual.tarjeta.id, valor, provinciaId, textoVisto: actual.tarjeta.texto })
+      .then((r) => {
+        if (r && mio === turno.current) setAviso({ valor, ...r });
+      });
     despachar({ tipo: 'respondio', valor });
     setSaliendo(valor);
   };
@@ -143,7 +145,7 @@ export function Mirar() {
       e.preventDefault();
       responder(valor);
     } else if (
-      e.key === 'Enter' &&
+      (e.key === 'Enter' || e.key === ' ') &&
       e.target instanceof HTMLElement &&
       e.target.hasAttribute('data-foco')
     ) {
@@ -191,8 +193,9 @@ export function Mirar() {
       const vistos = tanda.vistos;
       return (
         <FinDeTanda
-          miradas={vistos.length}
-          acuerdos={vistos.filter((v) => v.valor === 'acuerdo').map((v) => v.tarjeta)}
+          vistos={vistos}
+          pendientes={opinion.pendientes}
+          sinGuardar={opinion.sinGuardar}
           yaAporto={servidor.yaAporto}
           pidiendo={pedido.pidiendo}
           onOtra={() => {
@@ -287,9 +290,22 @@ export function Mirar() {
             </span>
           ) : null}
         </div>
+        {actual?.tipo === 'aporte' && !preguntar && provinciaId !== null && (
+          <button
+            type="button"
+            className="text-tinta-75 min-h-11 self-start text-sm underline"
+            onClick={() => {
+              recordarProvincia(null);
+              setProvincia(null);
+            }}
+          >
+            Contestar sin indicar mi provincia
+          </button>
+        )}
         {contenido()}
         <AvisoPendientes
-          perdidas={opinion.perdidas}
+          pendientes={opinion.pendientes}
+          sinGuardar={opinion.sinGuardar}
           onReintentar={() => {
             void opinion.reintentar();
           }}

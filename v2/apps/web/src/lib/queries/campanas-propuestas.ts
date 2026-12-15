@@ -34,7 +34,7 @@ export const PROPONER_HREF = '/campanas/proponer';
  */
 export type CampanaDeLista = Pick<
   CampanaPublica,
-  'id' | 'slug' | 'revision' | 'estado' | 'contrato' | 'actualizadaEn'
+  'id' | 'slug' | 'revision' | 'edicion' | 'estado' | 'contrato' | 'actualizadaEn'
 > &
   Partial<Pick<CampanaPublica, 'impulso' | 'impulsadaPorMi' | 'historial'>>;
 

@@ -19,8 +19,8 @@ export function fechaCampana(fecha: string) {
  * El enlace para sumar un aporte a esta campaña. Lleva la edición vigente: con otra, el servidor
  * rechaza el aporte por `CAMPANA_CAMBIADA`.
  */
-export function enlaceParticiparCampana(c: Pick<CampanaPublica, 'slug' | 'revision'>) {
-  return aportarHref({ campana: c.slug, edicion: c.revision });
+export function enlaceParticiparCampana(c: Pick<CampanaPublica, 'slug' | 'revision' | 'edicion'>) {
+  return aportarHref({ campana: c.slug, edicion: c.edicion ?? c.revision });
 }
 /** Cómo se puede participar, en palabras de quien lee. */
 export const CANALES_ROTULO: Record<string, string> = {

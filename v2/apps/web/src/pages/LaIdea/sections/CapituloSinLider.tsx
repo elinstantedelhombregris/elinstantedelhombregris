@@ -22,9 +22,7 @@ export function CapituloSinLider() {
       <div className="mx-auto max-w-[1100px] px-5 py-20 min-[961px]:px-10">
         <Kicker className="text-violeta-claro mb-5">Capítulo III</Kicker>
         <h2 className="font-anton riso-hover mb-10 text-[clamp(36px,4.6vw,64px)] leading-none">
-          Nadie viene a salvarte.
-          <br />
-          Por diseño.
+          ¿Quién puede seguir si mañana falta quien empezó?
         </h2>
 
         <div className="bg-oscuro-borde border-oscuro-borde grid grid-cols-3 gap-px border max-[960px]:grid-cols-1">
@@ -43,8 +41,8 @@ export function CapituloSinLider() {
         <div className="border-oscuro-borde mt-12 flex flex-wrap items-center justify-between gap-5 border-t pt-8">
           <div>
             <p className="text-oscuro-secundario max-w-[520px] text-pretty text-[17px] leading-relaxed">
-              Si terminaste los tres capítulos esperando el nombre de un candidato, volvé al
-              primero. Si en cambio te quedó algo por decir — hay un mapa esperándote.
+              ¿Qué cuidarías en tu barrio, incluso con alguien que piensa distinto? Si querés,
+              contalo en una frase.
             </p>
             {vocesQuery.data ? (
               <p className="font-space text-oscuro-meta mt-3 text-[11px] uppercase tracking-[0.12em]">

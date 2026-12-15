@@ -1,7 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 
-import { CITA_LA_IDEA, PROHIBICIONES } from '../../quien-data';
+import { CITA_LA_IDEA, FACULTADES } from '../../quien-data';
 import { LaSemillaNoEsMia } from '../LaSemillaNoEsMia';
 
 describe('LaSemillaNoEsMia', () => {
@@ -15,11 +15,11 @@ describe('LaSemillaNoEsMia', () => {
     );
   });
 
-  it('las cinco prohibiciones están todas: es un contrato, no una declaración', () => {
+  it('distingue las facultades del equipo de los compromisos pendientes', () => {
     render(<LaSemillaNoEsMia />);
 
-    expect(PROHIBICIONES).toHaveLength(5);
-    for (const item of PROHIBICIONES) {
+    expect(FACULTADES).toHaveLength(5);
+    for (const item of FACULTADES) {
       expect(screen.getByText(item.sello)).toBeInTheDocument();
       expect(screen.getByText(item.cuerpo)).toBeInTheDocument();
     }

@@ -3,7 +3,7 @@ import { EnlaceVer } from './piezas';
 import { aportarHref } from '~/lib/participacion/aportar';
 
 /**
- * El paso siguiente de un aporte que ya encontró acuerdo (spec §6, las capas): cómo está
+ * El paso siguiente de cualquier aporte (spec §6, las capas): cómo está
  * hoy, quién puede y cómo lo hacemos. La ficha nace vinculada al aporte con «inspira».
  */
 export function SeguiConstruyendo({ aporteId }: { aporteId: string }) {
@@ -13,8 +13,11 @@ export function SeguiConstruyendo({ aporteId }: { aporteId: string }) {
         <span aria-hidden className="group-open:rotate-90 motion-safe:transition-transform">
           ›
         </span>
-        Seguí construyendo
+        Investigar esto
       </summary>
+      <p className="text-tinta-75 my-2 text-sm">
+        Podés investigar aunque no estés de acuerdo. Un hecho local se publica por separado.
+      </p>
       <ul className="border-violeta ml-1 flex flex-col border-l-2 pl-4">
         <li>
           <EnlaceVer href={aportarHref({ modo: 'directo' })}>

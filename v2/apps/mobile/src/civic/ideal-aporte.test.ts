@@ -1,5 +1,5 @@
 import { SLUG_CAMPANA_NACIONAL, contribucionSchema } from '@v2/shared';
-import { describe, expect, it } from 'vitest';
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 
 import { campanaDe } from './campana-de-prueba';
 import {
@@ -30,6 +30,12 @@ import type { BorradorIdeal } from './ideal';
 const ID_A = '34b57499-a167-4dda-ae15-f0e0c3c67720';
 const ID_B = '0b6f6f3e-98a1-4d1f-9d0f-6b7d0b6f1c22';
 const AHORA = new Date('2026-10-09T15:00:00.000Z');
+beforeAll(() => {
+  vi.useFakeTimers({ now: AHORA });
+});
+afterAll(() => {
+  vi.useRealTimers();
+});
 
 const nacional = (cambios: Parameters<typeof campanaDe>[0] = {}) =>
   campanaDe({
@@ -132,6 +138,18 @@ describe('Cargando no es cerrado', () => {
 
 describe('Campaña elegida a mano', () => {
   const elegida = { porDefecto: false, sinCampana: false };
+  it('los cambios de fase conservan la edición y se respeta el cierre de recepción', () => {
+    const c = campanaDe({ edicion: 2, revision: 5 });
+    expect(resolverDestino({ ...elegida, edicion: 2, lectura: ok(c) })).toMatchObject({
+      tipo: 'campana',
+      edicion: 2,
+    });
+    c.contrato.fases[0].fecha = '2026-10-08';
+    expect(resolverDestino({ ...elegida, edicion: 2, lectura: ok(c) })).toMatchObject({
+      tipo: 'bloqueado',
+      motivo: 'cerrada',
+    });
+  });
 
   it('abierta y en la edición con la que se empezó: se publica ahí', () => {
     const c = campanaDe({ revision: 2 });

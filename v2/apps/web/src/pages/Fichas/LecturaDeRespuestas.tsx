@@ -10,11 +10,13 @@ function apoyoEnCastellano(apoyo: number | null): string {
 }
 
 function resumenDeParticipacion({ participantes, incluidos }: AnalisisOpiniones): string {
-  if (participantes === 0) return 'Todavía nadie vio ni respondió estas afirmaciones.';
+  if (participantes === null || incluidos === null)
+    return 'Recuentos protegidos para evitar identificar grupos chicos.';
+  if (participantes === 0) return 'Todavía no hay registros de exposición ni respuestas.';
   const vieron =
     participantes === 1
-      ? '1 cuenta vio o respondió estas afirmaciones.'
-      : `${participantes} cuentas vieron o respondieron estas afirmaciones.`;
+      ? 'En 1 cuenta apareció o se respondió alguna de estas afirmaciones.'
+      : `En ${participantes} cuentas apareció o se respondió alguna de estas afirmaciones.`;
   if (incluidos === 0)
     return `${vieron} Ninguna respondió lo suficiente como para entrar en la lectura por grupos.`;
   return `${vieron} ${incluidos === 1 ? '1 respondió' : `${incluidos} respondieron`} lo suficiente como para entrar en la lectura por grupos.`;
@@ -69,8 +71,7 @@ export function LecturaDeRespuestas({
         </h4>
         <p className="mt-3 text-sm leading-relaxed">
           El indicador de apoyo distribuido va de 0 a 1 y es alto solo cuando los dos grupos
-          coinciden en estar de acuerdo; sirve para comparar afirmaciones dentro de esta lectura y
-          no es una votación.
+          coinciden en estar de acuerdo. Sirve para comparar afirmaciones dentro de esta lectura.
         </p>
         {analisis.condiciones.length ? (
           <ul className="mt-3 space-y-2 text-sm">
@@ -83,8 +84,8 @@ export function LecturaDeRespuestas({
           </ul>
         ) : null}
         <p className="text-tinta-75 mt-3 text-sm leading-relaxed">
-          El pase cuenta como respuesta; la ausencia no se interpreta como acuerdo. Los grupos son
-          una hipótesis de esta ficha y no una identidad política ni una representación del país.
+          Un pase o una ausencia no cuentan como acuerdo ni desacuerdo. Los grupos son una hipótesis
+          de esta ficha y no una identidad política ni una representación del país.
         </p>
         <details className="mt-3">
           <summary className="min-h-11 cursor-pointer py-3 text-sm underline">

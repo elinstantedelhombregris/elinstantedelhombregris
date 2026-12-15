@@ -1,6 +1,7 @@
 import { sql } from 'drizzle-orm';
 import {
   check,
+  date,
   index,
   integer,
   jsonb,
@@ -26,6 +27,8 @@ export const campanas = pgTable(
       .references(() => users.id),
     idLocal: uuid('id_local').notNull(),
     revision: integer('revision').notNull().default(1),
+    edicion: integer('edicion').notNull().default(1),
+    ultimaRevisionAnterior: integer('ultima_revision_anterior').notNull().default(0),
     estado: text('estado').$type<EstadoCampana>().notNull().default('borrador'),
     contrato: jsonb('contrato').$type<ContratoCampana>().notNull(),
     creadaEn: timestamp('creada_en', { withTimezone: true }).notNull().defaultNow(),
@@ -48,9 +51,11 @@ export const campanaEdiciones = pgTable(
       .notNull()
       .references(() => campanas.id, { onDelete: 'cascade' }),
     revision: integer('revision').notNull(),
+    edicion: integer('edicion').notNull().default(1),
     contrato: jsonb('contrato').$type<ContratoCampana>().notNull(),
     estado: text('estado').notNull(),
     motivo: text('motivo').notNull(),
+    nuevaFechaDevolucion: date('nueva_fecha_devolucion'),
     fecha: timestamp('fecha', { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [unique('campana_edicion_unique').on(t.campanaId, t.revision)],

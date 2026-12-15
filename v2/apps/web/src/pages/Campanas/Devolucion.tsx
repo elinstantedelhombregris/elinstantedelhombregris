@@ -2,7 +2,9 @@ import { useQueryClient } from '@tanstack/react-query';
 import { useRef, useState } from 'react';
 import { Link } from 'wouter';
 
-import { esEjemploLocal, fechaCampana } from './presentacion';
+import { Avances } from './Avances';
+import { DevolucionPendiente } from './DevolucionPendiente';
+import { esEdicionAnterior } from './presentacion';
 import { RevisarDevolucion } from './RevisarDevolucion';
 
 import type { CampanaPublica, DevolucionCampanaInput } from '@v2/shared';
@@ -102,21 +104,54 @@ export function Devolucion({ campana }: { campana: CampanaPublica }) {
           ))}
         </div>
       ) : (
-        <p className="mt-4">
-          {esEjemploLocal(campana)
-            ? 'Todavía no hay una devolución publicada.'
-            : `La devolución está prevista para el ${fechaCampana(campana.contrato.fechaDevolucion)}. Todavía no fue publicada.`}
-        </p>
+        <DevolucionPendiente campana={campana} />
       )}
+      <Avances campana={campana} />
+      <details className="mt-6 text-sm leading-relaxed">
+        <summary className="cursor-pointer font-semibold">
+          Si hay un pedido a una autoridad, ¿cómo se sigue?
+        </summary>
+        <p className="mt-3">
+          Esta devolución es la lectura del equipo. Un pedido a una autoridad requiere una decisión
+          aparte. Participar en la campaña no equivale a firmarlo.
+        </p>
+        <ul className="mt-3 list-disc space-y-2 pl-5">
+          <li>
+            Si la respuesta es parcial, publicamos qué puntos cubre y pedimos precisión sobre los
+            demás.
+          </li>
+          <li>
+            Si la autoridad rechaza el pedido, publicamos sus motivos y evaluamos otras vías cívicas
+            disponibles.
+          </li>
+          <li>
+            Si vence el plazo, revisamos el canal y la constancia de recepción antes de informar que
+            aún no hubo respuesta. El silencio no indica acuerdo ni rechazo.
+          </li>
+        </ul>
+        <p className="mt-3">
+          En paralelo, podemos verificar datos o probar una acción local voluntaria y compartir qué
+          aprendimos.
+        </p>
+      </details>
       <p role="status" className="mt-4 text-sm">
         {publicada ? 'Publicamos la devolución. Ya la puede leer cualquiera en esta página.' : ''}
       </p>
-      {campana.puedoEditar && (campana.estado !== 'borrador' || intento.current !== null) ? (
+      {campana.puedoEditar &&
+      ((campana.estado === 'en_devolucion' && !esEdicionAnterior(campana)) ||
+        intento.current !== null) ? (
         <div className="mt-8 border p-5">
           <h3 className="font-anton text-2xl">Publicar la devolución</h3>
           <p className="mt-3 text-sm">
-            Contá lo que aprendieron y hasta dónde llega esa lectura. Enlazá fuentes; no copies
-            textos reservados o retirados.
+            Contá lo que aprendieron y hasta dónde llega esa lectura. Si hay aportes públicos con
+            licencia en esta edición, enlazá al menos uno. Evitá copiar textos reservados o
+            retirados.
+          </p>
+          <p className="mt-3 text-sm">
+            Si hubo un pedido público, indicá a quién llegó, por qué vía, en qué fecha y con qué
+            constancia. Distinguí una respuesta parcial de un rechazo. Sólo informá falta de
+            respuesta si se confirmó la recepción, se revisó el canal y venció el plazo. Contá qué
+            vía cívica sigue abierta y qué puede hacer la comunidad por su cuenta.
           </p>
           <label className="mt-4 block">
             Lectura del equipo
@@ -192,7 +227,12 @@ export function Devolucion({ campana }: { campana: CampanaPublica }) {
         </div>
       ) : null}
       {campana.devoluciones.length ? (
-        <RevisarDevolucion id={campana.id} responsable={campana.puedoEditar} />
+        <RevisarDevolucion
+          key={campana.edicion ?? campana.revision}
+          id={campana.id}
+          edicion={campana.edicion ?? campana.revision}
+          responsable={campana.puedoEditar}
+        />
       ) : null}
     </section>
   );

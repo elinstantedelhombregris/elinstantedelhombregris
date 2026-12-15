@@ -1,11 +1,10 @@
-import { type CampanaPublica } from '@v2/shared';
+import { recibeAportes, type CampanaPublica } from '@v2/shared';
 import { useFocusEffect, useRouter } from 'expo-router';
 import * as WebBrowser from 'expo-web-browser';
 import { useCallback, useState } from 'react';
 import { Alert, ScrollView, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { CabeceraIdeal } from '@/components/civic/CabeceraIdeal';
-import { BotonTinta, GranoPapel, Kicker, PapelCard, TituloAnton } from '@/components/papel';
+
 import {
   IDEAL_API,
   borrarIdeal,
@@ -21,6 +20,8 @@ import {
   ordenarCampanas,
   rotuloEtapa,
 } from '@/civic/ideal-textos';
+import { CabeceraIdeal } from '@/components/civic/CabeceraIdeal';
+import { BotonTinta, GranoPapel, Kicker, PapelCard, TituloAnton } from '@/components/papel';
 
 export default function CampanasIdeales() {
   const router = useRouter();
@@ -49,7 +50,7 @@ export default function CampanasIdeales() {
     };
   }, []);
   useFocusEffect(cargar);
-  const borrar = (id: string) =>
+  const borrar = (id: string) => {
     Alert.alert(
       'Borrar del teléfono',
       'Si ya lo publicaste, sigue publicado. Si borrás esta copia, no vas a poder corregirlo ni retirarlo desde esta app.',
@@ -62,11 +63,14 @@ export default function CampanasIdeales() {
             void borrarIdeal(id)
               .then(() => borradoresIdeales())
               .then(setBorradores)
-              .catch(() => setError('No pudimos borrar la copia de este teléfono.'));
+              .catch(() => {
+                setError('No pudimos borrar la copia de este teléfono.');
+              });
           },
         },
       ],
     );
+  };
   return (
     <View className="bg-papel flex-1">
       <GranoPapel />
@@ -123,12 +127,12 @@ export default function CampanasIdeales() {
                     ni recibe aportes.
                   </Text>
                 )}
-                {c.estado === 'abierta' && !ejemplo && (
+                {recibeAportes(c) && !ejemplo && (
                   <BotonTinta
                     etiqueta="Sumar mi aporte"
-                    onPress={() =>
-                      router.push({ pathname: '/imaginar', params: { campana: c.id } })
-                    }
+                    onPress={() => {
+                      router.push({ pathname: '/imaginar', params: { campana: c.id } });
+                    }}
                   />
                 )}
                 <BotonTinta
@@ -144,7 +148,12 @@ export default function CampanasIdeales() {
           })}
         </View>
         <View className="mt-7">
-          <BotonTinta etiqueta="Imaginar mi Argentina" onPress={() => router.push('/imaginar')} />
+          <BotonTinta
+            etiqueta="Imaginar mi Argentina"
+            onPress={() => {
+              router.push('/imaginar');
+            }}
+          />
         </View>
         <TituloAnton tamano="md" className="mt-9">
           Mis borradores.
@@ -167,12 +176,16 @@ export default function CampanasIdeales() {
               <BotonTinta
                 etiqueta="Retomar"
                 variante="fantasma"
-                onPress={() => router.push({ pathname: '/imaginar', params: { borrador: b.id } })}
+                onPress={() => {
+                  router.push({ pathname: '/imaginar', params: { borrador: b.id } });
+                }}
               />
               <BotonTinta
                 etiqueta="Borrar del teléfono"
                 variante="fantasma"
-                onPress={() => borrar(b.id)}
+                onPress={() => {
+                  borrar(b.id);
+                }}
               />
             </PapelCard>
           ))}

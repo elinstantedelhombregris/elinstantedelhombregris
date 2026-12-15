@@ -30,7 +30,9 @@ import {
 import { senalSchema } from '@v2/shared';
 import { Router, type Router as RouterType } from 'express';
 
+import { getConfig } from '../../lib/config.js';
 import { optionalAuthenticate } from '../../middleware/auth.js';
+import { pausaActiva } from '../../middleware/pausa-participacion.js';
 import { anonSubmitRateLimit } from '../../middleware/rate-limit.js';
 
 import {
@@ -183,6 +185,17 @@ router.get('/senales/:idPublico', async (req, res, next) => {
   try {
     const id = typeof req.params.idPublico === 'string' ? req.params.idPublico : '';
     const db = getDb();
+    if (!/^[a-f\d]{8}-(?:[a-f\d]{4}-){3}[a-f\d]{12}$/i.test(id)) {
+      res.status(404).json({ error: { code: 'NO_ESTA', message: 'No encontramos esa señal.' } });
+      return;
+    }
+    const pausa = getConfig().pausaParticipacion;
+    const esPropia = await new MiEspacioRepository(db).esPropio(
+      id,
+      req.user?.id,
+      await actorDelNavegador(req),
+    );
+    if (pausa && !esPropia) throw pausaActiva();
     const senal = await new SenalesRepository(db).porIdPublico(id);
     if (senal === null) {
       res.status(404).json({
@@ -200,8 +213,8 @@ router.get('/senales/:idPublico', async (req, res, next) => {
     const adh = new AdhesionesRepository(db);
     const [porSenal, confirmaciones, respuestas] = await Promise.all([
       adh.porSenales([id], actorId),
-      new ConfirmacionesRepository(db).deSenal(id),
-      senal.clase === 'meta' ? adh.respuestasDe(id) : Promise.resolve([]),
+      pausa ? [] : new ConfirmacionesRepository(db).deSenal(id),
+      !pausa && senal.clase === 'meta' ? adh.respuestasDe(id) : Promise.resolve([]),
     ]);
 
     res.setHeader('Cache-Control', 'no-store');
@@ -209,11 +222,7 @@ router.get('/senales/:idPublico', async (req, res, next) => {
     res.json({
       data: {
         senal,
-        esPropia: await new MiEspacioRepository(db).esPropio(
-          id,
-          req.user?.id,
-          await actorDelNavegador(req),
-        ),
+        esPropia,
         adhesiones: adhesion,
         confirmaciones,
         respuestas,

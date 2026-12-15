@@ -35,7 +35,7 @@ afterEach(() => {
 });
 
 describe('despertar — se dispara desde los CTAs canónicos (§10.7)', () => {
-  it('escribir en la portada y tocar «Seguir» despierta el sitio', () => {
+  it('escribir en la portada y tocar «Escribir una idea» despierta el sitio', () => {
     render(
       <>
         <HeroBasta />
@@ -46,14 +46,14 @@ describe('despertar — se dispara desde los CTAs canónicos (§10.7)', () => {
     expect(estaDespierto()).toBe(false);
     expect(screen.getByTestId('sonda')).toHaveTextContent('dormido');
 
-    // Sin texto, «Seguir» avisa y todavía no es una acción.
-    fireEvent.click(screen.getByRole('button', { name: 'Seguir' }));
+    // Sin texto, «Escribir una idea» avisa y todavía no es una acción.
+    fireEvent.click(screen.getByRole('button', { name: 'Escribir una idea' }));
     expect(estaDespierto()).toBe(false);
 
     fireEvent.change(screen.getByRole('textbox'), {
       target: { value: 'Que el tren llegue a mi pueblo.' },
     });
-    fireEvent.click(screen.getByRole('button', { name: 'Seguir' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Escribir una idea' }));
 
     expect(estaDespierto()).toBe(true);
     expect(window.localStorage.getItem(STORAGE_KEY)).toBe('1');

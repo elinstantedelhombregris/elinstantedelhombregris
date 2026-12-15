@@ -102,7 +102,7 @@ describe('Para revisar', () => {
       });
     });
   });
-  it('abrir y programar usan su estado con la revisión que se leyó', async () => {
+  it('abrir usa la revisión leída y no se ofrece programación automática', async () => {
     montar();
     fireEvent.click(await screen.findByRole('button', { name: 'Abrir' }));
     await waitFor(() => {
@@ -115,14 +115,7 @@ describe('Para revisar', () => {
     expect(
       await screen.findByText('«Plazas con sombra en Salta»: quedó abierta.'),
     ).toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Programar' }));
-    await waitFor(() => {
-      expect(m.escribir).toHaveBeenCalledWith(
-        'post',
-        ESTADO,
-        expect.objectContaining({ revision: 4, estado: 'programada' }),
-      );
-    });
+    expect(screen.queryByRole('button', { name: 'Programar' })).toBeNull();
   });
   it('sin campañas esperando, lo dice', async () => {
     m.revision = [];

@@ -17,19 +17,19 @@ export const ROLES: readonly RolRow[] = [
     num: '01',
     a: 'La ciudadanía',
     b: 'diseña.',
-    body: 'La que vive el país es la que sabe dónde duele. Vos soltás tu voz en el mapa; miles de voces convergen; de esa convergencia sale el mandato: el país pedido por escrito. Nadie interpreta lo que quisiste decir. Nadie firma en tu nombre.',
+    body: 'Vos sabés qué te hace falta. Alguien puede querer lo mismo y disentir con tu propuesta. Vamos a mostrar los acuerdos, las diferencias y lo que todavía no sabemos. Nadie firma en tu nombre.',
   },
   {
     num: '02',
     a: 'El Estado',
     b: 'administra.',
-    body: 'Técnicos que gestionan lo que la ciudadanía diseñó: miden, registran, protegen, garantizan que nada se caiga entre un gobierno y el siguiente. Gerentes del país, no dueños. Y con otro tablero: además del PBI, cuánta dignidad sostiene una persona, cuánta confianza circula entre vecinos, cuánta belleza funcional sale a la calle.',
+    body: 'Cada problema tiene una autoridad con facultades y límites. Antes de hacer un pedido, buscamos quién puede resolverlo y con qué recursos. Queremos saber a quién le mejora la vida y quién carga con el costo.',
   },
   {
     num: '03',
     a: 'La política',
     b: 'ejecuta.',
-    body: 'El que quiera un cargo firma el mandato ciudadano antes de pedirte el voto. Después ejecuta lo diseñado y rinde cuentas en público, con calendario. Empleada del diseño, no autora. Si no cumple, el mismo método la deja afuera.',
+    body: 'Si presentamos un pedido autorizado, publicamos a quién llegó, la fecha y la respuesta. Si no consta una respuesta, decimos hasta cuándo consultamos. Podemos seguir por las vías cívicas y hacer juntos lo que esté a nuestro alcance.',
   },
 ];
 
@@ -53,15 +53,15 @@ export interface SinLiderCard {
 
 export const SIN_LIDER: readonly SinLiderCard[] = [
   {
-    stamp: 'Sin líder',
-    body: 'Un líder es un punto único de falla: se compra, se cansa, se equivoca o se va. Acá decide el método, y al método no lo podés sobornar ni jubilar. Si mañana desaparece el que escribió todo esto, no cambia nada. Esa es la idea.',
+    stamp: 'Relevo',
+    body: 'Queremos que otro equipo pueda continuar sin pedirle permiso a Juan. Hoy dependemos de personas que coordinan, moderan y mantienen el sitio. Nos falta probar el relevo.',
   },
   {
     stamp: 'Sin partido',
-    body: 'Un partido necesita ganar elecciones, y para ganar necesita prometer lo que sea. Un método solo necesita funcionar. No competimos por los cargos: los condicionamos. El que quiera uno, firma el mandato.',
+    body: 'Podés disentir con los PLANes y participar igual. Un aporte, una opinión, una firma y ofrecer tu tiempo son decisiones distintas. Cada una requiere tu propia elección.',
   },
   {
-    stamp: 'Sin excusas',
-    body: 'La parte incómoda: si no hay nadie arriba, no queda a quién echarle la culpa. La ciudadanía diseña — entonces la ciudadanía responde. Tu silencio también firma.',
+    stamp: 'Decisión propia',
+    body: 'Tu silencio no firma nada. Si algo te preocupa, podés pasar, señalar un costo que se nos escapó o proponer una forma de comprobarlo. También podés cambiar de idea.',
   },
 ];

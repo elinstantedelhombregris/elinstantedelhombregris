@@ -14,7 +14,13 @@ const contrato = {
     { nombre: 'Lectura', salida: 'Se leen.', fecha: '2027-03-14' },
   ],
 } as unknown as ContratoCampana;
-const campana: CampanaDeVision = { id: 'c1', slug: 'mi-argentina-ideal', edicion: 1, contrato };
+const campana: CampanaDeVision = {
+  id: 'c1',
+  slug: 'mi-argentina-ideal',
+  edicion: 1,
+  estado: 'abierta',
+  contrato,
+};
 
 const provincias = PROVINCIAS_CANONICAS.map((p, i) => ({
   id: i + 1,
@@ -60,7 +66,7 @@ const AHORA = new Date('2026-10-20T12:00:00.000Z');
 describe('armarVision', () => {
   it('con la base en cero dice cero en todo y trae las 24 provincias y los temas', () => {
     const v = armarVision(campana, datos(), AHORA);
-    expect(v.cifras).toEqual({ personas: 0, opiniones: 0, provincias: 0 });
+    expect(v.cifras).toEqual({ personas: 0, opiniones: 0, pasos: 0, provincias: 0 });
     expect(v.enDiscusion).toBe(0);
     expect(v.une).toEqual([]);
     expect(v.provincias).toHaveLength(24);
@@ -83,6 +89,7 @@ describe('armarVision', () => {
       titulo: 'Mi Argentina ideal',
       edicion: 1,
       recibeHasta: '2027-02-28',
+      recibeAportes: true,
       devolucion: '2027-03-15',
     });
     expect(v.tuyo).toBeNull();
@@ -90,7 +97,7 @@ describe('armarVision', () => {
     expect(v.calculadaEn).toBe(AHORA.toISOString());
   });
 
-  it('suprime a las provincias y regiones con menos de cinco personas, y les da luz 1 fija', () => {
+  it('suprime celdas chicas, su luz y los totales que las revelarían', () => {
     const v = armarVision(
       campana,
       datos({
@@ -105,13 +112,12 @@ describe('armarVision', () => {
     );
     const salta = v.provincias.find((p) => p.iso === 'AR-A');
     const bsas = v.provincias.find((p) => p.iso === 'AR-B');
-    expect(salta).toMatchObject({ personas: null, nivel: 1, region: 'NOA' });
+    expect(salta).toMatchObject({ personas: null, nivel: 0, region: 'NOA' });
     expect(bsas?.personas).toBe(40);
     expect(bsas?.nivel).toBeGreaterThanOrEqual(1);
-    // 3 + 4 en el NOA ya son 7: la región sí se muestra.
-    expect(v.regiones.find((r) => r.region === 'NOA')?.personas).toBe(7);
+    expect(v.regiones.find((r) => r.region === 'NOA')?.personas).toBeNull();
     expect(v.regiones.find((r) => r.region === 'Cuyo')?.personas).toBeNull();
-    expect(v.cifras).toEqual({ personas: 49, opiniones: 0, provincias: 3 });
+    expect(v.cifras).toEqual({ personas: null, opiniones: 0, pasos: 0, provincias: 1 });
   });
 
   it('aplica la regla federal y deja los pasos fuera del denominador', () => {
@@ -120,24 +126,25 @@ describe('armarVision', () => {
       datos({
         aportes: [aporte('une'), aporte('parte', 'vivienda')],
         conteos: [
-          conteo('une', 'NOA', 10, 8, 30),
-          conteo('une', 'Buenos Aires', 10, 9),
+          conteo('une', 'NOA', 10, 7, 30),
+          conteo('une', 'Buenos Aires', 10, 8),
           conteo('une', null, 2, 1),
-          conteo('parte', 'NOA', 10, 6),
+          conteo('parte', 'NOA', 10, 5),
           conteo('parte', 'Buenos Aires', 10, 10),
         ],
       }),
       AHORA,
     );
-    expect(v.une.map((a) => a.id)).toEqual(['une']);
-    const une = v.une[0];
+    expect(v.enLectura.map((a) => a.id)).toEqual(['une']);
+    const une = v.enLectura[0];
     expect(une?.opiniones).toBe(22);
     expect(une?.pasos).toBe(30);
-    expect(une?.acuerdo).toBeCloseTo(18 / 22);
-    expect(une?.peor).toBeCloseTo(0.8);
+    expect(une?.acuerdo).toBeCloseTo(16 / 22);
+    expect(une?.peor).toBeNull();
+    expect(une?.regiones).toEqual([]);
     expect(une?.tema).toEqual({ clave: 'salud', etiqueta: 'Salud' });
     expect(v.divide.map((a) => a.id)).toEqual(['parte']);
-    expect(v.temas.find((t) => t.clave === 'salud')?.aporte?.id).toBe('une');
+    expect(v.temas.find((t) => t.clave === 'salud')?.aporte).toBeNull();
     expect(v.temas.find((t) => t.clave === 'vivienda')?.aporte).toBeNull();
     expect(v.cifras.opiniones).toBe(42);
     expect(v.enDiscusion).toBe(2);
@@ -154,9 +161,8 @@ describe('armarVision', () => {
       AHORA,
     );
     expect(v.recien).toHaveLength(1);
-    expect(v.recien[0]).toMatchObject({ id: 'nuevo', opiniones: 12, acuerdo: 0, peor: null });
-    expect(v.recien[0]?.regiones.every((r) => r.acuerdo === null)).toBe(true);
-    expect(v.recien[0]?.regiones.find((r) => r.region === 'NOA')?.cuenta).toBe(true);
+    expect(v.recien[0]).toMatchObject({ id: 'nuevo', opiniones: 12, acuerdo: null, peor: null });
+    expect(v.recien[0]?.regiones).toEqual([]);
   });
 
   it('dice qué parte de las opiniones llegó fuera de Mirar, y cuentan igual (D-168)', () => {
@@ -173,7 +179,7 @@ describe('armarVision', () => {
       }),
       AHORA,
     );
-    expect(v.une[0]).toMatchObject({ id: 'a', opiniones: 25, fueraDeMirar: 10 / 25 });
+    expect(v.enLectura[0]).toMatchObject({ id: 'a', opiniones: 25, fueraDeMirar: 10 / 25 });
     // Mientras no entra en la visión, ningún porcentaje (D-088).
     expect(v.recien[0]).toMatchObject({ id: 'nuevo', fueraDeMirar: null });
   });
@@ -209,7 +215,7 @@ describe('armarVision', () => {
       AHORA,
     );
     expect(v.recien[0]?.miOpinion).toBe('acuerdo');
-    expect(v.tuyo).toEqual(tuyo);
+    expect(v.tuyo).toEqual({ ...tuyo, acuerdos: null, opiniones: null, pasos: null });
     expect(v.miRegion).toBe('Cuyo');
     const conOpinion = armarVision(
       campana,
@@ -221,7 +227,7 @@ describe('armarVision', () => {
     expect(conOpinion.miRegion).toBe('NOA');
   });
 
-  it('«Lo que va primero» trae comparaciones y el puntaje suavizado', () => {
+  it('el piloto no publica rankings ni anuncia consensos', () => {
     const v = armarVision(
       campana,
       datos({
@@ -231,8 +237,74 @@ describe('armarVision', () => {
       }),
       AHORA,
     );
-    expect(v.primero).toHaveLength(1);
-    expect(v.primero[0]?.comparaciones).toBe(10);
-    expect(v.primero[0]?.puntaje).toBeCloseTo(9 / 12);
+    expect(v.une).toEqual([]);
+    expect(v.primero).toEqual([]);
+    expect(v.enLectura[0]).toMatchObject({ id: 'a', acuerdo: null, opiniones: 40 });
+  });
+
+  it('20 de 20 desde una sola región por enlaces se leen sin sugerir contraste', () => {
+    const v = armarVision(
+      campana,
+      datos({
+        aportes: [aporte('a')],
+        conteos: [conteo('a', 'NOA', 20, 20, 0, 20)],
+      }),
+      AHORA,
+    );
+    expect(v.enDiscusion).toBe(0);
+    expect(v.divide).toEqual([]);
+    expect(v.enLectura).toEqual([]);
+    expect(v.une).toEqual([]);
+    expect(v.locales?.[0]).toMatchObject({
+      id: 'a',
+      acuerdo: 1,
+      opiniones: 20,
+      fueraDeMirar: 1,
+      regiones: [],
+    });
+  });
+
+  it('8 de 20 es disenso aunque en dos regiones haya 4 de 5 acuerdos', () => {
+    const v = armarVision(
+      campana,
+      datos({
+        aportes: [aporte('a')],
+        conteos: [conteo('a', 'NOA', 5, 4), conteo('a', 'NEA', 5, 4), conteo('a', null, 10, 0)],
+      }),
+      AHORA,
+    );
+    expect(v.divide[0]).toMatchObject({ id: 'a', acuerdo: 0.4, opiniones: 20 });
+    expect(v.enLectura).toEqual([]);
+    expect(v.une).toEqual([]);
+  });
+
+  it('protege los recuentos por aporte y los canales con menos de cinco respuestas', () => {
+    const v = armarVision(
+      campana,
+      datos({
+        aportes: [aporte('a'), aporte('b')],
+        conteos: [
+          conteo('a', 'NOA', 10, 7, 8, 1),
+          conteo('a', 'NEA', 10, 7),
+          conteo('b', null, 1, 1, 2),
+        ],
+      }),
+      AHORA,
+    );
+    expect(v.enLectura[0]).toMatchObject({ id: 'a', acuerdo: 0.7, fueraDeMirar: null });
+    expect(v.recien[0]).toMatchObject({ id: 'b', opiniones: null, pasos: null, acuerdo: null });
+    expect(v.cifras).toMatchObject({ opiniones: null, pasos: null });
+  });
+
+  it('deja de invitar al terminar el último día de la primera fase en Argentina', () => {
+    expect(
+      armarVision(campana, datos(), new Date('2027-03-01T02:59:59Z')).campana.recibeAportes,
+    ).toBe(true);
+    expect(
+      armarVision(campana, datos(), new Date('2027-03-01T03:00:00Z')).campana.recibeAportes,
+    ).toBe(false);
+    expect(
+      armarVision({ ...campana, estado: 'cerrada' }, datos(), AHORA).campana.recibeAportes,
+    ).toBe(false);
   });
 });

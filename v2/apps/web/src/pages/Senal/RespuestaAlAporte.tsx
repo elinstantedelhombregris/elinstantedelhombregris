@@ -1,19 +1,17 @@
 import { useState } from 'react';
+import { Link } from 'wouter';
 
 import { BotonAdherir } from './BotonAdherir';
+import { ReportarAporte } from './ReportarAporte';
 
-import {
-  provinciaRecordada,
-  recordarProvincia,
-  useOpinar,
-  useOpinionDe,
-} from '~/lib/queries/pila';
+import { provinciaRecordada, recordarProvincia, useOpinar, useOpinionDe } from '~/lib/queries/pila';
 import { AvisoPendientes } from '~/pages/MiArgentinaIdeal/mirar/AvisoPendientes';
 import { BotonesRespuesta } from '~/pages/MiArgentinaIdeal/mirar/BotonesRespuesta';
 import { PreguntaProvincia } from '~/pages/MiArgentinaIdeal/mirar/PreguntaProvincia';
 
 export interface RespuestaAlAporteProps {
   idPublico: string;
+  textoVisto: string;
   /** Sólo un deseo puede estar en Mirar: para los hechos ni se pregunta. */
   esDeseo: boolean;
   esPropio: boolean;
@@ -31,6 +29,7 @@ export interface RespuestaAlAporteProps {
  */
 export function RespuestaAlAporte({
   idPublico,
+  textoVisto,
   esDeseo,
   esPropio,
   adhesiones,
@@ -39,6 +38,22 @@ export function RespuestaAlAporte({
   const opinion = useOpinar();
   const [provincia, setProvincia] = useState(provinciaRecordada);
 
+  const reportar = esDeseo && <ReportarAporte id={idPublico} enMirar={q.data?.enMirar === true} />;
+  if (esDeseo && q.isError) {
+    return (
+      <>
+        <p role="alert">No pudimos comprobar si este aporte admite opiniones.</p>
+        <button
+          type="button"
+          className="text-violeta min-h-11 underline"
+          onClick={() => void q.refetch()}
+        >
+          Reintentar
+        </button>
+        {reportar}
+      </>
+    );
+  }
   if (esDeseo && q.isLoading) {
     return (
       <p role="status" className="font-space text-tinta-50 text-[13px]">
@@ -48,22 +63,39 @@ export function RespuestaAlAporte({
   }
 
   if (q.data?.enMirar) {
+    const contexto = (
+      <p className="text-tinta-75 mb-3 max-w-[32rem] text-sm leading-relaxed">
+        Mi Argentina ideal · Ensayo con ejemplos ficticios · 18+. Podés pasar o disentir. Tu
+        respuesta no es una firma. Guardamos un identificador del navegador al responder.{' '}
+        <Link className="underline" href="/politica-privacidad">
+          Privacidad
+        </Link>{' '}
+        ·{' '}
+        <Link className="underline" href="/mi-argentina-ideal">
+          Quién responde y qué se dijo
+        </Link>
+      </p>
+    );
     if (esPropio)
       return (
         <p className="font-space text-tinta-75 text-[13px]">
           Es tu aporte: otras personas lo ven en Mirar y contestan si también lo quieren.
         </p>
       );
-    if (provincia === undefined && !q.data.sabeProvincia && q.data.miOpinion === null)
+    if (provincia === undefined && q.data.miOpinion === null)
       return (
-        <PreguntaProvincia
-          rotulo="Antes de opinar"
-          accion="Seguir"
-          onElegir={(id) => {
-            recordarProvincia(id);
-            setProvincia(id);
-          }}
-        />
+        <>
+          {contexto}
+          <PreguntaProvincia
+            rotulo="Antes de opinar"
+            accion="Seguir"
+            onElegir={(id) => {
+              recordarProvincia(id);
+              setProvincia(id);
+            }}
+          />
+          {reportar}
+        </>
       );
     return (
       <section aria-labelledby="respuesta-titulo" className="flex max-w-[30rem] flex-col gap-3">
@@ -73,18 +105,22 @@ export function RespuestaAlAporte({
         >
           ¿Vos también lo querés?
         </h2>
+        {contexto}
         <BotonesRespuesta
           marcada={q.data.miOpinion}
+          ocupado={opinion.pendientes > 0}
           onResponder={(valor) => {
             void opinion.opinar({
               id: idPublico,
+              textoVisto,
               valor,
               provinciaId: provincia ?? null,
             });
           }}
         />
         <AvisoPendientes
-          perdidas={opinion.perdidas}
+          pendientes={opinion.pendientes}
+          sinGuardar={opinion.sinGuardar}
           onReintentar={() => {
             void opinion.reintentar();
           }}
@@ -92,9 +128,27 @@ export function RespuestaAlAporte({
         <p className="font-space text-tinta-50 text-[11px] leading-relaxed">
           Es la misma respuesta que en Mirar. La podés cambiar cuando quieras.
         </p>
+        {provincia != null && (
+          <button
+            type="button"
+            className="min-h-11 self-start text-sm underline"
+            onClick={() => {
+              recordarProvincia(null);
+              setProvincia(null);
+            }}
+          >
+            Contestar sin indicar mi provincia
+          </button>
+        )}
+        {reportar}
       </section>
     );
   }
 
-  return <BotonAdherir idPublico={idPublico} total={adhesiones.total} mia={adhesiones.mia} />;
+  return (
+    <>
+      <BotonAdherir idPublico={idPublico} total={adhesiones.total} mia={adhesiones.mia} />
+      {reportar}
+    </>
+  );
 }

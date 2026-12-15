@@ -8,7 +8,7 @@ import { EnlaceAccion } from '~/components/participacion/Elementos';
 
 /** Adónde seguir después de leer la campaña: sus fichas, lo escuchado y los datos. */
 export function EnlacesDeLaCampana({ campana: c }: { campana: CampanaPublica }) {
-  const alcance = `campana=${c.id}&edicion=${c.revision}`;
+  const alcance = `campana=${c.id}&edicion=${c.edicion ?? c.revision}`;
   return (
     <section className="border-tinta mt-9 border-t pt-7" aria-labelledby="seguir-construyendo">
       <h2 id="seguir-construyendo" className="font-anton text-3xl">

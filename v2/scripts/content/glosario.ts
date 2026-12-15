@@ -144,6 +144,11 @@ export interface Permitido {
  */
 export const PERMITIDOS: readonly Permitido[] = [
   {
+    archivo: 'apps/web/src/components/bienvenida/instantes.ts',
+    termino: 'la mirada',
+    motivo: 'El instante 45 cita el gesto de devolverle la mirada a otra persona.',
+  },
+  {
     archivo: '*',
     termino: 'en voz alta',
     motivo: 'Modismo: hablar sin callarse. «Voz» acá no nombra un aporte.',

@@ -17,9 +17,9 @@ import { randomUUID } from 'node:crypto';
 
 import '../src/load-env.js';
 
-const DESCARTABLE = process.env['DATABASE_URL_DESCARTABLE'];
+const DESCARTABLE = process.env.DATABASE_URL_DESCARTABLE;
 if (DESCARTABLE !== undefined && DESCARTABLE !== '') {
-  process.env['DATABASE_URL'] = DESCARTABLE;
+  process.env.DATABASE_URL = DESCARTABLE;
 }
 
 import { getDb, sql } from '@v2/db';
@@ -67,22 +67,22 @@ dsuite('Ver y aportes parecidos', () => {
   const slugVacia = `vision-vacia-${marca}`;
   let csrf = '';
   let usuario = 0;
-  let campana = { id: '', revision: 1 };
-  let nacional = { id: '', revision: 1 };
+  let campana = { id: '', edicion: 1 };
+  let nacional = { id: '', edicion: 1 };
   let nacionalPropia = false;
   const actoresSql: number[] = [];
   const aportes: string[] = [];
   const provincia: Record<string, number> = {};
 
   const galletaDe = (res: { headers: Record<string, unknown> }): string => {
-    const set = (res.headers['set-cookie'] as unknown as string[] | undefined) ?? [];
+    const set = (res.headers['set-cookie'] as string[] | undefined) ?? [];
     return (set.find((c) => c.startsWith('basta_actor=')) ?? '').split(';')[0] ?? '';
   };
 
   /** Publica un aporte por la API. Devuelve su id público y la cookie de su autor. */
   const publicar = async (o: {
     texto: string;
-    en: { id: string; revision: number };
+    en: { id: string; edicion: number };
     tipo?: string;
     galleta?: string;
   }): Promise<{ id: string; galleta: string }> => {
@@ -101,14 +101,14 @@ dsuite('Ver y aportes parecidos', () => {
           ...(o.tipo ? {} : { tema: 'salud' }),
         },
         campanaId: o.en.id,
-        edicion: o.en.revision,
+        edicion: o.en.edicion,
         fragmentos: [],
         interpretacionConfirmada: true,
         aceptaPublicar: true,
       });
     if (res.status !== 201)
       throw new Error(`Esperaba 201 y vino ${String(res.status)}: ${JSON.stringify(res.body)}`);
-    const id = res.body.data.idPublico as string;
+    const id = (res.body as { data: { idPublico: string } }).data.idPublico;
     aportes.push(id);
     return { id, galleta: o.galleta ?? galletaDe(res) };
   };
@@ -156,7 +156,7 @@ dsuite('Ver y aportes parecidos', () => {
     const res = await r;
     expect(res.status).toBe(200);
     expect(res.headers['cache-control']).toBe('no-store');
-    return res.body.data as VisionCampana;
+    return (res.body as { data: VisionCampana }).data;
   };
 
   const parecidos = (texto: string, galleta?: string) =>
@@ -169,7 +169,7 @@ dsuite('Ver y aportes parecidos', () => {
   beforeAll(async () => {
     const db = getDb();
     const contexto = await request.get('/api/v1/contribuciones/contexto').expect(200);
-    csrf = contexto.body.data.csrfToken as string;
+    csrf = (contexto.body as { data: { csrfToken: string } }).data.csrfToken;
     const provs = await db.execute<{ id: number; iso_code: string }>(
       sql`select id, iso_code from geographic_locations where level = 'province' and iso_code in ('AR-A','AR-B','AR-M')`,
     );
@@ -179,28 +179,28 @@ dsuite('Ver y aportes parecidos', () => {
       values (${marca}, ${`${marca}@test.local`}, 'Prueba de Ver', 'no-login', true) returning id`);
     usuario = u.rows[0]?.id ?? 0;
     const json = JSON.stringify(contrato);
-    const c = await db.execute<{ id: string; slug: string; revision: number }>(sql`
+    const c = await db.execute<{ id: string; slug: string; edicion: number }>(sql`
       insert into campanas (slug, creador_id, id_local, estado, contrato) values
         (${slug}, ${usuario}, ${randomUUID()}::uuid, 'abierta', ${json}::jsonb),
         (${slugVacia}, ${usuario}, ${randomUUID()}::uuid, 'abierta', ${json}::jsonb)
-      returning id, slug, revision`);
+      returning id, slug, edicion`);
     const propia = c.rows.find((f) => f.slug === slug);
-    campana = { id: propia?.id ?? '', revision: propia?.revision ?? 1 };
+    campana = { id: propia?.id ?? '', edicion: propia?.edicion ?? 1 };
 
-    const previa = await db.execute<{ id: string; revision: number; estado: string }>(
-      sql`select id, revision, estado from campanas where slug = ${SLUG_CAMPANA_NACIONAL}`,
+    const previa = await db.execute<{ id: string; edicion: number; estado: string }>(
+      sql`select id, edicion, estado from campanas where slug = ${SLUG_CAMPANA_NACIONAL}`,
     );
     const existente = previa.rows[0];
     if (existente) {
       if (existente.estado !== 'abierta')
         throw new Error('La campaña nacional de la base de prueba existe y no está abierta.');
-      nacional = { id: existente.id, revision: existente.revision };
+      nacional = { id: existente.id, edicion: existente.edicion };
     } else {
-      const n = await db.execute<{ id: string; revision: number }>(sql`
+      const n = await db.execute<{ id: string; edicion: number }>(sql`
         insert into campanas (slug, creador_id, id_local, estado, contrato)
         values (${SLUG_CAMPANA_NACIONAL}, ${usuario}, ${randomUUID()}::uuid, 'abierta', ${json}::jsonb)
-        returning id, revision`);
-      nacional = { id: n.rows[0]?.id ?? '', revision: n.rows[0]?.revision ?? 1 };
+        returning id, edicion`);
+      nacional = { id: n.rows[0]?.id ?? '', edicion: n.rows[0]?.edicion ?? 1 };
       nacionalPropia = true;
     }
   });
@@ -227,9 +227,10 @@ dsuite('Ver y aportes parecidos', () => {
         titulo: contrato.titulo,
         edicion: 1,
         recibeHasta: '2099-02-28',
+        recibeAportes: true,
         devolucion: '2099-03-15',
       });
-      expect(v.cifras).toEqual({ personas: 0, opiniones: 0, provincias: 0 });
+      expect(v.cifras).toEqual({ personas: 0, opiniones: 0, pasos: 0, provincias: 0 });
       expect(v.enDiscusion).toBe(0);
       expect(v.une).toEqual([]);
       expect(v.primero).toEqual([]);
@@ -249,8 +250,9 @@ dsuite('Ver y aportes parecidos', () => {
     it('una campaña que no existe es 404 con un mensaje en castellano', async () => {
       const res = await request.get(`/api/v1/vision?campana=no-existe-${marca}`);
       expect(res.status).toBe(404);
-      expect(res.body.error.code).toBe('CAMPANA_NO_DISPONIBLE');
-      expect(res.body.error.message).toMatch(/No encontramos esa campaña/);
+      const { error } = res.body as { error: { code: string; message: string } };
+      expect(error.code).toBe('CAMPANA_NO_DISPONIBLE');
+      expect(error.message).toMatch(/No encontramos esa campaña/);
     });
 
     it('mirar no crea un actor', async () => {
@@ -275,8 +277,8 @@ dsuite('Ver y aportes parecidos', () => {
         await opinar(une.id, 'AR-A', 10, { si: 9 });
         await opinar(une.id, 'AR-B', 10, { si: 9 });
         await opinar(une.id, 'AR-B', 15, { paso: true });
-        // «parte»: 6 de cada 10 en el NOA, por debajo de 7, y 10 de 10 en Buenos Aires.
-        await opinar(parte.id, 'AR-A', 10, { si: 6 });
+        // «parte»: 5 de cada 10 en el NOA, por debajo de 7, y 10 de 10 en Buenos Aires.
+        await opinar(parte.id, 'AR-A', 10, { si: 5 });
         await opinar(parte.id, 'AR-B', 10, { si: 10 });
         // Tres pasos desde Mendoza: tres personas, por debajo de cinco.
         await opinar(parte.id, 'AR-M', 3, { paso: true });
@@ -287,30 +289,28 @@ dsuite('Ver y aportes parecidos', () => {
             ${provincia['AR-A'] ?? null}::int, 'NOA', now())`);
       });
 
-      it('la regla federal: con una región por debajo de 7 de cada 10, no está en «une»', async () => {
+      it('muestra las diferencias sin publicar un podio ni porcentajes locales', async () => {
         const v = await ver(slug);
         expect(v.enDiscusion).toBe(2);
-        expect(v.une.map((a) => a.id)).toEqual([une.id]);
+        expect(v.une).toEqual([]);
+        expect(v.primero).toEqual([]);
+        expect(v.enLectura.map((a) => a.id)).toEqual([une.id]);
         expect(v.divide.map((a) => a.id)).toEqual([parte.id]);
-        const noa = v.divide[0]?.regiones.find((r) => r.region === 'NOA');
-        expect(noa).toEqual({ region: 'NOA', acuerdo: 0.6, cuenta: true });
-        expect(v.une[0]?.regiones.find((r) => r.region === 'Cuyo')).toEqual({
-          region: 'Cuyo',
-          acuerdo: null,
-          cuenta: false,
-        });
-        expect(v.temas.find((t) => t.clave === 'salud')?.aporte?.id).toBe(une.id);
+        expect(v.divide[0]).toMatchObject({ regiones: [], peor: null, acuerdo: 0.75, pasos: null });
+        expect(v.temas.every((t) => t.aporte === null)).toBe(true);
         expect(v.regiones.find((r) => r.region === 'NOA')?.cuentaEn).toBe(2);
         expect(v.regiones.find((r) => r.region === 'Cuyo')?.cuentaEn).toBe(0);
       });
 
       it('los pasos se cuentan aparte y no entran en el denominador', async () => {
         const v = await ver(slug);
-        const a = v.une[0];
+        const a = v.enLectura[0];
         expect(a?.opiniones).toBe(21);
         expect(a?.pasos).toBe(15);
-        expect(a?.acuerdo).toBeCloseTo(19 / 21);
-        expect(a?.peor).toBeCloseTo(0.9);
+        // Dos desacuerdos quedarían expuestos por el porcentaje.
+        expect(a?.acuerdo).toBeNull();
+        expect(a?.peor).toBeNull();
+        expect(v.cifras.pasos).toBeNull();
         expect(v.cifras.opiniones).toBe(41);
       });
 
@@ -320,20 +320,20 @@ dsuite('Ver y aportes parecidos', () => {
         expect(de('AR-A')).toMatchObject({ personas: 21, region: 'NOA' });
         expect(de('AR-A')?.nivel).toBeGreaterThanOrEqual(1);
         expect(de('AR-B')?.personas).toBe(35);
-        expect(de('AR-M')).toMatchObject({ personas: null, nivel: 1, region: 'Cuyo' });
+        expect(de('AR-M')).toMatchObject({ personas: null, nivel: 0, region: 'Cuyo' });
         expect(de('AR-Y')).toMatchObject({ personas: null, nivel: 0 });
         expect(v.regiones.find((r) => r.region === 'Cuyo')?.personas).toBeNull();
         expect(v.regiones.find((r) => r.region === 'NOA')?.personas).toBe(21);
         // 21 + 35 + 3, más la autora de «une», que no dijo de dónde es.
-        expect(v.cifras.personas).toBe(60);
-        expect(v.cifras.provincias).toBe(3);
+        expect(v.cifras.personas).toBeNull();
+        expect(v.cifras.provincias).toBe(2);
       });
 
       it('«tuyo» es sólo para su autora, y quien mira ve su opinión y su región', async () => {
         const anonima = await ver(slug);
         expect(anonima.tuyo).toBeNull();
         expect(anonima.miRegion).toBeNull();
-        expect(anonima.une[0]?.miOpinion).toBeNull();
+        expect(anonima.enLectura[0]?.miOpinion).toBeNull();
 
         const deUne = await ver(slug, une.galleta);
         expect(deUne.tuyo).toEqual({
@@ -343,14 +343,14 @@ dsuite('Ver y aportes parecidos', () => {
           provincia: null,
           tema: { clave: 'salud', etiqueta: 'Salud' },
           opiniones: 21,
-          acuerdos: 19,
+          acuerdos: null,
           pasos: 15,
         });
 
         const deParte = await ver(slug, parte.galleta);
         expect(deParte.tuyo?.id).toBe(parte.id);
         expect(deParte.miRegion).toBe('NOA');
-        expect(deParte.une[0]?.miOpinion).toBe('acuerdo');
+        expect(deParte.enLectura[0]?.miOpinion).toBe('acuerdo');
         expect(deParte.divide[0]?.miOpinion).toBeNull();
       });
     });
@@ -385,7 +385,7 @@ dsuite('Ver y aportes parecidos', () => {
       );
       expect(res.status).toBe(200);
       expect(res.headers['cache-control']).toBe('no-store');
-      const lista = res.body.data as AporteParecido[];
+      const lista = (res.body as { data: AporteParecido[] }).data;
       expect(lista.length).toBeLessThanOrEqual(3);
       expect(lista[0]).toEqual({
         id: ajeno,
@@ -400,13 +400,13 @@ dsuite('Ver y aportes parecidos', () => {
       const res = await parecidos(
         `Que en cada pueblo haya una biblioteca abierta de noche ${token}`,
       ).expect(200);
-      expect((res.body.data as AporteParecido[]).map((p) => p.id)).toContain(propio.id);
+      expect((res.body as { data: AporteParecido[] }).data.map((p) => p.id)).toContain(propio.id);
     });
 
     it('pide al menos diez letras, y CSRF como cualquier envío', async () => {
       const corto = await parecidos('corto');
       expect(corto.status).toBe(400);
-      expect(corto.body.error.code).toBe('VALIDATION_ERROR');
+      expect((corto.body as { error: { code: string } }).error.code).toBe('VALIDATION_ERROR');
       const sinCsrf = await request
         .post('/api/v1/vision/parecidos')
         .send({ texto: `Una biblioteca abierta ${token}` });

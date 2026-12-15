@@ -21,6 +21,7 @@ vi.mock('../Senal/RespuestaAlAporte', () => ({ RespuestaAlAporte: () => <p>Yo ta
 vi.mock('../Senal/PanelConfirmar', () => ({ PanelConfirmar: () => <p>Panel de confirmar</p> }));
 vi.mock('../Senal/FichaDeConfirmaciones', () => ({ FichaDeConfirmaciones: () => <p>Quiénes</p> }));
 vi.mock('../Senal/EditarAporte', () => ({ EditarAporte: () => <p>Editor único</p> }));
+vi.mock('../Senal/ReportarAporte', () => ({ ReportarAporte: () => <p>Reportar un aporte</p> }));
 vi.mock('../Senal/RetirarAporte', () => ({ RetirarAporte: () => <p>Retirar aporte</p> }));
 
 const ID = '0f5f6b5a-1c2d-4e3f-8a9b-0c1d2e3f4a5b';

@@ -22,7 +22,10 @@ export const ESTADOS_EN_MIRAR = ['abierta', 'pausada', 'en_devolucion', 'borrado
 const ESTADOS_SQL = sql.raw(`(${ESTADOS_EN_MIRAR.map((e) => `'${e}'`).join(',')})`);
 
 /** Una campaña cuyo estado deja mirar sus aportes. `k` es el alias de `campanas`. */
-export const campanaEnMirar = (k: SQL): SQL => sql`${k}.estado in ${ESTADOS_SQL}`;
+export const campanaEnMirar = (k: SQL): SQL => sql`${k}.estado in ${ESTADOS_SQL}
+    and (${k}.estado <> 'borrador' or (select h.estado from campana_ediciones h
+      where h.campana_id=${k}.id and h.estado not in ('borrador','reuniendo','por_revisar')
+      order by h.revision desc limit 1) is distinct from 'cerrada')`;
 
 /**
  * Lo que puede aparecer en Mirar (P3). Se escribe una sola vez y lo usan todas
@@ -46,6 +49,10 @@ export function elegible(campanaId?: string): SQL {
   return sql`${aporteQueEntra}
     and exists (select 1 from ${contribuciones} c join ${campanas} k on k.id = c.campana_id
       where c.senal_id = ${senales.idPublico} and ${campanaEnMirar(sql`k`)}
+      and c.edicion = case when k.estado = 'borrador' then
+        (select h.edicion from campana_ediciones h where h.campana_id = k.id
+          and h.estado not in ('borrador','reuniendo','por_revisar') order by h.revision desc limit 1)
+        else k.edicion end
       ${campanaId === undefined ? sql`` : sql`and k.id = ${campanaId}::uuid`})`;
 }
 

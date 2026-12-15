@@ -22,7 +22,7 @@ export class CuentaCivicaRepository {
     preferencias as (delete from preferencias_civicas where user_id in(select id from cierre)),
     permisos as (update colaboraciones set revocada_en=now() where creador_id in(select id from cierre) or usuario_id in(select id from cierre))
     , pausadas as (update campanas set estado='pausada',revision=revision+1,actualizada_en=now() where creador_id in(select id from cierre) and estado not in('borrador','cerrada','pausada') returning *),
-    fases as (insert into campana_ediciones(campana_id,revision,contrato,estado,motivo) select id,revision,contrato,estado,'La cuenta responsable cerró. La convocatoria se pausa y conserva su archivo público.' from pausadas returning id),
+    fases as (insert into campana_ediciones(campana_id,revision,edicion,contrato,estado,motivo) select id,revision,edicion,contrato,estado,'La cuenta responsable cerró. La convocatoria se pausa y conserva su archivo público.' from pausadas returning id),
     novedades as (insert into eventos_civicos(user_id,clave,titulo,href) select s.user_id,'cierre-campana:'||c.id||':'||c.revision,'La campaña que seguís se pausó al cerrar su cuenta responsable.','/campanas/'||c.slug from pausadas c join seguimientos s on s.tipo='campana' and s.objeto=c.id::text where s.user_id<>${uid} and not exists(select 1 from preferencias_civicas p where p.user_id=s.user_id and not p.avisos) on conflict do nothing returning id)
     select id from cierre`);
   }

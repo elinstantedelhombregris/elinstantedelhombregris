@@ -14,6 +14,7 @@
 import { randomUUID } from 'node:crypto';
 
 import { getDb, sql } from '@v2/db';
+import { limpiarFixturesIdeales } from '@v2/db/testing/limpiar-fixtures-ideales';
 import {
   CONTRATO_SENAL,
   COOKIE_IMPULSO,
@@ -23,7 +24,6 @@ import {
 } from '@v2/shared';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 
-import { limpiarFixturesIdeales } from '@v2/db/testing/limpiar-fixtures-ideales';
 import { createApp } from '../src/app.js';
 import { signAccessToken } from '../src/features/auth/tokens.js';
 import { resetConfig } from '../src/lib/config.js';
@@ -53,11 +53,12 @@ const contrato: ContratoCampana = {
 };
 const CSRF = 'propuestas-prueba';
 
-describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
+describe.skipIf(!process.env.DATABASE_URL_DESCARTABLE)(
   'Campañas propuestas por cualquiera: el paso previo',
   () => {
     const request = clienteHttp(createApp());
-    const previo = process.env['ADMIN_USERNAMES'];
+    const previo = process.env.ADMIN_USERNAMES;
+    const propuestasPrevias = process.env.PROPUESTAS_PUBLICAS;
     const marcaAdmin = randomUUID();
     const marcaImpulsora = randomUUID();
     const marcaOtra = randomUUID();
@@ -70,7 +71,7 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
     let cookieImpulsora = '';
     let cookieSinVerificar = '';
     let cookieOtra = '';
-    let abierta = { id: '', revision: 0 };
+    let abierta = { id: '', edicion: 0 };
     const propuesta = { id: '', slug: '' };
     let segunda = '';
     let primerAporte = { id: '', actor: '' };
@@ -112,7 +113,7 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
             casa: 'no',
           },
           campanaId: abierta.id,
-          edicion: abierta.revision,
+          edicion: abierta.edicion,
           fragmentos: [],
           interpretacionConfirmada: true,
           aceptaPublicar: true,
@@ -166,13 +167,14 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
       cookieImpulsora = sesion(impulsora);
       cookieSinVerificar = sesion(c ?? 0);
       cookieOtra = sesion(d ?? 0);
-      process.env['ADMIN_USERNAMES'] = marcaAdmin;
+      process.env.ADMIN_USERNAMES = marcaAdmin;
+      delete process.env.PROPUESTAS_PUBLICAS;
       resetConfig();
       // Los aportes que traen gente tienen que entrar en Mi Argentina ideal: se usa la
       // nacional de la base si está, y si no se crea a nombre de la administración de la
       // prueba, que `limpiarFixturesIdeales` borra con sus campañas.
-      const previa = await getDb().execute<{ id: string; revision: number; estado: string }>(
-        sql`select id, revision, estado from campanas where slug = ${SLUG_CAMPANA_NACIONAL}`,
+      const previa = await getDb().execute<{ id: string; edicion: number; estado: string }>(
+        sql`select id, edicion, estado from campanas where slug = ${SLUG_CAMPANA_NACIONAL}`,
       );
       const existente = previa.rows[0];
       if (existente && existente.estado !== 'abierta')
@@ -180,18 +182,20 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
       const nacional =
         existente ??
         (
-          await getDb().execute<{ id: string; revision: number }>(sql`
+          await getDb().execute<{ id: string; edicion: number }>(sql`
             insert into campanas (slug, creador_id, id_local, estado, contrato)
             values (${SLUG_CAMPANA_NACIONAL}, ${admin}, ${randomUUID()}::uuid, 'abierta',
               ${JSON.stringify({ ...contrato, titulo: 'Mi Argentina ideal' })}::jsonb)
-            returning id, revision`)
+            returning id, edicion`)
         ).rows[0];
-      abierta = { id: nacional?.id ?? '', revision: nacional?.revision ?? 1 };
+      abierta = { id: nacional?.id ?? '', edicion: nacional?.edicion ?? 1 };
     });
 
     afterAll(async () => {
-      if (previo === undefined) delete process.env['ADMIN_USERNAMES'];
-      else process.env['ADMIN_USERNAMES'] = previo;
+      if (previo === undefined) delete process.env.ADMIN_USERNAMES;
+      else process.env.ADMIN_USERNAMES = previo;
+      if (propuestasPrevias === undefined) delete process.env.PROPUESTAS_PUBLICAS;
+      else process.env.PROPUESTAS_PUBLICAS = propuestasPrevias;
       resetConfig();
       await limpiarFixturesIdeales(getDb(), usuarios, idLocales);
       await getDb().execute(
@@ -247,12 +251,25 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
       expect(ajena.status).toBe(403);
       expect(ajena.body.error.code).toBe('SIN_PERMISO');
 
+      const pausa = await cambiar(
+        cookieImpulsora,
+        propuesta.id,
+        'reuniendo',
+        'Quiero presentar mi borrador.',
+      );
+      expect(pausa.status).toBe(409);
+      expect(pausa.body.error.code).toBe('CONVOCATORIA_PAUSADA');
+      expect(await estado(propuesta.id)).toMatchObject({ estado: 'borrador' });
+      process.env.PROPUESTAS_PUBLICAS = '1';
+      resetConfig();
       await cambiar(
         cookieImpulsora,
         propuesta.id,
         'reuniendo',
         'La presento para juntar gente.',
-      ).then((p) => expect(p.status).toBe(200));
+      ).then((p) => {
+        expect(p.status).toBe(200);
+      });
       expect(await estado(propuesta.id)).toMatchObject({ estado: 'reuniendo' });
       propuesta.slug = (
         (await request.get(`/api/v1/campanas/${propuesta.id}`)).body.data as CampanaPublica
@@ -452,7 +469,9 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
         propuesta.id,
         'borrador',
         'La retiro para corregir la fecha.',
-      ).then((r) => expect(r.status).toBe(200));
+      ).then((r) => {
+        expect(r.status).toBe(200);
+      });
       await request.get(`/api/v1/campanas/${propuesta.slug}`).expect(404);
       const catalogo = (await request.get('/api/v1/campanas')).body.data as CampanaEnCatalogo[];
       expect(catalogo.some((c) => c.id === propuesta.id)).toBe(false);
@@ -463,7 +482,9 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
         propuesta.id,
         'reuniendo',
         'La vuelvo a presentar corregida.',
-      ).then((r) => expect(r.status).toBe(200));
+      ).then((r) => {
+        expect(r.status).toBe(200);
+      });
       expect(await estado(propuesta.id)).toMatchObject({ estado: 'por_revisar' });
     });
 

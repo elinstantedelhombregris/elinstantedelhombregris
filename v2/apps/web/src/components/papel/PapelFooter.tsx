@@ -43,8 +43,8 @@ export function PapelFooter() {
           <div>
             <div className="font-anton mb-3.5 text-xl">El instante del hombre gris</div>
             <p className="text-oscuro-meta m-0 max-w-[300px] text-pretty text-sm leading-relaxed">
-              La ciudadanía diseña. El Estado administra. La política ejecuta. Sin líder, sin
-              partido, sin excusas.
+              ¿Qué podemos cuidar juntos, incluso cuando pensamos distinto? Participar es voluntario
+              y no implica afiliación.
             </p>
           </div>
 

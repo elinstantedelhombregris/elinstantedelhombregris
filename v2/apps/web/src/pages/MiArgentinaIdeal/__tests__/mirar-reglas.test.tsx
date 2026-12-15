@@ -33,26 +33,16 @@ describe('el gesto', () => {
 });
 
 describe('lo que se dice después de contestar', () => {
-  it('cuenta a los demás que dijeron lo mismo', () => {
-    expect(fraseDeAviso({ valor: 'acuerdo', coinciden: 23, regionCompleta: null })).toBe(
-      'Vos y 23 personas más.',
-    );
-    expect(fraseDeAviso({ valor: 'desacuerdo', coinciden: 4, regionCompleta: null })).toBe(
-      'Vos y 4 personas más dijeron que no.',
-    );
+  it('confirma sin filtrar coincidencias, aun con una API anterior', () => {
     expect(fraseDeAviso({ valor: 'acuerdo', coinciden: 1, regionCompleta: null })).toBe(
-      'Vos y una persona más.',
+      'Respuesta guardada.',
     );
-    expect(fraseDeAviso({ valor: 'acuerdo', coinciden: 0, regionCompleta: null })).toBe(
-      'Sos de los primeros en verlo.',
-    );
-  });
-
-  it('la región que completa le gana a todo, y con «Paso» no se dice nada', () => {
     expect(
       fraseDeAviso({ valor: 'desacuerdo', coinciden: 9, regionCompleta: { region: 'Patagonia' } }),
-    ).toBe('Con tu respuesta, la Patagonia ya cuenta en este aporte.');
-    expect(fraseDeAviso({ valor: 'paso', coinciden: null, regionCompleta: null })).toBeNull();
+    ).toBe('Respuesta guardada.');
+    expect(fraseDeAviso({ valor: 'paso', coinciden: null, regionCompleta: null })).toBe(
+      'Pase guardado.',
+    );
   });
 });
 

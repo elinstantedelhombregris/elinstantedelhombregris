@@ -1,4 +1,4 @@
-import { SLUG_CAMPANA_NACIONAL, type CampanaPublica } from '@v2/shared';
+import { recibeAportes, SLUG_CAMPANA_NACIONAL, type CampanaPublica } from '@v2/shared';
 import { useEffect, useMemo, useState } from 'react';
 import { useSearch } from 'wouter';
 
@@ -68,20 +68,19 @@ export function useCampanaDeAporte(): ContextoDeCampana {
       pedido.edicion === undefined &&
       edicionFijada === undefined
     )
-      setFijada({ slug, edicion: datos.revision });
+      setFijada({ slug, edicion: datos.edicion ?? datos.revision });
   }, [explicita, pedido.problema, pedido.edicion, datos, edicionFijada, slug]);
 
   const comprobando = consultar && !datos && consulta.isPending;
   let destino: CampanaPublica | null = null;
   let bloqueo: string | null = null;
   if (pedido.problema) bloqueo = MENSAJE[pedido.problema];
-  else if (explicita) {
+  else if (explicita || datos?.estado === 'abierta') {
     if (datos) {
-      if (datos.estado === 'abierta') destino = datos;
+      if (recibeAportes(datos)) destino = datos;
       else bloqueo = MENSAJE.cerrada;
     } else bloqueo = comprobando ? MENSAJE.comprobando : MENSAJE.fallo;
-  } else if (datos?.estado === 'abierta') destino = datos;
-  else if (comprobando) bloqueo = MENSAJE.comprobando;
+  } else if (comprobando) bloqueo = MENSAJE.comprobando;
 
   return { pedido, explicita, campana: datos, comprobando, destino, bloqueo };
 }

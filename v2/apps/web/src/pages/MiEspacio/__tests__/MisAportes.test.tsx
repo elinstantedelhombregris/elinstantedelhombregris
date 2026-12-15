@@ -7,6 +7,8 @@ import { MisAportes } from '../MisAportes';
 
 import type { AportePropio } from '@v2/shared';
 
+import { CORREO_REPORTES } from '~/lib/contacto';
+
 vi.mock('~/lib/auth/use-auth', () => ({ useAuth: () => ({ user: { id: 1 }, isLoading: false }) }));
 vi.mock('~/lib/queries/participacion', () => ({
   useOperacionPersonal: () => ({ mutate: vi.fn(), isPending: false, error: null }),
@@ -50,9 +52,9 @@ describe('Mis aportes: un aporte que salió de Mirar', () => {
       within(fila).getByText('Salió de Mirar por reportes de otras personas'),
     ).toBeInTheDocument();
     expect(within(fila).getByText(/18 de octubre de 2026/)).toBeInTheDocument();
-    expect(within(fila).getByRole('link', { name: 'Lo que falta' })).toHaveAttribute(
+    expect(within(fila).getByRole('link', { name: 'apelar en privado' })).toHaveAttribute(
       'href',
-      '/lo-que-falta',
+      `mailto:${CORREO_REPORTES}?subject=${encodeURIComponent('Apelación del aporte ' + aporte({}).id)}`,
     );
   });
 

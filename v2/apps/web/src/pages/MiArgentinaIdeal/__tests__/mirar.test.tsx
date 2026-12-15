@@ -172,12 +172,36 @@ describe('Mirar', () => {
       });
     }
     expect(opiniones().map((p) => [p.metodo, p.ruta, p.cuerpo])).toEqual([
-      ['PUT', `/api/v1/pila/opiniones/${idDe(1)}`, { valor: 'desacuerdo', provinciaId: 17 }],
-      ['PUT', `/api/v1/pila/opiniones/${idDe(2)}`, { valor: 'paso', provinciaId: 17 }],
-      ['PUT', `/api/v1/pila/opiniones/${idDe(3)}`, { valor: 'acuerdo', provinciaId: 17 }],
-      ['PUT', `/api/v1/pila/opiniones/${idDe(4)}`, { valor: 'desacuerdo', provinciaId: 17 }],
-      ['PUT', `/api/v1/pila/opiniones/${idDe(5)}`, { valor: 'paso', provinciaId: 17 }],
-      ['PUT', `/api/v1/pila/opiniones/${idDe(6)}`, { valor: 'acuerdo', provinciaId: 17 }],
+      [
+        'PUT',
+        `/api/v1/pila/opiniones/${idDe(1)}`,
+        { valor: 'desacuerdo', provinciaId: 17, textoVisto: tarjeta(1).texto },
+      ],
+      [
+        'PUT',
+        `/api/v1/pila/opiniones/${idDe(2)}`,
+        { valor: 'paso', provinciaId: 17, textoVisto: tarjeta(2).texto },
+      ],
+      [
+        'PUT',
+        `/api/v1/pila/opiniones/${idDe(3)}`,
+        { valor: 'acuerdo', provinciaId: 17, textoVisto: tarjeta(3).texto },
+      ],
+      [
+        'PUT',
+        `/api/v1/pila/opiniones/${idDe(4)}`,
+        { valor: 'desacuerdo', provinciaId: 17, textoVisto: tarjeta(4).texto },
+      ],
+      [
+        'PUT',
+        `/api/v1/pila/opiniones/${idDe(5)}`,
+        { valor: 'paso', provinciaId: 17, textoVisto: tarjeta(5).texto },
+      ],
+      [
+        'PUT',
+        `/api/v1/pila/opiniones/${idDe(6)}`,
+        { valor: 'acuerdo', provinciaId: 17, textoVisto: tarjeta(6).texto },
+      ],
     ]);
   });
 
@@ -280,7 +304,7 @@ describe('Mirar', () => {
     montar();
     expect(
       await screen.findByRole('heading', {
-        name: 'Todavía nadie más publicó su aporte en Mi Argentina ideal.',
+        name: 'Todavía no hay otras ideas para mostrarte.',
       }),
     ).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Escribir el mío' })).toBeInTheDocument();
@@ -294,16 +318,14 @@ describe('Mirar', () => {
         name: 'Ya miraste todos los aportes que hay por ahora.',
       }),
     ).toBeInTheDocument();
-    expect(screen.queryByText(/Todavía nadie más publicó/)).toBeNull();
+    expect(screen.queryByText(/Todavía no hay otras ideas/)).toBeNull();
     expect(screen.getByRole('link', { name: 'Escribir el mío' })).toBeInTheDocument();
   });
 
-  it('vacía y con su aporte publicado, invita a otras personas', async () => {
+  it('vacía y con su aporte publicado, permite volver sin tener que invitar', async () => {
     tandas = [tandaDe(0, { yaAporto: true })];
     montar();
-    expect(
-      await screen.findByRole('button', { name: 'Invitar a otras personas' }),
-    ).toBeInTheDocument();
+    expect(await screen.findByRole('link', { name: 'Ver el avance' })).toBeInTheDocument();
     expect(screen.queryByRole('link', { name: 'Escribir el mío' })).toBeNull();
   });
 
@@ -313,7 +335,7 @@ describe('Mirar', () => {
     await contestar(1, 'Yo también');
     await contestar(2, 'Yo no');
     expect(await screen.findByRole('heading', { name: 'Listo. Miraste 2.' })).toBeInTheDocument();
-    expect(screen.getByText('Dijiste yo también a 1.')).toBeInTheDocument();
+    expect(screen.getByText('Respuestas confirmadas: 2 de 2.')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Ver cómo se va armando →' })).toHaveAttribute(
       'href',
       '/mi-argentina-ideal',
@@ -325,23 +347,21 @@ describe('Mirar', () => {
     expect(deRuta('/api/v1/pila/tandas')).toHaveLength(2);
   });
 
-  it('el aviso de región completa le gana al de coincidencias', async () => {
+  it('no expone una región al responder', async () => {
     alOpinar = () => respuesta(200, { coinciden: 7, regionCompleta: { region: 'NOA' } });
     tandas = [tandaDe(3)];
     montar();
     await contestar(1, 'Yo también');
-    expect(
-      await screen.findByText('Con tu respuesta, el NOA ya cuenta en este aporte.'),
-    ).toBeInTheDocument();
+    expect(await screen.findByText('Respuesta guardada.')).toBeInTheDocument();
     expect(screen.queryByText('Vos y 7 personas más.')).toBeNull();
   });
 
-  it('después de contestar dice cuántas personas más dijeron lo mismo', async () => {
+  it('confirma sin contar a los demás', async () => {
     alOpinar = () => respuesta(200, { coinciden: 7, regionCompleta: null });
     tandas = [tandaDe(3)];
     montar();
     await contestar(1, 'Yo también');
-    expect(await screen.findByText('Vos y 7 personas más.')).toBeInTheDocument();
+    expect(await screen.findByText('Respuesta guardada.')).toBeInTheDocument();
   });
 
   it('un error al opinar deja la respuesta en la cola y avisa', async () => {
@@ -373,9 +393,13 @@ describe('Mirar', () => {
     expect(within(hoja).getByRole('alert')).toHaveTextContent('Elegí un motivo.');
     fireEvent.click(within(hoja).getByLabelText('Insulta a alguien'));
     fireEvent.click(within(hoja).getByRole('button', { name: 'Enviar reporte' }));
-    expect(
-      await within(hoja).findByText('Gracias. Lo vamos a tener en cuenta.'),
-    ).toBeInTheDocument();
+    // El agradecimiento dura 5 ms en esta prueba. Verificar mientras el diálogo sigue montado.
+    await waitFor(
+      () => {
+        expect(within(hoja).getByText('Gracias. Lo vamos a tener en cuenta.')).toBeInTheDocument();
+      },
+      { container: hoja },
+    );
     await tarjetaN(2);
     expect(screen.queryByRole('dialog')).toBeNull();
     expect(opiniones()).toHaveLength(0);
@@ -398,13 +422,13 @@ describe('Mirar', () => {
     expect(deRuta('/api/v1/pila/reportes/')).toHaveLength(0);
   });
 
-  it('Enter abre el aporte entero, con lo que escribió completo', async () => {
+  it('Enter abre la frase publicada sin revelar un borrador de servidores anteriores', async () => {
     tandas = [{ ...tandaDe(1), tarjetas: [tarjeta(1, { origen: 'Lo que escribí, completo.' })] }];
     montar();
     fireEvent.keyDown(await tarjetaN(1), { key: 'Enter' });
     const hoja = await screen.findByRole('dialog');
-    expect(within(hoja).getByText('Lo que escribió completo')).toBeInTheDocument();
-    expect(within(hoja).getByText('Lo que escribí, completo.')).toBeInTheDocument();
+    expect(within(hoja).getByRole('heading')).toHaveTextContent(tarjeta(1).texto);
+    expect(within(hoja).queryByText('Lo que escribí, completo.')).toBeNull();
     fireEvent.click(within(hoja).getByRole('button', { name: 'Volver a la tarjeta' }));
     expect(screen.queryByRole('dialog')).toBeNull();
     expect(opiniones()).toHaveLength(0);
@@ -441,7 +465,11 @@ describe('Mirar', () => {
     fireEvent.change(screen.getByLabelText('Tu provincia'), { target: { value: '17' } });
     tocar('Empezar a mirar');
     await contestar(1, 'Yo también');
-    expect(opiniones()[0]?.cuerpo).toEqual({ valor: 'acuerdo', provinciaId: 17 });
+    expect(opiniones()[0]?.cuerpo).toEqual({
+      valor: 'acuerdo',
+      provinciaId: 17,
+      textoVisto: tarjeta(1).texto,
+    });
   });
 
   it('desde Ver, con ?provincia=elegir, la vuelve a preguntar aunque ya haya contestado', async () => {
@@ -458,7 +486,11 @@ describe('Mirar', () => {
     await screen.findByRole('heading', { name: '¿De qué provincia sos?' });
     tocar('Prefiero no decirlo');
     await contestar(1, 'Paso');
-    expect(opiniones()[0]?.cuerpo).toEqual({ valor: 'paso', provinciaId: null });
+    expect(opiniones()[0]?.cuerpo).toEqual({
+      valor: 'paso',
+      provinciaId: null,
+      textoVisto: tarjeta(1).texto,
+    });
   });
 
   it('«Completar los de tu región» pide la tanda con la región', async () => {

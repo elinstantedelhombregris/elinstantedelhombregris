@@ -176,7 +176,7 @@ export const NOMBRE_DEL_DATO: Readonly<Record<DatoPersonal['tipo'], string>> = {
 export interface TarjetaPila {
   id: string;
   texto: string;
-  /** Lo que escribió completo, si lo hubo y si cedió el texto. */
+  /** Campo de compatibilidad. La API devuelve null y no publica borradores anteriores. */
   origen: string | null;
   provincia: { id: number; nombre: string } | null;
   tema: { clave: string; etiqueta: string } | null;
@@ -210,21 +210,26 @@ export interface ResultadoOpinion {
 export interface OpinionDeAporte {
   enMirar: boolean;
   miOpinion: ValorDeOpinion | null;
-  /**
-   * Si ya se sabe de qué provincia es quien mira, por una opinión o un aporte anteriores.
-   * Si no, la página del aporte la pregunta antes de opinar: a esa página se llega por un
-   * enlace compartido, muchas veces sin haber pasado nunca por Mirar (D-168, D-169).
-   */
+  /** Sólo si la última respuesta declaró provincia. Nunca habilita a reutilizarla. */
   sabeProvincia: boolean;
 }
 
 export interface AporteEnGestion {
   id: string;
+  /** Cambia al editar, reportar o decidir. Para revisar hace falta ver la última versión. */
+  revision: string;
+  /** No expone nombres, cuentas ni identificadores de quienes reportaron o decidieron. */
+  puedeRevisar: boolean;
   texto: string;
   provincia: string | null;
   publicadoEn: string;
   reportes: { motivo: MotivoDeReporte; cuentan: number; noCuentan: number }[];
-  retenido: { origen: 'reportes' | 'gestion'; desde: string; motivo: string } | null;
+  retenido: {
+    origen: 'reportes' | 'gestion';
+    desde: string;
+    motivo: string;
+    revisada: boolean;
+  } | null;
   ultimaDecision: { decision: 'retener' | 'devolver'; motivo: string; fecha: string } | null;
 }
 

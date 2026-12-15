@@ -39,6 +39,7 @@ export const revisionesDevolucion = pgTable(
     campanaId: uuid('campana_id')
       .notNull()
       .references(() => campanas.id),
+    edicion: integer('edicion').notNull().default(1),
     autorId: integer('autor_id')
       .notNull()
       .references(() => users.id),

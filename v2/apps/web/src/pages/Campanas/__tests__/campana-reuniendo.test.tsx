@@ -164,6 +164,19 @@ describe('Una campaña que junta gente', () => {
       screen.queryByRole('button', { name: 'Sumate: contá tu Argentina ideal' }),
     ).not.toBeInTheDocument();
   });
+  it('la pausa conserva un borrador privado sin botón para presentarlo', () => {
+    m.user = { id: 7, esAdmin: false };
+    abrir(
+      campanaPropuesta({
+        estado: 'borrador',
+        puedoEditar: true,
+        impulso: null,
+        admitePropuestas: false,
+      }),
+    );
+    expect(screen.getByText(/Tu borrador está guardado/)).toBeVisible();
+    expect(screen.queryByRole('button', { name: 'Presentar mi campaña' })).toBeNull();
+  });
   it('el borrador de quien la propuso se presenta desde su página', async () => {
     m.user = { id: 7, esAdmin: false };
     abrir(campanaPropuesta({ estado: 'borrador', puedoEditar: true, impulso: null }));

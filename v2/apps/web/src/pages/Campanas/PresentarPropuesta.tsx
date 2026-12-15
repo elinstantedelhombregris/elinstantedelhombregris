@@ -15,10 +15,17 @@ import { useCambiarEstadoPropuesta } from '~/lib/queries/campanas-propuestas';
 export function PresentarPropuesta({
   campana: c,
 }: {
-  campana: Pick<CampanaPublica, 'id' | 'slug' | 'revision'>;
+  campana: Pick<CampanaPublica, 'id' | 'slug' | 'revision' | 'admitePropuestas'>;
 }) {
   const op = useCambiarEstadoPropuesta();
   const [, navegar] = useLocation();
+  if (c.admitePropuestas === false)
+    return (
+      <p className="bg-papel-crudo mt-9 border p-6" role="status">
+        Tu borrador está guardado. Durante el piloto, las nuevas presentaciones están en pausa.
+        Podés seguir revisando las reglas.
+      </p>
+    );
   return (
     <section
       aria-labelledby="presentar-campana"

@@ -18,7 +18,7 @@
  * `textoDeSenalPublica` se escribe como `"senales"."texto"`, y Postgres rechaza
  * esa referencia si la tabla tiene alias.
  */
-import { type ContratoCampana, type ValorDeOpinion } from '@v2/shared';
+import { type ContratoCampana, type ValorDeOpinion, type EstadoCampana } from '@v2/shared';
 import { and, eq, sql, type SQL } from 'drizzle-orm';
 
 import { campanas, contribuciones } from '../schema/campanas.js';
@@ -30,7 +30,8 @@ import { aporteQueEntra } from './_pila.js';
 import {
   campanaPublicada,
   contratoPublicoCampana,
-  revisionPublicaCampana,
+  edicionPublicaCampana,
+  estadoPublicoCampana,
 } from './participacion-consulta.js';
 import { textoDeSenalPublica } from './senal-publicacion.js';
 
@@ -45,8 +46,9 @@ export interface QuienMira {
 export interface CampanaDeVision {
   id: string;
   slug: string;
-  /** La revisión pública de las reglas: es la edición que se muestra. */
+  /** La edición pública se mantiene al cambiar de fase. */
   edicion: number;
+  estado: EstadoCampana;
   contrato: ContratoCampana;
 }
 
@@ -148,14 +150,16 @@ const ISO = `'YYYY-MM-DD"T"HH24:MI:SS.MS"Z"'`;
 /** La regla de Mirar, la misma (D-140). */
 const aporteElegible = aporteQueEntra;
 
-/** La contribución del aporte en la campaña. */
-const enLaCampana = (campanaId: string) =>
-  sql`join ${contribuciones} c on c.senal_id = ${senales.idPublico} and c.campana_id = ${campanaId}::uuid`;
+type Edicion = Pick<CampanaDeVision, 'id' | 'edicion'>;
+
+/** Misma edición en las cifras, los aportes, la lectura personal y los duelos. */
+const enLaCampana = (campana: Edicion) =>
+  sql`join ${contribuciones} c on c.senal_id = ${senales.idPublico} and c.campana_id = ${campana.id}::uuid and c.edicion = ${campana.edicion}::int`;
 
 /** Los aportes que entran, como CTE `e (sid, id)`: `sid` es el id interno, `id` el público. */
-const elegibles = (campanaId: string) => sql`e as (
+const elegibles = (campana: Edicion) => sql`e as (
   select ${senales.id} as sid, ${senales.idPublico} as id
-  from ${senales} ${enLaCampana(campanaId)}
+  from ${senales} ${enLaCampana(campana)}
   where ${aporteElegible}
 )`;
 
@@ -177,29 +181,30 @@ export class VisionRepository {
       .select({
         id: campanas.id,
         slug: campanas.slug,
-        edicion: revisionPublicaCampana,
+        edicion: edicionPublicaCampana,
+        estado: estadoPublicoCampana,
         contrato: contratoPublicoCampana,
       })
       .from(campanas)
       .where(and(eq(campanas.slug, slug), campanaPublicada))
       .limit(1);
     if (!fila) return null;
-    return { id: fila.id, slug: fila.slug, edicion: fila.edicion, contrato: fila.contrato };
+    return fila;
   }
 
   /**
    * Todo lo que Ver necesita, en un solo viaje: un `batch` es una transacción,
    * así que los conteos, las personas y lo propio salen de la misma foto.
    */
-  async leer(campanaId: string, quien: QuienMira): Promise<DatosDeVision> {
-    const e = elegibles(campanaId);
+  async leer(campana: Edicion, quien: QuienMira): Promise<DatosDeVision> {
+    const e = elegibles(campana);
     const [aportes, conteos, duelos, personas, provincias, temas, mias, propio, tuyo] =
       await this.db.batch([
         this.db.execute<Fila<AporteDeVision>>(sql`
           select ${senales.idPublico} as id, ${textoDeSenalPublica} as texto, g.name as provincia,
             ${senales.tema} as tema,
             to_char(coalesce(${senales.publicadaEn}, ${senales.creadaEn}) at time zone 'UTC', ${sql.raw(ISO)}) as "publicadaEn"
-          from ${senales} ${enLaCampana(campanaId)}
+          from ${senales} ${enLaCampana(campana)}
           left join ${geographicLocations} g on g.id = ${senales.provinceId}
           where ${aporteElegible}
           order by ${senales.id}`),
@@ -227,7 +232,7 @@ export class VisionRepository {
           autores as (
             select ${senales.actorId} as actor_id, ${senales.provinceId} as provincia_id,
               ${senales.creadaEn} as fecha
-            from ${senales} ${enLaCampana(campanaId)}
+            from ${senales} ${enLaCampana(campana)}
             where ${senales.estado} <> 'retirada' and ${senales.retenidaEn} is null
               and ${senales.actorId} is not null
           ),
@@ -239,13 +244,13 @@ export class VisionRepository {
           personas as (select actor_id from autores union select actor_id from opinantes),
           por_opinion as (
             select distinct on (actor_id) actor_id, provincia_id from opinantes
-            where provincia_id is not null order by actor_id, fecha desc
+            order by actor_id, fecha desc
           ),
           por_aporte as (
             select distinct on (actor_id) actor_id, provincia_id from autores
-            where provincia_id is not null order by actor_id, fecha desc
+            order by actor_id, fecha desc
           )
-          select coalesce(o.provincia_id, a.provincia_id) as "provinciaId", count(*)::int as personas
+          select case when o.actor_id is null then a.provincia_id else o.provincia_id end as "provinciaId", count(*)::int as personas
           from personas p
           left join por_opinion o on o.actor_id = p.actor_id
           left join por_aporte a on a.actor_id = p.actor_id
@@ -263,12 +268,12 @@ export class VisionRepository {
         this.db.execute<{ region: string | null; iso: string | null }>(sql`
           select
             (select r.region from ${pilaRespuestas} r
-              join ${senales} on ${senales.id} = r.senal_id ${enLaCampana(campanaId)}
-              where r.valor is not null and r.region is not null and ${opinionDeQuienMira(quien)}
+              join ${senales} on ${senales.id} = r.senal_id ${enLaCampana(campana)}
+              where r.valor is not null and ${opinionDeQuienMira(quien)} and ${aporteElegible}
               order by r.respondida_en desc limit 1) as region,
-            (select g.iso_code from ${senales} ${enLaCampana(campanaId)}
-              join ${geographicLocations} g on g.id = ${senales.provinceId}
-              where ${esDeQuienMira(quien)} and ${senales.estado} <> 'retirada'
+            (select g.iso_code from ${senales} ${enLaCampana(campana)}
+              left join ${geographicLocations} g on g.id = ${senales.provinceId}
+              where ${esDeQuienMira(quien)} and ${senales.estado} <> 'retirada' and ${senales.retenidaEn} is null
               order by ${senales.creadaEn} desc limit 1) as iso`),
         this.db.execute<Fila<FilaPropia>>(sql`
           select ${senales.idPublico} as id, ${senales.texto} as texto,
@@ -276,7 +281,7 @@ export class VisionRepository {
             count(r.valor) filter (where r.valor in ('acuerdo', 'desacuerdo'))::int as opiniones,
             count(r.valor) filter (where r.valor = 'acuerdo')::int as acuerdos,
             count(r.valor) filter (where r.valor = 'paso')::int as pasos
-          from ${senales} ${enLaCampana(campanaId)}
+          from ${senales} ${enLaCampana(campana)}
           left join ${pilaRespuestas} r on r.senal_id = ${senales.id}
           left join ${geographicLocations} g on g.id = ${senales.provinceId}
           left join temas t on t.clave = ${senales.tema}
@@ -296,7 +301,7 @@ export class VisionRepository {
       temas: temas.rows,
       propia: {
         regionDeOpinion: lugar?.region ?? null,
-        isoDeAporte: lugar?.iso ?? null,
+        isoDeAporte: mias.rows.length ? null : (lugar?.iso ?? null),
         tuyo: propiaDe(tuyo.rows[0]),
         opiniones: mias.rows,
       },
@@ -331,7 +336,8 @@ export class VisionRepository {
         select ${senales.idPublico} as id, ${textoDeSenalPublica} as texto, g.name as provincia
         from ${senales}
         join ${contribuciones} c on c.senal_id = ${senales.idPublico}
-        join ${campanas} k on k.id = c.campana_id and k.slug = ${slugCampana}
+        join ${campanas} on ${campanas.id} = c.campana_id and ${campanas.slug} = ${slugCampana}
+          and ${campanaPublicada} and c.edicion = ${edicionPublicaCampana}
         left join ${geographicLocations} g on g.id = ${senales.provinceId}
         where ${aporteElegible} and not ${esDeQuienMira(quien)}
           and (${senales.texto} % ${texto} or ${vector} @@ ${consulta})

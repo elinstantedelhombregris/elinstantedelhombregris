@@ -87,7 +87,7 @@ export class ColaboracionRepository {
       .returning({ id: colaboraciones.id });
     return Boolean(r[0]);
   }
-  async correcciones(campana: string) {
+  async correcciones(campana: string, edicion: number) {
     return this.db
       .select({
         id: revisionesDevolucion.id,
@@ -96,13 +96,24 @@ export class ColaboracionRepository {
         fecha: revisionesDevolucion.creadaEn,
       })
       .from(revisionesDevolucion)
-      .where(eq(revisionesDevolucion.campanaId, campana))
+      .where(
+        and(eq(revisionesDevolucion.campanaId, campana), eq(revisionesDevolucion.edicion, edicion)),
+      )
       .orderBy(revisionesDevolucion.creadaEn)
       .limit(200);
   }
-  async corregir(campana: string, uid: number, idLocal: string, texto: string) {
+  async corregir(campana: string, uid: number, idLocal: string, texto: string, edicion: number) {
     const r = await this.db.execute<{ id: string }>(
-      sql`insert into revisiones_devolucion(campana_id,autor_id,id_local,texto) select c.id,${uid},${idLocal}::uuid,${texto} from campanas c where c.id=${campana}::uuid and c.estado<>'borrador' and exists(select 1 from contribuciones a join senales s on s.id_publico=a.senal_id where a.campana_id=c.id and s.user_id=${uid}) on conflict(autor_id,id_local) do update set id=revisiones_devolucion.id where revisiones_devolucion.campana_id=excluded.campana_id and revisiones_devolucion.texto=excluded.texto returning id`,
+      sql`insert into revisiones_devolucion(campana_id,edicion,autor_id,id_local,texto)
+        select c.id,${edicion},${uid},${idLocal}::uuid,${texto} from campanas c
+        where c.id=${campana}::uuid
+          and exists(select 1 from campana_devoluciones d where d.campana_id=c.id and d.edicion=${edicion})
+          and exists(select 1 from contribuciones a join senales s on s.id_publico=a.senal_id
+            where a.campana_id=c.id and a.edicion=${edicion} and s.user_id=${uid} and s.estado<>'retirada')
+        on conflict(autor_id,id_local) do update set id=revisiones_devolucion.id
+          where revisiones_devolucion.campana_id=excluded.campana_id
+            and revisiones_devolucion.edicion=excluded.edicion
+            and revisiones_devolucion.texto=excluded.texto returning id`,
     );
     return r.rows[0]?.id;
   }

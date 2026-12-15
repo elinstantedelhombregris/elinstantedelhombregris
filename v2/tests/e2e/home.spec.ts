@@ -3,24 +3,20 @@ import { expect, test } from '@playwright/test';
 test.describe('public home', () => {
   test('renders the ¡BASTA! hero', async ({ page }) => {
     await page.goto('/');
-    await page
-      .getByRole('dialog')
-      .getByRole('button', { name: 'Cerrar e ir a la landing' })
-      .click();
     await expect(page.getByRole('dialog')).toHaveCount(0);
     // El título es el de la landing «Papel y Tinta» (apps/web/index.html).
     await expect(page).toHaveTitle(/¡BASTA!/i);
     // El h1 es la idea de la landing: la ciudadanía diseña, el Estado administra,
     // la política ejecuta. «¡BASTA!» es el rótulo gigante de arriba, no el h1.
-    await expect(page.getByRole('heading', { level: 1 })).toContainText(/La ciudadanía diseña/i);
-    // La pregunta y su campo viven en la portada: se escribe acá y «Seguir» abre
+    await expect(page.getByRole('heading', { level: 1 })).toContainText(/Qué queremos cuidar/i);
+    // La pregunta y su campo viven en la portada: se escribe acá y «Escribir una idea» abre
     // Imaginar. Al lado, la explicación del ejercicio.
     const campo = page
       .getByRole('main')
       .getByRole('textbox', { name: 'En tu Argentina ideal, ¿qué sería posible en tu vida?' });
     await expect(campo).toBeVisible();
     await expect(
-      page.getByRole('main').getByRole('button', { name: 'Seguir', exact: true }),
+      page.getByRole('main').getByRole('button', { name: 'Escribir una idea', exact: true }),
     ).toBeVisible();
     await expect(
       page
@@ -30,15 +26,11 @@ test.describe('public home', () => {
     ).toBeVisible();
   });
 
-  test('en el teléfono la pregunta y el campo están en la primera pantalla, y «Seguir» abre Imaginar', async ({
+  test('en el teléfono la pregunta y el campo están en la primera pantalla, y «Escribir una idea» abre Imaginar', async ({
     page,
   }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/');
-    await page
-      .getByRole('dialog')
-      .getByRole('button', { name: /Seguir mi camino/i })
-      .click();
     await expect(page.getByRole('dialog')).toHaveCount(0);
     const campo = page
       .getByRole('main')
@@ -47,10 +39,16 @@ test.describe('public home', () => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(
       true,
     );
-    await page.getByRole('main').getByRole('button', { name: 'Seguir', exact: true }).click();
+    await page
+      .getByRole('main')
+      .getByRole('button', { name: 'Escribir una idea', exact: true })
+      .click();
     await expect(page.getByText('Escribí aunque sea una frase para seguir.')).toBeVisible();
     await campo.fill('Que el tren vuelva a parar en mi pueblo.');
-    await page.getByRole('main').getByRole('button', { name: 'Seguir', exact: true }).click();
+    await page
+      .getByRole('main')
+      .getByRole('button', { name: 'Escribir una idea', exact: true })
+      .click();
     await expect(page).toHaveURL(/\/mi-argentina-ideal\/imaginar$/);
   });
 
@@ -58,6 +56,7 @@ test.describe('public home', () => {
     page,
   }) => {
     await page.goto('/');
+    await page.getByRole('button', { name: 'Abrir el espejo' }).click();
     const dialog = page.getByRole('dialog');
     await expect(dialog).toBeVisible();
     await expect(dialog.locator('.pt-edition')).toHaveText(/\d{2} \/ 50/);
@@ -77,14 +76,14 @@ test.describe('public home', () => {
     await page.keyboard.press('Escape');
     await expect(dialog).toHaveCount(0);
     await expect(page).toHaveURL(/\/$/);
-    await expect(page.getByRole('heading', { level: 1 })).toContainText(/La ciudadanía diseña/i);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText(/Qué queremos cuidar/i);
     await page
       .getByRole('main')
       .getByRole('link', { name: /Cómo funciona/i })
       .click();
     await expect(page).toHaveURL(/\/la-idea$/);
     await page.getByRole('link', { name: '¡BASTA! — inicio', exact: true }).click();
-    await expect(page.getByRole('heading', { level: 1 })).toContainText(/La ciudadanía diseña/i);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText(/Qué queremos cuidar/i);
     await expect(dialog).toHaveCount(0);
   });
 
@@ -105,6 +104,8 @@ test.describe('public home', () => {
     const vistas = new Set<string>();
     const recordar = async (pagina: typeof page) => {
       const dialog = pagina.getByRole('dialog');
+      if (!(await dialog.isVisible()))
+        await pagina.getByRole('button', { name: 'Abrir el espejo' }).click();
       await expect(dialog).toBeVisible({ timeout: 20_000 });
       const id = await dialog.getAttribute('data-instante');
       expect(id).toMatch(/^\d{2}$/);

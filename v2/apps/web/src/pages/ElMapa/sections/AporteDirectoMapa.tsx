@@ -47,7 +47,7 @@ export function AporteDirectoMapa({ contexto }: { contexto?: LugarMapa | null })
       const v = contribucionSchema.safeParse({
         senal: input,
         campanaId: destino?.id ?? null,
-        edicion: destino?.revision ?? null,
+        edicion: destino?.edicion ?? destino?.revision ?? null,
         cuentaEsperada: auth.user?.id ?? null,
         fragmentos: [],
         interpretacionConfirmada: true,
@@ -79,7 +79,7 @@ export function AporteDirectoMapa({ contexto }: { contexto?: LugarMapa | null })
     anterior &&
     (anterior.aporte.cuentaEsperada !== (auth.user?.id ?? null) ||
       anterior.aporte.campanaId !== (destino?.id ?? null) ||
-      anterior.aporte.edicion !== (destino?.revision ?? null));
+      anterior.aporte.edicion !== (destino?.edicion ?? destino?.revision ?? null));
   return (
     <>
       <div className="border-tinta/20 mb-5 border-b pb-5 text-sm leading-relaxed">

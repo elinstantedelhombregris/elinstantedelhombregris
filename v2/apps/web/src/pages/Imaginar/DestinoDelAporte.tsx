@@ -37,11 +37,12 @@ export function DestinoDelAporte({
       ) : (
         <AvisoDeCampana tipo="alert">{bloqueo}</AvisoDeCampana>
       );
-    const reglas = `/campanas/${campana.slug}${pedido.edicion ? `?edicion=${campana.revision}` : ''}`;
+    const reglas = `/campanas/${campana.slug}${pedido.edicion ? `?edicion=${campana.edicion ?? campana.revision}` : ''}`;
     return (
       <Nota>
         <p>
-          Campaña: <strong>{campana.contrato.titulo}</strong> · edición {campana.revision}.{' '}
+          Campaña: <strong>{campana.contrato.titulo}</strong> · edición{' '}
+          {campana.edicion ?? campana.revision}.{' '}
           {destino
             ? 'Tu aporte entra en esta campaña cuando lo publiques.'
             : 'Esta edición no recibe aportes ahora; tu texto queda con vos.'}

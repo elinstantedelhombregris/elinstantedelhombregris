@@ -1,58 +1,46 @@
 import { REGLAS_DE_VISION } from '@v2/civic-core';
 
-import { deCadaDiez } from './formato';
-
-/**
- * El pie que va siempre (spec §5): qué mide esto y qué no, y las reglas en lenguaje llano.
- * Los números salen de `REGLAS_DE_VISION`, las mismas que aplica el servidor.
- */
 export function PieHonesto() {
-  const R = REGLAS_DE_VISION;
+  const r = REGLAS_DE_VISION;
   return (
-    <footer className="border-tinta flex flex-col gap-2 border-t-2 pt-4">
-      <p className="font-bold">
-        Esto es lo que dijeron quienes participaron. No es una encuesta del país.
+    <footer className="border-tinta flex flex-col gap-3 border-t-2 pt-4">
+      <p className="font-semibold">Compartir un deseo no significa apoyar una solución.</p>
+      <p className="text-tinta-75 text-[15px]">
+        Elegir una alternativa, autorizar un pedido ante una institución y asumir una tarea
+        requieren decisiones separadas. Nadie firma por vos.
       </p>
-      <p className="text-tinta-50 text-[13.5px]">
-        Una persona decidida puede responder desde dos teléfonos. Esto mide a quienes participaron,
-        no a la Argentina.
-      </p>
-      <details className="group">
-        <summary className="font-space text-tinta focus-visible:outline-violeta flex min-h-11 cursor-pointer list-none items-center gap-2 text-[12px] font-bold uppercase tracking-[0.08em] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 [&::-webkit-details-marker]:hidden">
-          <span aria-hidden className="group-open:rotate-90 motion-safe:transition-transform">
-            ›
-          </span>
+      <details>
+        <summary className="font-space min-h-11 cursor-pointer text-sm font-bold">
           Cómo se cuenta
         </summary>
-        <div className="text-tinta-75 flex flex-col gap-2 text-[13.5px] leading-relaxed">
+        <div className="text-tinta-75 flex flex-col gap-3 text-sm leading-relaxed">
           <p>
-            Un aporte entra en la visión con al menos {R.MINIMO_OPINIONES} opiniones («Yo también» o
-            «Yo no») y al menos dos regiones con cinco o más.
+            Método del piloto · versión {r.VERSION}. Contamos los navegadores que aportaron a la
+            edición o respondieron una tarjeta, incluso con un pase. Un mismo navegador puede opinar
+            sobre muchas ideas.
           </p>
           <p>
-            «Lo que nos une» pide {deCadaDiez(R.ACUERDO_QUE_UNE)} de cada 10 en cada una de esas
-            regiones, y se ordena por la región donde el aporte anda peor.
+            Para comparar entre regiones pedimos {r.MINIMO_OPINIONES} opiniones y al menos dos
+            regiones con cinco cada una. Si no dijiste tu provincia, tu opinión suma al total.
+            Entregar una tanda al navegador no acredita que hayas leído o respondido cada idea.
           </p>
           <p>
-            «Lo que va primero» cuenta cuántas veces se elige un aporte cuando se lo compara con
-            otro que también se quiere. Entran los que tienen {R.MINIMO_COMPARACIONES} comparaciones
-            o más y {deCadaDiez(R.ACUERDO_PARA_PRIORIDAD)} de cada 10 opiniones a favor. Al puntaje
-            se le suma uno arriba y dos abajo, para que dos comparaciones ganadas no encabecen la
-            lista.
+            Señalamos diferencias cuando el apoyo va del {r.DIVIDE_DESDE * 100} al{' '}
+            {r.DIVIDE_HASTA * 100} por ciento o hay una distancia de al menos{' '}
+            {r.DIVIDE_DISTANCIA * 100} puntos entre regiones con base suficiente. En este último
+            caso, el apoyo debe quedar por debajo del {r.ACUERDO_QUE_UNE * 100} por ciento en el
+            total o en alguna de esas regiones. Protegemos los grupos chicos y los totales que
+            permitirían deducirlos.
           </p>
           <p>
-            «Donde no coincidimos» junta lo que parte al medio (entre {deCadaDiez(R.DIVIDE_DESDE)} y{' '}
-            {deCadaDiez(R.DIVIDE_HASTA)} de cada 10) y lo que en una región se quiere y en otra no,
-            con {Math.round(R.DIVIDE_DISTANCIA * 100)} puntos de diferencia o más.
+            Las opiniones fuera de Mirar pueden venir de un enlace compartido o de la página del
+            aporte. El origen es aproximado. Una idea ya repartida en una tanda puede quedar contada
+            en Mirar aunque después se responda por enlace.
           </p>
           <p>
-            Los «Paso» se cuentan, pero no entran en los porcentajes. Una región con menos de cinco
-            opiniones en un aporte no muestra porcentaje, y una provincia con menos de cinco
-            personas no muestra su número.
-          </p>
-          <p>
-            Las regiones son NOA, NEA, Cuyo, Centro (con La Pampa), Buenos Aires (provincia y
-            Ciudad) y Patagonia.
+            El mapa toma la provincia declarada y distingue NOA, NEA, Cuyo, Centro con La Pampa,
+            Buenos Aires con la Ciudad y Patagonia. Una diferencia geográfica no demuestra una
+            división política.
           </p>
         </div>
       </details>

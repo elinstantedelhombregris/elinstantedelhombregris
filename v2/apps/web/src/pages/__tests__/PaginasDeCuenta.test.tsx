@@ -10,6 +10,8 @@ import { VerifyEmail } from '../VerifyEmail';
 
 import type { ReactNode } from 'react';
 
+import { CORREO_REPORTES } from '~/lib/contacto';
+
 const mocks = vi.hoisted(() => ({ get: vi.fn(), post: vi.fn() }));
 vi.mock('~/lib/api', () => ({ api: { get: mocks.get, post: mocks.post } }));
 vi.mock('~/lib/auth', () => ({
@@ -138,6 +140,27 @@ describe('Verificación de email (papel)', () => {
 });
 
 describe('Política de privacidad (papel)', () => {
+  it('explica la participación sin cuenta y permite pedir ayuda sin iniciar sesión', () => {
+    const { container } = render(<PoliticaPrivacidad />);
+    expect(screen.getByRole('link', { name: CORREO_REPORTES })).toHaveAttribute(
+      'href',
+      `mailto:${CORREO_REPORTES}`,
+    );
+    expect(
+      screen.getAllByRole('link', { name: 'privacidad@elinstantedelhombregris.com' })[0],
+    ).toHaveAttribute('href', 'mailto:privacidad@elinstantedelhombregris.com');
+    for (const dato of [
+      'basta_actor',
+      'hasta un año',
+      'CARTO',
+      'Estados Unidos',
+      'frases reservadas',
+      'respuestas de Mirar',
+    ]) {
+      expect(container).toHaveTextContent(dato);
+    }
+  });
+
   it('lleva la prosa papel y no la del tema oscuro', () => {
     const { container } = render(<PoliticaPrivacidad />);
     expect(screen.getByRole('heading', { level: 1, name: 'Política de Privacidad' })).toBeVisible();

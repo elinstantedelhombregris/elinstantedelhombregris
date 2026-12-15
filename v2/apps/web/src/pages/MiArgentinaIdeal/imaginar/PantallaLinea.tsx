@@ -44,15 +44,14 @@ export function PantallaLinea({
   const selector = useRef<HTMLSelectElement>(null);
   const largo = aporte.linea.trim().length;
   const sugerido = useMemo(
-    () => temaSugeridoDe(aporte.texto, temas.data ?? []),
-    [aporte.texto, temas.data],
+    () => temaSugeridoDe(aporte.linea, temas.data ?? []),
+    [aporte.linea, temas.data],
   );
   const ordenadas = useMemo(
     () => [...(provincias.data ?? [])].sort((a, b) => a.name.localeCompare(b.name, 'es')),
     [provincias.data],
   );
   const enLinea = buscarDatosPersonales(aporte.linea)[0];
-  const enTexto = enLinea ? undefined : buscarDatosPersonales(aporte.texto)[0];
 
   const alSeguir = () => {
     const problema = problemaDeLinea(aporte);
@@ -72,7 +71,8 @@ export function PantallaLinea({
       <p className={ROTULO}>Imaginar · 2 de 3</p>
       <TituloDePantalla nivel={2}>Tu aporte, en una frase</TituloDePantalla>
       <p className="text-tinta-75 text-[15.5px] leading-relaxed">
-        Así lo van a ver otras personas. Podés dejarlo como está o achicarlo.
+        Revisá esta frase. Al publicar se envía sólo lo que dejes acá. El resto de tu borrador queda
+        fuera del aporte.
       </p>
       <div className="flex flex-col gap-2">
         <label htmlFor="imaginar-linea" className={ROTULO}>
@@ -106,13 +106,10 @@ export function PantallaLinea({
             Sacalo antes de publicar: el aporte se ve en público.
           </AvisoDato>
         ) : null}
-        {enTexto ? (
-          <AvisoDato dato={enTexto} texto={aporte.texto} primero>
-            También se publica: volvé y sacalo ahí.
-          </AvisoDato>
-        ) : null}
       </div>
-      <Parecidos texto={aporte.linea} provinciaId={provinciaIdDe(aporte.provincia)} />
+      {!enLinea && largo <= LARGO_LINEA ? (
+        <Parecidos texto={aporte.linea.trim()} provinciaId={provinciaIdDe(aporte.provincia)} />
+      ) : null}
       <div className="flex flex-col gap-2">
         <p id="imaginar-temas" className={ROTULO}>
           Tema, si querés nombrarlo
@@ -194,19 +191,15 @@ export function PantallaLinea({
 function AvisoDato({
   dato,
   texto,
-  primero = false,
   children,
 }: {
   dato: DatoPersonal;
   texto: string;
-  /** El dato está en lo que se escribió en la primera pantalla, no acá. */
-  primero?: boolean;
   children: string;
 }) {
   return (
     <p role="status" className="border-sello text-sello border-[1.5px] px-3 py-2.5 text-[14.5px]">
-      {primero ? 'Lo que escribiste primero tiene lo que parece ' : 'Esto parece '}
-      {NOMBRE_DEL_DATO[dato.tipo]}:{' '}
+      Esto parece {NOMBRE_DEL_DATO[dato.tipo]}:{' '}
       <mark className="bg-sello/20 text-sello">{texto.slice(dato.desde, dato.hasta)}</mark>.{' '}
       {children}
     </p>

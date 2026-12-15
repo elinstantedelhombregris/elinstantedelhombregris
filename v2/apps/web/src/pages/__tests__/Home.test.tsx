@@ -10,7 +10,13 @@ import { APORTAR_HREF } from '~/lib/participacion/aportar';
 import { useCifras, useVocesCount, useVocesRecientes } from '~/lib/queries/analytics';
 import { PLAN_COUNT } from '~/pages/Planes/la-prueba-data';
 
-vi.mock('~/lib/queries/participacion', () => ({ useCampanas: () => ({ data: [] }) }));
+vi.mock('~/lib/queries/participacion', () => ({
+  useCampanas: () => ({ data: [] }),
+  useCampana: () => ({ data: undefined }),
+}));
+vi.mock('~/lib/queries/estado-piloto', () => ({
+  useEstadoPiloto: () => ({ data: { pausa: false, hayTarjetas: true } }),
+}));
 vi.mock('~/lib/queries/fichas', () => ({ useFichas: () => ({ data: { fichas: [] } }) }));
 
 // La home ahora consume la API real (voces/cifras/voces-recientes) vía
@@ -63,7 +69,7 @@ describe('Home (landing Papel y Tinta)', () => {
     expect(
       screen.getByRole('heading', {
         level: 1,
-        name: 'La ciudadanía diseña. El Estado administra. La política ejecuta.',
+        name: '¿Qué queremos cuidar entre todos?',
       }),
     ).toBeInTheDocument();
     expect(screen.getAllByRole('heading', { level: 1 })).toHaveLength(1);
@@ -77,10 +83,13 @@ describe('Home (landing Papel y Tinta)', () => {
     const campo = screen.getByRole('textbox', { name: PREGUNTA_MI_ARGENTINA_IDEAL });
     expect(campo).toHaveAttribute('placeholder', 'En mi Argentina ideal…');
     const formulario = screen.getByRole('form', { name: PREGUNTA_MI_ARGENTINA_IDEAL });
-    expect(within(formulario).getByRole('button', { name: 'Seguir' })).toBeInTheDocument();
     expect(
-      within(formulario).getByRole('link', { name: 'O empezá mirando lo que imaginan otros' }),
-    ).toHaveAttribute('href', '/mi-argentina-ideal/mirar');
+      within(formulario).getByRole('button', { name: 'Escribir una idea' }),
+    ).toBeInTheDocument();
+    expect(within(formulario).getByRole('link', { name: 'Opinar sobre ideas' })).toHaveAttribute(
+      'href',
+      '/mi-argentina-ideal/mirar',
+    );
     expect(screen.getByRole('link', { name: 'Cómo funciona →' })).toHaveAttribute(
       'href',
       '/la-idea',

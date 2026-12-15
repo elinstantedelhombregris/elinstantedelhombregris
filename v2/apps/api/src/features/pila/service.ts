@@ -9,6 +9,7 @@
  */
 import { armarTanda, esRegion, regionDe, type Region } from '@v2/civic-core';
 import { ImpulsoRepository, PilaGestionRepository, PilaRepository, getDb } from '@v2/db';
+import { SLUG_CAMPANA_NACIONAL } from '@v2/shared';
 
 import { getConfig } from '../../lib/config.js';
 import { logger } from '../../lib/logger.js';
@@ -21,6 +22,13 @@ import type {
   TarjetaPila,
   ValorDeOpinion,
 } from '@v2/shared';
+
+export async function estadoDePila() {
+  if (getConfig().pausaParticipacion) return { pausa: true, hayTarjetas: false };
+  const repo = new PilaRepository(getDb());
+  const campana = await repo.campanaParaMirar(SLUG_CAMPANA_NACIONAL);
+  return { pausa: false, hayTarjetas: campana ? await repo.hayTarjetas(campana.id) : false };
+}
 
 /** Los techos por persona. La IP tiene el suyo, más alto (`pilaRateLimit`). */
 export const TECHOS = { opinionesPorHora: 300, tandasPorHora: 60, reportesPorDia: 30 } as const;
@@ -124,18 +132,12 @@ export async function opinar(
   quien: QuienMira,
   valor: ValorDeOpinion,
   provinciaId: number | null,
+  textoVisto: string,
 ): Promise<{ resultado: ResultadoOpinion; respuestasDelActor: number }> {
   const repo = new PilaRepository(getDb());
   let region: Region | null = null;
-  if (provinciaId === null) {
-    // Desde la página de un aporte no se pregunta la provincia: se usa la que ya se sabe,
-    // para que la opinión siga contando para su región.
-    const conocida = await repo.provinciaConocida(quien.actorId, quien.userId);
-    if (conocida) {
-      provinciaId = conocida.id;
-      region = regionDe(conocida.iso);
-    }
-  } else {
+  // Un null explícito significa «prefiero no decirlo», incluso desde un navegador compartido.
+  if (provinciaId !== null) {
     const provincia = await repo.provincia(provinciaId);
     if (!provincia)
       throw new HttpError(
@@ -151,12 +153,14 @@ export async function opinar(
       'RATE_LIMITED',
       'Respondiste muchos aportes en esta hora. Tomate un rato y volvé: los aportes no se van a ningún lado.',
     );
-  const r = await repo.opinar({ idPublico, ...quien, valor, provinciaId, region });
+  const r = await repo.opinar({ idPublico, ...quien, valor, provinciaId, region, textoVisto });
   if (!r) throw NO_ESTA();
   return {
     resultado: {
-      coinciden: r.coinciden,
-      regionCompleta: r.regionCompleta && region !== null ? { region } : null,
+      // En una reunión pequeña, hasta el aviso de que se completó una región identifica.
+      // No revelar conteos en vivo. La lectura agregada se consulta en Ver.
+      coinciden: null,
+      regionCompleta: null,
     },
     respuestasDelActor: r.respuestasDelActor,
   };
@@ -192,20 +196,21 @@ export async function reportar(
   const r = await new PilaGestionRepository(db).reportar({ idPublico, ...quien, motivo });
   if (!r) throw NO_ESTA();
   if (!r.retenido && !r.primerReporteDeDatos) return;
+  const referencia = r.ultimaDevolucion ? `${idPublico}:${r.ultimaDevolucion}` : idPublico;
   try {
     const impulso = new ImpulsoRepository(db);
     const admins = await impulso.idsDe(getConfig().admin.usernames);
     if (r.retenido)
       await impulso.avisar(
         admins,
-        `pila:retenido:${idPublico}`,
+        `pila:retenido:${referencia}`,
         'Un aporte salió de Mirar por reportes',
         '/gestion/pila',
       );
     if (r.primerReporteDeDatos)
       await impulso.avisar(
         admins,
-        `pila:datos:${idPublico}`,
+        `pila:datos:${referencia}`,
         'Reportaron datos personales en un aporte',
         '/gestion/pila',
       );

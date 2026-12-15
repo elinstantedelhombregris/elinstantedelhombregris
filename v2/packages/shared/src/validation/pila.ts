@@ -21,6 +21,8 @@ export const opinionSchema = z
       errorMap: () => ({ message: 'Elegí yo también, yo no o paso.' }),
     }),
     provinciaId: z.number().int().positive().nullable(),
+    // La frase pública es la condición de escritura. Nunca transferir el voto a otra versión.
+    textoVisto: z.string().min(1).max(280),
   })
   .strict();
 

@@ -45,7 +45,7 @@ function useCaminos() {
 }
 
 /**
- * El país en plata: cada provincia se enciende según cuánta gente participó por habitante.
+ * El país en plata: cada provincia se enciende según identificadores de navegador por habitante.
  * SVG liviano, sin maplibre. Cada provincia se toca o se elige con el teclado.
  */
 export function MapaPais({ provincias }: { provincias: ProvinciaEnVision[] }) {
@@ -67,7 +67,7 @@ export function MapaPais({ provincias }: { provincias: ProvinciaEnVision[] }) {
         <svg
           viewBox="0 0 166 340"
           role="group"
-          aria-label="Mapa de la Argentina: cada provincia se enciende según cuánta gente participó por habitante"
+          aria-label="Mapa de la Argentina: cada provincia se enciende según identificadores de navegador por habitante"
           className="block h-auto w-[min(230px,62vw)]"
         >
           {caminos.map((c) => {
@@ -116,7 +116,7 @@ export function MapaPais({ provincias }: { provincias: ProvinciaEnVision[] }) {
                 elegidaCamino.iso,
                 porIso.get(elegidaCamino.iso),
               )
-            : 'Tocá una provincia para ver cuánta gente participó desde ahí.'}
+            : 'Tocá una provincia para ver los registros de esa provincia.'}
       </p>
     </div>
   );
@@ -126,7 +126,7 @@ function Rampa() {
   return (
     <div className="text-tinta-50 flex flex-col items-center gap-1 text-[12px]">
       <p className="flex items-center gap-1">
-        Menos gente
+        Menos registros
         {LUZ.slice(1).map((color) => (
           <i
             key={color}
@@ -135,7 +135,7 @@ function Rampa() {
             style={{ background: color }}
           />
         ))}
-        más gente, por habitante
+        más registros por habitante
       </p>
       <p className="flex items-center gap-1.5">
         <i
@@ -143,7 +143,7 @@ function Rampa() {
           className="border-tinta-50 inline-block h-2.5 w-[18px] border border-dashed"
           style={{ background: LUZ[0] }}
         />
-        Borde punteado: todavía no se encendió
+        Borde punteado · sin cifra pública
       </p>
     </div>
   );

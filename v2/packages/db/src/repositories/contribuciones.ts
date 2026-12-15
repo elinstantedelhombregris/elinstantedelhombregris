@@ -72,7 +72,13 @@ export class ContribucionesRepository {
       this.db
         .execute(sql`insert into ${contribuciones}(senal_id,campana_id,edicion,fragmentos,huella,modo)
         select id_publico,
-          ${entrada.campanaId === null ? sql`null::uuid` : sql`case when exists(select 1 from campanas where id=${entrada.campanaId}::uuid and estado='abierta' and revision=${entrada.edicion}) then ${entrada.campanaId}::uuid else null::uuid end`},
+          ${
+            entrada.campanaId === null
+              ? sql`null::uuid`
+              : sql`(select id from campanas where id=${entrada.campanaId}::uuid and estado='abierta' and edicion=${entrada.edicion}
+            and coalesce(contrato#>>'{fases,0,fecha}',contrato->>'fechaDevolucion','9999-12-31') >= to_char(now() at time zone 'America/Argentina/Buenos_Aires','YYYY-MM-DD')
+            for share)`
+          },
           ${entrada.edicion},${JSON.stringify(entrada.fragmentos)}::jsonb,${huella},${entrada.modo}
         from ${senales} where origen=${fila.origen} and id_local=${fila.idLocal}::uuid
           and user_id is not distinct from ${fila.userId ?? null} and actor_id is not distinct from ${fila.actorId ?? null}
@@ -110,7 +116,10 @@ export class ContribucionesRepository {
         modo: contribuciones.modo,
         fragmentos: sql<
           ContribucionInput['fragmentos']
-        >`case when ${senales.cesionLicencia} and ${senales.estado}<>'retirada' and ${senales.retenidaEn} is null then ${contribuciones.fragmentos} else '[]'::jsonb end`,
+        >`case when ${senales.cesionLicencia} and ${senales.estado}<>'retirada'
+          and ${senales.retenidaEn} is null
+          and not (${senales.tipo}='sueño' and ${contribuciones.modo}='personal')
+          then ${contribuciones.fragmentos} else '[]'::jsonb end`,
       })
       .from(contribuciones)
       .innerJoin(senales, eq(senales.idPublico, contribuciones.senalId))

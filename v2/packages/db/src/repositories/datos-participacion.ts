@@ -10,11 +10,36 @@ import {
   contratoPublicoCampana,
   revisionPublicaCampana,
   estadoPublicoCampana,
+  edicionPublicaCampana,
+  edicionDelEnlace,
 } from './participacion-consulta.js';
 
 import type { Db } from '../client.js';
 import type { ConsultaParticipacion } from '@v2/shared';
 
+// La descarga de una edición conserva su propia pregunta, temas y territorios.
+function metadatosCampana(q: Partial<ConsultaParticipacion>) {
+  const actual = {
+    contrato: contratoPublicoCampana,
+    estado: estadoPublicoCampana,
+    revision: revisionPublicaCampana,
+    edicion: edicionPublicaCampana,
+    publicada: campanaPublicada,
+  };
+  if (!q.campana || !q.edicion) return actual;
+  const edicion = edicionDelEnlace(q.campana, q.edicion);
+  const historial = sql`from campana_ediciones h where h.campana_id=${q.campana}::uuid
+    and h.edicion=${edicion} and h.estado not in ('borrador','reuniendo','por_revisar')
+    order by h.revision desc limit 1`;
+  const vigente = sql`${edicionPublicaCampana} = ${edicion}`;
+  return {
+    edicion,
+    publicada: sql`(${vigente} or exists(select 1 ${historial}))`,
+    contrato: sql`case when ${vigente} then ${actual.contrato} else (select h.contrato ${historial}) end`,
+    estado: sql<string>`case when ${vigente} then ${actual.estado} else (select h.estado ${historial}) end`,
+    revision: sql<number>`case when ${vigente} then ${actual.revision} else (select h.revision ${historial}) end`,
+  };
+}
 export class DatosParticipacionRepository {
   constructor(private readonly db: Db) {}
   async contextoPagina(
@@ -24,29 +49,31 @@ export class DatosParticipacionRepository {
     cursor: string | null,
   ) {
     if (tipo === 'campanas') {
+      const vista = metadatosCampana(q);
       const filas = await this.db
         .select({
           id: campanas.id,
           slug: campanas.slug,
-          estado: estadoPublicoCampana,
-          revision: revisionPublicaCampana,
-          territorios: sql<number[]>`(${contratoPublicoCampana})->'territorios'`,
-          temas: sql<string[]>`(${contratoPublicoCampana})->'temas'`,
+          estado: vista.estado,
+          edicion: vista.edicion,
+          revision: vista.revision,
+          territorios: sql<number[]>`(${vista.contrato})->'territorios'`,
+          temas: sql<string[]>`(${vista.contrato})->'temas'`,
         })
         .from(campanas)
         .where(
           and(
-            campanaPublicada,
+            vista.publicada,
             sql`${campanas.creadaEn}<=${corte.toISOString()}`,
             ...(cursor ? [gt(campanas.id, cursor)] : []),
             ...(q.campana ? [eq(campanas.id, q.campana)] : []),
             ...(q.territorio
               ? [
-                  sql`(${contratoPublicoCampana})->'territorios' @> ${JSON.stringify([q.territorio])}::jsonb`,
+                  sql`(${vista.contrato})->'territorios' @> ${JSON.stringify([q.territorio])}::jsonb`,
                 ]
               : []),
             ...(q.tema
-              ? [sql`(${contratoPublicoCampana})->'temas' @> ${JSON.stringify([q.tema])}::jsonb`]
+              ? [sql`(${vista.contrato})->'temas' @> ${JSON.stringify([q.tema])}::jsonb`]
               : []),
           ),
         )
@@ -143,28 +170,30 @@ export class DatosParticipacionRepository {
     };
   }
   async contexto(q: Partial<ConsultaParticipacion>, corte: Date) {
+    const vista = metadatosCampana(q);
     const [cs, fs] = await Promise.all([
       this.db
         .select({
           id: campanas.id,
           slug: campanas.slug,
-          estado: estadoPublicoCampana,
-          revision: revisionPublicaCampana,
-          territorios: sql<number[]>`(${contratoPublicoCampana})->'territorios'`,
-          temas: sql<string[]>`(${contratoPublicoCampana})->'temas'`,
+          estado: vista.estado,
+          edicion: vista.edicion,
+          revision: vista.revision,
+          territorios: sql<number[]>`(${vista.contrato})->'territorios'`,
+          temas: sql<string[]>`(${vista.contrato})->'temas'`,
         })
         .from(campanas)
         .where(
           and(
-            campanaPublicada,
+            vista.publicada,
             sql`${campanas.creadaEn}<=${corte.toISOString()}`,
             ...(q.territorio
               ? [
-                  sql`(${contratoPublicoCampana})->'territorios' @> ${JSON.stringify([q.territorio])}::jsonb`,
+                  sql`(${vista.contrato})->'territorios' @> ${JSON.stringify([q.territorio])}::jsonb`,
                 ]
               : []),
             ...(q.tema
-              ? [sql`(${contratoPublicoCampana})->'temas' @> ${JSON.stringify([q.tema])}::jsonb`]
+              ? [sql`(${vista.contrato})->'temas' @> ${JSON.stringify([q.tema])}::jsonb`]
               : []),
             ...(q.campana ? [eq(campanas.id, q.campana)] : []),
           ),

@@ -127,7 +127,7 @@ describe('Proponer una campaña', () => {
       await screen.findByRole('button', { name: 'Guardar borrador de campaña' }),
     ).toBeInTheDocument();
     expect(
-      screen.getByText(/después la presentás para empezar a juntar gente/),
+      screen.getByText(/Podrás presentarlo cuando se habiliten nuevas campañas/),
     ).toBeInTheDocument();
   });
   it('al guardar ofrece presentarla, la pasa a juntar gente y lleva a su página', async () => {

@@ -1,6 +1,11 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
-import { CONTRATO_SENAL, LARGO_LINEA, PREGUNTA_MI_ARGENTINA_IDEAL } from '@v2/shared';
+import {
+  CONTRATO_SENAL,
+  LARGO_LINEA,
+  PREGUNTA_MI_ARGENTINA_IDEAL,
+  TEXTO_RESERVADO,
+} from '@v2/shared';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { Imaginar } from '../Imaginar';
@@ -268,6 +273,7 @@ describe('Imaginar — el aporte en pocas palabras', () => {
     });
     const aviso = screen.getByText(/Esto parece un teléfono/);
     expect(within(aviso).getByText('11 1234-5678').tagName).toBe('MARK');
+    expect(screen.queryByRole('button', { name: 'Buscar aportes parecidos' })).toBeNull();
     pulsar('Seguir');
     expect(screen.getByRole('alert')).toHaveTextContent('Sacá un teléfono antes de seguir');
     expect(screen.queryByRole('heading', { name: 'Así lo van a ver' })).toBeNull();
@@ -289,11 +295,41 @@ describe('Imaginar — el aporte en pocas palabras', () => {
 });
 
 describe('Imaginar — los aportes parecidos', () => {
+  it('ni escribir, ni esperar, ni abandonar envía el borrador a la búsqueda', async () => {
+    const { unmount } = montar();
+    await hastaLaLinea();
+    fireEvent.change(campoLinea(), { target: { value: 'Me arrepentí de esta frase.' } });
+    // El cliente anterior transmitía la frase en automático a los 600 ms.
+    await new Promise((resolver) => setTimeout(resolver, 750));
+    expect(screen.getByText(/Si buscás, enviamos esta frase/)).toBeInTheDocument();
+    unmount();
+    expect(m.post).not.toHaveBeenCalled();
+    expect(m.put).not.toHaveBeenCalled();
+  });
+
+  it('sólo busca la versión aprobada para esa búsqueda y descarta los resultados al cambiarla', async () => {
+    m.parecidos = () => Promise.resolve([PARECIDO]);
+    montar();
+    await hastaLaLinea();
+    fireEvent.change(campoLinea(), { target: { value: 'Quiero un hospital cerca.' } });
+    pulsar('Buscar aportes parecidos');
+    await screen.findByRole('button', { name: 'Me sumo' });
+    expect(m.post).toHaveBeenCalledWith(
+      '/api/v1/vision/parecidos',
+      { texto: 'Quiero un hospital cerca.' },
+      { csrfToken: 'token-de-prueba' },
+    );
+    fireEvent.change(campoLinea(), { target: { value: 'Que vuelva el colectivo.' } });
+    expect(screen.queryByRole('button', { name: 'Me sumo' })).toBeNull();
+    expect(m.post).toHaveBeenCalledTimes(1);
+  });
+
   it('se muestran debajo y «Me sumo» manda la opinión con la provincia elegida', async () => {
     m.parecidos = () => Promise.resolve([PARECIDO]);
     montar();
     await hastaLaLinea();
     await elegirProvincia();
+    pulsar('Buscar aportes parecidos');
     expect(
       await screen.findByRole(
         'heading',
@@ -306,7 +342,7 @@ describe('Imaginar — los aportes parecidos', () => {
     await screen.findByText('Te sumaste');
     expect(m.put).toHaveBeenCalledWith(
       `/api/v1/pila/opiniones/${PARECIDO.id}`,
-      { valor: 'acuerdo', provinciaId: 66 },
+      { valor: 'acuerdo', provinciaId: 66, textoVisto: PARECIDO.texto },
       { csrfToken: 'token-de-prueba' },
     );
     // Sumarse no reemplaza publicar el propio.
@@ -314,10 +350,12 @@ describe('Imaginar — los aportes parecidos', () => {
     expect(await screen.findByRole('heading', { name: 'Así lo van a ver' })).toBeInTheDocument();
   });
 
-  it('si la búsqueda de parecidos falla, la pantalla sigue igual', async () => {
+  it('si la búsqueda de parecidos falla, se puede seguir sin buscar', async () => {
     m.parecidos = () => Promise.reject(new ApiError(500, 'ERROR', 'Se cayó.'));
     montar();
     await hastaLaLinea();
+    pulsar('Buscar aportes parecidos');
+    await screen.findByText(/No pudimos buscar/);
     await waitFor(
       () => {
         expect(m.post).toHaveBeenCalledWith(
@@ -343,6 +381,15 @@ describe('Imaginar — publicar', () => {
     montar();
     await hastaPublicar();
     for (const radio of screen.getAllByRole('radio')) expect(radio).not.toBeChecked();
+    expect(screen.getByRole('checkbox', { name: /Tengo 18 años o más/ })).not.toBeChecked();
+    expect(screen.getByRole('link', { name: 'Leer la política de privacidad' })).toHaveAttribute(
+      'href',
+      '/politica-privacidad',
+    );
+    expect(screen.getByRole('link', { name: 'CC BY 4.0' })).toHaveAttribute(
+      'href',
+      'https://creativecommons.org/licenses/by/4.0/deed.es',
+    );
     fireEvent.click(screen.getByLabelText(/Publicá mi aporte en Mi Argentina ideal/));
     pulsar('Publicar mi aporte');
     expect(screen.getByRole('alert')).toHaveTextContent(
@@ -351,7 +398,7 @@ describe('Imaginar — publicar', () => {
     expect(enviados()).toHaveLength(0);
   });
 
-  it('manda la frase como texto y lo escrito como fragmento, y el cierre invita a mirar y compartir', async () => {
+  it('manda sólo la frase aprobada, y el cierre invita a mirar y compartir', async () => {
     montar();
     await hastaLaLinea();
     fireEvent.click(await screen.findByRole('button', { name: 'Salud' }));
@@ -377,9 +424,8 @@ describe('Imaginar — publicar', () => {
       sinTema: false,
       provinceId: 66,
     });
-    expect(cuerpo?.fragmentos).toEqual([
-      { pregunta: PREGUNTA_MI_ARGENTINA_IDEAL, respuesta: ESCRITO },
-    ]);
+    expect(cuerpo?.fragmentos).toEqual([]);
+    expect(JSON.stringify(m.post.mock.calls)).not.toContain('Y que haya médicos');
     expect(cuerpo).toMatchObject({ campanaId: NACIONAL.id, edicion: 1, cuentaEsperada: null });
 
     // El enlace lleva al aporte, donde quien lo recibe lo puede contestar (D-168).
@@ -397,12 +443,58 @@ describe('Imaginar — publicar', () => {
     expect(
       screen.getByRole('link', { name: 'Ahora mirá lo que imaginan otros →' }),
     ).toHaveAttribute('href', '/mi-argentina-ideal/mirar?desde=imaginar');
-    expect(screen.getByText('Tu recibo')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Ver y gestionar mi aporte' })).toHaveAttribute(
+    expect(screen.getByText('Tu recibo')).toBeVisible();
+    expect(screen.getByRole('link', { name: 'Ver el avance' })).toHaveAttribute(
+      'href',
+      '/campanas/mi-argentina-ideal/devolucion?edicion=1',
+    );
+    expect(screen.getByRole('button', { name: 'Agendar la devolución' })).toBeVisible();
+    expect(screen.getByRole('link', { name: 'Ver o retirar mi aporte' })).toHaveAttribute(
       'href',
       `/senal/${RECIBO.idPublico}`,
     );
     expect(m.borrar).toHaveBeenCalled();
+  });
+
+  it.each(['libre', 'reservado'] as const)(
+    'una frase corregida excluye el texto descartado en modo %s',
+    async (lectura) => {
+      montar();
+      await hastaLaLinea('Primera oración de prueba. Mi correo es ana@ejemplo.com.');
+      const frase = 'Que vuelva el servicio de trenes.';
+      fireEvent.change(campoLinea(), { target: { value: frase } });
+      await elegirProvincia();
+      pulsar('Seguir');
+      await screen.findByText(/Tu aporte va a entrar en la campaña nacional/);
+      elegirYAceptar(lectura);
+      const tarjeta = screen.getByRole('article');
+      expect(tarjeta).toHaveTextContent(lectura === 'libre' ? frase : TEXTO_RESERVADO);
+      if (lectura === 'reservado') expect(tarjeta).not.toHaveTextContent(frase);
+      expect(screen.getByText(/Si compartís el dispositivo/)).toBeInTheDocument();
+      pulsar('Publicar mi aporte');
+      await screen.findByRole('heading', { name: 'Tu aporte quedó publicado.' });
+      expect(m.post).toHaveBeenCalledTimes(1);
+      expect(enviados()[0]).toMatchObject({
+        senal: { texto: frase, cedeLicencia: lectura === 'libre' },
+        fragmentos: [],
+      });
+      expect(JSON.stringify(m.post.mock.calls)).not.toMatch(/Primera oración|ana@ejemplo/);
+    },
+  );
+
+  it('volver atrás o cambiar la visibilidad exige confirmar otra vez', async () => {
+    montar();
+    await hastaPublicar();
+    elegirYAceptar('reservado');
+    fireEvent.click(screen.getByLabelText(/Que cualquiera lo pueda leer/));
+    expect(screen.getByRole('checkbox')).not.toBeChecked();
+    fireEvent.click(screen.getByRole('checkbox'));
+    pulsar('← Volver a tu aporte');
+    fireEvent.change(campoLinea(), { target: { value: 'Una frase totalmente diferente.' } });
+    pulsar('Seguir');
+    expect(screen.getByRole('checkbox')).not.toBeChecked();
+    pulsar('Publicar mi aporte');
+    expect(enviados()).toHaveLength(0);
   });
 
   it('con el texto reservado no ofrece compartir y dice que no entra a Mirar', async () => {
@@ -527,22 +619,19 @@ describe('armarAporteIdeal', () => {
     cuentaEsperada: null,
     destino: null,
   };
-  it('si lo escrito es la misma frase, no la repite como fragmento', () => {
-    const a = armarAporteIdeal({ ...base, linea: 'Que haya tren.', texto: '  Que   haya tren. ' });
+  it('sin campaña ni provincia, la frase viaja sin ningún fragmento', () => {
+    const a = armarAporteIdeal({ ...base, linea: '  Que haya tren. ' });
     expect(a.fragmentos).toEqual([]);
     expect(a.senal).toMatchObject({ texto: 'Que haya tren.', sinTema: true, tema: null });
     expect(a.senal).not.toHaveProperty('provinceId');
     expect(a).toMatchObject({ campanaId: null, edicion: null });
   });
-  it('con otra pregunta, el fragmento la nombra', () => {
+  it('la edición de otra campaña también recibe sólo la frase', () => {
     const a = armarAporteIdeal({
       ...base,
       linea: 'Que haya tren.',
-      texto: 'Que haya tren. Y colectivo.',
-      pregunta: '¿Cómo te movés?',
+      destino: { id: NACIONAL.id, revision: 3, edicion: 2 },
     });
-    expect(a.fragmentos).toEqual([
-      { pregunta: '¿Cómo te movés?', respuesta: 'Que haya tren. Y colectivo.' },
-    ]);
+    expect(a).toMatchObject({ fragmentos: [], edicion: 2 });
   });
 });

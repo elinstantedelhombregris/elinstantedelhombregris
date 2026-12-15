@@ -131,7 +131,7 @@ describe('avisoDeEstado', () => {
       'Esta campaña todavía no abrió.',
     );
     expect(avisoDeEstado(campana('en_devolucion'), sinAdmin)?.detalle).toBe(
-      'Está prevista para el 10 de noviembre de 2026.',
+      'Fecha acordada para la devolución: 10 de noviembre de 2026.',
     );
     expect(avisoDeEstado(campana('cerrada'), sinAdmin)?.titular).toBe(
       'Esta campaña está cerrada y ya no recibe aportes.',

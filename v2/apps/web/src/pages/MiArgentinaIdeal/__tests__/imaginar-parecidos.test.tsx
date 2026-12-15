@@ -7,6 +7,8 @@ import { Parecidos } from '../imaginar/Parecidos';
 import type { AporteParecido } from '@v2/shared';
 import type * as ApiModulo from '~/lib/api';
 
+import { ApiError } from '~/lib/api';
+
 const m = vi.hoisted(() => ({
   get: vi.fn(),
   post: vi.fn(),
@@ -57,8 +59,12 @@ beforeEach(() => {
 });
 
 describe('Parecidos', () => {
-  it('después de la pausa muestra hasta tres, dice cómo se parecen, y «Me sumo» manda un «Yo también»', async () => {
+  it('sólo al buscar muestra hasta tres y «Me sumo» registra acuerdo con el texto visto', async () => {
     montar('que el turno en el hospital no tarde', 66);
+    const buscar = screen.getByRole('button', { name: 'Buscar aportes parecidos' });
+    expect(buscar).toHaveAccessibleDescription(/enviamos esta frase al servidor/);
+    expect(m.post).not.toHaveBeenCalled();
+    fireEvent.click(buscar);
     expect(
       await screen.findByRole(
         'heading',
@@ -85,48 +91,52 @@ describe('Parecidos', () => {
     });
     expect(m.put).toHaveBeenCalledWith(
       '/api/v1/pila/opiniones/a1f6b0b2-1c2d-4e3f-8a9b-0c1d2e3f4a01',
-      { valor: 'acuerdo', provinciaId: 66 },
+      { valor: 'acuerdo', provinciaId: 66, textoVisto: 'Que el hospital atienda de noche' },
       { csrfToken: 'token-de-prueba' },
     );
     expect(screen.getAllByRole('button', { name: 'Me sumo' })).toHaveLength(2);
   });
 
-  it('con pocas letras no pregunta nada', async () => {
+  it('con pocas letras no pregunta nada', () => {
     montar('que haya');
-    await new Promise((ok) => setTimeout(ok, 800));
+    expect(screen.queryByRole('button', { name: 'Buscar aportes parecidos' })).toBeNull();
     expect(m.post).not.toHaveBeenCalled();
     expect(screen.queryByRole('heading')).not.toBeInTheDocument();
   });
 
-  it('si la API falla o no encuentra nada, no muestra nada', async () => {
-    m.post.mockImplementation(() => Promise.reject(new Error('caída')));
-    const { unmount } = montar('que el turno en el hospital no tarde');
-    await waitFor(
-      () => {
-        expect(m.post).toHaveBeenCalled();
-      },
-      { timeout: 2000 },
-    );
-    await new Promise((ok) => setTimeout(ok, 50));
-    expect(screen.queryByRole('heading')).not.toBeInTheDocument();
-    unmount();
-
-    m.post.mockClear();
-    m.post.mockImplementation(() => Promise.resolve([]));
+  it('distingue un error de una búsqueda sin resultados y permite reintentar', async () => {
+    m.post.mockRejectedValueOnce(new Error('caída')).mockResolvedValueOnce([]);
     montar('que el turno en el hospital no tarde');
-    await waitFor(
-      () => {
-        expect(m.post).toHaveBeenCalled();
-      },
-      { timeout: 2000 },
-    );
-    await new Promise((ok) => setTimeout(ok, 50));
+    const buscar = screen.getByRole('button', { name: 'Buscar aportes parecidos' });
+    fireEvent.click(buscar);
+    expect(await screen.findByText(/No pudimos buscar/)).toBeInTheDocument();
+    expect(m.post).toHaveBeenCalledTimes(1);
+    fireEvent.click(buscar);
+    expect(await screen.findByText(/No encontramos aportes parecidos/)).toBeInTheDocument();
+    expect(m.post).toHaveBeenCalledTimes(2);
     expect(screen.queryByRole('heading')).not.toBeInTheDocument();
+  });
+
+  it('si el aporte cambió no repite el acuerdo ni busca sin permiso', async () => {
+    m.put.mockRejectedValueOnce(new ApiError(404, 'NO_ESTA', 'Ya no está.'));
+    montar('que el turno en el hospital no tarde');
+    const buscar = screen.getByRole('button', { name: 'Buscar aportes parecidos' });
+    fireEvent.click(buscar);
+    const [primero] = await screen.findAllByRole('button', { name: 'Me sumo' });
+    if (!primero) throw new Error('falta el botón');
+    fireEvent.click(primero);
+    expect(await screen.findByRole('alert')).toHaveTextContent('No se guardó tu respuesta.');
+    expect(screen.queryByRole('button', { name: 'Me sumo' })).toBeNull();
+    expect(m.post).toHaveBeenCalledTimes(1);
+    fireEvent.click(buscar);
+    expect(await screen.findAllByRole('button', { name: 'Me sumo' })).toHaveLength(3);
+    expect(m.put).toHaveBeenCalledTimes(1);
   });
 
   it('si sumarse falla lo dice y deja volver a intentar', async () => {
     m.put.mockImplementationOnce(() => Promise.reject(new Error('caída')));
     montar('que el turno en el hospital no tarde');
+    fireEvent.click(screen.getByRole('button', { name: 'Buscar aportes parecidos' }));
     const [primero] = await screen.findAllByRole('button', { name: 'Me sumo' }, { timeout: 2000 });
     if (!primero) throw new Error('falta el botón');
     fireEvent.click(primero);

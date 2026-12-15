@@ -9,7 +9,7 @@ import type { AnalisisOpiniones } from '@v2/civic-core';
 import type { DisenoFicha } from '@v2/shared';
 
 const AVISO =
-  'Anotamos qué afirmaciones viste, sin tu nombre, para saber a cuántas personas llegaron.';
+  'Registramos en tu cuenta qué afirmaciones aparecieron en pantalla. Eso no demuestra que las hayas leído.';
 const ID = '34b57499-a167-4dda-ae15-f0e0c3c67720';
 const OTRA = '44b57499-a167-4dda-ae15-f0e0c3c67721';
 
@@ -127,21 +127,29 @@ describe('Afirmaciones: un solo estado vacío y sin ceros', () => {
 
   it('el cero se dice en palabras', () => {
     montar(datos([afirmacion(ID, { respuestas: 0 })]));
-    expect(screen.getByText(/Todavía nadie vio ni respondió estas afirmaciones\./)).toBeVisible();
+    expect(
+      screen.getByText(/Todavía no hay registros de exposición ni respuestas\./),
+    ).toBeVisible();
     expect(screen.getByText(/Todavía nadie respondió; el desglose público/)).toBeVisible();
     expect(screen.queryByText(/\b0 (cuentas|respuestas|incluidas)/)).toBeNull();
   });
 
+  it('no reconstruye los totales protegidos', () => {
+    montar(datos([afirmacion(ID, { respuestas: null })], { ...vacio, participantes: null }));
+    expect(screen.getByText(/Recuento protegido\./)).toBeVisible();
+    expect(screen.getByText(/Recuentos protegidos/)).toBeVisible();
+  });
+
   it('con desglose público, los acuerdos en cero también van en palabras', () => {
-    montar(datos([afirmacion(ID, { acuerdo: 6, desacuerdo: 0, paso: 1, respuestas: 7 })]));
-    expect(screen.getByText('6 acuerdos · ningún desacuerdo · 1 pase.')).toBeVisible();
+    montar(datos([afirmacion(ID, { acuerdo: 6, desacuerdo: 0, paso: 5, respuestas: 11 })]));
+    expect(screen.getByText('6 acuerdos · ningún desacuerdo · 5 pases.')).toBeVisible();
   });
 
   it('cuenta cuántas cuentas entran en la lectura, en un solo renglón', () => {
     montar(datos([afirmacion(ID)], { ...vacio, participantes: 12, incluidos: 9 }));
     expect(
       screen.getByText(
-        '12 cuentas vieron o respondieron estas afirmaciones. 9 respondieron lo suficiente como para entrar en la lectura por grupos.',
+        'En 12 cuentas apareció o se respondió alguna de estas afirmaciones. 9 respondieron lo suficiente como para entrar en la lectura por grupos.',
       ),
     ).toBeVisible();
   });
@@ -168,7 +176,7 @@ describe('Afirmaciones: método y límites', () => {
       screen.getByRole('heading', { name: 'Método y límites' }).parentElement,
     );
     expect(seccion).toHaveTextContent(
-      'El indicador de apoyo distribuido va de 0 a 1 y es alto solo cuando los dos grupos coinciden en estar de acuerdo; sirve para comparar afirmaciones dentro de esta lectura y no es una votación.',
+      'El indicador de apoyo distribuido va de 0 a 1 y es alto solo cuando los dos grupos coinciden en estar de acuerdo. Sirve para comparar afirmaciones dentro de esta lectura.',
     );
     expect(seccion).toHaveTextContent('Una escuela cerca · 0,34');
     expect(seccion).not.toHaveTextContent('0.342');
@@ -177,7 +185,7 @@ describe('Afirmaciones: método y límites', () => {
 
   it('el detalle técnico queda plegado y el método y los límites a la vista', () => {
     montar(datos([afirmacion(ID)], exploratorio));
-    expect(screen.getByText(/El pase cuenta como respuesta/)).toBeVisible();
+    expect(screen.getByText(/Un pase o una ausencia no cuentan/)).toBeVisible();
     const detalle = screen.getByText('Detalle técnico del método').closest('details');
     expect(detalle).not.toHaveAttribute('open');
   });

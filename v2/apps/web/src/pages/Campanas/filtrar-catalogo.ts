@@ -7,7 +7,7 @@ import type { CampanaPublica } from '@v2/shared';
 
 export type CampanaCatalogo = Pick<
   CampanaPublica,
-  'id' | 'slug' | 'revision' | 'estado' | 'contrato' | 'actualizadaEn'
+  'id' | 'slug' | 'revision' | 'edicion' | 'estado' | 'contrato' | 'actualizadaEn'
 >;
 export function filtrarCatalogo(
   campanas: CampanaCatalogo[],

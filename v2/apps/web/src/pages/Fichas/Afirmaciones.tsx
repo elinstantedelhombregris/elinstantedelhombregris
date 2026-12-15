@@ -47,7 +47,8 @@ export function Afirmaciones({
       </p>
       {avisaExposicion ? (
         <Nota>
-          Anotamos qué afirmaciones viste, sin tu nombre, para saber a cuántas personas llegaron.
+          Registramos en tu cuenta qué afirmaciones aparecieron en pantalla. Eso no demuestra que
+          las hayas leído.
         </Nota>
       ) : null}
       <p

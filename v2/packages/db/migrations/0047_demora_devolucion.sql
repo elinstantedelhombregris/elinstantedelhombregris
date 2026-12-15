@@ -1,0 +1,1 @@
+ALTER TABLE "campana_ediciones" ADD COLUMN "nueva_fecha_devolucion" date;

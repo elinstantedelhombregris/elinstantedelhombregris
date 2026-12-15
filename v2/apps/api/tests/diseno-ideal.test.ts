@@ -1,12 +1,25 @@
 import { randomUUID } from 'node:crypto';
+
 import { getDb, sql } from '@v2/db';
+import { limpiarFixturesIdeales } from '@v2/db/testing/limpiar-fixtures-ideales';
 import supertest from 'supertest';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { limpiarFixturesIdeales } from '@v2/db/testing/limpiar-fixtures-ideales';
+
 import { createApp } from '../src/app.js';
 import { signAccessToken } from '../src/features/auth/tokens.js';
 
-describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
+import type { AnalisisOpiniones } from '@v2/civic-core';
+import type { DisenoFicha } from '@v2/shared';
+
+function idDe(respuesta: { body: unknown }) {
+  return (respuesta.body as { data: { id: string } }).data.id;
+}
+
+function disenoDe(respuesta: { body: unknown }) {
+  return (respuesta.body as { data: DisenoFicha & { analisisOpiniones: AnalisisOpiniones } }).data;
+}
+
+describe.skipIf(!process.env.DATABASE_URL_DESCARTABLE)(
   'Diseños, respuestas y pruebas: permisos reales',
   () => {
     const r = supertest(createApp());
@@ -34,8 +47,10 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
       usuariosFixture.push(...users.rows.map((u) => u.id));
       const sesion = (id: number) =>
         `eihg_access=${signAccessToken({ sub: id, username: 'test', email: 'test@test.local' })}; eihg_csrf=diseno`;
-      cookie = sesion(users.rows[0]!.id);
-      otra = sesion(users.rows[1]!.id);
+      const [autor, revisor] = users.rows;
+      if (!autor || !revisor) throw new Error('Faltan usuarios de prueba.');
+      cookie = sesion(autor.id);
+      otra = sesion(revisor.id);
       const f = await post('', {
         idLocal: randomUUID(),
         aceptaPublicar: true,
@@ -50,7 +65,7 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
           condiciones: ['Tiempo para aprender'],
         },
       }).expect(201);
-      ficha = f.body.data.id as string;
+      ficha = idDe(f);
     });
     it('las afirmaciones se proponen con cuenta y conservan su recibo', async () => {
       const v = {
@@ -59,8 +74,8 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
       };
       await r.post(`/api/v1/fichas/${ficha}/afirmaciones`).send(v).expect(403);
       const a = await post(`/${ficha}/afirmaciones`, v).expect(201);
-      frase = a.body.data.id as string;
-      expect((await post(`/${ficha}/afirmaciones`, v).expect(201)).body.data.id).toBe(frase);
+      frase = idDe(a);
+      expect(idDe(await post(`/${ficha}/afirmaciones`, v).expect(201))).toBe(frase);
       await post(`/${ficha}/afirmaciones`, {
         ...v,
         texto: 'Otra condición con el mismo identificador.',
@@ -72,24 +87,27 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
         .get(`/api/v1/fichas/${ficha}/diseno`)
         .set('Cookie', cookie)
         .expect(200);
-      expect(visible.body.data.afirmaciones[0]).toMatchObject({
+      expect(disenoDe(visible).afirmaciones[0]).toMatchObject({
         miExpuesta: true,
         miRespuesta: null,
         respuestas: 0,
       });
       await post(`/afirmaciones/${frase}/respuesta`, { valor: 'paso' }).expect(200);
       const publico = await r.get(`/api/v1/fichas/${ficha}/diseno`).expect(200);
-      expect(publico.body.data.afirmaciones[0]).toMatchObject({
+      expect(disenoDe(publico).afirmaciones[0]).toMatchObject({
         miExpuesta: false,
         miRespuesta: null,
-        respuestas: 1,
+        respuestas: null,
         acuerdo: null,
         paso: null,
       });
       await post(`/afirmaciones/${frase}/respuesta`, { valor: 'acuerdo' }).expect(200);
       const mio = await r.get(`/api/v1/fichas/${ficha}/diseno`).set('Cookie', cookie);
-      expect(mio.body.data.afirmaciones[0].miRespuesta).toBe('acuerdo');
-      expect(mio.body.data.analisisOpiniones.estado).toBe('insuficiente');
+      expect(disenoDe(mio).afirmaciones[0]?.miRespuesta).toBe('acuerdo');
+      expect(disenoDe(mio).analisisOpiniones).toMatchObject({
+        estado: 'insuficiente',
+        participantes: null,
+      });
     });
     it('alternativas y propuesta de prueba son recuperables y no prometen una ejecución', async () => {
       const v = {
@@ -102,8 +120,8 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
         prueba: 'Cuatro encuentros con devolución de quienes participan.',
         criterioPausa: 'Pausar si el espacio no es accesible.',
       };
-      alternativa = (await post(`/${ficha}/alternativas`, v).expect(201)).body.data.id as string;
-      expect((await post(`/${ficha}/alternativas`, v).expect(201)).body.data.id).toBe(alternativa);
+      alternativa = idDe(await post(`/${ficha}/alternativas`, v).expect(201));
+      expect(idDe(await post(`/${ficha}/alternativas`, v).expect(201))).toBe(alternativa);
       await post(`/${ficha}/alternativas`, { ...v, titulo: 'Un título diferente' }).expect(409);
       const p = {
         idLocal: randomUUID(),
@@ -112,8 +130,8 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
         plazo: '2099-12-20',
         alcance: 'Una prueba pequeña para aprender juntos.',
       };
-      prueba = (await post('/pruebas', p).expect(201)).body.data.id as string;
-      expect((await post('/pruebas', p).expect(201)).body.data.id).toBe(prueba);
+      prueba = idDe(await post('/pruebas', p).expect(201));
+      expect(idDe(await post('/pruebas', p).expect(201))).toBe(prueba);
       await post('/pruebas', { ...p, titulo: 'Otra prueba con el mismo envío' }).expect(409);
     });
     it('aceptar exige firma y revisar exige una persona diferente; los reintentos no duplican historia', async () => {
@@ -139,13 +157,13 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
       await post(`/pruebas/${prueba}/estado`, paso(4, 'resultado_observado')).expect(200);
       await post(`/pruebas/${prueba}/estado`, paso(5, 'resultado_revisado')).expect(403);
       await post(`/pruebas/${prueba}/estado`, paso(5, 'resultado_revisado'), otra).expect(200);
-      const d = (await r.get(`/api/v1/fichas/${ficha}/diseno`).expect(200)).body.data;
+      const d = disenoDe(await r.get(`/api/v1/fichas/${ficha}/diseno`).expect(200));
       expect(d.pruebas[0]).toMatchObject({
         estado: 'resultado_revisado',
         revision: 6,
         responsableNombre: 'Equipo que acepta',
       });
-      expect(d.pruebas[0].eventos).toHaveLength(5);
+      expect(d.pruebas[0]?.eventos).toHaveLength(5);
       expect(JSON.stringify(d)).not.toContain('autor_id');
     });
     it('retirar una afirmación bloquea nuevos votos y desaparece de la lectura', async () => {
@@ -161,9 +179,7 @@ describe.skipIf(!process.env['DATABASE_URL_DESCARTABLE'])(
         .expect(200);
       await post(`/afirmaciones/${frase}/exposicion`, {}).expect(404);
       await post(`/afirmaciones/${frase}/respuesta`, { valor: 'acuerdo' }).expect(404);
-      expect((await r.get(`/api/v1/fichas/${ficha}/diseno`)).body.data.afirmaciones).toHaveLength(
-        0,
-      );
+      expect(disenoDe(await r.get(`/api/v1/fichas/${ficha}/diseno`)).afirmaciones).toHaveLength(0);
     });
   },
 );

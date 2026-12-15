@@ -123,7 +123,11 @@ describe('Controles del registro y la continuidad', () => {
     ).toHaveAttribute('aria-disabled', 'true');
     // El aviso largo pasó a tres viñetas, una por consecuencia.
     expect(screen.getAllByRole('listitem')).toHaveLength(3);
-    expect(screen.getByText(/Se conservan tus aportes, fichas, campañas/)).toBeInTheDocument();
+    const archivo = screen.getByText(/Pueden quedar tus aportes/);
+    expect(archivo).toHaveTextContent(
+      /frases reservadas, tus respuestas de Mirar, fichas, campañas/,
+    );
+    expect(archivo).toHaveTextContent(/Retirá los aportes que no quieras conservar/);
     expect(modelo.escribir).not.toHaveBeenCalled();
   });
   it('una invitación se revisa antes de poder aceptarla', async () => {

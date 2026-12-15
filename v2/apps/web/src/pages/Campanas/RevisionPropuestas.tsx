@@ -178,15 +178,6 @@ function Decidir({
         >
           Abrir
         </BotonAccion>
-        <BotonAccion
-          tono="papel"
-          ocupado={op.isPending}
-          onClick={() => {
-            decidir('programada', MOTIVOS.programar, 'quedó programada.');
-          }}
-        >
-          Programar
-        </BotonAccion>
       </div>
       <label htmlFor={idMotivo} className="mt-6 block">
         Motivo para devolverla

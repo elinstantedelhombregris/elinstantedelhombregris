@@ -12,7 +12,6 @@
  * conteos de después se calculan como «los de antes, sin los míos, más el mío».
  */
 import { OPINIONES_PARA_CONTAR, clavePar } from '@v2/civic-core';
-import { PREGUNTA_MI_ARGENTINA_IDEAL, type ValorDeOpinion } from '@v2/shared';
 import { sql } from 'drizzle-orm';
 
 import { campanas } from '../schema/campanas.js';
@@ -27,9 +26,11 @@ import {
   iso,
   type FilaCandidato,
 } from './_pila.js';
+import { edicionPublicaCampana } from './participacion-consulta.js';
 import { textoDeSenalPublica } from './senal-publicacion.js';
 
 import type { Db } from '../client.js';
+import type { ValorDeOpinion } from '@v2/shared';
 
 export interface ProvinciaDePila {
   id: number;
@@ -86,6 +87,12 @@ export class PilaRepository {
     return r.rows[0] ?? null;
   }
 
+  async hayTarjetas(campanaId: string): Promise<boolean> {
+    const r = await this.db.execute<{ hay: boolean }>(sql`
+      select exists(select 1 from ${senales} where ${elegible(campanaId)}) as hay`);
+    return r.rows[0]?.hay === true;
+  }
+
   /** Una de las 24 provincias, con su ISO. Cualquier otro id es `null`. */
   async provincia(id: number): Promise<ProvinciaDePila | null> {
     const r = await this.db.execute<{ id: number; nombre: string; iso: string | null }>(sql`
@@ -94,20 +101,13 @@ export class PilaRepository {
     return r.rows[0] ?? null;
   }
 
-  /**
-   * La provincia que ya se sabe de quien opina: la de su última opinión con provincia o, si
-   * no, la de su último aporte. Sirve cuando una opinión llega sin provincia (desde la página
-   * de un aporte), para no sacarla de su región.
-   */
+  /** Una omisión explícita en la última respuesta prevalece también en enlaces compartidos. */
   async provinciaConocida(actorId: number, userId: number | null): Promise<ProvinciaDePila | null> {
-    const r = await this.db.execute<{ p: ProvinciaDePila | null }>(sql`select coalesce(
-      (select ${PROVINCIA_JSON} from pila_respuestas r join geographic_locations g on g.id = r.provincia_id
-        where ${deQuienMira(sql.raw('r'), actorId, userId)} and r.valor is not null
-        order by r.respondida_en desc limit 1),
-      (select ${PROVINCIA_JSON} from senales s2 join geographic_locations g on g.id = s2.province_id
-        where g.level = 'province' and g.iso_code is not null and s2.estado <> 'retirada'
-          and (s2.actor_id = ${actorId}::bigint or (${userId}::int is not null and s2.user_id = ${userId}::int))
-        order by s2.creada_en desc limit 1)) as p`);
+    const r = await this.db.execute<{ p: ProvinciaDePila | null }>(sql`
+      select case when g.id is not null then ${PROVINCIA_JSON} end as p
+      from pila_respuestas r left join geographic_locations g on g.id = r.provincia_id
+      where ${deQuienMira(sql.raw('r'), actorId, userId)} and r.valor is not null
+      order by r.respondida_en desc limit 1`);
     return r.rows[0]?.p ?? null;
   }
 
@@ -128,10 +128,7 @@ export class PilaRepository {
     const r = await this.db.execute<FilaCandidato>(sql`
       select * from (
         select ${senales.idPublico} as id, ${textoDeSenalPublica} as texto,
-          case when ${senales.cesionLicencia} then nullif((
-            select f->>'respuesta' from contribuciones c, jsonb_array_elements(c.fragmentos) f
-            where c.senal_id = ${senales.idPublico} and f->>'pregunta' = ${PREGUNTA_MI_ARGENTINA_IDEAL}
-            limit 1), ${senales.texto}) end as origen,
+          null::text as origen,
           g.id as provincia_id, g.name as provincia_nombre, g.iso_code as provincia_iso,
           t.clave as tema_clave, t.etiqueta as tema_etiqueta,
           (select count(*)::int from pila_respuestas r
@@ -198,6 +195,7 @@ export class PilaRepository {
    * otra: la persona es una aunque llegue desde dos navegadores.
    */
   async opinar(e: {
+    textoVisto: string;
     idPublico: string;
     actorId: number;
     userId: number | null;
@@ -219,6 +217,8 @@ export class PilaRepository {
         select ${senales.id} as id from ${senales}
         where ${senales.idPublico} = ${e.idPublico}::uuid and ${elegible()}
           and ${ajeno(e.actorId, e.userId)}
+          and ${senales.texto} = ${e.textoVisto}
+        for update of senales
       ),
       por_cuenta as (
         update pila_respuestas r set valor = ${e.valor}, respondida_en = now(),
@@ -316,7 +316,8 @@ export class PilaRepository {
     const mia = (t: string) => deQuienMira(sql.raw(t), actorId, userId);
     const propio = sql`(s2.actor_id = ${actorId}::bigint
       or (${userId}::int is not null and s2.user_id = ${userId}::int))`;
-    const enCampana = sql`c.campana_id = ${campanaId}::uuid and s2.estado <> 'retirada' and ${propio}`;
+    const enCampana = sql`c.campana_id = ${campanaId}::uuid and s2.estado <> 'retirada' and ${propio}
+      and c.edicion = (select ${edicionPublicaCampana} from campanas where id = c.campana_id)`;
     const [estado, pares, acuerdos] = await Promise.all([
       this.db.execute<{
         de_respuesta: ProvinciaDePila | null;
@@ -325,7 +326,7 @@ export class PilaRepository {
         ya_aporto: boolean;
         respuestas: number;
       }>(sql`select
-        (select ${PROVINCIA_JSON} from pila_respuestas r join geographic_locations g on g.id = r.provincia_id
+        (select case when g.id is not null then ${PROVINCIA_JSON} end from pila_respuestas r left join geographic_locations g on g.id = r.provincia_id
           where ${mia('r')} and r.valor is not null order by r.respondida_en desc limit 1) as de_respuesta,
         (select ${PROVINCIA_JSON} from senales s2 join contribuciones c on c.senal_id = s2.id_publico
           join geographic_locations g on g.id = s2.province_id and g.level = 'province'
@@ -345,7 +346,7 @@ export class PilaRepository {
     ]);
     const f = estado.rows[0];
     return {
-      provincia: f?.de_respuesta ?? f?.de_aporte ?? null,
+      provincia: f?.ya_pregunto ? f.de_respuesta : (f?.de_aporte ?? null),
       yaPregunto: f?.ya_pregunto ?? false,
       yaAporto: f?.ya_aporto ?? false,
       paresComparados: pares.rows.map((p) => clavePar(p.a, p.b)),

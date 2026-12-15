@@ -16,7 +16,8 @@ import {
 } from '~/components/participacion/Elementos';
 import { useAuth } from '~/lib/auth/use-auth';
 import { hrefIngresar } from '~/lib/auth/volver';
-import { useDevolverAporte, useGestionPila, useRetenerAporte } from '~/lib/queries/pila';
+import { CORREO_REPORTES } from '~/lib/contacto';
+import { useDecisionDeGestion, useGestionPila, type DecisionGestion } from '~/lib/queries/pila';
 import { useTituloDePagina } from '~/lib/titulo-de-pagina';
 
 const fecha = (iso: string) =>
@@ -40,6 +41,13 @@ export function GestionPila() {
       entrada="Los aportes que otras personas reportaron, los que salieron de Mirar y lo que se decidió con cada uno."
       kicker="Coordinación"
     >
+      <p className="mb-5 max-w-[70ch]">
+        Para reportar o apelar sin cuenta,{' '}
+        <a href={`mailto:${CORREO_REPORTES}`} className="text-violeta underline underline-offset-4">
+          escribí en privado a la coordinación
+        </a>
+        . Indicá el enlace sin repetir datos personales.
+      </p>
       {auth.isLoading ? (
         <p role="status">Un momento…</p>
       ) : !auth.user ? (
@@ -51,12 +59,7 @@ export function GestionPila() {
         </Nota>
       ) : !auth.user.esAdmin ? (
         <Nota>
-          Esta página es de la coordinación de ¡BASTA!. Si ves un aporte que no va, reportalo desde
-          Mirar; si querés discutir una decisión, contanos en{' '}
-          <Link href="/lo-que-falta" className="text-violeta underline underline-offset-4">
-            Lo que falta
-          </Link>
-          .
+          Esta página es de la coordinación de ¡BASTA!. También podés reportar desde el aporte.
         </Nota>
       ) : (
         <ListaDeGestion />
@@ -74,8 +77,15 @@ function ListaDeGestion() {
         Para revisar
       </h2>
       <p className="text-tinta-75 mt-3 max-w-[70ch] text-sm leading-relaxed">
-        Con {UMBRAL_REPORTES} reportes que cuentan, un aporte sale de Mirar solo. Cuenta el reporte
-        de quien ya contestó {RESPUESTAS_PARA_REPORTAR} aportes; los demás se muestran aparte.
+        Primero revisá posibles exposiciones de datos, incluso si reportó alguien que recién llegó.
+        Ante un riesgo, retené el aporte de forma preventiva. También se retiene automáticamente con{' '}
+        {UMBRAL_REPORTES} reportes de identificadores que ya contestaron {RESPUESTAS_PARA_REPORTAR}{' '}
+        aportes. La cantidad de reportes no prueba una infracción.
+      </p>
+      <p className="text-tinta-75 mt-3 max-w-[70ch] text-sm leading-relaxed">
+        Una crítica al proyecto o a sus responsables es válida. La revisión y las apelaciones
+        requieren otra persona sin conflicto de interés. Si nadie puede intervenir, dejá el caso
+        pendiente y pedí revisión externa.
       </p>
       <ErrorOperacion mensaje={q.error?.message} />
       {q.isLoading ? <p role="status">Buscando aportes con reportes…</p> : null}
@@ -157,35 +167,81 @@ function FilaDeGestion({ aporte }: { aporte: AporteEnGestion }) {
           {fecha(d.fecha)}. «{d.motivo}»
         </p>
       ) : null}
-      <Decision id={aporte.id} retenido={aporte.retenido !== null} />
+      {aporte.reportes.some((r) => r.motivo === 'datos_personales') &&
+      !aporte.retenido?.revisada ? (
+        <p className="text-sello mt-2 font-bold">
+          Prioridad por posible exposición de datos personales.
+        </p>
+      ) : null}
+      {aporte.retenido ? (
+        <p className="mt-2 text-sm">
+          {aporte.retenido.revisada
+            ? 'Retención confirmada en revisión. Admite apelación.'
+            : 'Retención preventiva pendiente de revisión.'}
+        </p>
+      ) : null}
+      {!aporte.puedeRevisar ? (
+        <p className="mt-2 text-sm">Otra persona debe resolver este caso.</p>
+      ) : null}
+      <Decision aporte={aporte} />
     </li>
   );
 }
 
-function Decision({ id, retenido }: { id: string; retenido: boolean }) {
-  const [abierta, setAbierta] = useState(false);
+const ACCIONES = {
+  retener: ['Retener ahora', 'Por qué sale de Mirar'],
+  devolver: ['Devolver', 'Por qué vuelve a Mirar'],
+  confirmar: ['Confirmar retención', 'Por qué debe seguir fuera de circulación'],
+  descartar: ['Descartar reporte', 'Por qué quedan cerrados los reportes'],
+} as const;
+
+function Decision({ aporte }: { aporte: AporteEnGestion }) {
+  const [abierta, setAbierta] = useState<{ decision: DecisionGestion; revision: string } | null>(
+    null,
+  );
   const [motivo, setMotivo] = useState('');
-  const retener = useRetenerAporte();
-  const devolver = useDevolverAporte();
-  const op = retenido ? devolver : retener;
-  const accion = retenido ? 'Devolver' : 'Retener ahora';
+  const [sinConflicto, setSinConflicto] = useState(false);
+  const op = useDecisionDeGestion();
+  const acciones: DecisionGestion[] = [];
+  if (!aporte.retenido) acciones.push('retener');
+  if (aporte.puedeRevisar) {
+    acciones.push(aporte.retenido ? 'devolver' : 'descartar');
+    if (aporte.retenido && !aporte.retenido.revisada) acciones.push('confirmar');
+  }
   if (!abierta)
     return (
-      <BotonAccion
-        tono={retenido ? 'papel' : 'sello'}
-        className="mt-4"
-        onClick={() => {
-          setAbierta(true);
-        }}
-      >
-        {accion}
-      </BotonAccion>
+      <div className="mt-4 flex flex-wrap gap-3">
+        {acciones.map((decision) => (
+          <BotonAccion
+            key={decision}
+            tono={decision === 'retener' ? 'sello' : 'papel'}
+            onClick={() => {
+              op.reset();
+              setMotivo('');
+              setSinConflicto(false);
+              setAbierta({ decision, revision: aporte.revision });
+            }}
+          >
+            {ACCIONES[decision][0]}
+          </BotonAccion>
+        ))}
+      </div>
     );
+  const { decision, revision } = abierta;
+  const [accion, etiqueta] = ACCIONES[decision];
   const limpio = motivo.trim();
+  const bloqueo =
+    revision !== aporte.revision || !acciones.includes(decision)
+      ? 'El caso cambió. Cancelá y revisá la información actualizada.'
+      : limpio.length < 3
+        ? 'Escribí el motivo en pocas palabras.'
+        : decision !== 'retener' && !sinConflicto
+          ? 'Confirmá que podés revisar este caso.'
+          : null;
   return (
     <div className="mt-4 flex flex-col gap-3">
       <label className="block text-sm">
-        {retenido ? 'Por qué vuelve a Mirar' : 'Por qué sale de Mirar'}
+        {etiqueta}
         <input
           className={CAMPO}
           value={motivo}
@@ -195,18 +251,36 @@ function Decision({ id, retenido }: { id: string; retenido: boolean }) {
           }}
         />
       </label>
+      <p className="text-sm">
+        Explicá el motivo sin incluir nombres ni copiar información personal.
+      </p>
+      {decision !== 'retener' ? (
+        <label className="flex min-h-11 items-center gap-3">
+          <input
+            type="checkbox"
+            checked={sinConflicto}
+            onChange={(e) => {
+              setSinConflicto(e.target.checked);
+            }}
+          />
+          No intervine en la decisión que reviso y no tengo conflicto de interés.
+        </label>
+      ) : null}
       <ErrorOperacion mensaje={op.error?.message} className="my-0" />
       <div className="flex flex-wrap items-center gap-3">
         <BotonConMotivo
-          motivo={limpio.length < 3 ? 'Escribí el motivo en pocas palabras.' : null}
+          motivo={bloqueo}
           ocupado={op.isPending}
           onClick={() => {
+            if (bloqueo) return;
+            const base = { id: aporte.id, motivo: limpio };
             op.mutate(
-              { id, motivo: limpio },
+              decision === 'retener'
+                ? { ...base, decision }
+                : { ...base, decision, revision, sinConflicto: true },
               {
                 onSuccess: () => {
-                  setAbierta(false);
-                  setMotivo('');
+                  setAbierta(null);
                 },
               },
             );
@@ -217,7 +291,7 @@ function Decision({ id, retenido }: { id: string; retenido: boolean }) {
         <BotonAccion
           tono="papel"
           onClick={() => {
-            setAbierta(false);
+            setAbierta(null);
           }}
         >
           Cancelar

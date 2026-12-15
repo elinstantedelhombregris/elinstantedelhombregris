@@ -12,6 +12,7 @@ import type { KeyboardEvent } from 'react';
 import { ISLA_DE_PAPEL } from '~/components/papel/esquema';
 import { BotonAccion, ErrorOperacion } from '~/components/participacion/Elementos';
 import { ApiError } from '~/lib/api';
+import { CORREO_REPORTES } from '~/lib/contacto';
 import { useReportar } from '~/lib/queries/pila';
 import { cn } from '~/lib/utils';
 
@@ -25,8 +26,8 @@ export interface DetalleAporteProps {
 const ENFOCABLES = 'button, input, [href], [tabindex]:not([tabindex="-1"])';
 
 /**
- * El aporte entero, en una hoja que sube desde abajo en el teléfono: la línea, lo
- * que escribió completo si lo hubo, y «Reportar este aporte» con tres motivos.
+ * La frase que se aprobó al publicar y «Reportar este aporte» con tres motivos.
+ * Nunca mostrar un borrador recibido de una versión anterior del servidor.
  * Reportar no es contestar: la tarjeta se saltea y no vuelve a aparecer.
  */
 export function DetalleAporte({ tarjeta, onCerrar, onReportado }: DetalleAporteProps) {
@@ -147,18 +148,6 @@ export function DetalleAporte({ tarjeta, onCerrar, onReportado }: DetalleAporteP
         >
           «{tarjeta.texto}»
         </h2>
-        {tarjeta.origen ? (
-          <div>
-            <p className="font-space text-tinta-50 mb-1.5 text-[11px] font-bold uppercase tracking-[0.12em]">
-              Lo que escribió completo
-            </p>
-            <p className="text-tinta-75 whitespace-pre-wrap text-[16px] leading-relaxed">
-              {tarjeta.origen}
-            </p>
-          </div>
-        ) : (
-          <p className="text-tinta-50 text-[14px]">Escribió sólo esto.</p>
-        )}
 
         {gracias ? (
           <div role="status" data-gracias tabIndex={-1}>
@@ -197,9 +186,16 @@ export function DetalleAporte({ tarjeta, onCerrar, onReportado }: DetalleAporteP
               Enviar reporte
             </BotonAccion>
             <p className="text-tinta-50 text-[13px] leading-relaxed">
-              Con {UMBRAL_REPORTES} reportes de personas distintas que ya contestaron{' '}
-              {RESPUESTAS_PARA_REPORTAR} aportes, sale de Mirar. La coordinación lo revisa y lo
-              puede devolver.
+              Priorizamos reportes por datos personales desde el primero. Con {UMBRAL_REPORTES}{' '}
+              reportes de identificadores que ya contestaron {RESPUESTAS_PARA_REPORTAR} aportes,
+              sale de circulación para revisión. También podés{' '}
+              <a
+                className="underline"
+                href={`mailto:${CORREO_REPORTES}?subject=${encodeURIComponent('Revisión privada de aporte ' + tarjeta.id)}`}
+              >
+                pedir una revisión en privado
+              </a>{' '}
+              sin repetir datos personales.
             </p>
           </div>
         ) : (

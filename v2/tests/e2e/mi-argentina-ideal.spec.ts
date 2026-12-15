@@ -28,7 +28,9 @@ const PROVINCIAS = [
 const NACIONAL = {
   id: CAMPANA,
   slug: 'mi-argentina-ideal',
-  revision: 1,
+  devoluciones: [],
+  revision: 4,
+  edicion: 1,
   estado: 'abierta',
   contrato: {
     titulo: 'Mi Argentina ideal',
@@ -55,10 +57,12 @@ const VISION_EN_CERO: VisionCampana = {
     titulo: 'Mi Argentina ideal',
     edicion: 1,
     recibeHasta: null,
+    recibeAportes: true,
     devolucion: null,
   },
-  cifras: { personas: 0, opiniones: 0, provincias: 0 },
+  cifras: { personas: 0, opiniones: 0, provincias: 0, pasos: 0 },
   enDiscusion: 0,
+  enLectura: [],
   une: [],
   primero: [],
   divide: [],
@@ -120,6 +124,7 @@ async function simularApi(page: Page, tanda: TandaPila) {
     if (ruta === '/api/v1/vision' && metodo === 'GET') return dar(VISION_EN_CERO);
     if (ruta === '/api/v1/vision/parecidos') return dar([]);
     if (ruta === '/api/v1/contribuciones' && metodo === 'POST') return dar(RECIBO, 201);
+    if (ruta === '/api/v1/pila/estado') return dar({ pausa: false, hayTarjetas: true });
     if (ruta === '/api/v1/pila/tandas') return dar(tanda);
     if (ruta.startsWith('/api/v1/pila/opiniones/'))
       return dar({ coinciden: 3, regionCompleta: null });
@@ -179,6 +184,16 @@ test.describe('Mi Argentina ideal', () => {
 
     // Ver, la portada, en cero: lleva a Imaginar.
     await page.goto('/mi-argentina-ideal');
+    await expect(
+      page.getByRole('heading', { level: 1, name: 'Qué se dijo hasta ahora' }),
+    ).toBeVisible();
+    await expect(page.getByText(/No es una encuesta del país/)).toBeVisible();
+    await expect(page.getByRole('link', { name: /Devolución de la campaña/ })).toHaveAttribute(
+      'href',
+      '/campanas/mi-argentina-ideal/devolucion?edicion=1',
+    );
+    await expect(page.getByRole('button', { name: 'Compartir la pregunta' })).toBeVisible();
+    expect(await sinScrollHorizontal(page)).toBe(true);
     const momentos = page.getByRole('navigation', { name: 'Momentos de Mi Argentina ideal' });
     await momentos.getByRole('link', { name: 'Imaginar' }).click();
     await expect(page).toHaveURL(/\/mi-argentina-ideal\/imaginar/);
@@ -211,6 +226,14 @@ test.describe('Mi Argentina ideal', () => {
     expect(await sinScrollHorizontal(page)).toBe(true);
     await page.getByRole('button', { name: 'Publicar mi aporte' }).click();
 
+    await expect(page.getByRole('heading', { name: 'Tu recibo' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Ver el avance', exact: true })).toHaveAttribute(
+      'href',
+      '/campanas/mi-argentina-ideal/devolucion?edicion=1',
+    );
+    const descargado = page.waitForEvent('download');
+    await page.getByRole('button', { name: 'Agendar la devolución' }).click();
+    expect((await descargado).suggestedFilename()).toBe('devolucion.ics');
     // Listo: compartir y pasar a Mirar.
     await page.getByRole('button', { name: 'Compartir mi aporte' }).click();
     await expect
@@ -226,6 +249,8 @@ test.describe('Mi Argentina ideal', () => {
     });
     await page.getByRole('link', { name: 'Ahora mirá lo que imaginan otros →' }).click();
     await expect(page).toHaveURL(/\/mi-argentina-ideal\/mirar/);
+    expect(api.deRuta('/api/v1/pila/tandas')).toHaveLength(0);
+    await page.getByRole('button', { name: /Tengo 18 años o más y quiero mirar/ }).click();
 
     // Seis papelitos: a la derecha, a la izquierda, abajo y otra vez a la derecha.
     await arrastrar(page, papelito(page, 1), 200, 0);
@@ -235,10 +260,10 @@ test.describe('Mi Argentina ideal', () => {
     await expect
       .poll(() => api.deRuta('/api/v1/pila/opiniones/').map((p) => p.cuerpo))
       .toEqual([
-        { valor: 'acuerdo', provinciaId: 17 },
-        { valor: 'desacuerdo', provinciaId: 17 },
-        { valor: 'paso', provinciaId: 17 },
-        { valor: 'acuerdo', provinciaId: 17 },
+        { valor: 'acuerdo', provinciaId: 17, textoVisto: tarjeta(1).texto },
+        { valor: 'desacuerdo', provinciaId: 17, textoVisto: tarjeta(2).texto },
+        { valor: 'paso', provinciaId: 17, textoVisto: tarjeta(3).texto },
+        { valor: 'acuerdo', provinciaId: 17, textoVisto: tarjeta(4).texto },
       ]);
 
     // El duelo entre los dos que quiso.
@@ -306,6 +331,8 @@ test.describe('Mi Argentina ideal', () => {
 
     await enter(page.getByRole('link', { name: 'Ahora mirá lo que imaginan otros →' }));
     await expect(page).toHaveURL(/\/mi-argentina-ideal\/mirar/);
+    expect(api.deRuta('/api/v1/pila/tandas')).toHaveLength(0);
+    await page.getByRole('button', { name: /Tengo 18 años o más y quiero mirar/ }).click();
 
     // Las flechas contestan: derecha también, izquierda no, abajo paso.
     for (const [n, tecla] of [
@@ -346,13 +373,32 @@ test.describe('Mi Argentina ideal', () => {
     expect(await sinScrollHorizontal(page)).toBe(true);
   });
 
+  test('la pausa oculta los envíos y no crea una tanda desde enlaces directos', async ({
+    page,
+  }) => {
+    const api = await simularApi(page, tandaDe(0, false));
+    await page.route('**/api/v1/pila/estado', (route) =>
+      route.fulfill({ json: { data: { pausa: true, hayTarjetas: false } } }),
+    );
+    await page.goto('/');
+    await expect(page.getByText(/Pausamos la participación/)).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Escribir una idea' })).toHaveCount(0);
+    await expect(page.getByRole('link', { name: 'Opinar sobre ideas' })).toHaveCount(0);
+    await page.goto('/mi-argentina-ideal/mirar');
+    await expect(page.getByText(/La participación está en pausa/)).toBeVisible();
+    expect(api.deRuta('/api/v1/pila/tandas')).toEqual([]);
+    expect(api.deRuta('/api/v1/contribuciones').filter((p) => p.metodo === 'POST')).toEqual([]);
+  });
+
   test('Mirar vacío invita a escribir el propio', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    await simularApi(page, tandaDe(0, false));
+    const api = await simularApi(page, tandaDe(0, false));
     await page.goto('/mi-argentina-ideal/mirar');
+    expect(api.deRuta('/api/v1/pila/tandas')).toHaveLength(0);
+    await page.getByRole('button', { name: /Tengo 18 años o más y quiero mirar/ }).click();
     await expect(
       page.getByRole('heading', {
-        name: 'Todavía nadie más publicó su aporte en Mi Argentina ideal.',
+        name: 'Todavía no hay otras ideas para mostrarte.',
       }),
     ).toBeVisible();
     await expect(page.getByRole('link', { name: 'Escribir el mío' })).toBeVisible();

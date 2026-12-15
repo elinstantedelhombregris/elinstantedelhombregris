@@ -3,11 +3,13 @@ import { Link, useRoute } from 'wouter';
 import { EditarAporte } from './Senal/EditarAporte';
 import { FichaDeConfirmaciones } from './Senal/FichaDeConfirmaciones';
 import { PanelConfirmar } from './Senal/PanelConfirmar';
+import { ReportarAporte } from './Senal/ReportarAporte';
 import { RespuestaAlAporte } from './Senal/RespuestaAlAporte';
 import { RetirarAporte } from './Senal/RetirarAporte';
 
 import { ChipTipo, Kicker } from '~/components/papel/primitives';
 import { Nota } from '~/components/participacion/Elementos';
+import { ApiError } from '~/lib/api';
 import { useSenal } from '~/lib/queries/senales';
 import {
   CLASE_GLOSA,
@@ -42,12 +44,28 @@ import { etiquetaDePrecision, precisionValida } from '~/pages/ElMapa/lienzo/prec
 export function Senal() {
   const [, params] = useRoute('/senal/:id');
   const id = params?.id;
-  const { data, isLoading, isError } = useSenal(id);
+  const { data, isLoading, isError, error, refetch } = useSenal(id);
 
   if (isLoading) {
     return (
       <main className="mx-auto max-w-[760px] px-10 py-[72px] max-[560px]:px-5">
         <p className="font-space text-tinta-50 text-[13px]">Buscando…</p>
+      </main>
+    );
+  }
+
+  if (isError && error instanceof ApiError && error.status !== 404) {
+    return (
+      <main className="mx-auto max-w-[760px] px-5 py-14">
+        <h1 className="font-anton text-3xl">
+          {error.code === 'PARTICIPACION_EN_PAUSA'
+            ? 'La publicación está en pausa.'
+            : 'No pudimos abrir el aporte.'}
+        </h1>
+        <button className="min-h-11 underline" onClick={() => void refetch()}>
+          Reintentar
+        </button>
+        {id && <ReportarAporte id={id} enMirar={false} />}
       </main>
     );
   }
@@ -67,6 +85,7 @@ export function Senal() {
         >
           Volver al mapa
         </Link>
+        {id && <ReportarAporte id={id} enMirar={false} />}
       </main>
     );
   }
@@ -144,7 +163,23 @@ export function Senal() {
 
       <p className="font-space text-tinta-50 mt-2 text-[11px]">{CLASE_GLOSA[clase]}</p>
 
-      {['recurso', 'práctica'].includes(senal.tipo) ? <section className="border-tinta mt-6 border p-4"><h2 className="font-anton text-2xl">Capacidades y reservas</h2><p className="mt-3">Revisá qué se ofrece, sus condiciones y las cantidades comprometidas.</p><Link className="mt-3 inline-flex min-h-11 underline" href={`/capacidades?senalId=${senal.idPublico}${data.esPropia ? '&ofrecer=si' : ''}`}>{data.esPropia ? 'Ver ofertas o declarar disponibilidad' : 'Ver capacidades de este aporte'} →</Link></section> : null}
+      {['recurso', 'práctica'].includes(senal.tipo) ? (
+        <section className="border-tinta mt-6 border p-4">
+          <h2 className="font-anton text-2xl">Capacidades y reservas</h2>
+          <p className="mt-3">
+            Revisá qué se ofrece, sus condiciones y las cantidades comprometidas.
+          </p>
+          <Link
+            className="mt-3 inline-flex min-h-11 underline"
+            href={`/capacidades?senalId=${senal.idPublico}${data.esPropia ? '&ofrecer=si' : ''}`}
+          >
+            {data.esPropia
+              ? 'Ver ofertas o declarar disponibilidad'
+              : 'Ver capacidades de este aporte'}{' '}
+            →
+          </Link>
+        </section>
+      ) : null}
       {/* ── Dónde y con qué grano ───────────────────────────────────────── */}
       <dl className="border-tinta mt-8 border-t-2">
         {senal.direccionTexto === null ? null : <Fila rotulo="Dónde">{senal.direccionTexto}</Fila>}
@@ -179,11 +214,16 @@ export function Senal() {
       <div className="mt-8">
         {/* Un deseo de la campaña se contesta como en Mirar: un solo «yo también» por aporte. */}
         <RespuestaAlAporte
+          key={senal.idPublico}
+          textoVisto={senal.texto}
           idPublico={senal.idPublico}
           esDeseo={clase === 'deseo'}
           esPropio={data.esPropia === true}
           adhesiones={adhesiones}
         />
+        {clase !== 'deseo' && (
+          <ReportarAporte key={senal.idPublico} id={senal.idPublico} enMirar={false} />
+        )}
       </div>
 
       {/* La corroboración sólo donde corre: los hechos y los actos. Un deseo se

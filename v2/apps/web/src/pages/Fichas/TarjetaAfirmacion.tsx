@@ -12,6 +12,8 @@ import { useOperacionPersonal, escribir } from '~/lib/queries/participacion';
 type Afirmacion = DisenoFicha['afirmaciones'][number];
 
 function textoDeRespuestas(a: Afirmacion): string {
+  if (a.respuestas === null || (a.respuestas > 0 && a.respuestas < 5))
+    return 'Recuento protegido. El desglose público espera una base suficiente en cada grupo.';
   if (a.acuerdo === null)
     return a.respuestas === 0
       ? 'Todavía nadie respondió; el desglose público espera al menos cinco respuestas.'

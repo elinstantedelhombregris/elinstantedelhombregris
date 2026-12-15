@@ -1,3 +1,4 @@
+import { recibeAportes } from '@v2/shared';
 import { ArrowLeft } from 'lucide-react';
 import { Link } from 'wouter';
 
@@ -20,7 +21,9 @@ export function CabeceraCampana({
 }) {
   const historica = esEdicionAnterior(c);
   const aviso = avisoDeEstado(c, { esAdmin });
-  const estado = rotuloDeEstado(c.estado);
+  const abierta = recibeAportes(c);
+  const estado =
+    c.estado === 'abierta' && !abierta ? 'Recepción finalizada' : rotuloDeEstado(c.estado);
   return (
     <header className="border-tinta border-b pb-9">
       <Link
@@ -32,7 +35,7 @@ export function CabeceraCampana({
       </Link>
       <div className="font-space text-violeta mt-5 flex flex-wrap justify-between gap-3 text-[11px] uppercase tracking-[.12em]">
         <p>{esEjemploLocal(c) ? `Ejemplo local · ${estado}` : estado}</p>
-        <p>Edición {c.revision}</p>
+        <p>Edición {c.edicion ?? c.revision}</p>
       </div>
       <h1 className="font-anton mt-5 max-w-[950px] text-[clamp(36px,5vw,64px)] leading-[1.08]">
         {c.contrato.titulo}
@@ -53,7 +56,7 @@ export function CabeceraCampana({
         </aside>
       ) : null}
       <div className="mt-7 flex flex-wrap items-center gap-4">
-        {c.estado === 'abierta' && !historica ? (
+        {abierta && !historica ? (
           <EnlaceAccion href={enlaceParticiparCampana(c)}>Sumar mi aporte</EnlaceAccion>
         ) : null}
         <Seguir tipo="campana" objeto={c.id} />

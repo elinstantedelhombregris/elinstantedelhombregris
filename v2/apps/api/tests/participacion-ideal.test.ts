@@ -1,15 +1,16 @@
 import { randomUUID } from 'node:crypto';
 
 import { getDb, sql } from '@v2/db';
+import { limpiarFixturesIdeales } from '@v2/db/testing/limpiar-fixtures-ideales';
 import { USO_DATOS_CONTRATO_ANTERIOR, METODO_LECTURA_CONTRATO_ANTERIOR } from '@v2/shared';
-import { clienteHttp } from './setup/cliente-http.js';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 
-import { limpiarFixturesIdeales } from '@v2/db/testing/limpiar-fixtures-ideales';
 import { createApp } from '../src/app.js';
 import { signAccessToken } from '../src/features/auth/tokens.js';
 import { VERSION_DE_CESION } from '../src/features/senales/service.js';
 import { resetConfig } from '../src/lib/config.js';
+
+import { clienteHttp } from './setup/cliente-http.js';
 
 import type {
   CampanaPublica,
@@ -25,7 +26,7 @@ describe.skipIf(!habilitada)(
     const app = createApp();
     const request = clienteHttp(app);
     const marca = randomUUID();
-    const adminPrevio = process.env['ADMIN_USERNAMES'];
+    const adminPrevio = process.env.ADMIN_USERNAMES;
     let usuario = 0;
     let otro = 0;
     const usuariosFixture: number[] = [];
@@ -81,7 +82,7 @@ describe.skipIf(!habilitada)(
           casa: 'no',
         },
         campanaId: campana,
-        edicion: revision,
+        edicion: 1,
         fragmentos: [
           { pregunta: '¿Qué sería posible?', respuesta: 'Aprender cerca de quienes quiero.' },
         ],
@@ -102,7 +103,7 @@ describe.skipIf(!habilitada)(
       otro = r.rows[1]!.id;
       // Solo la administración abre campañas: la cuenta que convoca figura en `ADMIN_USERNAMES`
       // por su nombre en la base (`marca`), y la ajena no.
-      process.env['ADMIN_USERNAMES'] = marca;
+      process.env.ADMIN_USERNAMES = marca;
       resetConfig();
       const sesion = (id: number) =>
         `eihg_access=${signAccessToken({ sub: id, username: 'prueba', email: 'prueba@test.local' })}; eihg_csrf=ideal-prueba`;
@@ -113,8 +114,8 @@ describe.skipIf(!habilitada)(
       invitado = `eihg_csrf=${csrf}`;
     });
     afterAll(async () => {
-      if (adminPrevio === undefined) delete process.env['ADMIN_USERNAMES'];
-      else process.env['ADMIN_USERNAMES'] = adminPrevio;
+      if (adminPrevio === undefined) delete process.env.ADMIN_USERNAMES;
+      else process.env.ADMIN_USERNAMES = adminPrevio;
       resetConfig();
       await limpiarFixturesIdeales(getDb(), usuariosFixture, [...idLocalesFixture]);
       // Sus respuestas en Mirar cayeron con los aportes; el actor queda solo.
@@ -144,6 +145,9 @@ describe.skipIf(!habilitada)(
       expect(propias.body.data.some((c: { id: string }) => c.id === campana)).toBe(true);
     });
     it('publicar exige CSRF, permiso, contrato y fecha vigente', async () => {
+      await conCuenta('post', `/api/v1/campanas/${campana}/estado`)
+        .send({ revision, estado: 'programada', motivo: 'Intento programar la apertura.' })
+        .expect(409);
       await request
         .post(`/api/v1/campanas/${campana}/estado`)
         .set('Cookie', cookie)
@@ -169,6 +173,11 @@ describe.skipIf(!habilitada)(
         .send(v)
         .expect(201);
       aporte = r.body.data.idPublico as string;
+      expect(r.body.data.contexto.fragmentos).toEqual([]);
+      expect(JSON.stringify(r.body)).not.toContain('Aprender cerca de quienes quiero.');
+      const guardado = await getDb().execute<{ n: number }>(sql`
+        select jsonb_array_length(fragmentos) as n from contribuciones where senal_id = ${aporte}::uuid`);
+      expect(guardado.rows[0]?.n).toBe(0);
       await request.get(`/api/v1/contribuciones/${aporte}/privado`).expect(403);
       const actor = ((r.headers['set-cookie'] as unknown as string[]) ?? [])
         .find((c) => c.startsWith('basta_actor='))
@@ -196,6 +205,21 @@ describe.skipIf(!habilitada)(
         .expect(409);
       const c = await request.get(`/api/v1/campanas/${campana}`);
       expect(c.body.data.aportes).toBe(1);
+    });
+    it('un cliente anterior tampoco conserva el borrador si reserva la frase', async () => {
+      const envio = cuerpo();
+      const r = await conCuenta('post', '/api/v1/contribuciones')
+        .send({ ...envio, senal: { ...envio.senal, cedeLicencia: false } })
+        .expect(201);
+      const id = r.body.data.idPublico as string;
+      expect(r.body.data.contexto.fragmentos).toEqual([]);
+      const guardado = await getDb().execute<{ n: number }>(sql`
+        select jsonb_array_length(fragmentos) as n from contribuciones where senal_id = ${id}::uuid`);
+      expect(guardado.rows[0]?.n).toBe(0);
+      const publica = await request.get(`/api/v1/civic/senales/${id}`).expect(200);
+      expect(JSON.stringify(publica.body)).not.toContain(envio.senal.texto);
+      expect(JSON.stringify(publica.body)).not.toContain('Aprender cerca de quienes quiero.');
+      await conCuenta('delete', `/api/v1/contribuciones/${id}`).expect(200);
     });
     it('un deseo con lo que parece un teléfono responde 422; un recurso con teléfono pasa', async () => {
       const v = cuerpo();
@@ -405,6 +429,18 @@ describe.skipIf(!habilitada)(
         })
         .expect(400);
     });
+    it('pausar y reabrir conserva la edición, el contrato y los aportes', async () => {
+      const url = `/api/v1/campanas/${campana}`;
+      for (const estado of ['pausada', 'abierta']) {
+        await conCuenta('post', `${url}/estado`)
+          .send({ revision, estado, motivo: 'Ajustamos la recepción de aportes.' })
+          .expect(200);
+        revision++;
+        await conCuenta('put', url).send({ revision, contrato }).expect(409);
+        const c = await request.get(`${url}?edicion=1`).expect(200);
+        expect(c.body.data).toMatchObject({ estado, edicion: 1, revision, aportes: 1 });
+      }
+    });
     it('las fases generan avisos persistidos y cerrar exige devolución', async () => {
       await conCuenta('post', `/api/v1/campanas/${campana}/estado`)
         .send({ revision, estado: 'en_devolucion', motivo: 'Vamos a devolver lo que escuchamos.' })
@@ -421,6 +457,11 @@ describe.skipIf(!habilitada)(
         limites: 'Esta ronda es de prueba. No representa a una localidad ni al país.',
         senales: [aporte],
       };
+      for (const senales of [[], [randomUUID()]]) {
+        await conCuenta('post', `/api/v1/campanas/${campana}/devoluciones`)
+          .send({ ...devolucionCuerpo, senales })
+          .expect(409);
+      }
       const simultaneas = await Promise.all(
         [1, 2].map(() =>
           conCuenta('post', `/api/v1/campanas/${campana}/devoluciones`)
@@ -442,6 +483,10 @@ describe.skipIf(!habilitada)(
         sql`select (select count(*)::int from campana_devoluciones where id=${devolucionId}::uuid) n, (select count(*)::int from eventos_civicos where user_id=${usuario} and clave=${'devolucion:' + devolucionId}) avisos`,
       );
       expect(cuenta.rows[0]).toEqual({ n: 1, avisos: 1 });
+      const aviso = await getDb().execute<{ href: string }>(
+        sql`select href from eventos_civicos where user_id=${usuario} and clave=${'devolucion:' + devolucionId}`,
+      );
+      expect(aviso.rows[0]?.href).toMatch(/\/devolucion\?edicion=1$/);
       const avisos = await request
         .get('/api/v1/mi-espacio/avisos')
         .set('Cookie', cookie)
@@ -470,18 +515,22 @@ describe.skipIf(!habilitada)(
         .expect(409);
     });
     it('editar una nueva ronda conserva el contrato publicado y permite revisar su edición', async () => {
-      const nuevo = { ...contrato, titulo: 'La nueva pregunta aún en preparación' };
+      const nuevo = {
+        ...contrato,
+        titulo: 'La nueva pregunta aún en preparación',
+        temas: ['salud'],
+      };
       await conCuenta('put', `/api/v1/campanas/${campana}`)
         .send({ revision, contrato: nuevo })
         .expect(200);
       const publico = await request.get(`/api/v1/campanas/${campana}`).expect(200);
       expect(publico.body.data.contrato.titulo).toBe(contrato.titulo);
-      expect(publico.body.data.estado).toBe('pausada');
+      expect(publico.body.data.estado).toBe('cerrada');
       const catalogo = await request.get('/api/v1/campanas').expect(200);
       expect(catalogo.body.data.find((c: { id: string }) => c.id === campana).contrato.titulo).toBe(
         contrato.titulo,
       );
-      const historico = await request.get(`/api/v1/campanas/${campana}?edicion=2`).expect(200);
+      const historico = await request.get(`/api/v1/campanas/${campana}?edicion=1`).expect(200);
       expect(historico.body.data.contrato.titulo).toBe(contrato.titulo);
       await request.get(`/api/v1/campanas/${campana}?edicion=${revision + 1}`).expect(404);
       const propio = await request
@@ -489,9 +538,55 @@ describe.skipIf(!habilitada)(
         .set('Cookie', cookie)
         .expect(200);
       expect(propio.body.data.contrato.titulo).toBe(nuevo.titulo);
+      expect(propio.body.data.edicion).toBe(2);
       await conCuenta('post', `/api/v1/campanas/${campana}/devoluciones`)
         .send(devolucionCuerpo)
         .expect(201);
+    });
+    it('la devolución y las fuentes anteriores no sirven para cerrar otra edición', async () => {
+      const url = `/api/v1/campanas/${campana}`;
+      for (const estado of ['abierta', 'en_devolucion']) {
+        revision++;
+        await conCuenta('post', `${url}/estado`)
+          .send({ revision, estado, motivo: 'Otra ronda de la consulta.' })
+          .expect(200);
+      }
+      revision++;
+      const actual = await request.get(url).expect(200);
+      expect(actual.body.data).toMatchObject({ edicion: 2, aportes: 0, devoluciones: [] });
+      const archivo = await request.get(`${url}?edicion=1`).expect(200);
+      expect(archivo.body.data).toMatchObject({
+        edicion: 1,
+        estado: 'cerrada',
+        aportes: 1,
+        devoluciones: [{ edicion: 1, senales: [aporte] }],
+      });
+      const alcance = `campana=${campana}&edicion=1`;
+      const metadatos = await request.get(`/api/v1/exportaciones/contexto?${alcance}`).expect(200);
+      expect(metadatos.body.data.campanas).toMatchObject([
+        { edicion: 1, estado: 'cerrada', temas: contrato.temas },
+      ]);
+      const datos = await request.get(`/api/v1/exportaciones/publica?${alcance}`).expect(200);
+      expect(datos.body.data.registros).toMatchObject([{ edicion: 1, id: aporte }]);
+      const revisiones = `/api/v1/equipo/campanas/${campana}/revisiones`;
+      const pedido = {
+        idLocal: randomUUID(),
+        texto: 'Falta mencionar los recorridos a pie.',
+        aceptaPublicar: true,
+      };
+      await conCuenta('post', `${revisiones}?edicion=1`).send(pedido).expect(201);
+      const viejas = await request.get(`${revisiones}?edicion=1`).expect(200);
+      expect(viejas.body.data).toMatchObject([{ texto: pedido.texto }]);
+      const nuevas = await request.get(`${revisiones}?edicion=2`).expect(200);
+      expect(nuevas.body.data).toEqual([]);
+      const cierre = { revision, estado: 'cerrada', motivo: 'Cierre de la segunda edición.' };
+      await conCuenta('post', `${url}/estado`).send(cierre).expect(409);
+      const respuesta = { ...devolucionCuerpo, idLocal: randomUUID(), revision };
+      await conCuenta('post', `${url}/devoluciones`).send(respuesta).expect(409);
+      await conCuenta('post', `${url}/devoluciones`)
+        .send({ ...respuesta, senales: [] })
+        .expect(201);
+      await conCuenta('post', `${url}/estado`).send(cierre).expect(200);
     });
     it('descargar datos propios y gestionar preferencias no permite leer o retirar lo ajeno', async () => {
       await request.get('/api/v1/mi-espacio/aportes').expect(401);
@@ -515,6 +610,8 @@ describe.skipIf(!habilitada)(
       await conCuenta('delete', `/api/v1/mi-espacio/analisis/${analisis}`).expect(200);
       await conCuenta('delete', `/api/v1/contribuciones/${aporte}`, true).expect(403);
       await conCuenta('delete', `/api/v1/contribuciones/${aporte}`).expect(200);
+      const anterior = await request.get(`/api/v1/campanas/${campana}?edicion=1`).expect(200);
+      expect(anterior.body.data).toMatchObject({ aportes: 0, devoluciones: [{ senales: [] }] });
       const c = await request.get(`/api/v1/campanas/${campana}`);
       expect(c.body.data.aportes).toBe(0);
       const fuente = await request.get(`/api/v1/civic/senales/${aporte}`);
@@ -551,6 +648,11 @@ describe.skipIf(!habilitada)(
         sql`select contrato ? 'usoDatos' as uso from campana_ediciones where campana_id=${id}::uuid and revision=1`,
       );
       expect(almacenado.rows[0]?.uso).toBe(false);
+      await getDb().execute(
+        sql`update campanas set ultima_revision_anterior=revision where id=${id}::uuid`,
+      );
+      const enlaceViejo = await request.get(`/api/v1/campanas/${id}?edicion=2`).expect(200);
+      expect(enlaceViejo.body.data).toMatchObject({ edicion: 1, revision: 2, estado: 'abierta' });
       await conCuenta('post', `/api/v1/campanas/${id}/devoluciones`)
         .send({ ...devolucionCuerpo, revision: 2, senales: [] })
         .expect(409);

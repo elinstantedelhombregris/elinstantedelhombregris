@@ -7,10 +7,10 @@
  * ideal». Si esa campaña no existe o no está abierta, el aporte se publica sin campaña y sin
  * bloquear a nadie. Una campaña elegida a mano que no está abierta sí bloquea, y lo dice.
  *
- * La edición (`revision`) de la campaña nacional se manda siempre tal como la campaña la informa
+ * La edición pública de la campaña nacional se manda siempre tal como la campaña la informa
  * en ese momento: nunca se guarda en el borrador, para que no envejezca entre una sesión y otra.
  */
-import { SLUG_CAMPANA_NACIONAL, type CampanaPublica } from '@v2/shared';
+import { recibeAportes, SLUG_CAMPANA_NACIONAL, type CampanaPublica } from '@v2/shared';
 
 import { esCampanaNacional } from './ideal-textos';
 
@@ -94,13 +94,17 @@ export function resolverDestino(e: {
       ? { tipo: 'ninguna' }
       : { tipo: 'bloqueado', motivo: 'cerrada', campana: c, mensaje: MENSAJE_CAMPANA_CERRADA };
   }
+  if (!recibeAportes(c)) {
+    return { tipo: 'bloqueado', motivo: 'cerrada', campana: c, mensaje: MENSAJE_CAMPANA_CERRADA };
+  }
   const nacional = esCampanaNacional(c);
+  const edicion = c.edicion ?? c.revision;
   // La nacional siempre va con la edición de hoy; otra campaña conserva la edición con la que se
   // empezó a escribir y bloquea si cambió.
-  if (!nacional && e.edicion !== null && e.edicion !== c.revision) {
+  if (!nacional && e.edicion !== null && e.edicion !== edicion) {
     return { tipo: 'bloqueado', motivo: 'edicion', campana: c, mensaje: MENSAJE_EDICION_CAMBIADA };
   }
-  return { tipo: 'campana', campana: c, nacional, edicion: c.revision };
+  return { tipo: 'campana', campana: c, nacional, edicion };
 }
 
 /** Lo que viaja en el envío: la campaña y su edición vigente. `null` si todavía no se puede enviar. */
@@ -123,7 +127,7 @@ export function lineaDeDestino(d: Destino): string | null {
       return 'Por ahora no hay una campaña abierta: tu aporte se publica sin campaña.';
     case 'bloqueado':
       return d.campana
-        ? `Campaña «${d.campana.contrato.titulo}», edición ${d.campana.revision}.`
+        ? `Campaña «${d.campana.contrato.titulo}», edición ${d.campana.edicion ?? d.campana.revision}.`
         : null;
   }
 }

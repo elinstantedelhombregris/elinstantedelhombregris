@@ -23,9 +23,13 @@ export function PanelCoordinacion({
   esAdmin: boolean;
 }) {
   const historica = esEdicionAnterior(c);
+  const puedeRevisar =
+    !historica &&
+    c.puedoEditarContrato === true &&
+    ['borrador', 'cerrada', 'reuniendo', 'por_revisar'].includes(c.estado);
   const hayAlgo = [
     esAdmin,
-    c.puedoEditarContrato === true,
+    puedeRevisar,
     c.puedoEditar && !historica,
     c.puedoInvitar === true,
   ].some(Boolean);
@@ -40,7 +44,7 @@ export function PanelCoordinacion({
           Tomar esta configuración para abrir otra campaña
         </Link>
       ) : null}
-      {c.puedoEditarContrato ? (
+      {puedeRevisar ? (
         <div className="mt-4">
           <EnlaceAccion secundario href={`/gestion/campanas?editar=${c.id}`}>
             Revisar las reglas

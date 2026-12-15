@@ -17,7 +17,7 @@ import {
   useQueryClient,
   type QueryClient,
 } from '@tanstack/react-query';
-import { useState, useSyncExternalStore } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 
 import { escribir, tokenParticipacion } from './participacion';
 
@@ -81,6 +81,8 @@ export function usePedirTanda() {
 /* ───────────────────────── La cola de opiniones ───────────────────────── */
 
 export interface OpinionPendiente {
+  textoVisto: string;
+  desactualizada?: boolean;
   id: string;
   valor: ValorDeOpinion;
   provinciaId: number | null;
@@ -105,20 +107,18 @@ export interface ColaDeOpiniones {
   estado: () => EstadoDeLaCola;
 }
 
-type Desenlace = 'reintentar' | 'perder' | 'descartar';
+type Desenlace = 'reintentar' | 'perder' | 'releer';
 
 /**
  * Qué se hace con un error:
  * - sin red, 408, 429 o 5xx: se reintenta;
- * - 404: el aporte salió de Mirar (lo retuvieron o lo retiraron) y reintentar no
- *   sirve; la respuesta se descarta sin avisar, porque no hay nada que la persona
- *   pueda hacer;
+ * - 404 o 409: la tarjeta cambió o salió. No reenviar una opinión sobre texto viejo.
  * - cualquier otro 4xx: no se reintenta solo, pero se cuenta como perdida para que
  *   la persona pueda volver a intentarlo.
  */
 function desenlaceDe(e: unknown): Desenlace {
   if (!(e instanceof ApiError)) return 'reintentar';
-  if (e.status === 404) return 'descartar';
+  if (e.status === 404 || e.status === 409) return 'releer';
   if (e.status === 408 || e.status === 429 || e.status >= 500) return 'reintentar';
   return 'perder';
 }
@@ -166,8 +166,8 @@ export function crearColaDeOpiniones(
         if (!vigente(o.id, gen)) return null;
         const desenlace = desenlaceDe(e);
         const espera = esperas[intento];
-        if (desenlace === 'descartar') {
-          cerrar(o, gen, false);
+        if (desenlace === 'releer') {
+          cerrar({ ...o, desactualizada: true }, gen, true);
           return null;
         }
         if (desenlace === 'perder' || espera === undefined) {
@@ -183,8 +183,8 @@ export function crearColaDeOpiniones(
   return {
     opinar,
     reintentar: async () => {
-      const otraVez = perdidas;
-      perdidas = [];
+      const otraVez = perdidas.filter((o) => !o.desactualizada);
+      perdidas = perdidas.filter((o) => o.desactualizada);
       avisar();
       await Promise.all(otraVez.map(opinar));
     },
@@ -213,24 +213,39 @@ function marcarOpinion(qc: QueryClient, id: string, valor: ValorDeOpinion) {
 export function useOpinar() {
   const qc = useQueryClient();
   const [cola] = useState(() =>
-    crearColaDeOpiniones((o) =>
-      escribir<ResultadoOpinion>('put', `/api/v1/pila/opiniones/${encodeURIComponent(o.id)}`, {
-        valor: o.valor,
-        provinciaId: o.provinciaId,
-      }),
-    ),
+    crearColaDeOpiniones(async (o) => {
+      const r = await escribir<ResultadoOpinion>(
+        'put',
+        `/api/v1/pila/opiniones/${encodeURIComponent(o.id)}`,
+        {
+          valor: o.valor,
+          textoVisto: o.textoVisto,
+          provinciaId: o.provinciaId,
+        },
+      );
+      marcarOpinion(qc, o.id, o.valor);
+      void qc.invalidateQueries({ queryKey: ['vision'] });
+      return r;
+    }),
   );
   const estado = useSyncExternalStore(cola.suscribir, cola.estado, cola.estado);
+  const perdidas = estado.perdidas.filter((o) => !o.desactualizada).length;
+  useEffect(() => {
+    if (!estado.pendientes && !perdidas) return;
+    const alSalir = (e: BeforeUnloadEvent) => {
+      e.preventDefault();
+    };
+    window.addEventListener('beforeunload', alSalir);
+    return () => {
+      window.removeEventListener('beforeunload', alSalir);
+    };
+  }, [estado.pendientes, perdidas]);
   return {
-    opinar: (o: OpinionPendiente) => {
-      marcarOpinion(qc, o.id, o.valor);
-      // Ver se arma con estas opiniones: la próxima vez que se mire, se pide de nuevo.
-      void qc.invalidateQueries({ queryKey: ['vision'] });
-      return cola.opinar(o);
-    },
+    opinar: cola.opinar,
     reintentar: cola.reintentar,
     pendientes: estado.pendientes,
-    perdidas: estado.perdidas.length,
+    perdidas,
+    sinGuardar: estado.perdidas,
   };
 }
 
@@ -305,6 +320,7 @@ export function useGestionPila() {
   return useInfiniteQuery({
     queryKey: [...CLAVE_GESTION, auth.user?.id ?? null],
     enabled: auth.user?.esAdmin === true,
+    gcTime: 0,
     initialPageParam: null as string | null,
     queryFn: async ({ pageParam, signal }) =>
       leerPaginaDeGestion(
@@ -317,30 +333,38 @@ export function useGestionPila() {
   });
 }
 
-function useDecisionDeGestion(decision: 'retener' | 'devolver') {
+export type DecisionGestion = 'retener' | 'devolver' | 'confirmar' | 'descartar';
+
+type PedidoDecision = { id: string; motivo: string } & (
+  | { decision: 'retener' }
+  | { decision: Exclude<DecisionGestion, 'retener'>; sinConflicto: true; revision: string }
+);
+
+export function useDecisionDeGestion() {
   const qc = useQueryClient();
   return useMutation({
-    mutationFn: async ({ id, motivo }: { id: string; motivo: string }) => {
-      const ruta = `/api/v1/gestion/pila/${encodeURIComponent(id)}/retencion`;
-      if (decision === 'retener') {
-        await sinCuerpo(escribir<unknown>('post', ruta, { motivo }));
+    mutationFn: async (pedido: PedidoDecision) => {
+      const base = `/api/v1/gestion/pila/${encodeURIComponent(pedido.id)}`;
+      if (pedido.decision === 'retener') {
+        await sinCuerpo(escribir<unknown>('post', `${base}/retencion`, { motivo: pedido.motivo }));
         return;
       }
-      const csrfToken = await tokenParticipacion();
-      await sinCuerpo(api.del<unknown>(ruta, { csrfToken, body: { motivo } }));
+      const body = {
+        motivo: pedido.motivo,
+        revision: pedido.revision,
+        sinConflicto: pedido.sinConflicto,
+      };
+      if (pedido.decision === 'devolver') {
+        const csrfToken = await tokenParticipacion();
+        await sinCuerpo(api.del<unknown>(`${base}/retencion`, { csrfToken, body }));
+        return;
+      }
+      await sinCuerpo(
+        escribir<unknown>('post', `${base}/revision`, { ...body, decision: pedido.decision }),
+      );
     },
     onSettled: () => {
       void qc.invalidateQueries({ queryKey: CLAVE_GESTION });
     },
   });
-}
-
-/** «Retener ahora»: el aporte sale de Mirar sin esperar los reportes. */
-export function useRetenerAporte() {
-  return useDecisionDeGestion('retener');
-}
-
-/** «Devolver»: vuelve a Mirar y los reportes cuentan de nuevo desde cero. */
-export function useDevolverAporte() {
-  return useDecisionDeGestion('devolver');
 }
