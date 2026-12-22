@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">¿De quién es la máquina?</title>
+<desc id="desc">Una máquina dibujada con líneas simples, de la que salen monedas. Le cuelga una etiqueta que dice «Dueño» con el renglón en blanco.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#17131d}.k{font-family:monospace;letter-spacing:2px;font-size:22px;fill:#525a61}.h{font-size:42px;font-weight:700}.s{font-size:27px;fill:#4d4547}.b{font-size:28px;font-weight:700}.n{font-size:46px;font-weight:700}.c{fill:#f2eadb}.r{fill:#a72c35}.m{text-anchor:middle}</style>
+<rect x="0" y="0" width="1200" height="720" fill="#f2eadb" />
+<text x="60" y="90" class="k" style="font-size:44px;fill:#17131d">¿QUIÉN COBRA CUANDO TRABAJA?</text>
+<g stroke="#17131d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><rect x="90" y="230" width="500" height="320" fill="#d6d8d7"/><path d="M150 230v-78h84v78M300 230v-50h60v50" fill="#f2eadb"/><circle cx="230" cy="372" r="74" fill="#f2eadb"/><circle cx="230" cy="372" r="22" fill="#17131d"/><path d="M286 372L320 372" fill="none" stroke-width="16"/><path d="M270 412L294 436" fill="none" stroke-width="16"/><path d="M230 428L230 462" fill="none" stroke-width="16"/><path d="M190 412L166 436" fill="none" stroke-width="16"/><path d="M174 372L140 372" fill="none" stroke-width="16"/><path d="M190 332L166 308" fill="none" stroke-width="16"/><path d="M230 316L230 282" fill="none" stroke-width="16"/><path d="M270 332L294 308" fill="none" stroke-width="16"/><rect x="372" y="306" width="160" height="60" fill="#f2eadb"/><path d="M396 336h112" fill="none"/><path d="M372 432h160" fill="none" stroke-width="14"/><path d="M130 550v114M550 550v114" fill="none"/></g>
+<circle cx="420" cy="492" r="25" fill="#f2eadb" stroke="#a72c35" stroke-width="7"/><path d="M420 482v20" stroke="#a72c35" stroke-width="6" stroke-linecap="round"/>
+<circle cx="462" cy="560" r="25" fill="#f2eadb" stroke="#a72c35" stroke-width="7"/><path d="M462 550v20" stroke="#a72c35" stroke-width="6" stroke-linecap="round"/>
+<circle cx="414" cy="618" r="25" fill="#f2eadb" stroke="#a72c35" stroke-width="7"/><path d="M414 608v20" stroke="#a72c35" stroke-width="6" stroke-linecap="round"/>
+<circle cx="490" cy="632" r="25" fill="#f2eadb" stroke="#a72c35" stroke-width="7"/><path d="M490 622v20" stroke="#a72c35" stroke-width="6" stroke-linecap="round"/>
+<circle cx="340" cy="636" r="25" fill="#f2eadb" stroke="#a72c35" stroke-width="7"/><path d="M340 626v20" stroke="#a72c35" stroke-width="6" stroke-linecap="round"/>
+<g transform="rotate(4 930 390)"><path d="M700 300l60-80h380v320H760l-60-80z" fill="#fffaf0" stroke="#17131d" stroke-width="6" stroke-linejoin="round"/><circle cx="752" cy="380" r="16" fill="#f2eadb" stroke="#17131d" stroke-width="5"/><text x="800" y="330" style="font-size:76px;font-weight:700">DUEÑO:</text><path d="M800 454h290" stroke="#a72c35" stroke-width="7" stroke-dasharray="16 12"/></g>
+<path d="M590 270C660 220 690 330 753 366" fill="none" stroke="#17131d" stroke-width="5" stroke-linecap="round"/>
+<line x1="60" y1="664" x2="1140" y2="664" stroke="#17131d" stroke-width="5"/>
+</svg>

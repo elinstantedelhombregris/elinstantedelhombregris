@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+<title id="title">Las cuatro canillas de una casa</title>
+<desc id="desc">Cuatro canillas sobre un balde que dice «tu casa». El trabajo echa un chorro grueso: 78 de cada 100 pesos. Lo que te transfieren y lo tuyo que rinde suman 22. La cuarta, lo que dejás de pagar, está punteada: no figura en la encuesta.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#17131d}.k{font-family:monospace;letter-spacing:2px;font-size:22px;fill:#525a61}.h{font-size:42px;font-weight:700}.s{font-size:27px;fill:#4d4547}.b{font-size:28px;font-weight:700}.n{font-size:46px;font-weight:700}.c{fill:#f2eadb}.r{fill:#a72c35}.m{text-anchor:middle}</style>
+<rect x="0" y="0" width="720" height="900" fill="#f2eadb" />
+<text x="38" y="50" class="k">04 / LA PLATA DE UNA CASA</text>
+<text x="38" y="106" class="h">CUATRO CANILLAS</text>
+<text x="38" y="146" class="s">de cada 100 pesos que entran</text>
+<text x="110" y="226" class="m" style="font-size:25px;font-weight:700">el</text>
+<text x="110" y="256" class="m" style="font-size:25px;font-weight:700">trabajo</text>
+<g fill="none" stroke="#17131d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M58 330h64q24 0 24 24v26h-34v-18h-54z"/><path d="M94 330v-22M70 304h48"/></g>
+<text x="276" y="226" class="m" style="font-size:25px;font-weight:700">lo que te</text>
+<text x="276" y="256" class="m" style="font-size:25px;font-weight:700">transfieren</text>
+<g fill="none" stroke="#17131d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M224 330h64q24 0 24 24v26h-34v-18h-54z"/><path d="M260 330v-22M236 304h48"/></g>
+<text x="442" y="226" class="m" style="font-size:25px;font-weight:700">lo tuyo</text>
+<text x="442" y="256" class="m" style="font-size:25px;font-weight:700">que rinde</text>
+<g fill="none" stroke="#17131d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M390 330h64q24 0 24 24v26h-34v-18h-54z"/><path d="M426 330v-22M402 304h48"/></g>
+<text x="608" y="226" class="m" style="font-size:25px;font-weight:700">lo que dejás</text>
+<text x="608" y="256" class="m" style="font-size:25px;font-weight:700">de pagar</text>
+<g fill="none" stroke="#525a61" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 12"><path d="M556 330h64q24 0 24 24v26h-34v-18h-54z"/><path d="M592 330v-22M568 304h48"/></g>
+<rect x="94" y="384" width="70" height="216" fill="#a72c35" />
+<rect x="284" y="384" width="12" height="216" fill="#a72c35" />
+<rect x="450" y="384" width="12" height="216" fill="#a72c35" />
+<line x1="621" y1="392" x2="621" y2="596" stroke="#525a61" stroke-width="5" stroke-dasharray="3 14" stroke-linecap="round"/>
+<text x="182" y="500" class="n r">78</text>
+<text x="373" y="490" class="n r m">22</text>
+<text x="373" y="524" class="m" style="font-size:24px">entre las dos</text>
+<path d="M50 600h620l-46 170H96z" fill="#17131d"/>
+<text x="360" y="700" class="b m c" style="font-size:36px">TU CASA</text>
+<text x="38" y="824" class="s">La cuarta no figura en la encuesta,</text>
+<text x="38" y="860" class="b">pero la sentís todos los meses.</text>
+</svg>

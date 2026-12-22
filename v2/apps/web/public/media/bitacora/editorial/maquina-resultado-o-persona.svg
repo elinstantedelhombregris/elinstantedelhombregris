@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="820" viewBox="0 0 720 820" role="img" aria-labelledby="title desc">
+<title id="title">¿El resultado o la persona?</title>
+<desc id="desc">Dos columnas. Quiero el resultado: el trámite hecho, la caja entregada, el texto traducido, la cuenta cerrada; si lo hace una máquina, me da igual. Quiero a la persona: la maestra, la enfermera, la cantora, el amigo; si lo hace una máquina, no es lo mismo.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#17131d}.k{font-family:monospace;letter-spacing:2px;font-size:22px;fill:#525a61}.h{font-size:42px;font-weight:700}.s{font-size:27px;fill:#4d4547}.b{font-size:28px;font-weight:700}.n{font-size:46px;font-weight:700}.c{fill:#f2eadb}.r{fill:#a72c35}.m{text-anchor:middle}</style>
+<rect x="0" y="0" width="720" height="820" fill="#f2eadb" />
+<text x="38" y="50" class="k">02 / LO QUE QUEREMOS</text>
+<text x="38" y="106" class="h" style="font-size:39px">¿EL RESULTADO O LA PERSONA?</text>
+<rect x="38" y="150" width="312" height="520" fill="#eee4d3" stroke="#17131d" stroke-width="2"/>
+<rect x="370" y="150" width="312" height="520" fill="#17131d" />
+<text x="60" y="200" class="b">QUIERO</text>
+<text x="60" y="234" class="b">EL RESULTADO</text>
+<text x="392" y="200" class="b c">QUIERO</text>
+<text x="392" y="234" class="b c">A LA PERSONA</text>
+<g fill="none" stroke="#17131d" stroke-width="5" stroke-linejoin="round"><rect x="134" y="292" width="120" height="96"/><path d="M134 292l24-28h72l24 28M194 264v124"/></g>
+<path d="M166 344l22 22 44-48" fill="none" stroke="#a72c35" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="none" stroke="#f2eadb" stroke-width="5" stroke-linecap="round"><circle cx="490" cy="288" r="22"/><circle cx="566" cy="304" r="17"/><path d="M456 388c0-46 14-66 34-66s34 20 34 66M540 388c0-36 10-54 26-54s26 18 26 54"/></g><path d="M520 352l22 8" stroke="#a72c35" stroke-width="10" stroke-linecap="round"/>
+<text x="60" y="448" class="s">el trámite hecho</text>
+<text x="60" y="490" class="s">la caja entregada</text>
+<text x="60" y="532" class="s">el texto traducido</text>
+<text x="60" y="574" class="s">la cuenta cerrada</text>
+<text x="392" y="448" class="s c">la maestra</text>
+<text x="392" y="490" class="s c">la enfermera</text>
+<text x="392" y="532" class="s c">la cantora</text>
+<text x="392" y="574" class="s c">el amigo</text>
+<line x1="60" y1="602" x2="328" y2="602" stroke="#17131d" stroke-width="2"/>
+<line x1="392" y1="602" x2="660" y2="602" stroke="#f2eadb" stroke-width="2"/>
+<text x="60" y="646" class="b">me da igual</text>
+<text x="392" y="646" class="b c">no es lo mismo</text>
+<text x="38" y="728" class="s">En los dos casos, la pregunta es la misma:</text>
+<text x="38" y="772" class="b r" style="font-size:36px">¿y si lo hace una máquina?</text>
+</svg>
