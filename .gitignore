@@ -93,3 +93,6 @@ __pycache__/
 
 # Local voice-cloning reference recordings
 /v2/Juan's Voice/
+
+# Almacén local de pnpm
+/.pnpm-store/
