@@ -197,6 +197,8 @@ Qué pasa, por qué importa, y qué haría falta para arreglarlo.
 | [D-184](#d-184--los-reportes-que-retiran-un-aporte-pueden-salir-de-una-sola-sala) | Los reportes que retiran un aporte pueden salir de una sola sala | Media | Abierta |
 | [D-185](#d-185--corregir-una-fecha-en-el-contrato-de-una-campaña-abierta-la-saca-de-línea) | Corregir una fecha en el contrato de una campaña abierta la saca de línea | Media | Abierta |
 | [D-186](#d-186--un-grupo-que-comparte-un-aporte-lo-puede-meter-en-lo-que-nos-une) | Un grupo que comparte un aporte lo puede meter en «Lo que nos une» | Media | Abierta |
+| [D-187](#d-187--planrep-promete-un-dividendo-que-ninguna-de-sus-fuentes-alcanza-a-pagar) | PLANREP promete un dividendo que ninguna de sus fuentes alcanza a pagar | Alta | Abierta |
+| [D-188](#d-188--planter-cuenta-regalías-de-litio-que-superan-toda-la-exportación-de-litio) | PLANTER cuenta regalías de litio que superan toda la exportación de litio | Alta | Abierta |
 
 ---
 
@@ -2842,3 +2844,25 @@ Pendiente: decidir si hace falta una corrección menor con motivo escrito, que q
 **Estado:** abierta.
 
 Las opiniones que llegan por un enlace compartido cuentan igual que las de Mirar, y Ver dice qué parte son. Decirlo no lo impide: quien escribe un aporte y se lo pasa a veinte conocidos de dos regiones lo pone en «Lo que nos une», con una línea que dice que la mayoría de esas opiniones llegó por un enlace. Es lo que se eligió el 26/11, antes de saber cómo se comporta la gente. La marca es por opinión, así que la decisión se puede revisar con los datos sin perder nada. Pendiente, cuando haya datos de la primera edición: mirar qué parte de las opiniones de los aportes que entran llega por enlace y decidir si la regla pide un piso de opiniones de Mirar en cada región que cuenta. La marca se pierde en una opinión dada en la página del aporte que antes había salido en una tanda: esa queda como de Mirar.
+
+### D-187 · PLANREP promete un dividendo que ninguna de sus fuentes alcanza a pagar
+
+**Dónde:** `Iniciativas Estratégicas/PLANREP_Argentina_ES.md` §15.2 y §15.3 (Tabla 22, líneas 2242 a 2250); copia publicada en `v2/content/planes/PLANREP.mdx`. PLANARCO cita los montos (líneas 323 y 413) y otros seis PLANes nombran el dividendo.
+**Encontrada:** 2026-12-22, en el análisis sobre automatización e ingresos (`v2/docs/analisis/2026-12-22-economia-automatizada/`).
+**Severidad:** alta.
+**Estado:** abierta.
+
+El Dividendo Nacional de Productividad promete, desde 2043, entre USD 400 y 800 por mes para cada persona, y llama a esos montos «estimaciones conservadoras». Contando sólo a los adultos cuesta entre USD 189 y 378 mil millones por año. Es entre 16 y 32% del PIB de 2043 si la economía crece 2,5% por año. Para pagarlo con el rendimiento de un fondo, sacando 4% anual, haría falta un capital de entre 4 y 8 veces el producto de ese año; el fondo noruego equivale a casi cuatro productos de Noruega. La Licencia Social de Automatización tampoco alcanza: cobrando su tasa máxima, 7%, sobre todo lo que produce el país, daría unos USD 173 por adulto y por mes. El documento no trae ninguna cuenta que respalde los montos.
+
+Importa porque es una promesa de plata con cifra, publicada, y tres PLANes la presentan como un piso (PLANEB línea 622, PLANISV 2614 y PLANEDU 1789, que dice que cubre vivienda, alimentación y salud). Para arreglarlo hay que decidir si se retiran los montos, y después corregir los documentos que los citan. El análisis propone un texto de reemplazo; no se aplicó. La cuenta se repite con `node docs/analisis/2026-12-22-economia-automatizada/modelo.mjs` desde `v2/`.
+
+### D-188 · PLANTER cuenta regalías de litio que superan toda la exportación de litio
+
+**Dónde:** `Iniciativas Estratégicas/PLANTER_Argentina_ES.md` §3.3 (línea 379) y §11.1 (Tabla 11.1); copia publicada en `v2/content/planes/PLANTER.mdx`. Contradice a `PLANEN_Argentina_ES.md` §6.2 (Tabla 6.2).
+**Encontrada:** 2026-12-22, en el mismo análisis que D-187.
+**Severidad:** alta.
+**Estado:** abierta.
+
+La Tabla 11.1 proyecta para el Fondo Soberano Ciudadano entre USD 4.500 y 8.500 millones por año de regalías de litio. En 2025 la Argentina exportó litio por unos USD 908 millones en total (en 2026 va por unos 1.860 hasta octubre), y la proyección oficial para 2035 es de unos 11.500: llegar a 4.500 pediría una regalía de 39% con la proyección cumplida entera. PLANEN estima para lo mismo entre 300 y 800 millones. En hidrocarburos la tabla espera entre 7.000 y 12.000 millones; en 2025 se cobraron 2.600. Además toma el 100% de las regalías, que por el artículo 124 de la Constitución son de las provincias y hoy ya financian sus presupuestos. El dividendo mensual de USD 16,67 a 31,31 sale de esa tabla y de un padrón de 33 millones de adultos; el INDEC proyecta 34,97 millones para 2026.
+
+Con las regalías de 2025, y aun si todas las provincias las cedieran enteras, el dividendo daría unos USD 2,60 por mes. Pendiente: rehacer la Tabla 11.1 con fuente por renglón, separar lo que depende de un acuerdo con las provincias y conciliarla con PLANEN.
