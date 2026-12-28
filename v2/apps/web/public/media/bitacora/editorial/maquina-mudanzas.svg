@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+<title id="title">Dos mudanzas, ¿y ahora?</title>
+<desc id="desc">Tres barras que reparten a cada 100 personas que trabajan en la Argentina. 1950: campo 28, industria 30, servicios 42. 1980: 13, 34 y 53. 2025: 7, 21 y 72. Una cuarta barra, punteada y vacía, lleva un signo de pregunta.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#17131d}.k{font-family:monospace;letter-spacing:2px;font-size:22px;fill:#525a61}.h{font-size:42px;font-weight:700}.s{font-size:27px;fill:#4d4547}.b{font-size:28px;font-weight:700}.n{font-size:46px;font-weight:700}.c{fill:#f2eadb}.r{fill:#a72c35}.m{text-anchor:middle}</style>
+<rect x="0" y="0" width="720" height="900" fill="#f2eadb" />
+<text x="38" y="50" class="k">01 / LAS MUDANZAS</text>
+<text x="38" y="106" class="h">DOS MUDANZAS, ¿Y AHORA?</text>
+<text x="38" y="146" class="s">de cada 100 personas que trabajan</text>
+<rect x="38" y="172" width="24" height="24" fill="#a72c35" />
+<text x="72" y="194" class="s">campo</text>
+<rect x="210" y="172" width="24" height="24" fill="#e4d9c4" stroke="#17131d" stroke-width="2"/>
+<text x="244" y="194" class="s">industria</text>
+<rect x="410" y="172" width="24" height="24" fill="#17131d" />
+<text x="444" y="194" class="s">servicios</text>
+<text x="38" y="254" class="b">1950</text>
+<rect x="38" y="268" width="180.3" height="92" fill="#a72c35" stroke="#17131d" stroke-width="2"/>
+<text x="128.2" y="329" class="n m c" style="font-size:44px">28</text>
+<rect x="218.3" y="268" width="193.2" height="92" fill="#e4d9c4" stroke="#17131d" stroke-width="2"/>
+<text x="314.9" y="329" class="n m " style="font-size:44px">30</text>
+<rect x="411.5" y="268" width="270.5" height="92" fill="#17131d" stroke="#17131d" stroke-width="2"/>
+<text x="546.8" y="329" class="n m c" style="font-size:44px">42</text>
+<text x="38" y="414" class="b">1980</text>
+<rect x="38" y="428" width="83.7" height="92" fill="#a72c35" stroke="#17131d" stroke-width="2"/>
+<text x="79.9" y="489" class="n m c" style="font-size:44px">13</text>
+<rect x="121.7" y="428" width="219.0" height="92" fill="#e4d9c4" stroke="#17131d" stroke-width="2"/>
+<text x="231.2" y="489" class="n m " style="font-size:44px">34</text>
+<rect x="340.7" y="428" width="341.3" height="92" fill="#17131d" stroke="#17131d" stroke-width="2"/>
+<text x="511.3" y="489" class="n m c" style="font-size:44px">53</text>
+<text x="38" y="574" class="b">2025</text>
+<rect x="38" y="588" width="45.1" height="92" fill="#a72c35" stroke="#17131d" stroke-width="2"/>
+<text x="60.5" y="649" class="n m c" style="font-size:34px">7</text>
+<rect x="83.1" y="588" width="135.2" height="92" fill="#e4d9c4" stroke="#17131d" stroke-width="2"/>
+<text x="150.7" y="649" class="n m " style="font-size:44px">21</text>
+<rect x="218.3" y="588" width="463.7" height="92" fill="#17131d" stroke="#17131d" stroke-width="2"/>
+<text x="450.2" y="649" class="n m c" style="font-size:44px">72</text>
+<text x="38" y="734" class="b r">¿Y ahora?</text>
+<rect x="38" y="748" width="644" height="92" fill="none" stroke="#a72c35" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="360" y="814" class="n m r" style="font-size:60px">?</text>
+</svg>

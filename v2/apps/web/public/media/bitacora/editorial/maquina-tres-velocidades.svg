@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+<title id="title">Tres velocidades</title>
+<desc id="desc">Línea de tiempo de treinta años. Un piso sostiene desde el primer día. Que vivir cueste menos se nota en el camino. Ser dueños crece despacio: unos 10 dólares por mes por adulto a los 10 años, 27 a los 20 y 57 a los 30. Es una estimación propia.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#17131d}.k{font-family:monospace;letter-spacing:2px;font-size:22px;fill:#525a61}.h{font-size:42px;font-weight:700}.s{font-size:27px;fill:#4d4547}.b{font-size:28px;font-weight:700}.n{font-size:46px;font-weight:700}.c{fill:#f2eadb}.r{fill:#a72c35}.m{text-anchor:middle}</style>
+<rect x="0" y="0" width="720" height="900" fill="#f2eadb" />
+<text x="38" y="50" class="k">05 / TRES VELOCIDADES</text>
+<text x="38" y="106" class="h">LAS TRES EMPIEZAN HOY</text>
+<text x="38" y="146" class="s">y llegan en momentos distintos</text>
+<text x="38" y="206" class="b">1. Un piso</text>
+<rect x="38" y="222" width="644" height="46" fill="#17131d" />
+<text x="56" y="254" class="c" style="font-size:26px">sostiene desde el primer día</text>
+<text x="38" y="322" class="b">2. Que vivir cueste menos</text>
+<path d="M38 392L253 346H682V392z" fill="#525a61"/>
+<text x="270" y="379" class="c" style="font-size:26px">se nota en el camino</text>
+<text x="38" y="452" class="b">3. Ser dueños</text>
+<path d="M38 790L59.5 787.0L80.9 783.7L102.4 780.2L123.9 776.5L145.3 772.6L166.8 768.4L188.3 763.9L209.7 759.1L231.2 754.0L252.7 748.6L274.1 742.8L295.6 736.7L317.1 730.2L338.5 723.3L360.0 716.1L381.5 708.3L402.9 700.1L424.4 691.4L445.9 682.2L467.3 672.5L488.8 662.2L510.3 651.4L531.7 639.9L553.2 627.7L574.7 614.9L596.1 601.3L617.6 587.0L639.1 571.9L660.5 555.9L682.0 539.1V790z" fill="#a72c35"/>
+<line x1="38" y1="790" x2="682" y2="790" stroke="#17131d" stroke-width="3"/>
+<circle cx="253" cy="749" r="9" fill="#17131d"/>
+<circle cx="467" cy="673" r="9" fill="#17131d"/>
+<text x="253" y="725" class="n m">10</text>
+<text x="453" y="649" class="n m">27</text>
+<text x="682" y="521" class="n" text-anchor="end">57</text>
+<text x="38" y="492" class="s">dólares por mes, por adulto</text>
+<text x="38" y="828" class="b">hoy</text>
+<text x="253" y="828" class="b m">10 años</text>
+<text x="467" y="828" class="b m">20 años</text>
+<text x="682" y="828" class="b" text-anchor="end">30 años</text>
+<text x="38" y="874" class="" style="font-size:25px;fill:#4d4547">Estimación propia, no un pronóstico.</text>
+</svg>
