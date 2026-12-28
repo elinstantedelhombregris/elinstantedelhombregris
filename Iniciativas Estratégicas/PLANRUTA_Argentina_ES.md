@@ -778,10 +778,10 @@ No estamos inventando nada. Estamos usando herramientas legales que existen desd
 | Norma | Qué establece | Por qué nos importa |
 |---|---|---|
 | CCyC Art. 1666 | Definición de fideicomiso: transmisión fiduciaria de bienes para un fin determinado | **Fundamento legal de la Bastarda.** El fin: asegurar al costo. |
-| CCyC Art. 1672 | Patrimonio fideicomitido es separado del fiduciario | **Blindaje patrimonial.** Nadie puede tocar la plata de los asegurados. |
-| CCyC Art. 1674 | Bienes fideicomitidos exentos de acción de acreedores del fiduciario | **Protección contra quiebra del administrador.** |
-| CCyC Art. 1690 | Beneficiarios pueden exigir cumplimiento del fin fiduciario | **Los fundadores tienen acción legal para forzar transparencia.** |
-| CCyC Art. 1698 | Duración máxima 30 años | Resuelto con cláusula de auto-renovación + fideicomiso sucesor (PLANEB Sección 10.2). |
+| CCyC Art. 1685 | Patrimonio fideicomitido es separado del fiduciario | **Blindaje patrimonial.** Nadie puede tocar la plata de los asegurados. |
+| CCyC Art. 1686 | Bienes fideicomitidos exentos de acción de acreedores del fiduciario | **Protección contra quiebra del administrador.** |
+| CCyC Art. 1681 | Beneficiarios pueden exigir cumplimiento del fin fiduciario | **Los fundadores tienen acción legal para forzar transparencia.** |
+| CCyC Art. 1668 | Duración máxima 30 años | Resuelto con cláusula de auto-renovación + fideicomiso sucesor (PLANEB Sección 10.2). |
 | Ley 20.091 | Régimen de aseguradoras | La SSN regula mutuales de seguros. **No se necesita categoría nueva.** |
 | Ley 20.321 | Régimen de mutuales | Alternativa regulatoria si la vía fideicomiso + SSN se complica. |
 

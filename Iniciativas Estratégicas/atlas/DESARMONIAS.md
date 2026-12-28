@@ -1,6 +1,6 @@
 # Desarmonías del corpus
 
-> Generado por `atlas/construir.mjs` el 2026-12-13. **No editar a mano**: se reescribe en cada corrida.
+> Generado por `atlas/construir.mjs` el 2026-12-24. **No editar a mano**: se reescribe en cada corrida.
 > 0 rotas · 0 para revisar · 19 notas.
 
 Tres gravedades. **Rota**: se puede probar contra el texto y está mal. **Revisar**: el patrón casi siempre señala un problema, pero hay que leer la línea. **Nota**: no es un error; conviene saberlo antes de editar.

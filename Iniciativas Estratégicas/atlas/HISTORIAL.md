@@ -4,6 +4,12 @@
 
 Cada entrada es una foto del corpus: qué documentos cambiaron desde la anterior, qué desarmonías dejaron de estar y cuáles aparecieron. El número entre paréntesis es el commit sobre el que se tomó.
 
+## 2 · 2026-12-24 — PLANEB 12.1 y PLANRUTA 4.2.1: se corrigen los artículos del Código Civil y Comercial que citaban mal (patrimonio separado 1685, acreedores 1686, reclamo del beneficiario 1681, plazo máximo 1668)
+
+Quedan abiertas 0 rotas, 0 para revisar y 19 notas; 201 cerradas a mano. (sobre `e094a56e4`)
+
+- **Documentos que cambiaron:** PLANEB (+0 líneas, +0 palabras) · PLANRUTA (+0 líneas, +0 palabras)
+
 ## 1 · 2026-12-13 — Armonización de los 27 planes temáticos y PLANRUTA. Se conciliaron costos, plazos, responsabilidades y requisitos. Se separaron los escenarios sin fondos confirmados y se revisaron 51 relaciones con 115 citas.
 
 Quedan abiertas 0 rotas, 0 para revisar y 19 notas; 201 cerradas a mano. (sobre `0be5a0b1`)

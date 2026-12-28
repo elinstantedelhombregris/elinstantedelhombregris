@@ -7365,6 +7365,243 @@
     "4741f5b9",
     "a49f59ba"
    ]
+  },
+  {
+   "n": 2,
+   "fecha": "2026-12-24",
+   "base": "e094a56e4",
+   "nota": "PLANEB 12.1 y PLANRUTA 4.2.1: se corrigen los artículos del Código Civil y Comercial que citaban mal (patrimonio separado 1685, acreedores 1686, reclamo del beneficiario 1681, plazo máximo 1668)",
+   "totales": {
+    "rota": 0,
+    "revisar": 0,
+    "nota": 19,
+    "cerradas": 201
+   },
+   "cambios": [
+    {
+     "code": "PLANEB",
+     "de": {
+      "version": "1.0",
+      "palabras": 33799,
+      "lineas": 1874,
+      "huella": "b61762b3"
+     },
+     "a": {
+      "version": "1.0",
+      "palabras": 33799,
+      "lineas": 1874,
+      "huella": "23f3c3bc"
+     }
+    },
+    {
+     "code": "PLANRUTA",
+     "de": {
+      "version": "1.0",
+      "palabras": 39926,
+      "lineas": 2740,
+      "huella": "92f2a09d"
+     },
+     "a": {
+      "version": "1.0",
+      "palabras": 39926,
+      "lineas": 2740,
+      "huella": "c9c23766"
+     }
+    }
+   ],
+   "resueltas": [],
+   "nuevas": [],
+   "planes": {
+    "PLAN24CN": {
+     "version": "2.0",
+     "palabras": 52255,
+     "lineas": 3050,
+     "huella": "16c132de"
+    },
+    "PLANAGUA": {
+     "version": "1.0",
+     "palabras": 75714,
+     "lineas": 4474,
+     "huella": "06ae42ec"
+    },
+    "PLANARCO": {
+     "version": "1.0",
+     "palabras": 34251,
+     "lineas": 1023,
+     "huella": "8a52dc78"
+    },
+    "PLANCUIDADO": {
+     "version": "1.0",
+     "palabras": 10344,
+     "lineas": 926,
+     "huella": "ff4a05c5"
+    },
+    "PLANCUL": {
+     "version": "4.0",
+     "palabras": 11393,
+     "lineas": 797,
+     "huella": "681d071a"
+    },
+    "PLANDIG": {
+     "version": "2.0",
+     "palabras": 40425,
+     "lineas": 2198,
+     "huella": "b7f645c9"
+    },
+    "PLANEB": {
+     "version": "1.0",
+     "palabras": 33799,
+     "lineas": 1874,
+     "huella": "23f3c3bc"
+    },
+    "PLANEDU": {
+     "version": "2.0",
+     "palabras": 41453,
+     "lineas": 1948,
+     "huella": "da124003"
+    },
+    "PLANEN": {
+     "version": "1.0",
+     "palabras": 32357,
+     "lineas": 2161,
+     "huella": "eff2e42d"
+    },
+    "PLANFOCO": {
+     "version": "1.0",
+     "palabras": 25725,
+     "lineas": 1026,
+     "huella": "7e2905a4"
+    },
+    "PLANGEO": {
+     "version": "1.2",
+     "palabras": 31328,
+     "lineas": 2004,
+     "huella": "ce418e9b"
+    },
+    "PLANISV": {
+     "version": "3.0",
+     "palabras": 49017,
+     "lineas": 2712,
+     "huella": "cb4d312a"
+    },
+    "PLANJUS": {
+     "version": "1.1",
+     "palabras": 47389,
+     "lineas": 2507,
+     "huella": "15f531f3"
+    },
+    "PLANMEMORIA": {
+     "version": "1.0",
+     "palabras": 10801,
+     "lineas": 919,
+     "huella": "ee3fced3"
+    },
+    "PLANMESA": {
+     "version": "1.0",
+     "palabras": 16273,
+     "lineas": 1228,
+     "huella": "e342132a"
+    },
+    "PLANMON": {
+     "version": "1.0",
+     "palabras": 55139,
+     "lineas": 2277,
+     "huella": "89d821fe"
+    },
+    "PLANMOV": {
+     "version": "2.0",
+     "palabras": 40507,
+     "lineas": 2207,
+     "huella": "270a76e5"
+    },
+    "PLANPACTO": {
+     "version": "1.0",
+     "palabras": 26785,
+     "lineas": 819,
+     "huella": "ff999199"
+    },
+    "PLANPREGUNTA": {
+     "version": "1.0",
+     "palabras": 29567,
+     "lineas": 974,
+     "huella": "2bc54d35"
+    },
+    "PLANPUERTA": {
+     "version": "1.0",
+     "palabras": 27058,
+     "lineas": 1059,
+     "huella": "2d56fdb6"
+    },
+    "PLANREP": {
+     "version": "4.0",
+     "palabras": 54015,
+     "lineas": 2475,
+     "huella": "67b162ae"
+    },
+    "PLANRUTA": {
+     "version": "1.0",
+     "palabras": 39926,
+     "lineas": 2740,
+     "huella": "c9c23766"
+    },
+    "PLANSAL": {
+     "version": "1.0",
+     "palabras": 53699,
+     "lineas": 2341,
+     "huella": "c76a6fbe"
+    },
+    "PLANSEG": {
+     "version": "1.0",
+     "palabras": 25215,
+     "lineas": 1542,
+     "huella": "7f65da4d"
+    },
+    "PLANSUS": {
+     "version": "1.2",
+     "palabras": 48353,
+     "lineas": 2532,
+     "huella": "10a91185"
+    },
+    "PLANTALLER": {
+     "version": "1.0",
+     "palabras": 9994,
+     "lineas": 941,
+     "huella": "52386653"
+    },
+    "PLANTER": {
+     "version": "1.0",
+     "palabras": 12110,
+     "lineas": 956,
+     "huella": "29cb5beb"
+    },
+    "PLANVIV": {
+     "version": "3.0",
+     "palabras": 38912,
+     "lineas": 2404,
+     "huella": "370aca75"
+    }
+   },
+   "abiertas": [
+    "1b7ab20f",
+    "bd006cb1",
+    "9f12b5cb",
+    "4af86845",
+    "431439ba",
+    "57dea1d7",
+    "748de851",
+    "4d5595aa",
+    "42882e39",
+    "f7b478cb",
+    "bd936352",
+    "830ed196",
+    "a2fbf2c4",
+    "43ae2032",
+    "ccd7731c",
+    "e0ca2088",
+    "953520c1",
+    "4741f5b9",
+    "a49f59ba"
+   ]
   }
  ]
 }

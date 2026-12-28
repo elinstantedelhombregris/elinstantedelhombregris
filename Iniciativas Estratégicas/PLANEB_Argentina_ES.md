@@ -1132,9 +1132,9 @@ El Código Civil y Comercial de la Nación (Art. 1666-1707) regula el fideicomis
 
 - **Art. 1666:** Define el contrato de fideicomiso
 - **Art. 1668:** Fija un plazo máximo de 30 años — la Bastarda estructura la perpetuidad con cláusula de renovación automática y constitución de fideicomiso sucesor antes del vencimiento
-- **Art. 1672:** El patrimonio fideicomitido es un patrimonio separado — no responde por las deudas del fiduciante ni del fiduciario
-- **Art. 1674:** Los bienes fideicomitidos quedan exentos de la acción de los acreedores del fiduciario
-- **Art. 1690:** El beneficiario puede exigir el cumplimiento del fin del fideicomiso
+- **Art. 1685:** El patrimonio fideicomitido es un patrimonio separado — no responde por las deudas del fiduciante ni del fiduciario
+- **Art. 1686:** Los bienes fideicomitidos quedan exentos de la acción de los acreedores del fiduciario
+- **Art. 1681:** El beneficiario puede exigir el cumplimiento del fin del fideicomiso
 
 La DAO es la capa de gobernanza interna — no la entidad legal. Ante la ley argentina, la Bastarda es un fideicomiso con un fiduciario (el Consejo Técnico constituido como persona jurídica), beneficiarios (los usuarios), y un propósito (proveer el servicio al costo con transparencia). La blockchain es el libro contable — no el contrato legal.
 
