@@ -349,6 +349,7 @@ describe('contra el docs/DEUDAS.md real', () => {
       'D-104', // La limpieza de pruebas conserva datos ajenos y elimina sus propios procesos públicos.
       // 9/11/2026: Mi espacio lista lo publicado sin cuenta (`a075b29d`). Se cerró sin pasar por esta lista.
       'D-107',
+      'D-121', // 27/10/2026: la campaña nacional sembrada y abierta en producción.
       'D-130', // Membresías atómicas, contadores conciliados y errores visibles en iniciativas.
       // Cerradas el 20/10/2026 al integrar Mi Argentina ideal: el enlace a una
       // síntesis que no existía, las tres preguntas de la campaña nacional, la

@@ -134,7 +134,7 @@ Qué pasa, por qué importa, y qué haría falta para arreglarlo.
 | [D-118](#d-118--páginas-que-siguen-con-el-diseño-viejo-oscuro) | Páginas que siguen con el diseño viejo oscuro | Baja | Abierta |
 | [D-119](#d-119--la-guía-pdf-del-sistema-quedó-desactualizada-y-sus-negritas-no-salen) | La guía PDF del sistema quedó desactualizada y sus negritas no salen | Media | Abierta |
 | [D-120](#d-120--no-está-verificado-que-los-dos-más-lejanos-de-un-grupo-no-mida-entre-centros-de-provincia) | No está verificado que «los dos más lejanos» de un grupo no mida entre centros de provincia | Baja | Abierta |
-| [D-121](#d-121--la-campaña-nacional-todavía-no-existe-en-producción) | La campaña nacional todavía no existe en producción | Alta | Abierta |
+| [D-121](#d-121--la-campaña-nacional-todavía-no-existe-en-producción) | La campaña nacional todavía no existe en producción | Alta | **Resuelta** |
 | [D-122](#d-122--los-scripts-de-migración-y-siembra-leen-v2env-aunque-se-les-pase-otra-base) | Los scripts de migración y siembra leen `v2/.env` aunque se les pase otra base | Media | Abierta |
 | [D-123](#d-123--mi-perfil-sigue-con-la-plantilla-vieja) | Mi perfil sigue con la plantilla vieja | Baja | Abierta |
 | [D-124](#d-124--el-sello-de-los-ejemplos-del-mandato-se-lee-poco-de-noche) | El sello de los ejemplos del Mandato se lee poco de noche | Baja | Abierta |
@@ -166,6 +166,9 @@ Qué pasa, por qué importa, y qué haría falta para arreglarlo.
 | [D-150](#d-150--la-sombra-de-las-figuras-del-lector-nunca-se-dibuja) | La sombra de las figuras del lector nunca se dibuja | Baja | Abierta |
 | [D-151](#d-151--los-planes-no-cierran-entre-sí-en-339-lugares-y-ahora-hay-lista) | Los PLANes no cierran entre sí en 339 lugares, y ahora hay lista | Media | Abierta |
 | [D-152](#d-152--el-atlas-del-sitio-no-se-regenera-solo-al-editar-un-plan) | El atlas del sitio no se regenera solo al editar un PLAN | Baja | Abierta |
+| [D-153](#d-153--planmon-describe-el-derecho-monetario-con-un-texto-que-ya-no-rige) | PLANMON describe el derecho monetario con un texto que ya no rige | Media | Abierta |
+| [D-154](#d-154--los-créditos-de-planmov-y-plandig-chocan-con-la-misma-norma-que-el-pulso) | Los créditos de PLANMOV y PLANDIG chocan con la misma norma que el Pulso | Media | Abierta |
+| [D-155](#d-155--las-instrucciones-de-v2-describen-un-estado-que-ya-no-es) | Las instrucciones de v2 describen un estado que ya no es | Baja | Abierta |
 | [D-156](#d-156--la-radiografía-no-carga-en-producción-la-api-rechaza-el-parámetro-interno-del-rewrite) | La Radiografía no carga en producción: la API rechaza el parámetro interno del rewrite | Alta | **Resuelta** |
 | [D-157](#d-157--el-kit-de-prensa-ofrece-cinco-descargas-y-ninguna-existe) | El kit de prensa ofrece cinco descargas y ninguna existe | Media | **Resuelta** |
 | [D-158](#d-158--la-cuenta-de-días-de-la-campaña-cierra-un-día-antes-que-el-contrato) | La cuenta de días de la campaña cierra un día antes que el contrato | Baja | **Resuelta** |
@@ -2108,7 +2111,7 @@ La ficha de un grupo de la Radiografía muestra «Los dos más lejanos»: la dis
 **Dónde:** `v2/docs/operations/campana-nacional.md`, `v2/packages/db/scripts/campana-nacional/` (script `db:seed-campana-nacional`), `v2/apps/web/src/pages/Imaginar/FraseCampana.tsx`
 **Encontrada:** 2026-10-09, pulido de Argentina ideal (análisis en `v2/docs/analisis/2026-10-09-pulido-argentina-ideal/`)
 **Severidad:** alta
-**Estado:** abierta
+**Estado:** ~~abierta~~ → **resuelta 2026-10-27**
 
 El 9/10/2026 se decidió que todo aporte que no elija otra campaña vaya a una campaña nacional y permanente, «Mi Argentina ideal», que coordina Juan Bravin y cuya primera devolución está prevista para el 15/3/2027. El código ya sabe sembrarla y ya reserva la apertura de campañas a la administración, pero en producción la campaña no existe. Sembrarla es un paso humano que exige, en este orden:
 
@@ -2122,6 +2125,14 @@ Hasta entonces, todo aporte se publica sin campaña. El recibo lo dice como es: 
 **Qué haría falta:** hacer los cuatro pasos, abrir `/campanas/mi-argentina-ideal` y comprobar que muestre la edición 1 y el estado abierta; y decidir qué se hace con los aportes que hayan entrado sin campaña mientras tanto.
 
 **Avance del 2026-10-20:** el paso 1 está hecho de sobra. Producción tiene las migraciones hasta la 0042 (Mirar, campañas propuestas y aportes parecidos), aplicadas después de un respaldo (`respaldo-antes-mirar-2026-10-20`), y el código de Mi Argentina ideal está desplegado. Siguen faltando los pasos 2 a 4: la cuenta de Juan todavía no existe en v2. Mientras no exista la campaña, Ver dice que la primera edición todavía no abrió, Mirar dice que la campaña no está abierta para mirar aportes, e Imaginar deja escribir.
+
+**Cómo se cerró (2026-10-27):** los cuatro pasos, en orden.
+1. Producción tiene las migraciones hasta la 0043.
+2. La cuenta de Juan, `HombreGris01`, se creó el 27/10 con «Continuar con Google» (ADR 0012), así que quedó con el correo verificado.
+3. `ADMIN_USERNAMES=HombreGris01` se cargó en Vercel después de crear la cuenta.
+4. La siembra corrió en seco y después con `--aplicar`: la campaña `mi-argentina-ideal` quedó en la edición 1, abierta, recibe aportes hasta el 28/2/2027 y la primera devolución es el 15/3/2027.
+
+En el dominio, la página de la campaña dice «Abierta a participar», Ver muestra la edición 1 y Mirar muestra el estado vacío en vez de «no está abierta». Sobre los aportes que hubieran entrado sin campaña mientras tanto, no hubo ninguno: el único fue el de la prueba técnica de D-146, que se retiró.
 
 ### D-122 · Los scripts de migración y siembra leen `v2/.env` aunque se les pase otra base
 
@@ -2506,6 +2517,39 @@ El mapa de `/planes` y la página de análisis `/atlas/` leen archivos que gener
 
 No se hizo guardia porque la salida lleva la fecha del día y no es reproducible byte a byte. Haría falta sacar la fecha de los archivos generados —o tomarla del último commit que tocó el taller— y agregar un `atlas:check` que regenere y compare, como hace `verify-planes-index.ts`.
 
+### D-153 · PLANMON describe el derecho monetario con un texto que ya no rige
+
+**Dónde:** `v2/content/planes/PLANMON.mdx` (línea 1953 y el resto de su capítulo legal) y su fuente en `Iniciativas Estratégicas/`.
+**Encontrada:** 2026-11-10, al revisar el diseño monetario. El detalle está en `v2/docs/specs/2026-11-10-moneda-consolidado.md`, secciones 7 y 11.
+**Severidad:** media.
+**Estado:** abierta.
+
+PLANMON dice que dos personas pueden pactar una operación en Pulso al amparo de los artículos 765 y 766 del Código Civil y Comercial, y los describe con el texto anterior al DNU 70/2023. Ese decreto los cambió: hoy una obligación en cualquier moneda se cancela en esa moneda. Además el decreto es precario, porque el Senado lo rechazó y Diputados no lo trató.
+
+El problema mayor es lo que el capítulo no menciona. El artículo 30 de la Carta Orgánica del Banco Central define qué es un instrumento «susceptible de circular como moneda» y prohíbe emitirlo; nombra también a provincias y municipios. Los artículos 7 y 10 de la Ley 23.928 siguen prohibiendo indexar. El artículo 126 de la Constitución les prohíbe a las provincias acuñar moneda. Los tres se leyeron en InfoLEG el 10/11/2026. Una moneda propia con cadena y validadores choca con el primero, y PLANMON no lo dice.
+
+Dos observaciones más las hizo un revisor automático y nadie las comprobó: la fórmula que valora el Pulso mezcla flujos con saldos y da tres precios distintos, y la cascada legal ubica a PLANMON en el año 2 mientras el propio documento se declara diferido.
+
+No se corrigió nada. El trabajo del 10/11 concluye que la moneda propia no se sostiene, y si eso reemplaza el núcleo de PLANMON es una decisión de fondo que no está tomada. Unas 311 líneas en 21 PLANes dependen del diseño actual.
+
+### D-154 · Los créditos de PLANMOV y PLANDIG chocan con la misma norma que el Pulso
+
+**Dónde:** `v2/content/planes/PLANMOV.mdx` y `v2/content/planes/PLANDIG.mdx`, en los pasajes que crean créditos de kilómetros y créditos de cómputo.
+**Encontrada:** 2026-11-10, en la revisión de corpus del diseño monetario (`v2/docs/specs/2026-11-10-moneda-camino-corto.md`, sección 9).
+**Severidad:** media.
+**Estado:** abierta.
+
+PLANMOV remunera a quienes aportan vehículos con «Créditos de Kilómetros intercambiables», y PLANDIG les paga a los nodos comunitarios con «Créditos de Cómputo Nacional». Con el criterio del artículo 30 de la Carta Orgánica del Banco Central, que alcanza a cualquier instrumento que pueda circular como moneda, quedan tan expuestos como el Pulso de PLANMON (D-153). La observación es de un revisor automático que leyó el artículo vigente; nadie revisó todavía los pasajes de los dos PLANes contra los dos supuestos del artículo. Lo que haría falta es esa lectura, y decidir si los créditos se vuelven intransferibles entre usuarios o cambian de naturaleza.
+
+### D-155 · Las instrucciones de v2 describen un estado que ya no es
+
+**Dónde:** `v2/CLAUDE.md` (línea 116) y `v2/CONTRIBUTING.md` (línea 84).
+**Encontrada:** 2026-11-10, al relevar v2 para el plan del Tablero (`v2/docs/plans/2026-11-10-tablero-plan.md`).
+**Severidad:** baja.
+**Estado:** abierta.
+
+`v2/CLAUDE.md` manda leer este registro antes de tocar el mapa porque D-001 y D-002 «invalidan la mayoría de los juicios visuales». Las dos están resueltas desde agosto. `v2/CONTRIBUTING.md` dice que las pruebas de integración corren contra una rama de prueba de Neon; desde que se cerró D-014 corren contra un Postgres descartable, en CI y en la máquina local. Importa porque son los dos archivos que lee primero cualquiera que llega, persona o asistente: el primero hace desconfiar de algo que ya anda, y el segundo describe un riesgo que ya no existe y calla el que sigue abierto (D-122).
+
 ### D-156 · La Radiografía no carga en producción: la API rechaza el parámetro interno del rewrite
 
 **Dónde:** `v2/apps/api/src/vercel/handler.ts` y el rewrite de `/api/*` en `v2/vercel.json`.
@@ -2520,8 +2564,6 @@ En elinstantedelhombregris.com, `/la-radiografia` mostraba «No pudimos cargar e
 **Resolución (2026-11-10, `51f6589a`).** El handler borra la `req.query` del runtime y Express la calcula desde la URL ya corregida, con su propio parser: lo mismo que en desarrollo. No se tocan `req.body` ni `req.cookies`. Dos tests nuevos recorren el tramo que va de Vercel a la app con una réplica de lo que el runtime le hace al request (`apps/api/tests/helpers/como-vercel.ts`): uno sin base, sobre el mecanismo, y otro contra la app real. Los dos fallan sin el arreglo. Después del despliegue se comprobó en producción: las ocho rutas contestan y la página muestra su vacío propio, «Todavía no hay un análisis.».
 
 Queda una cosa sin cubrir: nada prueba el artefacto desplegado. El bundle se cargó en Node y rutea bien, pero contra un Postgres local no llega a la base, así que el camino entero sólo se comprobó a mano en producción.
-
-Los ids D-153 a D-155 están tomados por entradas que otra sesión todavía no publicó; el salto no es un error.
 
 ### D-157 · El kit de prensa ofrece cinco descargas y ninguna existe
 
